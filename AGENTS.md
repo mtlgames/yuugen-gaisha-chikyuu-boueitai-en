@@ -4,6 +4,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/yuugen-gaisha-chikyuu-boueitai_en.bin + .cue (checks the dump against `rom.sha1` first)
+- Markers:  `python -X utf8 tools/marker_check.py` -> separate _en_marker.bin + .cue, width shots in work/width/ (docs/re/markers.md)
 - Check:    `python -X utf8 tools/check.py`  (tests; the pre-commit hook runs this; new clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/yuugen-gaisha-chikyuu-boueitai_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/yuugen-gaisha-chikyuu-boueitai_en.cue --warp tools/debug/warp.lua --out work/states --debugger --jobs 4 --sav-cases "work/saves/test_*.mcd" --sav-route "1500 -;10 start;500 -;10 start;120 -;8 down;30 -;10 circle;450 -;10 circle;200 -;10 circle;200 -;10 circle;400 -" --sav-flag 800BA30A=01`

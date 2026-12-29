@@ -6,6 +6,8 @@ Per decision `D5` (`docs/decisions.md`): translate all graphics text (titles, me
 
 ## 1. UI, Menus, HUD, Narration, and Chapter Cards (`EARTH.MPD`, verified)
 
+Phase 5 marker sweep confirmed the live title options use the artwork. The fallback string can be viewed separately. Check the Japanese skill list in `work/marker/measure/logos_database_profile.png`, the database tabs and weekday cells in `work/width/week/final.png` and the mission HUD labels during redraw. Those labels survived script replacement. Trace their atlas or code-built sprite sources in phase 6.
+
 All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`sector = slot * 33`). 320×240 full screens are stored as consecutive `(256×240, 64×240)` TIM pairs; update **both** halves and **every duplicate slot** listed below.
 
 | Category | `EARTH.MPD` Slots | Format | Text / Content | Duplicates / Notes |

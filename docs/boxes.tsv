@@ -1,0 +1,70 @@
+# group	wrap	line_max	shot	note
+story	px	36	work/width/dialogue_story/final.png	x52..268, four rows, 33 on arrow line. Test both pages in viewer
+storyTop	px	36	work/width/event_2_2_9ff4/final.png	x52 y32. Same arrow reserve as lower window
+portrait	px	36	work/width/battle_map_m01/final.png	x84..300 y152. Last row stops at x282
+portraitTop	px	36	work/width/schematic/final.png	x84..300 y32. Last row stops at x282
+stack	stored	33	work/width/event_5_6_928/final.png	x84. Three separate panels at y32/100/168, three lines each
+news	px	28	work/width/newspaper/final.png	x76..244 caption at y116. One line in the narrow banner
+choice	stored	36	work/width/dialogue_choice/final.png	x52..268, two or three options, preserve row count
+choice4	stored	36	work/width/event_0_0_27e8/final.png	x52, four selectable rows
+places	stored	28	work/width/event_1_1_d6a8/final.png	x52..220, up to seven rows in the tall menu
+briefing	px	30	work/width/brief/final.png	x116..296 y24, twelve lines total with a 144 sprite cap
+objective	stored	33	work/width/tip/final.png	x84..282, keep clear of the note at right
+notice	none	26	work/width/event_21_21_b978/final.png	x80 y120, centre-screen event text
+toast	none	22	work/width/event_20_20_9250/final.png	x124 y176, 132 px shared with shorter notifications
+mail	stored	36	work/width/logos_mail_open/final.png	x48..264, four lines, 144 sprites
+vehicleInfo	stored	36	work/width/logos_database_vehicle/final.png	x40 y160..224. Four lines including the yellow name
+equipment	px	16	work/width/part/final.png	x104 y176/192. Fixed 36-byte record includes header
+developmentDetail	px	26	work/width/stock/final.png	x128..284 y72 and y88
+title	stored	16	work/width/titleText/t800991A8_0002_p1.png	Four-row fallback. Live menu art in title_extras spans 108 px
+cardLoad	stored	30	work/width/title_load/final.png	x80 y56. Leave margin before x272
+cardStatus	px	30	work/width/save/f002440.png	x80..260 inside translucent system panel
+cardOptions	stored	14	work/width/save/f002300.png	x112..196, preserve two or three selectable rows
+profile	px	34	work/width/bio/final.png	x96..300 y64 and y152, five lines each. Age digits occupy x180..204 on line 3
+select	stored	44	work/width/logos_schedule/final.png	x16 y208, inside bottom green bar
+confirm	stored	10	work/width/logos_activity_confirm/final.png	x128..188 on schedule confirmation. Same popup as plan
+dates	stored	38	work/width/week/final.png	x48 y212, month and day at bytes 2,5,16,19
+nameQuestion	stored	22	work/width/name/final.png	x88 y80 inside green strip
+nameAnswer	stored	8	work/width/name/final.png	x136..184, two rows
+registered	stored	26	work/width/lower/final.png	x88..244. Three lines including the five-character name
+desktop	stored	38	work/width/logos_desktop/final.png	x48 y208. Reserve right inset
+planPopup	px	10	work/width/logos_activity_confirm/final.png	x128 y104, two options. Use this narrower layout for plan prompts
+money	px	11	work/width/logos_activity_plan/final.png	x24/168, fixed 12 px cells. Keep digit slots 0..3 and 5..8
+planLabel	none	8	work/width/logos_activity_plan/final.png	x28..76 left side, six painted rows
+planTitle	none	36	work/width/logos_activity_plan/final.png	x88..304 top bar. Static copy shares painted menu
+planValue	none	16	work/width/logos_activity_plan/final.png	x136..232 middle value, date template uses six full cells
+development	none	8	work/width/stock/final.png	x24..72 balance and development fields
+medium	px	5	work/width/logos_activity_plan/final.png	Four 8 px labels starting x120/160/200/240. 40 px pitch
+stat	px	6	work/width/part/f002700.png	x118..154 before the first stat digit
+symbol	none	2	work/width/part/f002700.png	x154. One original full cell
+year	px	6	work/width/logos_desktop/final.png	x248..296 at 8 px
+keyTab	px	7	work/width/name_entry/final.png	x248..304 at 8 px
+mini	px	5	work/width/save/f002440.png	Five 8 px slots in the small save header
+tinyName	px	5	work/width/logos_activity_plan/final.png	40 px promotion cell. Small font uses 8 px pitch
+name	none	7	work/width/logos_schedule/final.png	x44..86 within the portrait
+sender	none	7	work/width/logos_mail/final.png	x112..154 before subject. Also used in open mail
+pilot	none	9	work/width/battle_action_m01/final.png	x128..182, reserve the arrow
+heading	none	16	work/width/logos_database_vehicle/final.png	x200..296 between arrows
+weekday	none	6	work/width/week/final.png	x48..84. Three kanji in the original template
+category	none	12	work/width/week/final.png	x48..120 on 24 px row pitch. Cursor spreads the letters
+schedule	px	10	work/width/logos_schedule/final.png	x192..252 inside one schedule cell
+track	none	36	work/width/extras_movie/final.png	x48..264 inside the Extras panel
+controls	none	38	work/width/extras_movie/final.png	x32..260 second row
+read	none	8	work/width/logos_mail/final.png	x248..296 at the right of MODE
+subject	none	24	work/width/logos_mail/final.png	x164..308, shifted with each mail tab
+openSubject	none	36	work/width/logos_mail_open/final.png	x64..280 purple TITLE band
+squad	px	8	work/width/battle_formation_m07/final.png	x28..76 summary and x40..88 list before vehicle
+counts	px	6	work/width/battle_formation_m07/final.png	x76..112 plus x112..184 for minimum. Preserve digit holes
+deploy	none	42	work/width/battle_formation_m07/final.png	x34..286 above roster
+vehicle	none	16	work/width/battle_formation_m07/final.png	x96..192 before pilot
+vehicleHud	none	16	work/width/battle_action_m01/final.png	x116..212 next to unit label
+loadout	none	18	work/width/battle_loadout/final.png	x188..296 upper bar
+weapon	none	16	work/width/battle_loadout/final.png	x190..286 before quantity
+locked	px	16	work/width/part/f002700.png	x32..128 left warning panel, three lines
+equipmentPrompt	px	16	work/width/part/f002700.png	x32..128 warning or confirmation, share narrow panel
+hud	none	2	work/width/battle_action_m01/final.png	x72..84, one full cell before durability number
+action	none	10	work/width/battle_action_m01/final.png	x240..300, five rows
+battlePrompt	none	32	work/width/battle_map_m01/final.png	x84..276, inside the tactical message panel
+safeTitle	none	30	work/width/battle_safe/final.png	x24..204 in cyan header
+safeOptions	none	10	work/width/battle_safe/final.png	x236..296 right slot selector
+safeBody	px	38	work/width/battle_safe/final.png	x40..268, three lines inside yellow panel

@@ -1,4 +1,5 @@
 """build.py: rom/ -> build/yuugen-gaisha-chikyuu-boueitai_en.bin + .cue. Refuses any dump not listed in rom.sha1."""
+import argparse
 import subprocess
 from pathlib import Path
 
@@ -28,9 +29,16 @@ def pack(disc: Path, out: Path) -> None:
 
 
 def main():
-    unpack(DISC)
-    pack(DISC, OUT)
-    print(f"built {OUT.relative_to(ROOT)}")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--marker", action="store_true", help="insert English ID probes")
+    args = parser.parse_args()
+    tree = unpack(DISC)
+    if args.marker:
+        import marker
+        marker.insert(tree)
+    out = OUT.with_stem(OUT.stem + '_marker') if args.marker else OUT
+    pack(DISC, out)
+    print(f"built {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

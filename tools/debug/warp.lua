@@ -301,6 +301,13 @@ local SCENES = {
 
 -- Dynamic scene resolver: ep01_card..ep15_card, movie_0..movie_6, battle_m01..battle_m21, basemap_00..basemap_17
 local function resolve_scene(name)
+  if name then
+    local event, block, off = name:match("^event_(%d+)_(%d+)_(%x+)$")
+    if event then
+      return {op = {0x5A, 0, tonumber(event), tonumber(block)},
+              ev_jump = tonumber(off, 16), presses = title_to_newgame(), fast_text = true}
+    end
+  end
   if not name or name == "" then return nil end
   if SCENES[name] then return SCENES[name] end
   local ep = name:match("^ep(%d%d)_card$")
@@ -354,6 +361,9 @@ local function resolve_scene(name)
 end
 
 local cfg = resolve_scene(SCENE)
+if cfg and EXTRA then
+  cfg.presses = concat_presses(cfg.presses, EXTRA)
+end
 local warped = (cfg == nil) -- no SCENE: --sav-cases mode (only cheats & SCENE_FLAG)
 
 -- Register exec hooks at script load (PCSX-Redux requires L.on_exec before L.on_frame)

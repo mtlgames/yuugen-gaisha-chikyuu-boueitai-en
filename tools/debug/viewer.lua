@@ -58,19 +58,25 @@ local seen_ptrs = {}
 local shown_count = 0
 local patched_fffe_addr = nil
 
+local function byte_mode() return peek32(0x80015904) == 0x90420000 end
+local function token(ptr)
+  if byte_mode() then return 0xff00 + peek(ptr) end
+  return peek16(ptr)
+end
+
 local function patch_fffe(ptr)
   -- Restore any previous 0xFFFE -> 0xFFFF temporary patch
   if patched_fffe_addr then
-    poke(patched_fffe_addr, 0xFE); poke(patched_fffe_addr + 1, 0xFF)
+    poke(patched_fffe_addr, 0xFE)
     patched_fffe_addr = nil
   end
   -- Scan up to 512 halfwords for terminator; if 0xFFFE (end without wait), turn it into 0xFFFF so viewer shoots it
   for i = 0, 511 do
-    local a = ptr + i * 2
-    local c = peek16(a)
+    local a = ptr + i * (byte_mode() and 1 or 2)
+    local c = token(a)
     if c == 0xFFFF or c == 0xFFFA then break end
     if c == 0xFFFE then
-      poke(a, 0xFF); poke(a + 1, 0xFF)
+      poke(a, 0xFF)
       patched_fffe_addr = a
       break
     end
@@ -182,7 +188,7 @@ L.on_frame(function(n)
       poke(base, st_word + 2) -- bit 1 = fast-forward
     end
 
-    local code = (ptr >= 0x80010000 and ptr < 0x80200000) and peek16(ptr) or 0
+    local code = (ptr >= 0x80010000 and ptr < 0x80200000) and token(ptr) or 0
     local is_wait = (code == 0xFFF8 or code == 0xFFFD or code == 0xFFFA or code == 0xFFFF)
     local is_end_keep = (st == 4 or done_flag == 2)
 
