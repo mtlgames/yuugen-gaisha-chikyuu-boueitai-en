@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool: not started. Phase 1 (research and recon) passed 2026-12-30.
+- **Phase:** 3. Identity build: not started. Phase 2 (debug tool) passed 2026-12-30.
 - **Done:**
   - Phase 0 (setup): repo wired, PCSX-Redux qa-3 + scph5500 + mkpsxiso 2.30, boot smoke route green.
   - Phase 1 (research and recon): full RE notes written in `docs/re/` (`containers.md`, `text.md`, `font.md`, `memory.md`, `graphics.md`) and official English names recorded in `glossary.md`.
@@ -13,6 +13,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Mapped all text ranges: `MESS.MPD` (100×128 KB blocks = 31 unique `mess` blocks with 14,404 unique strings + 69 duplicate copies of blk 12 + blk 98 with 70 fixed 36 B `StaticStr`s), `DATA.MPD` chunk 2 (title menu), `SLPS_020.24` (`0x80098CFC..0x800A0014` static `mess`/`StaticStr`/`8×8` tables).
     - Completed full static graphics-text survey across all 1,692 `EARTH.MPD` TIMs, `DATA.MPD` credits, and `MOVIE.STR` (`docs/re/graphics.md`).
     - Confirmed title option 3 is `ミッション再開` (Resume Mission from memcard SAFE mode, NOT a mission select).
-- **Next:** phase 2: build the debug tool (`tools/debug/warp.lua`, `tools/debug/scenes.tsv`, save editor / `--sav-cases`, and string viewer calling `set_mess_base`/`open_mess_win`) so `scene_states.py regen` reaches every scene, UI screen, chapter card, movie, and ending credits from a cold boot. Key RAM hooks already found in `docs/re/memory.md` (`0x800B9D48` game mode, `0x800BB110` event PC, `0x800B9F00` save struct, `0x80015730`/`0x8001573C` text viewer, `0x80017F80` movies, `0x80043A14` credits).
+  - Phase 2 (debug tool): passed (`47/47 ok` via `scene_states.py regen`: 45 scenes + 2 edited saves, zero duplicate/wrong proof shots).
+    - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: cold-boot warp patching `DATA.MPD` chunk 1 at `0x80110000` with exec hooks (`0x8004420C` Extras unlock, `0x80014718` New Game save seed, `0x80036364` `op 0x5A` event jump, `0x80046040` Mission Results shortcut) + dynamic resolvers for `ep01_card..ep15_card`, `movie_0..movie_6`, `battle_m01..battle_m21`, `basemap_00..basemap_17`, and opt-in `FAST=1` cheat.
+    - `tools/debug/save.py` + `tools/debug/save_layout.md` (+ `tests/test_save.py`): PS1 memory card (`BISLPS-02024`, 2 blocks) editor syncing directory XOR checksums, summary magic (`Programed by Kitamu-`), slot integrity tokens (`summary.slot_token[s] == slot[+0x57C]`), and Extras unlock; verified via `--sav-cases "work/saves/test_*.mcd"` (`test_rich.mcd`, `test_longname.mcd`).
+    - `tools/debug/viewer.lua`: renders any `MESS.MPD` block/ID range (`BLK`, `FROM_ID`, `TO_ID`) or static EXE `mess` table (`TABLE_ADDR`) in the game's own dialogue box via `op 0x31` hook (`0x800345DC`), handles multi-page (`0xFFF8`/`0xFFFD`) and `0xFFFE`-terminated strings, and logs `TEXT <hex_ptr>` for `textcover.py`.
+- **Next:** phase 3: identity build — unpack the disc with `dumpsxiso`, rebuild untouched assets with `mkpsxiso` (`tools/build.py`), and confirm a byte-identical (or structurally identical, boot-verified) disc image before touching any game data.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

@@ -1,0 +1,65 @@
+# Yuugen Gaisha Chikyuu Boueitai (PS1) debug scene list
+# Format: scene<TAB>addr=val<TAB>frames
+# addr=val is the RAM byte proving the scene was reached (verified in docs/re/memory.md).
+# Run: python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/yuugen-gaisha-chikyuu-boueitai_en.cue --warp tools/debug/warp.lua --out work/states --debugger --jobs 4 --sav-cases "work/saves/test_*.mcd" --sav-route "1500 -;10 start;500 -;10 start;120 -;8 down;30 -;10 circle;450 -;10 circle;200 -;10 circle;200 -;10 circle;400 -" --sav-flag 800BA30A=01
+
+# Title & Extras
+title	800B9D48=01	1600
+title_extras	800B9D48=01	1600
+title_load	800B9D48=02	1800
+extras_menu	800B9D48=40	1800
+extras_movie	800B9D48=40	2100
+extras_sound	800B9D48=40	2100
+extras_song	800B9D48=40	2100
+
+# New Game & Setup
+opening_narration	80110000=50	1800
+name_entry	800B9D48=02	1800
+name_entry_alpha	800B9D48=02	2200
+idol_select	800B9D48=01	1800
+
+# LOG.OS Desktop & Applications (incl. opened list entries)
+logos_desktop	800B9D48=02	1800
+logos_mail	800B9D48=02	2200
+logos_mail_open	800B9D48=02	2500
+logos_system_saveload	800B9D48=02	2200
+logos_system_config	800B9D48=02	2500
+logos_schedule	800B9D48=02	2200
+logos_database_status	800B9D48=02	2200
+logos_database_profile	800B9D48=02	2500
+logos_database_vehicle	800B9D48=02	2600
+logos_activity_plan	800B9D48=01	1800
+logos_activity_confirm	800B9D48=01	2100
+logos_equip_dev	800B9D48=01	1800
+
+# Weekly Results, Quota Evaluation & Base Map
+weekly_results	800B9D48=08	3300
+quota_eval	80110000=23	1800
+base_map	80110000=23	1800
+
+# Chapter Title Cards (warp.lua supports ep01_card..ep15_card)
+ep01_card	80110000=03	1800
+ep08_card	80110000=03	1800
+ep15_card	80110000=03	1800
+
+# Story Dialogue, Choice Box, News, Blueprints & Game Over
+dialogue_story	80110000=03	1800
+dialogue_choice	80110000=03	1800
+tv_news	80110000=44	1800
+newspaper	80110000=44	1800
+schematic	80110000=44	1800
+game_over	80110000=23	1800
+
+# Tactical Battles & Results (warp.lua supports battle_m01..battle_m21)
+battle_safe	800B9C98=01	1800
+battle_formation	800B9C98=01	2400
+battle_loadout	800B9C98=01	2800
+battle_map_m01	800B9C98=01	3000
+battle_action_m01	800B9C98=01	4000
+battle_formation_m07	800B9C98=07	2400
+battle_results	800C3EB0=60	2800
+
+# Movies & Ending Credits (warp.lua supports movie_0..movie_6)
+movie_0	800B9D48=01	1700
+movie_1	800B9D48=01	1650
+ending_credits	800B9D48=01	1800
