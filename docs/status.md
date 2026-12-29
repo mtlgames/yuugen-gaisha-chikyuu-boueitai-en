@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build: not started. Phase 2 (debug tool) passed 2026-12-30.
+- **Phase:** 4. Extraction pending. Phase 3 passed on 2026-12-30.
 - **Done:**
   - Phase 0 (setup): repo wired, PCSX-Redux qa-3 + scph5500 + mkpsxiso 2.30, boot smoke route green.
   - Phase 1 (research and recon): full RE notes written in `docs/re/` (`containers.md`, `text.md`, `font.md`, `memory.md`, `graphics.md`) and official English names recorded in `glossary.md`.
@@ -17,6 +17,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: cold-boot warp patching `DATA.MPD` chunk 1 at `0x80110000` with exec hooks (`0x8004420C` Extras unlock, `0x80014718` New Game save seed, `0x80036364` `op 0x5A` event jump, `0x80046040` Mission Results shortcut) + dynamic resolvers for `ep01_card..ep15_card`, `movie_0..movie_6`, `battle_m01..battle_m21`, `basemap_00..basemap_17`, and opt-in `FAST=1` cheat.
     - `tools/debug/save.py` + `tools/debug/save_layout.md` (+ `tests/test_save.py`): PS1 memory card (`BISLPS-02024`, 2 blocks) editor syncing directory XOR checksums, summary magic (`Programed by Kitamu-`), slot integrity tokens (`summary.slot_token[s] == slot[+0x57C]`), and Extras unlock; verified via `--sav-cases "work/saves/test_*.mcd"` (`test_rich.mcd`, `test_longname.mcd`).
     - `tools/debug/viewer.lua`: renders any `MESS.MPD` block/ID range (`BLK`, `FROM_ID`, `TO_ID`) or static EXE `mess` table (`TABLE_ADDR`) in the game's own dialogue box via `op 0x31` hook (`0x800345DC`), handles multi-page (`0xFFF8`/`0xFFFD`) and `0xFFFE`-terminated strings, and logs `TEXT <hex_ptr>` for `textcover.py`.
-- **Next:** phase 3: identity build — unpack the disc with `dumpsxiso`, rebuild untouched assets with `mkpsxiso` (`tools/build.py`), and confirm a byte-identical (or structurally identical, boot-verified) disc image before touching any game data.
+  - Phase 3 (identity build) passed. `tools/build.py` verifies the single-track BIN, refreshes `work/disc/tree/` and `layout.xml` with dumpsxiso, then runs mkpsxiso 2.30. The rebuilt BIN matches all 481,150,992 bytes (SHA-1 `753921a92d84f93a1a3b6b6397a7813f65e15c0a`). PCSX-Redux boot smoke passed in `work/qa/smoke/`.
+    - `tests/test_identity.py` packs an isolated tree, compares the whole BIN, checks the CUE and verifies that a temporary edit to `SYSTEM.CNF` reaches the same offset on disc. Keep this test on untouched assets when adding translation steps between `unpack` and `pack`.
+- **Next:** Phase 4. Extract the text ranges in `docs/re/text.md` from the original assets, including the static tables and save titles. Test byte-exact decode/encode round trips and full range coverage.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

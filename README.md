@@ -37,7 +37,11 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+The current build reproduces the Japanese disc. It requires Python 3.12+, your own dump and
+[mkpsxiso 2.30 for Windows](https://github.com/Lameguy64/mkpsxiso/releases/tag/v2.30).
+Extract the win64 archive under `tools/mkpsxiso/` so both executables are in
+`tools/mkpsxiso/mkpsxiso-2.30-win64/`. Install pytest to run the tests.
+Each build refreshes `work/disc/tree/` from the dump, so keep edits outside that folder.
 
 ```sh
 git clone https://github.com/mtlgames/yuugen-gaisha-chikyuu-boueitai-en
@@ -45,7 +49,7 @@ cd yuugen-gaisha-chikyuu-boueitai-en
 # copy your dump to: rom/Yuugen Gaisha Chikyuu Boueitai (Japan).bin
 #   (481,150,992 bytes, SHA-1 753921a92d84f93a1a3b6b6397a7813f65e15c0a; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/yuugen-gaisha-chikyuu-boueitai_en.bin + .cue
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # tests including disc round trip
 ```
 
 ## Support
