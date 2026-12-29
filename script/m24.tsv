@@ -550,7 +550,7 @@ m24_0698	MESS.MPD	30bb6c	mess	746	300ae8	{color3}チカ{color0}{n}「中田さ�
 m24_0699	MESS.MPD	30bbc0	mess	746	300aec	{color3}中田{color0}{n}「実は{n}　アイドルの{color3}ジーナ{color0}さんを出せと{n}　要求してきているんです。{end}	The fact is, they're demanding that we bring out the idol {color3}Jeena{color0}-san.
 m24_0700	MESS.MPD	30bc12	mess	746	300af0	{color3}ジーナ{color0}{n}「ワタシですか？{n}{end}	Me?
 m24_0701	MESS.MPD	30bc32	mess	746	300af4	{color3}中田{color0}{n}「あなたが　ジーナさんですか？{page}　できれば{n}　反対派グループの説得を{n}　あなたにお願いしたいのですが…{n}{end}	Are you Jeena-san? || If possible, we'd like to ask you to persuade the protest group...
-m24_0702	MESS.MPD	30bca6	mess	746	300af8	{color3}ジーナ{color0}{n}「ワタシはそれでもいいですケド…{page}　もう少し時間がかかりマス。{n}　それまで{n}　反対派の人たちが{n}　大人しくしているでしょうカ？{end}	I do not mind, but... || It will take me a little more time. Will the protesters stay quiet until then?
+m24_0702	MESS.MPD	30bca6	mess	746	300af8	{color3}ジーナ{color0}{n}「ワタシはそれでもいいですケド…{page}　もう少し時間がかかりマス。{n}　それまで{n}　反対派の人たちが{n}　大人しくしているでしょうカ？{end}	I do not mind, but... || It will be a little while before I get there. Will the protesters stay quiet until then?
 m24_0703	MESS.MPD	30bd32	mess	746	300afc	{color3}中田{color0}{n}「えっ⁉{page}　じゃあ{n}　これに乗っているのは{n}　誰なんですか？{n}{end}	What!? || Then who is it in this vehicle?
 m24_0704	MESS.MPD	30bd7c	mess	746	300b00	{color3}キク{color0}{n}「すまん、俺だ。{n}　菊内だ。{n}{end}	Sorry, it's me. Kikuuchi.
 m24_0705	MESS.MPD	30bda6	mess	746	300b04	{color3}リュウ{color0}{n}「あちゃぁ……{n}　やっぱマズかったか💧{page}　龍見です。{n}　すんません。{n}{end}	Uh-oh... Guess that was a bad move, huh💧 || Tatsumi here. Sorry about that.
@@ -1319,7 +1319,7 @@ m24_1730	MESS.MPD	31aec2	mess	746	301b08	{color3}ハルカ{color0}{n}「時間�
 m24_1731	MESS.MPD	31af4e	mess	746	301b0c	{color3}ミキ{color0}{n}「時間稼ぎか……{n}　一応、あたし達のファンなんだし{n}　GEOのアピールしとこっかな？{end}	Buy time, huh... They are our fans and all, so maybe I'll put in a plug for G.E.O.?
 m24_1732	MESS.MPD	31afae	mess	746	301b10	{color3}ジーナ{color0}{n}「時間稼ぎですカ……{n}　もう少し待ってもらえるよう{n}　話すしかないデスネ。{end}	To buy time... I can only talk to them and ask them to wait a little longer, yes?
 m24_1733	MESS.MPD	31b006	mess	746	301b14	{color3}アオイ{color0}{n}「時間稼ぎとは言っても{n}　無駄な、おしゃべりはできない{n}　でしょうね。{page}　しばらく待ってもらうよう{n}　話してみましょう。{n}{end}	Even if it is to buy time, I doubt I can manage idle chatter. || I will try asking them to wait for a while.
-m24_1734	MESS.MPD	31b08e	mess	746	301b18	{color3}キク{color0}{n}「説得を行うアイドルは{n}　作戦ポイント1に向かってくれ。{page}　残りの者は、爆弾の設置を行う{n}　次の場所だ。{n}{end}	The idol doing the persuading, head for Operation Point 1. || Everyone else, on to the next spot to plant the bombs.
+m24_1734	MESS.MPD	31b08e	mess	746	301b18	{color3}キク{color0}{n}「説得を行うアイドルは{n}　作戦ポイント1に向かってくれ。{page}　残りの者は、爆弾の設置を行う{n}　次の場所だ。{n}{end}	The idol doing the persuading, head for Operation Point 1. || Everyone else, the bombs go here.
 m24_1735	MESS.MPD	31b104	mess	746	301b1c	{color3}キク{color0}{n}「犯人を捕獲するには{n}　ある程度、打撃を加えなくては{n}　ダメだ！{page}　{color3}M16ゴム弾{color0}もしくは{n}　{color3}対戦車ねずみ取り{color0}を使って{n}　機動力を下げてから、捕獲して{n}　くれ！{end}	To capture the culprits, you have to hit them a bit first! || Use {color3}M16 rubber rounds{color0} or an {color3}Anti-Tank mouse-Nabber{color0} to slow them down, then capture them!
 m24_1736	MESS.MPD	31b1b6	mess	746	301b20	『チクショウ！{n}　はなせ！！』{n}{end}	"Damn it! Lemme go!!"
 m24_1737	MESS.MPD	31b1d8	mess	746	301b24	反対派グループを1人捕獲した{n}{end}	Captured 1 protester

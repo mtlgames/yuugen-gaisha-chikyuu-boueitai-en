@@ -1,38 +1,39 @@
 # base map cards: 9,10 is the yellow heading, 34,190 the blue place banner
-1338	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
-1338	36,194,182,24	row:35	~ G.E.O. Main Entrance ~	banner	c
-1340	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1338	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
+1338	36,194,182,24	row:35	~ Earth Defenders Entrance ~	banner	c
+1340	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1340	36,194,182,24	row:35	~ Break Room ~	banner	c
-1341	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1341	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1341	36,194,182,24	row:35	~ Mission Room ~	banner	c
-1342	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1342	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1342	36,194,182,24	row:35	~ President's Office ~	banner	c
-1343	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1343	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1343	36,194,182,24	row:35	~ General Affairs Office ~	banner	c
-1344	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1344	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1344	36,194,182,24	row:35	~ Conference Room ~	banner	c
-1345	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1345	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1345	36,194,182,24	row:35	~ Operation Room ~	banner	c
-1346	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1346	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1346	36,194,182,24	row:35	~ Computer Room ~	banner	c
-1347	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1347	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1347	36,194,182,24	row:35	~ Maintenance Garage ~	banner	c
-1348	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1348	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1348	36,194,182,24	row:35	~ Robot Hangar ~	banner	c
-1349	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1349	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1349	36,194,182,24	row:35	~ Field Team Ready Room ~	banner	c
-1350	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1350	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1350	36,194,182,24	row:35	~ Wells Reception Desk ~	banner	c
-1351	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
-1351	36,194,182,24	row:35	~ G.E.O. Hallway ~	banner	c
-1352	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
-1352	36,194,182,24	row:35	~ G.E.O. Rooftop ~	banner	c
-1353	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1351	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
+1351	36,194,182,24	row:35	~ Earth Defenders Hallway ~	banner	c
+1352	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
+1352	36,194,182,24	row:35	~ Earth Defenders Rooftop ~	banner	c
+1353	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1353	36,194,182,24	row:35	~ Infirmary ~	banner	c
-1354	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
+1354	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
 1354	36,194,182,24	row:35	~ Maintenance Garage ~	banner	c
-1355	10,12,119,20	#000008	G.E.O. Base Overview	basetitle	c
-1355	36,194,182,24	row:35	~ G.E.O. Herb Garden ~	banner	c
-1372	8,193,47,15	row:8	HERE	here	c
-1372	72,201,47,15	row:72	HERE	here	c
-1372	136,201,47,15	row:136	HERE	here	c
+1355	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
+1355	36,194,182,24	row:35	~ Earth Defenders Vegetable Garden ~	banner	c
+1372	10,12,119,20	#000008	Earth Defenders Base	basetitle	c
+1372	8,192,47,16	row:8	HERE	here	c
+1372	72,200,47,16	row:72	HERE	here	c
+1372	136,200,47,16	row:136	HERE	here	c

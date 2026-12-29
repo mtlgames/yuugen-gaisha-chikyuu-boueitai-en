@@ -1,0 +1,4 @@
+# name font size ink outline
+note condensed 7 #303030 -
+tight condensed 7 #303030 - pitch=7
+stamp LiberationMono-Bold.ttf 16 #e02018 -

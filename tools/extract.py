@@ -47,6 +47,8 @@ FONTS = {
     745: (22, 29, 31, 32, 33, 34, 35, 36), 746: (23, 24, 25, 26),
 }
 SAVES = (0xEDC, 0x2D48)
+# Database headings: seven 8-byte sprite records each, the glyph's u, v on font page 0 and six zero bytes.
+TILES = (0x10C5C, 0x10C94, 0x10CCC)
 TAILS = {0x9C608: b"\xfc\xff\xfe\xff", 0x9C628: b"\xfc\xff\xfe\xff",
          0x9C778: b"\x00\x0c", 0x9FA4C: b"\x00\x0c"}
 
@@ -119,6 +121,8 @@ def size(data, pos, kind):
         return 4 + 2 * unpack_from("<H", data, pos)[0]
     if kind == "save":
         return 32
+    if kind == "tiles":
+        return 56
     for end in range(pos, len(data)-1, 2):
         if unpack_from("<H", data, end)[0] in ENDS:
             return end + 2 - pos
@@ -142,11 +146,19 @@ class Entry:
             count = len(raw)//2
             visible = sum(v < 0xFFD0 for v in unpack_from(f"<{count}H", raw))
             raw = pack("<HH", count, visible) + raw
+        if self.kind == "tiles":
+            raw = b"".join(pack("<BB6x", raw[i]*12, raw[i+1]*16) for i in range(0, len(raw), 2))
         return raw
 
 
 def entry(key, file, data, pos, kind, font=736, pointers=()):
     n = size(data, pos, kind)
+    if kind == "tiles":
+        words = bytes(b for i in range(pos, pos+n, 8) for b in (data[i]//12, data[i+1]//16))
+        row = Entry(key, file, pos, kind, font, tuple(pointers), codec(font).decode(words, 0, length=n//4)[0], ())
+        if row.encode() != data[pos:pos+n]:
+            raise ValueError(f"{key}: roundtrip failed at {pos:#x}")
+        return row
     start = pos + (4 if kind == "static" else 0)
     length = pos+n-start
     table = codec(font)
@@ -210,6 +222,8 @@ def extract(tree):
     exe = (tree/EXE).read_bytes()
     for pos in SAVES:
         yield entry(f"save_{pos:04x}", EXE, exe, pos, "save", "save")
+    for addr in TILES:
+        yield entry(f"x{addr:05x}", EXE, exe, addr-0xF800, "tiles", "exe")
     targets = exe_targets(exe)
     # Two pointers name Show 04. Its unreferenced neighbor is Show 05.
     targets[0x9A0C8-0xF800] = []

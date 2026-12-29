@@ -24,9 +24,9 @@ def original():
 
 def test_checked_in_script(original):
     _, rows = original
-    assert len({r.id for r in rows}) == len(rows) == 15147
+    assert len({r.id for r in rows}) == len(rows) == 15150
     assert Counter(r.kind for r in rows) == {
-        "mess": 14482, "static": 642, "small": 21, "save": 2,
+        "mess": 14482, "static": 642, "small": 21, "save": 2, "tiles": 3,
     }
     for name, text in ex.tsv(rows).items():
         actual = (build.ROOT / "script" / name).read_text(encoding="utf8").splitlines()
@@ -128,6 +128,7 @@ def test_readings(original):
     by_id = {r.id: r.jp for r in rows}
     assert by_id["title"] == "はじめから{n}つづきから{n}ミッション再開{n}おまけ{n}{keep}"
     assert by_id["x99ee0"] == "これでいいかしら？{keep}"
+    assert [by_id[f"x{a:05x}"].strip("　") for a in ex.TILES] == ["ステータス", "プロフィール", "アビリティ"]
     assert by_id["x9a0c8"] == "{color3}ショー05{color0}"
     assert by_id["m98_0000"] == "ディダクティの基本装備".ljust(16, "　")
     assert by_id["m12_0000"].startswith("『プロローグを見る』")

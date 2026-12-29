@@ -31,6 +31,8 @@ ROUTES = {
     'lower': ('name_entry', 2310, '500 r1 40 r1 40 circle 40 circle 40 start 120 circle', '1970'),
     'save': ('logos_system_saveload', 2500, '300 circle 300 circle', '2300,2440'),
     'week': ('logos_schedule', 3150, '320 circle 140 circle 250 circle', '2700'),
+    'venue': ('logos_activity_plan', 2350, '40 circle 34 circle 34 down 34 circle 34 circle 34 down 34 circle '
+              '34 down 34 circle 34 down 34 circle', ''),
     'stock': ('logos_equip_dev', 1850, '', ''),
     'part': ('battle_loadout', 3400, '400 circle 140 down 34 down 34 down 34 circle', '2700'),
     'brief': ('battle_loadout', 2900, '400 down 36 down 36 circle 200 circle', ''),

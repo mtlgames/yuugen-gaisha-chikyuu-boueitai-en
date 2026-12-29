@@ -6,6 +6,7 @@ copied from the Japanese. render() adds the speaker line, wraps, pages and appen
 import re
 from functools import cache
 
+import condensed
 import extract as src
 import latin
 import marker
@@ -18,6 +19,8 @@ CHOICES = {"choice", "choice4", "places"}
 DIALOGUE = {"story", "storyTop", "portrait", "portraitTop", "stack", "news", "notice", "toast"}
 # group: (columns, rows) of the boxes that wrap but never page
 FIXED = {"mail": (36, 4), "objective": (33, 2), "developmentDetail": (26, 2), "vehicleInfo": (36, 4)}
+# StaticStr fields whose lines may be drawn as condensed strips when the 6 px font is too wide (tools/condensed.py)
+STRIPS = {"stat", "attack", "schedule", "locked", "equipmentPrompt", "subject", "weapon", "development"}
 SMALL = re.compile(r"[0-9A-Z :.\-/]*")
 
 
@@ -102,6 +105,15 @@ def limit(eid):
         return 26
     own = [boxes()[x] for x in g if x not in ("news", "toast", "notice")] or [boxes()[x] for x in g]
     return min(own) if own else 0
+
+
+def condensed_fits(eid, line):
+    """Whether a line too long for the normal font fits its box as a condensed strip."""
+    g, size = set(groups().get(eid, ())), 8 if "small" in kind_of(eid) else 12
+    if not g & (STRIPS | {"medium"}) or set(visible(line)) - set(condensed.GLYPHS) - {" "}:
+        return False
+    line = re.sub(r"\{(?!color)\w+\}", "", line)
+    return sum(condensed.cells(line, size)) * size <= limit(eid) * (8 if size == 8 else 6)
 
 
 def length(text):
@@ -252,7 +264,7 @@ def problems(eid, jp, en):
     columns = 28 if kind == "caption" and "news" in groups()[eid] else 30 if kind == "briefing" else \
         FIXED[groups()[eid][0]][0] if kind == "fixed" else limit(eid)
     for line in re.split(r"\{(?:n|page|wait|scroll)\}", coded):
-        if length(line) > columns:
+        if length(line) > columns and not condensed_fits(eid, line):
             out.append(f"{length(line)} wide, limit {columns}: {visible(line)!r}")
     return out
 
@@ -264,7 +276,7 @@ def kind_of(eid):
 
 def _groups():
     """docs/groups.tsv from work/width/text.tsv (tools/marker_check.py)."""
-    found = {}
+    found = {f"x{a:05x}": ["heading"] for a in src.TILES}  # the marker build leaves them alone
     for line in (src.ROOT / "work/width/text.tsv").read_text(encoding="utf8").splitlines():
         key, group = line.split("\t")[:2]
         found.setdefault(key.split("#")[0], []).append(group)

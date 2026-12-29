@@ -20,3 +20,15 @@ serifbold8_f8f8f8_n_v LiberationSerif-Bold.ttf 8 #f8f8f8 - v=t rot=3
 serifbold17_101010_f8f8f8 LiberationSerif-Bold.ttf 17 #101010 #f8f8f8 v=t
 serifbold9_f8f8f8_n LiberationSerif-Bold.ttf 9 #f8f8f8 - v=t
 serifbold8_f8f8f8_401030 LiberationSerif-Bold.ttf 8 #f8f8f8 #401030 v=t
+namecond LiberationSans-Bold.ttf 9 #f8f8f8 - rot=3 tilt=-0.22
+linecond condensed 7 #d83838 #ffffff tilt=0.09
+stampcond condensed 7 #d83838 - tilt=-0.65
+rain1 LiberationSansNarrow-Bold.ttf 16 #ff1010 #ffffff v=t
+rain2 LiberationSansNarrow-Bold.ttf 16 #ff7000 #ffffff v=t
+rain3 LiberationSansNarrow-Bold.ttf 16 #ffb000 #ffffff v=t
+rain4 LiberationSansNarrow-Bold.ttf 16 #b0e000 #ffffff v=t
+rain5 LiberationSansNarrow-Bold.ttf 16 #00c040 #ffffff v=t
+rain6 LiberationSansNarrow-Bold.ttf 16 #00d0d0 #ffffff v=t
+rain7 LiberationSansNarrow-Bold.ttf 16 #0070e0 #ffffff v=t
+rain8 LiberationSansNarrow-Bold.ttf 16 #5010c0 #ffffff v=t
+rain9 LiberationSansNarrow-Bold.ttf 16 #d000c0 #ffffff v=t

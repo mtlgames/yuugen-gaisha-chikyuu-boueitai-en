@@ -1,0 +1,2 @@
+# name font size ink outline
+label condensed 10 #f8f8f8 -

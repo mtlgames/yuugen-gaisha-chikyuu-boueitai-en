@@ -340,7 +340,7 @@ m25_0336	MESS.MPD	32946a	mess	746	320540	{color3}キク{color0}{n}「ここは�
 m25_0337	MESS.MPD	3294c6	mess	746	320544	{color3}チカ{color0}{n}「わ～い♥{n}　じゃあ、チカちゃんが{n}　報告するね？{end}	Yaaay!♥ Then Chika-chan will give the report, 'kay?
 m25_0338	MESS.MPD	329504	mess	746	320548	{color3}チカ{color0}{n}「現地の川の状況だけど{n}　ちょっと危険な状態ですね。{page}　川の上流で、堤防の補強工事が{n}　続けられてるから{n}　そっちは順調なんだけど、{page}　現地の川の周辺は{n}　スッゴク危ないみたい。{page}　この辺は、台風による被害が{n}　ほとんど　なかったんで{n}　6年くらい前から治水工事を{n}　マトモにやってないんだって。{page}　今はまだ、問題ないけど{n}　下流の堤防が決壊する可能性は{n}　十分あると思うよ。{page}　このままの降水量で降り続けば{n}　恐らく{color3}現地到着後、30分{color0}以上は{n}　保たないね。{n}　間違いなく堤防が決壊するよ。{page}　ちょうど台風の目が通過するから{n}　そのスキに何とかするのが{n}　ベストかな？{n}　以上、チカちゃんでした。{end}	So, about the river at the site. It's in kinda dangerous shape. || Upriver, they're still reinforcing the levee, so that part's going fine, but... || Around the river at the site, it's suuuper dangerous! || There's hardly ever any typhoon damage around here, so they haven't done any proper flood control work for, like, six years. || It's still okay for now, but Chika thinks there's a pretty good chance the levee downriver will give way. || If the rain keeps up like this, it prob'ly won't last more than {color3}30 minutes after you arrive{color0}. The levee's gonna go for sure! || The eye of the typhoon will be passing right over, so maybe it's best to get things done then? That's all from Chika-chan!
 m25_0339	MESS.MPD	329768	mess	746	32054c	{color3}キク{color0}{n}「了解だ。{end}	Roger that.
-m25_0340	MESS.MPD	32977e	mess	746	320550	{color3}チカ{color0}{n}「第1部隊、現地に到着しました。{n}　頑張ってくださいね～っ！！{end}	Squad 1 has arrived at the site! Good luuuck!!
+m25_0340	MESS.MPD	32977e	mess	746	320550	{color3}チカ{color0}{n}「第1部隊、現地に到着しました。{n}　頑張ってくださいね～っ！！{end}	Squad 1 has arrived at the site! Give it your aaall!!
 m25_0341	MESS.MPD	3297c8	mess	746	320554	{color3}ハルカ{color0}{n}「はい！{end}	Yes!
 m25_0342	MESS.MPD	3297de	mess	746	320558	{color3}ミキ{color0}{n}「まかせてよ。{n}{end}	Leave it to me!
 m25_0343	MESS.MPD	3297fa	mess	746	32055c	{color3}ジーナ{color0}{n}「了解です。{end}	Roger.
@@ -457,7 +457,7 @@ m25_0453	MESS.MPD	32af36	mess	746	320714	{color3}ユカリ{color0}{n}「男の�
 m25_0454	MESS.MPD	32afa0	mess	746	320718	{color3}クミコ{color0}{n}「あんた、男でしょ！{n}　そんなに泣かないの！{page}　さぁ、お母さんなら{n}　一緒に捜してあげるから。{end}	You're a boy, aren't you!? Stop crying so much! || Come on, I'll help you look for your mom.
 m25_0455	MESS.MPD	32b00c	mess	746	32071c	{color3}キク{color0}{n}「大丈夫か？{n}　さぁ、お母さんを捜しに行こう。{n}　ついておいで。{end}	Are you all right? Come on, let's go find your mother. Follow me.
 m25_0456	MESS.MPD	32b058	mess	746	320720	{color3}リュウ{color0}{n}「ほら、泣くんじゃない。{n}　男の子だろ？{page}　泣いてないで{n}　一緒にお母さんを探しに行こう。{n}　きっと見つけてやる。{end}	Hey now, don't cry. You're a boy, right? || Dry those eyes and let's go look for your mom. I'll find her for you, promise.
-m25_0457	MESS.MPD	32b0d8	mess	746	320724	{color3}タカ{color0}{n}「男の子だろ、泣いてないで{n}　お母さんを捜そう。{n}　なっ⁉{end}	You're a brave lad, aren't you? No more tears, let's look for your mother. Eh!?
+m25_0457	MESS.MPD	32b0d8	mess	746	320724	{color3}タカ{color0}{n}「男の子だろ、泣いてないで{n}　お母さんを捜そう。{n}　なっ⁉{end}	You're a brave lad, aren't you? No more tears, let's look for your mother. All right!?
 m25_0458	MESS.MPD	32b11e	mess	746	320728	{color3}クロ{color0}{n}「もう泣かないで{n}　さぁ、これからお母さんを{n}　捜しに行こうな？{end}	Don't cry anymore. Come on, let's go and look for your mom, okay?
 m25_0459	MESS.MPD	32b16a	mess	746	32072c	{color3}ダイ{color0}{n}「ボウズ、もう泣くな。{n}　オレが来たからには大丈夫だ。{n}　さぁ、お母さんを捜しに行くぞ。{end}	No more cryin', kiddo. Everything's fine now that I'm here! C'mon, we're gonna go find your mom.
 m25_0460	MESS.MPD	32b1ce	mess	746	320730	「うわ～ん！！{end}	Waaaah!!
@@ -470,7 +470,7 @@ m25_0466	MESS.MPD	32b414	mess	746	320748	{color3}ユカリ{color0}{n}「ほら�
 m25_0467	MESS.MPD	32b46c	mess	746	32074c	{color3}クミコ{color0}{n}「もう……まいったなぁ。{n}　こんな所で泣いてても{n}　仕方ないでしょ？{page}　もっと、シャキッ、としなさい！{page}　さぁ{n}　お母さんを捜しに行くわよ。{end}	Oh, great... What am I gonna do with you? Crying here won't help, you know. || Pull yourself together! || Come on, we're going to look for your mom.
 m25_0468	MESS.MPD	32b506	mess	746	320750	{color3}キク{color0}{n}「泣くなって。{n}　さぁ、一緒に行こう。{end}	Don't cry, now. Come on, let's go together.
 m25_0469	MESS.MPD	32b538	mess	746	320754	{color3}リュウ{color0}{n}「まいったなぁ……{page}　こんな所にいても{n}　お母さん見つからないぞ。{n}　行こう！{end}	Oh, boy... || You won't find your mom hanging around here. Let's go!
-m25_0470	MESS.MPD	32b594	mess	746	320758	{color3}タカ{color0}{n}「さぁ、怖くないから。{n}　お母さんを探しに行こう。{n}　なっ⁉{end}	Come now, there's nothing to fear. Let's go and look for your mother. Eh!?
+m25_0470	MESS.MPD	32b594	mess	746	320758	{color3}タカ{color0}{n}「さぁ、怖くないから。{n}　お母さんを探しに行こう。{n}　なっ⁉{end}	Come now, there's nothing to fear. Let's go and look for your mother. All right!?
 m25_0471	MESS.MPD	32b5dc	mess	746	32075c	{color3}クロ{color0}{n}「泣かないで。{n}　お母さんを捜しに行かなきゃ。{n}　一緒に行こう。{end}	Don't cry. We have to go look for your mom. Let's go together.
 m25_0472	MESS.MPD	32b628	mess	746	320760	{color3}ダイ{color0}{n}「ほらほら、もう泣くなって。{n}　一緒にお母さん{n}　捜しに行こうな？{end}	Hey, hey, no more cryin', okay? Let's go look for your mom together, all right?
 m25_0473	MESS.MPD	32b676	mess	746	320764	「……うん。{n}　おかあさん……さがす。{end}	...Okay. I'll look... for Mommy.
@@ -496,7 +496,7 @@ m25_0492	MESS.MPD	32bbea	mess	746	3207b0	{color3}ユカリ{color0}{n}「はぐ�
 m25_0493	MESS.MPD	32bc4a	mess	746	3207b4	{color3}クミコ{color0}{n}「お母さんと{n}　はぐれちゃったのね。{page}　捜してあげるから{n}　一緒に行きましょう。{end}	So you got separated from your mom. || I'll look for her, so come with me.
 m25_0494	MESS.MPD	32bca8	mess	746	3207b8	{color3}キク{color0}{n}「大丈夫か？{n}　さぁ、お母さんを捜しに行こう。{n}　ついておいで。{end}	Are you all right? Come on, let's go find your mother. Follow me.
 m25_0495	MESS.MPD	32bcf4	mess	746	3207bc	{color3}リュウ{color0}{n}「はぐれちまったのか？{page}　じゃあ、オレと一緒に{n}　お母さんを探しに行こう。{n}　きっと見つかるぞ。{end}	Lost your mom, did you? || Then let's you and me go look for her. We'll find her, no sweat.
-m25_0496	MESS.MPD	32bd62	mess	746	3207c0	{color3}タカ{color0}{n}「お母さんと　はぐれたのか？{n}　じゃあ、一緒に捜そう。{n}　なっ⁉{end}	Lost your mother, have you? Then let's look for her together. Eh!?
+m25_0496	MESS.MPD	32bd62	mess	746	3207c0	{color3}タカ{color0}{n}「お母さんと　はぐれたのか？{n}　じゃあ、一緒に捜そう。{n}　なっ⁉{end}	Lost your mother, have you? Then let's look for her together. All right!?
 m25_0497	MESS.MPD	32bdae	mess	746	3207c4	{color3}クロ{color0}{n}「そっか……{page}　じゃあ、一緒に捜しに行こう。{n}　お母さん、きっと心配してるぞ。{end}	I see... || Then let's go look for her together. I'm sure your mom's worried about you.
 m25_0498	MESS.MPD	32be08	mess	746	3207c8	{color3}ダイ{color0}{n}「オレが来たからには大丈夫だ。{n}　さぁ、お母さんを捜しに行こう。{end}	Everything's fine now that I'm here! C'mon, let's go find your mom.
 m25_0499	MESS.MPD	32be54	mess	746	3207cc	「イヤッ！{n}　お母さんが、知らない人に{n}　ついてっちゃダメだって。{end}	No! Mommy says I can't go with strangers.
@@ -509,7 +509,7 @@ m25_0505	MESS.MPD	32c042	mess	746	3207e4	{color3}ユカリ{color0}{n}「大丈�
 m25_0506	MESS.MPD	32c0be	mess	746	3207e8	{color3}クミコ{color0}{n}「もう……まいったなぁ。{n}　こんな所にいたって{n}　仕方ないでしょ？{page}　さぁ、お母さんを捜しに{n}　行くわよ。{end}	Oh, great... What am I gonna do with you? Staying here won't help, you know. || Come on, we're going to look for your mom.
 m25_0507	MESS.MPD	32c136	mess	746	3207ec	{color3}キク{color0}{n}「まいったな……{n}　こんな所にいたって{n}　お母さん見つからないぞ。　一緒に行こう。{end}	This is a problem... You won't find your mother by staying here. Let's go together.
 m25_0508	MESS.MPD	32c194	mess	746	3207f0	{color3}リュウ{color0}{n}「まいったなぁ……{n}　オレは怪しいモンじゃないから。{n}　さぁ、一緒に探しに行こうぜ。{end}	Oh, boy... I'm not some shady character, honest. C'mon, let's go look for her together.
-m25_0509	MESS.MPD	32c1f6	mess	746	3207f4	{color3}タカ{color0}{n}「さぁ、怖くないから。{n}　お母さんを探しに行こう！{n}　なっ⁉{end}	Come now, there's nothing to fear. Let's go and look for your mother! Eh!?
+m25_0509	MESS.MPD	32c1f6	mess	746	3207f4	{color3}タカ{color0}{n}「さぁ、怖くないから。{n}　お母さんを探しに行こう！{n}　なっ⁉{end}	Come now, there's nothing to fear. Let's go and look for your mother! All right!?
 m25_0510	MESS.MPD	32c23e	mess	746	3207f8	{color3}クロ{color0}{n}「大丈夫だよ。{n}　お母さんを捜しに行かなきゃ。{n}　一緒に行こう！{end}	It's all right. We have to go look for your mom. Let's go together!
 m25_0511	MESS.MPD	32c28a	mess	746	3207fc	{color3}ダイ{color0}{n}「弱ったなぁ……💧{n}　心配しないで、一緒にお母さん{n}　捜しに行こうな？{end}	Aw, man...💧 Don't worry, let's go look for your mom together, okay?
 m25_0512	MESS.MPD	32c2dc	mess	746	320800	「……うん。{n}　おかあさん……さがす。{end}	...Okay. I'll look... for Mommy.
@@ -714,7 +714,7 @@ m25_0706	MESS.MPD	32f660	mess	746	320b08	{color3}ジーナ{color0}{n}「なか�
 m25_0707	MESS.MPD	32f69e	mess	746	320b0c	{color3}アオイ{color0}{n}「時間は掛かるけど{n}　少しずつ動かして行くしか……{n}{end}	It will take time, but moving it little by little is the only way...
 m25_0708	MESS.MPD	32f6e0	mess	746	320b10	{color3}ミチル{color0}{n}「この重さだと{n}　少しずつしか動かない。{n}　間に合うの？{end}	At this weight, it only moves a little at a time. Will we make it?
 m25_0709	MESS.MPD	32f726	mess	746	320b14	{color3}ユカリ{color0}{n}「こんだけ重いと、ちょっとずつ{n}　動かすしかないな。{n}　間に合うのかよ。{end}	Thing's so heavy, I can only move it bit by bit. We gonna make it in time?
-m25_0710	MESS.MPD	32f77c	mess	746	320b18	{color3}クミコ{color0}{n}「なんで{n}　こんな重たいモン動かすのよ⁉{n}　まったく、正気を疑うわ💧{end}	Why are we moving something this heavy!? Seriously, are you people sane💧
+m25_0710	MESS.MPD	32f77c	mess	746	320b18	{color3}クミコ{color0}{n}「なんで{n}　こんな重たいモン動かすのよ⁉{n}　まったく、正気を疑うわ💧{end}	Why are we moving something this heavy!? Seriously, are you people sane?💧
 m25_0711	MESS.MPD	32f7ce	mess	746	320b1c	{color3}キク{color0}{n}「時間は掛かるが{n}　少しずつ動かして行こう。{end}	It'll take time, but let's move it little by little.
 m25_0712	MESS.MPD	32f806	mess	746	320b20	{color3}リュウ{color0}{n}「時間は掛かるが{n}　ちょっとずつ{n}　動かすっきゃないな。{end}	It'll take a while, but there's nothing for it but to move it bit by bit.
 m25_0713	MESS.MPD	32f84c	mess	746	320b24	{color3}タカ{color0}{n}「あんまり速くは動けないですな。{n}　まぁ、この重さだ。{n}　仕方ないですな。{end}	Can't move very fast, I'm afraid. Well, at this weight, it can't be helped.
@@ -747,25 +747,25 @@ m25_0739	MESS.MPD	32fe78	mess	746	320b8c	{color3}チカ{color0}{n}「そろそ�
 m25_0740	MESS.MPD	32feb6	mess	746	320b90	{color3}チカ{color0}{n}「台風の目に入りました。{n}　{color3}あまり時間がないよ！{color0}{n}　頑張って！{end}	We're in the eye of the typhoon! {color3}There's not much time!{color0} Do your best!
 m25_0741	MESS.MPD	32ff04	mess	746	320b94	{color3}キク{color0}{n}「了解だ。急ごう！{end}	Roger. Let's hurry!
 m25_0742	MESS.MPD	32ff22	mess	746	320b98	{color3}ハルカ{color0}{n}「何？{n}　なんだか、耳鳴りがする。{n}{end}	What's this? My ears are ringing.
-m25_0743	MESS.MPD	32ff54	mess	746	320b9c	{color3}キク{color0}{n}「それは{n}　台風の中心気圧が低いせいだ。{page}　とにかく急いでくれ。{n}　時間が無い。{end}	That's the low pressure at the center of the typhoon. || Anyway, hurry. We're out of time.
+m25_0743	MESS.MPD	32ff54	mess	746	320b9c	{color3}キク{color0}{n}「それは{n}　台風の中心気圧が低いせいだ。{page}　とにかく急いでくれ。{n}　時間が無い。{end}	That's the low pressure at the center of the typhoon. || Anyway, hurry. We don't have much time.
 m25_0744	MESS.MPD	32ffb0	mess	746	320ba0	{color3}キク{color0}{n}「ハルカ、作業中の妖精像は{n}　そのまま放置していい。{end}	Haruka, you can leave the fairy statue you're working on as it is.
 m25_0745	MESS.MPD	32fff0	mess	746	320ba4	{color3}ミキ{color0}{n}「こんなの初めて経験したわ。{n}　でも、なんだか耳鳴りがする。{n}　なんでだろう？{end}	I've never been through anything like this! But my ears are ringing. I wonder why?
-m25_0746	MESS.MPD	33004a	mess	746	320ba8	{color3}キク{color0}{n}「それは、台風の中心気圧が{n}　低いせいだ。{page}　とにかく急いでくれ。{n}　時間が無い。{end}	That's the low pressure at the center of the typhoon. || Anyway, hurry. We're out of time.
+m25_0746	MESS.MPD	33004a	mess	746	320ba8	{color3}キク{color0}{n}「それは、台風の中心気圧が{n}　低いせいだ。{page}　とにかく急いでくれ。{n}　時間が無い。{end}	That's the low pressure at the center of the typhoon. || Anyway, hurry. We don't have much time.
 m25_0747	MESS.MPD	3300a8	mess	746	320bac	{color3}キク{color0}{n}「ミキ、作業中の妖精像は{n}　そのまま放置していい。{end}	Miki, you can leave the fairy statue you're working on as it is.
 m25_0748	MESS.MPD	3300e6	mess	746	320bb0	{color3}ジーナ{color0}{n}「スゴイですネ。{n}　あれだけ激しかった雨も風も{n}　ウソのように……{page}　……感心している場合じゃ{n}　ないですネ。{n}{end}	Amazing. That fierce rain and wind, gone as if it had never been... || ...This is no time to be impressed, is it?
-m25_0749	MESS.MPD	330164	mess	746	320bb4	{color3}キク{color0}{n}「その通りだ。{n}　とにかく急いでくれ。{n}　時間が無い。{end}	Exactly. Just hurry. We're out of time.
+m25_0749	MESS.MPD	330164	mess	746	320bb4	{color3}キク{color0}{n}「その通りだ。{n}　とにかく急いでくれ。{n}　時間が無い。{end}	Exactly. Just hurry. We don't have much time.
 m25_0750	MESS.MPD	3301a6	mess	746	320bb8	{color3}キク{color0}{n}「ジーナ、作業中の妖精像は{n}　そのまま放置していい。{end}	Jeena, you can leave the fairy statue you're working on as it is.
 m25_0751	MESS.MPD	3301e6	mess	746	320bbc	{color3}アオイ{color0}{n}「雨も風も、止まった……{page}　今しかないですね。{n}　急がなくては。{n}{end}	The rain and the wind have both stopped... || It is now or never. I must hurry.
 m25_0752	MESS.MPD	330236	mess	746	320bc0	{color3}キク{color0}{n}「さすが、わかってるな。{n}　とにかく時間が無い。{n}　頼むぞ。{end}	Just what I'd expect from you, Aoi. We've got no time. I'm counting on you.
 m25_0753	MESS.MPD	33027e	mess	746	320bc4	{color3}キク{color0}{n}「アオイ、作業中の妖精像は{n}　そのまま放置していい。{end}	Aoi, you can leave the fairy statue you're working on as it is.
 m25_0754	MESS.MPD	3302be	mess	746	320bc8	{color3}ミチル{color0}{n}「？　耳鳴り？{n}　気圧が下がってるのね。{end}	Hm? My ears are ringing. The air pressure's dropping.
-m25_0755	MESS.MPD	3302f4	mess	746	320bcc	{color3}キク{color0}{n}「とにかく急いでくれ。{n}　時間が無い。{end}	Just hurry. We're out of time.
+m25_0755	MESS.MPD	3302f4	mess	746	320bcc	{color3}キク{color0}{n}「とにかく急いでくれ。{n}　時間が無い。{end}	Just hurry. We don't have much time.
 m25_0756	MESS.MPD	330326	mess	746	320bd0	{color3}キク{color0}{n}「ミチル、作業中の妖精像は{n}　そのまま放置していい。{end}	Michiru, you can leave the fairy statue you're working on as it is.
 m25_0757	MESS.MPD	330366	mess	746	320bd4	{color3}ユカリ{color0}{n}「スゲェな！！{n}　めったに経験できないぜ！{n}　こんな事……{page}　あれ⁉{n}　何か耳鳴りしないか？{end}	Whoa, awesome!! Ya don't get to see somethin' like this every day! || Huh!? Anybody else's ears ringin'?
-m25_0758	MESS.MPD	3303d0	mess	746	320bd8	{color3}キク{color0}{n}「それは、台風の中心気圧が{n}　低いせいだ。{page}　それより、急いでくれ。{n}　時間が無い。{end}	That's the low pressure at the center of the typhoon. || Never mind that, hurry. We're out of time.
+m25_0758	MESS.MPD	3303d0	mess	746	320bd8	{color3}キク{color0}{n}「それは、台風の中心気圧が{n}　低いせいだ。{page}　それより、急いでくれ。{n}　時間が無い。{end}	That's the low pressure at the center of the typhoon. || Never mind that, hurry. We don't have much time.
 m25_0759	MESS.MPD	330430	mess	746	320bdc	{color3}キク{color0}{n}「ユカリ、作業中の妖精像は{n}　そのまま放置していい。{end}	Yukari, you can leave the fairy statue you're working on as it is.
 m25_0760	MESS.MPD	330470	mess	746	320be0	{color3}クミコ{color0}{n}「へぇ、何だかキレイね……{page}　あれ？{n}　耳が、キーン、って……{end}	Wow, it's kinda pretty... || Huh? My ears are going eeeee...
-m25_0761	MESS.MPD	3304bc	mess	746	320be4	{color3}キク{color0}{n}「耳鳴りか？{n}　台風の中心気圧が低いせいだ。{n}　すぐにおさまる{page}　それより急いでくれ。{n}　時間が無い。{end}	Ringing ears? That's the low pressure at the center of the typhoon. It'll pass soon. || Never mind that, hurry. We're out of time.
+m25_0761	MESS.MPD	3304bc	mess	746	320be4	{color3}キク{color0}{n}「耳鳴りか？{n}　台風の中心気圧が低いせいだ。{n}　すぐにおさまる{page}　それより急いでくれ。{n}　時間が無い。{end}	Ringing ears? That's the low pressure at the center of the typhoon. It'll pass soon. || Never mind that, hurry. We don't have much time.
 m25_0762	MESS.MPD	33052e	mess	746	320be8	{color3}キク{color0}{n}「クミコ、作業中の妖精像は{n}　そのまま放置していい。{end}	Kumiko, you can leave the fairy statue you're working on as it is.
 m25_0763	MESS.MPD	33056e	mess	746	320bec	{color3}リュウ{color0}{n}「いきなり晴れちまったよ。{n}　残された時間は、もう無いな。{end}	Well, look at that. Cleared right up. We're just about out of time.
 m25_0764	MESS.MPD	3305b6	mess	746	320bf0	{color3}キク{color0}{n}「リュウ、作業中の妖精像は{n}　そのまま放置していいぞ。{end}	Ryu, you can leave the fairy statue you're working on as it is.

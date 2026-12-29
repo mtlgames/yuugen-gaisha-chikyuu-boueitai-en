@@ -18,6 +18,8 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+import condensed
+
 ROOT = Path(__file__).resolve().parents[1]
 GFX = ROOT / "gfx"
 STRIDE = 33 * 2048
@@ -156,6 +158,13 @@ def styles():
 
 def lettering(text, style, room):
     """(alpha of the ink, alpha of the outline) at final size; squeezed sideways down to 70% to fit the room."""
+    if style["font"] == "condensed":  # tools/condensed.py, never squeezed
+        stretch = condensed.STRETCH if style["size"] == 10 else range(7)  # size 7: capitals only, no descenders
+        rows = [Image.fromarray(condensed.draw(line, stretch) * 255) for line in text.split(" / ")]
+        edge, pitch = int(style.get("edge", 1)) if style["outline"] else 0, int(style.get("pitch", style["size"] + 1))
+        if (wide := max(r.width for r in rows) + 2 * edge) > room:
+            raise ValueError(f"{text!r} is {wide} px, room {room}")
+        return rows, pitch, 0, (len(rows) - 1) * pitch + style["size"], edge
     font = ImageFont.truetype(str(ROOT / "fonts" / style["font"]), style["size"])
     edge = int(style.get("edge", 1)) if style["outline"] else 0
     smooth = style.get("aa", "1") == "1"
@@ -206,6 +215,18 @@ def write(pic, rect, text, style, align):
         for sy in range(a.shape[0]):
             if a[sy].any():
                 ink[ty + sy, x0:x0 + r.width] = np.maximum(ink[ty + sy, x0:x0 + r.width], a[sy])
+    if tilt := float(style.get("tilt", 0)):  # the baseline climbs this many pixels per pixel, about the middle
+        at = list(range(w))
+        if style["font"] == "condensed":  # letters 3 px wide move whole, by the height at their left edge
+            for i in range(1, w):
+                if ink[:, i].any() and ink[:, i - 1].any():
+                    at[i] = at[i - 1]
+        rise = [round(tilt * (i - (w - 1) / 2)) for i in at]
+        for i, up in enumerate(rise):
+            column = ink[:, i]
+            if column[:max(up, 0)].any() or column[h + min(up, 0):].any():
+                raise ValueError(f"{text!r} tilted leaves its {h} px room")
+            ink[:, i] = np.roll(column, -up)
     area = pic.rgb[y:y + h, x:x + w].astype(float)
     drawn = ink > 0
     if edge:

@@ -1,6 +1,9 @@
 id	file	offset	kind	font	pointers	jp	en
 save_0edc	SLPS_020.24	edc	save	save		（有）地球防衛隊{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}	Earth Defenders Corp.
 save_2d48	SLPS_020.24	2d48	save	save		（有）地球防衛隊{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}	Earth Defenders Corp.
+x10c5c	SLPS_020.24	145c	tiles	exe		ステータス　　	Status
+x10c94	SLPS_020.24	1494	tiles	exe		プロフィール　	Profile
+x10ccc	SLPS_020.24	14cc	tiles	exe		アビリティ　　	Abilities
 x98cfc	SLPS_020.24	894fc	mess	exe	899a8	スロット{color3}1、2{color0}にセーブ可能な{n}メモリーカードが差さっていません。{n}このゲームのセーブには{color3}2ブロック{color0}の{n}空き容量が必要です。{end}	No usable memory card found in / memory card slot {color3}1 or 2{color0}. / Saving this game requires / {color3}2 free blocks{color0}.
 x98d80	SLPS_020.24	89580	mess	exe	899ac	スロット1{n}スロット2{keep}	Slot 1 / Slot 2
 x98d98	SLPS_020.24	89598	mess	exe	899b0	はじめから{n}つづきから{n}ミッション再開{n}おまけ{keep}	New Game / Continue / Resume Mission / Extras
@@ -70,7 +73,7 @@ x99b54	SLPS_020.24	8a354	mess	exe	8a3d4	これでよろしいですか？{keep}	
 x99b6c	SLPS_020.24	8a36c	mess	exe	8a3d8	はい{n}いいえ{keep}	Yes / No
 x99b7c	SLPS_020.24	8a37c	mess	exe	8a3dc	ユーザー名　{color3}{NAME}{color0}{n}　登録を確認しました。{n}LOG，OSを起動します。{end}	User name {color3}{NAME}{color0} / Registration confirmed. / Starting LOG.OS.
 x99bc4	SLPS_020.24	8a3c4	mess	exe	8a3e0	{NAME}{keep}	
-x99be4	SLPS_020.24	8a3e4	static	exe	8a8dc	　　　　億　　　　万円	    M    K¥
+x99be4	SLPS_020.24	8a3e4	static	exe	8a8dc	　　　　億　　　　万円	    ㍋    ㌔¥
 x99c00	SLPS_020.24	8a400	static	exe	8a8e0	アイドル活動プラン	Idol Activity Plan
 x99c18	SLPS_020.24	8a418	static	exe	8a8e4	経費残高	Budget Balance
 x99c24	SLPS_020.24	8a424	static	exe	8a8e8	△:プラン設定終了	△: Finish Planning
@@ -95,11 +98,11 @@ x99d64	SLPS_020.24	8a564	static	exe	8a930	終　了	Done
 x99d70	SLPS_020.24	8a570	static	exe	8a934	　　月　　日	/
 x99d80	SLPS_020.24	8a580	static	exe	8a938	1日2日3日5日	1 2 3 5 days
 x99d94	SLPS_020.24	8a594	static	exe	8a93c	＋　　　　万円	+0,000 yen
-x99da8	SLPS_020.24	8a5a8	mess	exe	8a940	　　2000人級{n}平均1000万円{keep}	 2000 fans / 10 million
-x99dcc	SLPS_020.24	8a5cc	mess	exe	8a944	　　3000人級{n}平均1500万円{keep}	 3000 fans / 15 million
-x99df0	SLPS_020.24	8a5f0	mess	exe	8a948	　　4000人級{n}平均2000万円{keep}	 4000 fans / 20 million
-x99e14	SLPS_020.24	8a614	mess	exe	8a94c	　　6000人級{n}平均3000万円{keep}	 6000 fans / 30 million
-x99e38	SLPS_020.24	8a638	mess	exe	8a950	　10000人級{n}平均5000万円{keep}	 10000 fans / 50 million
+x99da8	SLPS_020.24	8a5a8	mess	exe	8a940	　　2000人級{n}平均1000万円{keep}	2000 fans / Average ¥10 million
+x99dcc	SLPS_020.24	8a5cc	mess	exe	8a944	　　3000人級{n}平均1500万円{keep}	3000 fans / Average ¥15 million
+x99df0	SLPS_020.24	8a5f0	mess	exe	8a948	　　4000人級{n}平均2000万円{keep}	4000 fans / Average ¥20 million
+x99e14	SLPS_020.24	8a614	mess	exe	8a94c	　　6000人級{n}平均3000万円{keep}	6000 fans / Average ¥30 million
+x99e38	SLPS_020.24	8a638	mess	exe	8a950	　10000人級{n}平均5000万円{keep}	10000 fans / Average ¥50 million
 x99e5c	SLPS_020.24	8a65c	static	exe	8a954	2000人級	2000 fans
 x99e6c	SLPS_020.24	8a66c	static	exe	8a958	3000人級	3000 fans
 x99e7c	SLPS_020.24	8a67c	static	exe	8a95c	4000人級	4000 fans
@@ -114,7 +117,7 @@ x99ee0	SLPS_020.24	8a6e0	mess	exe	8a97c	これでいいかしら？{keep}	All ri
 x99ef4	SLPS_020.24	8a6f4	mess	exe	8a980	ええ。{n}いや、じつは。{keep}	Yes. / Not quite.
 x99f0c	SLPS_020.24	8a70c	mess	exe	8a984	再検討が必要ね{keep}	Needs work
 x99f1c	SLPS_020.24	8a71c	mess	exe	8a988	考え直す{n}あきらめる{keep}	Rethink / Give up
-x99f34	SLPS_020.24	8a734	static	exe	8a98c	兵器開発	Weapons
+x99f34	SLPS_020.24	8a734	static	exe	8a98c	兵器開発	Weapon R&D
 x99f40	SLPS_020.24	8a740	static	exe	8a990	経費残高	Balance
 x99f4c	SLPS_020.24	8a74c	static	exe	8a994	開発費	Cost
 x99f58	SLPS_020.24	8a758	static	exe	8a998	{color3}攻撃範囲{color0}	{color3}Area{color0}
@@ -123,11 +126,11 @@ x99f74	SLPS_020.24	8a774	static	exe	8a9a0	{color3}弾数{color0}	{color3}Ammo{co
 x99f80	SLPS_020.24	8a780	static	exe	8a9a4	{color3}精度{color0}	{color3}Aim{color0}
 x99f8c	SLPS_020.24	8a78c	static	exe	8a9a8	{color3}威力{color0}	{color3}Power{color0}
 x99f98	SLPS_020.24	8a798	static	exe	8a9ac	直線	Line
-x99fa0	SLPS_020.24	8a7a0	static	exe	8a9b0	直線投下	Line
+x99fa0	SLPS_020.24	8a7a0	static	exe	8a9b0	直線投下	Line Drop
 x99fac	SLPS_020.24	8a7ac	static	exe	8a9b4	扇	Fan
-x99fb4	SLPS_020.24	8a7b4	static	exe	8a9b8	扇投下	Fan
+x99fb4	SLPS_020.24	8a7b4	static	exe	8a9b8	扇投下	Fan Drop
 x99fc0	SLPS_020.24	8a7c0	static	exe	8a9bc	拡散	Spread
-x99fc8	SLPS_020.24	8a7c8	static	exe	8a9c0	拡散投下	Spread
+x99fc8	SLPS_020.24	8a7c8	static	exe	8a9c0	拡散投下	Spread Drop
 x99fd4	SLPS_020.24	8a7d4	static	exe+3804	8a9c4	装着	Worn
 x99fdc	SLPS_020.24	8a7dc	static	exe	8a9c8	07タイプ	Type 07
 x99fec	SLPS_020.24	8a7ec	static	exe	8a9cc	08タイプ	Type 08
@@ -156,18 +159,18 @@ x9a248	SLPS_020.24	8aa48	static	exe	8ab9c	射撃演習	Shooting
 x9a254	SLPS_020.24	8aa54	static	exe	8aba0	挨拶回り	Courtesy Calls
 x9a260	SLPS_020.24	8aa60	static	exe	8aba4	サイン会	Autographs
 x9a26c	SLPS_020.24	8aa6c	static	exe	8aba8	オーディション	Audition
-x9a280	SLPS_020.24	8aa80	static	exe	8abac	人員整理{color3}行楽地	Crowd {color3}Park
-x9a294	SLPS_020.24	8aa94	static	exe	8abb0	人員整理{color3}市街地	Crowd {color3}City
+x9a280	SLPS_020.24	8aa80	static	exe	8abac	人員整理{color3}行楽地	Crowd Control {color3}Park
+x9a294	SLPS_020.24	8aa94	static	exe	8abb0	人員整理{color3}市街地	Crowd Control {color3}City
 x9a2a8	SLPS_020.24	8aaa8	static	exe	8abb4	人命救助{color3}行楽地	Rescue {color3}Park
 x9a2bc	SLPS_020.24	8aabc	static	exe	8abb8	人命救助{color3}市街地	Rescue {color3}City
-x9a2d0	SLPS_020.24	8aad0	static	exe	8abbc	物資輸送{color3}市街地	Supply {color3}City
-x9a2e4	SLPS_020.24	8aae4	static	exe	8abc0	物資輸送{color3}工場	Supply {color3}Plant
-x9a2f8	SLPS_020.24	8aaf8	static	exe	8abc4	物資輸送{color3}研究所	Supply {color3}Lab
-x9a30c	SLPS_020.24	8ab0c	static	exe	8abc8	要人警護{color3}市街地	Guard {color3}City
-x9a320	SLPS_020.24	8ab20	static	exe	8abcc	要人警護{color3}研究所	Guard {color3}Lab
-x9a334	SLPS_020.24	8ab34	static	exe	8abd0	要人警護{color3}空港	Guard {color3}Airport
-x9a348	SLPS_020.24	8ab48	static	exe	8abd4	テロ鎮圧{color3}研究所	Terror {color3}Lab
-x9a35c	SLPS_020.24	8ab5c	static	exe	8abd8	テロ鎮圧{color3}空港	Terror {color3}Airport
+x9a2d0	SLPS_020.24	8aad0	static	exe	8abbc	物資輸送{color3}市街地	Supply Run {color3}City
+x9a2e4	SLPS_020.24	8aae4	static	exe	8abc0	物資輸送{color3}工場	Supply Run {color3}Plant
+x9a2f8	SLPS_020.24	8aaf8	static	exe	8abc4	物資輸送{color3}研究所	Supply Run {color3}Lab
+x9a30c	SLPS_020.24	8ab0c	static	exe	8abc8	要人警護{color3}市街地	Bodyguard {color3}City
+x9a320	SLPS_020.24	8ab20	static	exe	8abcc	要人警護{color3}研究所	Bodyguard {color3}Lab
+x9a334	SLPS_020.24	8ab34	static	exe	8abd0	要人警護{color3}空港	Bodyguard {color3}Airport
+x9a348	SLPS_020.24	8ab48	static	exe	8abd4	テロ鎮圧{color3}研究所	Counterterrorism {color3}Lab
+x9a35c	SLPS_020.24	8ab5c	static	exe	8abd8	テロ鎮圧{color3}空港	Counterterrorism {color3}Airport
 x9a370	SLPS_020.24	8ab70	static	exe	8abdc,8abe0,8abe4,8abe8,8abec,8abf0,8ac78	{color1}休み	{color1}Day Off
 x9a424	SLPS_020.24	8ac24	static	exe	8ac64	アイドル訓練	Idol Lessons
 x9a434	SLPS_020.24	8ac34	static	exe	8ac68	アイドル活動	Idol Work
@@ -242,9 +245,9 @@ x9ac10	SLPS_020.24	8b410	small	small	8b438	カタカナ{end}	KATAKANA
 x9ac18	SLPS_020.24	8b418	small	small	8b43c	英数{end}	ABC 123
 x9ac1c	SLPS_020.24	8b41c	small	small	8b440	TITLE{end}	
 x9ac44	SLPS_020.24	8b444	static	exe	8bedc	タイトル000	Title 000
-x9ac58	SLPS_020.24	8b458	static	exe	8bee0	一条　久美子の面接日	Meet Kumiko Ichijo
-x9ac70	SLPS_020.24	8b470	static	exe	8bee4	篠原　みちるの面接日	Meet Michiru Shinohara
-x9ac88	SLPS_020.24	8b488	static	exe	8bee8	坂原　縁の面接日	Meet Yukari Sakahara
+x9ac58	SLPS_020.24	8b458	static	exe	8bee0	一条　久美子の面接日	Kumiko Ichijo's Interview Date
+x9ac70	SLPS_020.24	8b470	static	exe	8bee4	篠原　みちるの面接日	Michiru Shinohara's Interview Date
+x9ac88	SLPS_020.24	8b488	static	exe	8bee8	坂原　縁の面接日	Yukari Sakahara's Interview Date
 x9ac9c	SLPS_020.24	8b49c	static	exe	8beec	お話があります	I need to talk to you
 x9acb0	SLPS_020.24	8b4b0	static	exe	8bef0	休暇ください	Time off, please
 x9acc0	SLPS_020.24	8b4c0	static	exe	8bef4	{color3}ヘルプ{color0}LOG・OS	{color3}Help{color0} LOG.OS
@@ -256,19 +259,19 @@ x9ad4c	SLPS_020.24	8b54c	static	exe+4e0c	8bf08	{color3}ヘルプ{color0}Schedule
 x9ad6c	SLPS_020.24	8b56c	static	exe+4513+4b00	8bf0c	{color3}ヘルプ{color0}Database1	{color3}Help{color0} Database 1
 x9ad8c	SLPS_020.24	8b58c	static	exe+4513+4b00	8bf10	{color3}ヘルプ{color0}Database2	{color3}Help{color0} Database 2
 x9adac	SLPS_020.24	8b5ac	static	exe+3807+4105	8bf14	大型免許申請受理	Large License Approved
-x9adc0	SLPS_020.24	8b5c0	static	exe	8bf18	作業用重機免許申請受理	Machine License Approved
+x9adc0	SLPS_020.24	8b5c0	static	exe	8bf18	作業用重機免許申請受理	Heavy Machine License Approved
 x9addc	SLPS_020.24	8b5dc	static	exe+3807+4105	8bf1c	大型免許申請受理	Large License Approved
-x9adf0	SLPS_020.24	8b5f0	static	exe	8bf20	作業用重機免許申請受理	Machine License Approved
+x9adf0	SLPS_020.24	8b5f0	static	exe	8bf20	作業用重機免許申請受理	Heavy Machine License Approved
 x9ae0c	SLPS_020.24	8b60c	static	exe+3807+4105	8bf24	大型免許申請受理	Large License Approved
-x9ae20	SLPS_020.24	8b620	static	exe	8bf28	作業用重機免許申請受理	Machine License Approved
-x9ae3c	SLPS_020.24	8b63c	static	exe	8bf2c	作業用重機免許申請受理	Machine License Approved
+x9ae20	SLPS_020.24	8b620	static	exe	8bf28	作業用重機免許申請受理	Heavy Machine License Approved
+x9ae3c	SLPS_020.24	8b63c	static	exe	8bf2c	作業用重機免許申請受理	Heavy Machine License Approved
 x9ae58	SLPS_020.24	8b658	static	exe+3807+4105	8bf30	普通免許申請受理	Regular License Approved
 x9ae6c	SLPS_020.24	8b66c	static	exe+3807+4105	8bf34	大型免許申請受理	Large License Approved
-x9ae80	SLPS_020.24	8b680	static	exe	8bf38	作業用重機免許申請受理	Machine License Approved
-x9ae9c	SLPS_020.24	8b69c	static	exe	8bf3c	作業用重機免許申請受理	Machine License Approved
+x9ae80	SLPS_020.24	8b680	static	exe	8bf38	作業用重機免許申請受理	Heavy Machine License Approved
+x9ae9c	SLPS_020.24	8b69c	static	exe	8bf3c	作業用重機免許申請受理	Heavy Machine License Approved
 x9aeb8	SLPS_020.24	8b6b8	static	exe+3807+4105	8bf40	普通免許申請受理	Regular License Approved
 x9aecc	SLPS_020.24	8b6cc	static	exe+3807+4105	8bf44	大型免許申請受理	Large License Approved
-x9aee0	SLPS_020.24	8b6e0	static	exe	8bf48	作業用重機免許申請受理	Machine License Approved
+x9aee0	SLPS_020.24	8b6e0	static	exe	8bf48	作業用重機免許申請受理	Heavy Machine License Approved
 x9aefc	SLPS_020.24	8b6fc	static	exe	8bf4c	業務連絡	Work Notice
 x9af08	SLPS_020.24	8b708	static	exe	8bf50	ちょっといいか？	Got a minute?
 x9af1c	SLPS_020.24	8b71c	static	exe	8bf54	強気だな	Bold, aren't you?
@@ -276,7 +279,7 @@ x9af28	SLPS_020.24	8b728	static	exe	8bf58	誤解するな	Don't get me wrong
 x9af38	SLPS_020.24	8b738	static	exe	8bf5c	遊びじゃないだろうな	You'd better be serious
 x9af50	SLPS_020.24	8b750	static	exe	8bf60	ケガのないように	Try not to get hurt
 x9af64	SLPS_020.24	8b764	static	exe	8bf64	1号機、完成や	Unit 1's finished
-x9af78	SLPS_020.24	8b778	static	exe	8bf68	2号機、大切に使うてくれ	Take good care of Unit 2
+x9af78	SLPS_020.24	8b778	static	exe	8bf68	2号機、大切に使うてくれ	Go easy on Unit 2, hear?
 x9af94	SLPS_020.24	8b794	static	exe	8bf6c	ついに、2機揃ったで	Finally got 'em both!
 x9afac	SLPS_020.24	8b7ac	static	exe	8bf70	しばらく、頑張ってくれ	Hold the fort for now
 x9afc8	SLPS_020.24	8b7c8	static	exe	8bf74	高圧放電車、完成や！	Discharge Truck's done!
@@ -284,7 +287,7 @@ x9afe0	SLPS_020.24	8b7e0	static	exe	8bf78	男のロマンや！	It's a man's dre
 x9aff4	SLPS_020.24	8b7f4	static	exe	8bf7c	免許いただきました	I received my license
 x9b00c	SLPS_020.24	8b80c	static	exe	8bf80	ヒロインはあたし！	I'm the heroine!
 x9b024	SLPS_020.24	8b824	static	exe	8bf84	訳してみてください♪	Try it in Japanese♪
-x9b03c	SLPS_020.24	8b83c	static	exe	8bf88	作業用重機免許受理	Machine License Received
+x9b03c	SLPS_020.24	8b83c	static	exe	8bf88	作業用重機免許受理	Heavy Machine License Received
 x9b054	SLPS_020.24	8b854	static	exe	8bf8c	仕事ですから	It's my job
 x9b064	SLPS_020.24	8b864	static	exe	8bf90	やったぜ！！	Hell yeah!!
 x9b074	SLPS_020.24	8b874	static	exe	8bf94	本気なワケね💧	So you're serious💧
@@ -382,15 +385,15 @@ x9c008	SLPS_020.24	8c808	small	small	8c830	FREE{end}
 x9c010	SLPS_020.24	8c810	small	small	8c834,8c85c	　　　{end}	
 x9c038	SLPS_020.24	8c838	small	small	8c84c	テレビ{end}	TV
 x9c03c	SLPS_020.24	8c83c	small	small	8c850	ラジオ{end}	RADIO
-x9c040	SLPS_020.24	8c840	small	small	8c854	ザッシ{end}	PRESS
-x9c044	SLPS_020.24	8c844	small	small	8c858	ポスター{end}	FLYER
+x9c040	SLPS_020.24	8c840	small	small	8c854	ザッシ{end}	MAGAZINES
+x9c044	SLPS_020.24	8c844	small	small	8c858	ポスター{end}	POSTER
 x9c098	SLPS_020.24	8c898	static	exe	8c90c	名前	Name
-x9c0a0	SLPS_020.24	8c8a0	static	exe	8c910	体力	Energy
-x9c0a8	SLPS_020.24	8c8a8	static	exe	8c914	知識	Wisdom
-x9c0b0	SLPS_020.24	8c8b0	static	exe	8c918	直感	Sense
-x9c0b8	SLPS_020.24	8c8b8	static	exe	8c91c	分析力	Logic
-x9c0c4	SLPS_020.24	8c8c4	static	exe	8c920	運動力	Sports
-x9c0d0	SLPS_020.24	8c8d0	static	exe	8c924	気力	Spirit
+x9c0a0	SLPS_020.24	8c8a0	static	exe	8c910	体力	Stamina
+x9c0a8	SLPS_020.24	8c8a8	static	exe	8c914	知識	Knowledge
+x9c0b0	SLPS_020.24	8c8b0	static	exe	8c918	直感	Intuition
+x9c0b8	SLPS_020.24	8c8b8	static	exe	8c91c	分析力	Analysis
+x9c0c4	SLPS_020.24	8c8c4	static	exe	8c920	運動力	Athletics
+x9c0d0	SLPS_020.24	8c8d0	static	exe	8c924	気力	Willpower
 x9c0d8	SLPS_020.24	8c8d8	static	exe	8c928	発声	Vocals
 x9c0e0	SLPS_020.24	8c8e0	static	exe	8c92c	音感	Pitch
 x9c0e8	SLPS_020.24	8c8e8	static	exe	8c930	演技力	Acting
@@ -493,7 +496,7 @@ x9c778	SLPS_020.24	8cf78	static	exe	8d160	要	Required:
 x9c780	SLPS_020.24	8cf80	static	exe	8d164	自動二輪免許	Bike License
 x9c790	SLPS_020.24	8cf90	static	exe	8d168	普通免許	Regular License
 x9c79c	SLPS_020.24	8cf9c	static	exe	8d16c	大型免許	Large License
-x9c7a8	SLPS_020.24	8cfa8	static	exe	8d170	作業用重機免許	Machine License
+x9c7a8	SLPS_020.24	8cfa8	static	exe	8d170	作業用重機免許	Heavy Machine License
 x9c7bc	SLPS_020.24	8cfbc	static	exe	8d174	搭乗できません。	Cannot board.
 x9c7d0	SLPS_020.24	8cfd0	static	exe	8d178	搭乗者:	Pilot:
 x9c7dc	SLPS_020.24	8cfdc	static	exe	8d17c	なし	None
@@ -504,7 +507,7 @@ x9c810	SLPS_020.24	8d010	static	exe	8d18c	左右:装備外観	Left/Right: View
 x9c824	SLPS_020.24	8d024	static	exe	8d190	装備の変更のみ可能です。	Gear change only
 x9c840	SLPS_020.24	8d040	static	exe	8d194	耐	HP
 x9c848	SLPS_020.24	8d048	static	exe	8d198	機	MV
-x9c850	SLPS_020.24	8d050	static	exe	8d19c	ロボは第1部隊固定です。	Robots: Squad 1.
+x9c850	SLPS_020.24	8d050	static	exe	8d19c	ロボは第1部隊固定です。	Robots: Squad 1 only.
 x9c86c	SLPS_020.24	8d06c	static	exe	8d1a0	○	
 x9c874	SLPS_020.24	8d074	static	exe	8d1a4	×	
 x9c87c	SLPS_020.24	8d07c	static	exe	8d1a8	:YES	
@@ -520,7 +523,7 @@ x9cc6c	SLPS_020.24	8d46c	static	exe	8d88c	P・スクレーバー	Power Scraper
 x9cc80	SLPS_020.24	8d480	static	exe	8d890	P・ツルハシ　　	Power Pickaxe
 x9cc94	SLPS_020.24	8d494	static	exe	8d894	P・地ならし機　	Power Leveler
 x9cca8	SLPS_020.24	8d4a8	static	exe	8d898	消火缶　　　　　	Extinguisher Can
-x9ccbc	SLPS_020.24	8d4bc	static	exe	8d89c	対戦車ねずみ取り	ATN Mousetrap
+x9ccbc	SLPS_020.24	8d4bc	static	exe	8d89c	対戦車ねずみ取り	Anti-Tank mouse-Nabber
 x9ccd0	SLPS_020.24	8d4d0	static	exe	8d8a0	リニアほいほい　	Linear Hoy-Hoy
 x9cce4	SLPS_020.24	8d4e4	static	exe	8d8a4	マルチセンサー　	Multi-Sensor
 x9ccf8	SLPS_020.24	8d4f8	static	exe	8d8a8	スモークキャノン	Smoke Cannon
@@ -531,7 +534,7 @@ x9cd48	SLPS_020.24	8d548	static	exe	8d8b8	P・ヘルメット　	Power Helmet
 x9cd5c	SLPS_020.24	8d55c	static	exe	8d8bc	P・タネガシマ　	Tanegashima
 x9cd70	SLPS_020.24	8d570	static	exe	8d8c0	帯電粒子発煙弾　	Ion Smoke Shell
 x9cd84	SLPS_020.24	8d584	static	exe	8d8c4	徹甲弾　　　　　	Piercing Shell
-x9cd98	SLPS_020.24	8d598	static	exe	8d8c8	高速徹甲弾　　　	Sabot Shell
+x9cd98	SLPS_020.24	8d598	static	exe	8d8c8	高速徹甲弾　　　	High-Speed Piercing Shell
 x9cdac	SLPS_020.24	8d5ac	static	exe	8d8cc	M16ゴム弾　　	M16 Rubber Round
 x9cdc0	SLPS_020.24	8d5c0	static	exe	8d8d0	M16スチール弾	M16 Steel Round
 x9cdd4	SLPS_020.24	8d5d4	static	exe	8d8d4	Gヒート弾　　　	G-Heat Round

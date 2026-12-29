@@ -46,6 +46,8 @@ def windows(data):
 
 def exe_group(r):
     pc = r.offset+0xf800
+    if r.kind == 'mess' and 0x99da8 <= pc < 0x99e5c:
+        return 'venue'
     if r.kind == 'mess':
         if pc == 0x98d98:
             return 'title'
@@ -79,7 +81,7 @@ def exe_group(r):
     for end, group in (
         (0x99760, 'name'), (0x997cc, 'heading'), (0x998b0, 'weekday'),
         (0x99d10, 'planTitle'), (0x99d70, 'planLabel'), (0x99f34, 'planValue'),
-        (0x99f58, 'development'), (0x99fdc, 'stat'), (0x9a1f0, 'planValue'),
+        (0x99f58, 'development'), (0x99f98, 'stat'), (0x99fdc, 'attack'), (0x9a1f0, 'planValue'),
         (0x9a424, 'schedule'), (0x9a47c, 'category'), (0x9a4f4, 'controls'),
         (0x9a874, 'track'), (0x9b6dc, 'subject'), (0x9b9ec, 'read'),
         (0x9c10c, 'stat'), (0x9c228, 'squad'), (0x9c438, 'vehicle'),

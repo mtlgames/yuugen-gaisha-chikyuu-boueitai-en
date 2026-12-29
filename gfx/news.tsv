@@ -49,18 +49,30 @@
 1462	82,96,72,22	ink:#e00000,#000000,#800000:170:1	Earth Defenders / Save a Bus!?	sub	c
 1463	81,78,75,13	ink:#ffffff,#000000:230:1	Highway Terror!!	head	c
 1463	82,96,72,22	ink:#e00000,#000000,#800000:170:1	Earth Defenders / Save a Bus!?	sub	c
-1464	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1465	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1466	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1467	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1468	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1469	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1470	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1471	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1472	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1473	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1474	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
-1475	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	Kanto TV	logo	c
+1464	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1464	81,14,51,9	none	NEW TOKYO TV	logo	r
+1465	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1465	81,14,51,9	none	NEW TOKYO TV	logo	r
+1466	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1466	81,14,51,9	none	NEW TOKYO TV	logo	r
+1467	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1467	81,14,51,9	none	NEW TOKYO TV	logo	r
+1468	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1468	81,14,51,9	none	NEW TOKYO TV	logo	r
+1469	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1469	81,14,51,9	none	NEW TOKYO TV	logo	r
+1470	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1470	81,14,51,9	none	NEW TOKYO TV	logo	r
+1471	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1471	81,14,51,9	none	NEW TOKYO TV	logo	r
+1472	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1472	81,14,51,9	none	NEW TOKYO TV	logo	r
+1473	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1473	81,14,51,9	none	NEW TOKYO TV	logo	r
+1474	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1474	81,14,51,9	none	NEW TOKYO TV	logo	r
+1475	115,14,30,7	ink:#ffffff,#c0c0c0:200:1	-	-	l
+1475	81,14,51,9	none	NEW TOKYO TV	logo	r
 1476	81,78,75,13	ink:#ffffff,#000000:230:1	Highway Terror!!	head	c
 1476	82,96,72,22	ink:#e00000,#000000,#800000:170:1	Earth Defenders / Save a Bus!?	sub	c
 1477	81,78,75,13	ink:#ffffff,#000000:230:1	Highway Terror!!	head	c

@@ -35,7 +35,9 @@ planTitle	none	36	work/width/logos_activity_plan/final.png	x88..304 top bar. Sta
 planValue	none	16	work/width/logos_activity_plan/final.png	x136..232 middle value, date template uses six full cells
 development	none	8	work/width/stock/final.png	x24..72 balance and development fields
 medium	px	5	work/width/logos_activity_plan/final.png	Four 8 px labels starting x120/160/200/240. 40 px pitch
-stat	px	6	work/width/part/f002700.png	x118..154 before the first stat digit
+venue	stored	21	work/width/venue/final.png	x160..286 y144, two unframed rows in the plan panel, whose inner edge is x288
+stat	px	6	work/width/part/f002700.png	x118..154 before the first stat digit. Longer names as condensed strips, three cells
+attack	px	8	work/width/stock/final.png	x208..256 y120, the value after the range label. Four cells in the original
 symbol	none	2	work/width/part/f002700.png	x154. One original full cell
 year	px	6	work/width/logos_desktop/final.png	x248..296 at 8 px
 keyTab	px	8	work/width/name_entry/final.png	x248..304. HIRAGANA and KATAKANA are condensed tiles in the small font (tools/latin.py)

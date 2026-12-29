@@ -61,6 +61,8 @@ def exclude(r):
         return 'name-echo'
     if r.kind == 'save':
         return 'card-header'
+    if r.kind == 'tiles':
+        return 'tile-heading'
     return ''
 
 
@@ -76,7 +78,10 @@ def message(r):
         return b'\xfc'.join(stress(r.id, 36) for _ in range(4))+b'\xfe'
     if r.id == 'm00_1000':
         return b'\xd3'+stress(r.id, 34)+b'\xd0'+(b'\xfc'+stress('database', 34))*3+b'\xfe'
-    if r.id in ('title', 'x98d98'):
+    if r.id == 'x98d98':
+        # One full-width line; the rest short, so the 48-byte original slot holds it.
+        return b'\xfc'.join(stress(r.id+str(i), n) for i, n in enumerate((16, 9, 9, 9)))+b'\xfe'
+    if r.id == 'title':
         return b'\xfc'.join(stress(r.id+str(i), 16) for i in range(4))+b'\xfe'
     if r.id == 'x9917c':
         return stress(r.id, 26)+b'\xff'
@@ -122,7 +127,7 @@ def static(text, color=None, wide=False):
 
 def install_exe(data, rows, markers):
     latin.engine(data)
-    spare = latin.LOOKUP+len(latin.KEYS)*2-0xf800
+    spare = latin.SPARE-0xf800
     singles = iter(string.ascii_lowercase)
     for n, r in enumerate(rows):
         pos = r.offset
@@ -134,7 +139,7 @@ def install_exe(data, rows, markers):
             assert len(raw) == 108
         elif r.kind == 'save':
             raw = f'[ID {r.id}]'.encode().ljust(32, b'\0')
-        elif exclude(r) in ('spacer', 'no-slot'):
+        elif exclude(r) in ('spacer', 'no-slot', 'tile-heading'):
             continue
         elif r.kind == 'mess':
             raw = message(r)

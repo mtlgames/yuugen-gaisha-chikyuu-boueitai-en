@@ -297,7 +297,7 @@ m28_2000	MESS.MPD	38671e	mess	742	381f40	{color1}エラーです。{n}{end}	{col
 m28_1997	MESS.MPD	386730	mess	742	381f34	{page}　化学工場にて火災が発生。{n}　現地では、工場内の有害物質に{n}引火して有毒ガスが発生しており{n}大変、危険な状態になっている。{n}　我々はできるだけ迅速に現地に{n}向かい、{color3}消火作業と同時に、取り{n}残された従業員の救出{color0}を{n}行わなくてはならない。{n}　第1部隊は先行して現地に急行。{n}第2部隊が後に続く。{n}{end}	A fire has broken out at a chemical plant. On site, toxic substances in the plant have caught fire and are giving off poison gas. The situation is extremely dangerous. We must reach the site as quickly as possible, {color3}fight the fire, and at the same time rescue the employees trapped inside{color0}. Squad 1 will rush to the site first, and Squad 2 will follow.
 m28_2003	MESS.MPD	38685c	mess	742	381f4c	{color3}ハルカ{color0}{n}「爆弾を見つけました！{n}{end}	I found a bomb!
 m28_2004	MESS.MPD	386882	mess	742	381f50	{color3}ミキ{color0}{n}「爆弾、見つけたよ！{n}{end}	Hey, I found a bomb!
-m28_2005	MESS.MPD	3868a4	mess	742	381f54	{color3}ジーナ{color0}{n}「あ。爆弾みっけデース！{n}{end}	Ah. I have found a bomb, yes!
+m28_2005	MESS.MPD	3868a4	mess	742	381f54	{color3}ジーナ{color0}{n}「あ。爆弾みっけデース！{n}{end}	Ah! I have found a bomb, yes!
 m28_2006	MESS.MPD	3868cc	mess	742	381f58	{color3}ミチル{color0}{n}「……{n}　爆弾、ありました。{n}{end}	... Found a bomb.
 m28_2007	MESS.MPD	3868f8	mess	742	381f5c	{color3}ユカリ{color0}{n}「おっと！{n}　爆弾を発見したぜ！{n}{end}	Whoa! Found myself a bomb!
 m28_2008	MESS.MPD	386928	mess	742	381f60	{color3}クミコ{color0}{n}「爆弾、見つけたわよ？{n}{end}	Found a bomb, okay?

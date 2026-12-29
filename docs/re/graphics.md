@@ -6,7 +6,7 @@ Per decision `D5` (`docs/decisions.md`): translate all graphics text (titles, me
 
 ## 1. UI, Menus, HUD, Narration, and Chapter Cards (`EARTH.MPD`, verified)
 
-Phase 5 marker sweep confirmed the live title options use the artwork. The fallback string can be viewed separately. Check the Japanese skill list in `work/marker/measure/logos_database_profile.png`, the database tabs and weekday cells in `work/width/week/final.png` and the mission HUD labels during redraw. Those labels survived script replacement. Trace their atlas or code-built sprite sources in phase 6.
+Phase 5 marker sweep confirmed the live title options use the artwork. The fallback string can be viewed separately. Labels that survive script replacement come from these places: the database headings (状態, 経歴, アビリティ) are 8×8 tile rows in the EXE (`script/exe.tsv` `x10c5c`, `x10c94`, `x10ccc`), the 21 ability names are painted in the menu palette of `975` (`gfx/abilities.tsv`), the weekday cells are in `978` and the mission HUD labels in `977` (`gfx/atlas.tsv`). Look at the filled ability screen once the assets are in the build.
 
 All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`sector = slot * 33`). 320×240 full screens are stored as consecutive `(256×240, 64×240)` TIM pairs; update **both** halves and **every duplicate slot** listed below.
 
@@ -40,8 +40,8 @@ All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`se
 | **Base location map cards** | `1338–1355`, `1372` | 8bpp 256×240 (19 slots) | `地球防衛隊基地全景` + 16 room banners (`～地球防衛隊 正面入口～`, `～休憩室～`, `～ミッションルーム～`, `～社長室～`, `～総務室～`, `～会議室～`, `～オペレーションルーム～`, `～電算室～`, `～整備ガレージ～`, `～ロボット格納庫～`, `～実働班控え室～`, `～ウェルズ社受け付け～`, `～地球防衛隊 廊下～`, `～地球防衛隊 屋上～`, `～医務室～`, `～地球防衛隊 菜園～`), plus `1372` with `現在地` tags | `1339 == 1338`, `1354 == 1347` (duplicates: update all) |
 | **Chapter title cards (Ep 1–15)** | `1444–1458` | 4bpp 256×240 (15 slots) | `第1話 設立！アイドル班！！` .. `第15話 南海の孤島 最終決戦！` (320px wide cards wrapped with the right 64px strip placed in the lower band of the 256×240 TIM) | Verify exact UV split in Phase 5/6 |
 | **Ep 1 title card (8bpp variant)** | `1405–1412` | 8bpp 256×240 + 64×240 | `第1話 設立！アイドル班！` over mecha background | 4 identical copies: `(1405,1406) == (1407,1408) == (1409,1410) == (1411,1412)` |
-| **TV news broadcast animations** | `1424–1443`, `1459–1489` | 8bpp 160×120 (51 slots) | News chyron overlays (`高速道路の恐怖!! トラックを救った地球防衛隊!?`, `バスを救う!?`) + `CNV 関東テレビ` logo | 51 animation frames sharing a small set of identical overlay rects — scriptable batch redraw |
-| **Newspapers & TV news stills** | `1421–1422`, `1520–1575`, `1660–1665` | 8bpp 256×240 + 64×240 | Newspaper headlines (`あっぱれ地球防衛隊`, `大渋滞で住民孤立`, `topics space`, `全焼！大惨事`, `無念の万博会場大破！`, `地球防衛隊 大活躍!!`, `恐怖の10時間 都内沈黙`, `防衛隊アイドルを襲う!!`) + TV news stills (`ロボット盗ま...`, `深夜の...`, `CNV 関東テレビ`) | 28 duplicate slots in `1520–1575` (`earth_meta.tsv` maps every duplicate to its `first_slot`) |
+| **TV news broadcast animations** | `1424–1443`, `1459–1489` | 8bpp 160×120 (51 slots) | News chyron overlays (`高速道路の恐怖!! トラックを救った地球防衛隊!?`, `バスを救う!?`) + `CNV 新東京テレビ` logo | 51 animation frames sharing a small set of identical overlay rects — scriptable batch redraw |
+| **Newspapers & TV news stills** | `1421–1422`, `1520–1575`, `1660–1665` | 8bpp 256×240 + 64×240 | Newspaper headlines (`あっぱれ地球防衛隊`, `大渋滞で住民孤立`, `topics space`, `全焼！大惨事`, `無念の万博会場大破！`, `地球防衛隊 大活躍!!`, `恐怖の10時間 都内沈黙`, `防衛隊アイドルを襲う!!`) + TV news stills (`ロボット盗ま...`, `深夜の...`, `CNV 新東京テレビ`) | 28 duplicate slots in `1520–1575` (`earth_meta.tsv` maps every duplicate to its `first_slot`) |
 | **Schematics & `極秘` blueprints** | `1654–1657`, `1666–1691` | 8bpp 256×240 + 64×240 | `1654–1655`: `高圧放電車` vehicle display; `1656–1657`, `1666–1691`: blueprints stamped `極秘` (alongside existing English `TOP SECRET`) | — |
 | **Idol CD album covers** | `540–546` | 8bpp 180×180 (7 slots) | Single covers (`初恋`, `心のアルバム`, `影法師`, `週に一度のシンデレラ`, etc.; some already English) | — |
 | **Ending credits** | `987–990` + `DATA.MPD` ch 3–4 | 4bpp 256×256 (×4) + `CEL`/`BGD` | 16×16 credits glyph sheets + 20×225 scrolling staff roll tilemap | Translate via English glyphs in `987–990` + rebuilt `CEL`/`BGD` (`D3`) |
@@ -49,8 +49,8 @@ All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`se
 
 ### Already English or Environmental / Unused (no translation needed unless noticed in QA)
 - **Already English:** `548–549` and `1403–1404` (`GAME OVER`), `944` (`G.E.O`), `967–970` (`Arm 00..63`), `980` (portrait sheet `HARUKA/MIKI/YUKARI/AOI/KUMIKO/JEENA/MICHIRU/MOTOKO/NO DATA`).
-- **Tiny in-world environmental background signs (keep unless requested):** `244` (distant concert banner), `408` (building roof nameplate), `550–553` & `1385` (hangar `安全第一`/`火気厳禁` plaques).
-- **Unused dev placeholder strips (19 slots in `0–243`):** `39, 53, 68, 109, 173, 183, 190, 191, 194, 195, 196, 200, 202, 203, 204, 206, 208, 214, 216` (`240×16` debug labels like `ハルカ14:予備ポーズ1` — verify never displayed in-game).
+- **Signs in backgrounds:** `408` (building roof nameplate), `550–553` and `1385` (hangar `安全第一`/`火気厳禁` plaques) are redrawn in `gfx/signs.tsv`; `244` (concert banner) already reads `WELL COME!!`.
+- **Unused dev placeholder strips (19 slots):** `39, 53, 68, 109, 173, 183, 190, 191, 194, 195, 196, 200, 202, 203, 204, 206, 208, 214, 216` (`240×16` debug labels like `ハルカ14:予備ポーズ1`). The two picture opcodes of EVENT.MPD, `0x44` and `0x45`, load 853 different slots in 16,302 uses over all 100 blocks and none of these 19. Loads computed in the EXE were not traced, so report one if it ever shows up in QA.
 
 ## 2. FMV Streams (`MOVIE.STR`, verified)
 - **Stream 0 (Opening, 1,165 frames, ~78s):** Vocal theme song + burned-in Japanese credits (`制作総指揮 EARTH DEFENDERS CORP.`, `アニメーション制作 株式会社フェニックス・エンタテインメント`, etc.).
@@ -59,7 +59,9 @@ All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`se
 - **Subtitles:** runtime captions, text and timing in `gfx/movie.tsv`. Re-encoding `MOVIE.STR` would carry tens of MB of footage and fail `patchaudit.py`.
   - `play_movie` (`0x80017F80`) decodes 16-bit strips (16×240, uploaded by the MDEC callback `0x800182C8`) into the back buffer, so GPU primitives can go on top. The frame is complete after the wait `0x8001859C`; the display flips at `0x800180B8..0x800180F8`.
   - The frame number is word 2 of the sector header, `v1` at `0x800184E0`. `0x180($gp)` is only the end flag. `s4` holds the movie id.
-  - The in-world posters and signs (`君こそアイドルだ!!`, `安全第一`) stay as art.
+  - The posters and signs inside the footage (`防衛隊員募集`, `君こそアイドルだ!!`, `安全第一`) are covered by timed panels or glossed beside the moving sign (`gloss` rows).
 
 ## 3. Redraw coverage (Phase 6)
-Every surveyed text slot is redrawn or a duplicate that `gfx.apply` fills (`tests/test_gfx.py`). No redraw needed: `1540–1541` (no text), `541`, `542` (English covers), `1682–1683` (stamped `TOP SECRET`). The 5 px pencil notes on the blueprints stay as art. The staff roll is `tools/credits.py`; the fonts belong to the engine.
+`docs/review/pictures.tsv` lists every surveyed picture: the SHA-1 of the drawing somebody looked at for leftover Japanese, or the reason it isn't redrawn. `tools/phase6_check.py` compares it with this survey and with what `gfx/` draws now, and `tests/test_gfx.py` checks the duplicates. The pencil notes on the blueprints are translated (`gfx/plans_notes.tsv`); the ones under the red stamp of `1682–1683` can't be read and are cleared.
+- Guessed, because the Japanese can't be read: the logo of CD cover `546` (ends in イト, drawn as STARLIGHT), the advert in `1421` and `1522`, and the name (Jissoji) and the half-covered second entry on the web page `1528`.
+- The news captions and the newspaper type of 7 to 11 px keep their smoothing. Without it, compared at 2× and 5× after palette conversion, the caption outlines turn ragged and the tilted newspaper lines lose strokes ("SAFETY QUESTIONED", "PEOPLE").

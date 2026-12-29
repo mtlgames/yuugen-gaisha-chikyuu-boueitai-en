@@ -74,7 +74,7 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 |---|---|---|---|---|
 | 第二東京 | New Tokyo II / second Tokyo | | opening narration only | |
 | 房総新都市 | Boso New City | | | |
-| 新都市 | New City | | the New City | |
+| 新都市 | New City | | Write "the New City" in a sentence, with the article | |
 | カリヨンドーム | Carillon Dome | | | |
 | ドリームタワー | Dream Tower | | 房総ドリームタワー Boso Dream Tower | |
 | マチス | Matisse | | 喫茶店マチス / 喫茶マチス Café Matisse is written Cafe Matisse (no accent in the font) | |
@@ -162,11 +162,77 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 | 二次会 | after-party | | | |
 | 初詣 | shrine visit / first shrine visit | | New Year | |
 | 社員旅行 | company trip / Company Trip | | | |
+| 体力 | Stamina | | status word: the same on status, formation, mail and popups | |
+| 気力 | Willpower | | status word | |
+| 知識 | Knowledge | | status word | |
+| 直感 | Intuition | | status word | |
+| 分析力 | Analysis | | status word | |
+| 運動力 | Athletics | | status word | |
+| 発声 | Vocals | | status word | |
+| 音感 | Pitch | | status word | |
+| 演技力 | Acting / actress | | status word; free in dialogue | |
+| 魅力 | Charm / appeal / drawn | | status word; free in dialogue | |
+| 人気 | Popularity / popular / catches on | | status word; free in dialogue | |
+| ストレス | Stress | | status word | |
+| 活動規模 | Activity Scale | | status word | |
+| 自動二輪免許 | Bike License | |  | |
+| 普通免許 / 普通免許申請受理 | Regular License | |  | |
+| 大型免許 / 大型免許申請受理 | Large License | |  | |
+| 作業用重機免許 / 作業用重機免許申請受理 / 作業用重機免許受理 | Heavy Machine License | | never without "Heavy" | |
+| 打ち上げ / 2次会 | after-party | |  | |
+| 業務提携 | business alliance | |  | |
+| 桜木女史 | Ms. Sakuragi | |  | |
+| メインシステム | main system | |  | |
+| パーソナルカード | personal card | |  | |
+| ホンコン分室 | Hong Kong office / Hong Kong | |  | |
+| アンチ・タンク・ネズミ取り / 対戦車ねずみ取り | Anti-Tank mouse-Nabber / ATN | |  | |
+| 高速徹甲弾 | High-Speed Piercing Shell | |  | |
+| 直線投下 | Line Drop | |  | |
+| 扇投下 | Fan Drop | |  | |
+| 拡散投下 | Spread Drop | |  | |
+| 反対派グループ | protest group / protester / extremist | |  | |
+| 警官隊 | police | |  | |
+| 機動隊 | riot police | |  | |
+| 避難勧告 | evacuation warning / warnings | |  | |
+| 大型輸送ヘリ | heavy transport helicopter | |  | |
+| オペレーター | operator | |  | |
+| 通信士 | communications officer | |  | |
+| ルート1 | Route 1 | |  | |
+| 台風27号 | Typhoon 27 | |  | |
+| ゴミ処理場 | waste plant | |  | |
+| 新東京テレビ | New Tokyo TV | | CNV's name under its logo | Kanto TV |
+| 交通情報集積管理局 | Traffic Information Collection and Control Bureau | |  | |
+| 釣り竿式マルチセンサー | Fishing-Rod Multi-Sensor | |  | |
+| ゴム弾 | rubber round | |  | |
+| スモーク弾 | smoke round | |  | |
+| 閃光弾 | flashbang | |  | |
+| 目標地点 / 目標ポイント | target point | |  | |
+| 演習場 | training ground | |  | |
+| 地下電源 | underground power plant | |  | |
+| 変電所 | substation | |  | |
+| 堤防 | levee | |  | |
+| 避難場所 | shelter | |  | |
+| 土砂崩れ | landslide | |  | |
+| 自衛隊 | Self-Defense Forces | |  | |
+| 警察庁 | National Police Agency | |  | |
+| アイルランド独立戦線 | Irish Independence Front | |  | |
+| 爆発物処理班 | bomb disposal team | |  | |
+| 化学防護服 | chemical protective suit | |  | |
+| 万博会場 | Expo site / Expo siiite | |  | |
+| リニア | maglev / Linear | | Linear only in Linear Hoy-Hoy | |
+| 隊長 / 隊長さん | Captain | | Dai, Aoi to Kiku | |
+| 班長代理 | acting chief | |  | |
+| 企画第3課 | Planning Section 3 | |  | |
+| 専用回線 | private line | |  | |
+| ポケベル | pager | |  | |
+| 立体映写機 | 3D projector | |  | |
+| 新若洲港 | Shin-Wakasu Harbor | |  | |
+| 新横須賀港 | New Yokosuka Harbor | |  | |
+| 安全保障中央統制事務局 | Central Security Control Bureau | |  | |
+| 学術研究都市 | Science City | |  | |
 
 ## Decisions from earlier batches
 - Phase 1 (recon): Official English spellings verified from `MOVIE.STR` and `EARTH.MPD` slots 972/980.
 - Phase 6: readings from furigana and self-introductions in the script: Kannomiya, Takazaki, Kikuuchi, Norisuke.
-- Phase 6: status words 体力 Stamina, 気力 Willpower, 知識 Knowledge, 直感 Intuition, 分析力 Analysis, 運動力 Athletics, 発声 Vocals, 音感 Pitch, 演技力 Acting, 魅力 Charm, 人気 Popularity, ストレス Stress, 活動規模 Activity Scale.
-- Phase 6, wave 1: date spots are Harbor, Beach (海 as a place or caption; "the sea" for the water), Pool, Movie Theater. Kiku is "Big Brother Kiku" to the ones who call him キク兄さん. Captions read `~ Earth Defenders Entrance ~` (正面 dropped for width), `Hallway`, `Rooftop`, `Vegetable Garden`. 打ち上げ / 2次会 after-party. パパ Papa. 業務提携 business alliance. 桜木女史 Ms. Sakuragi. メインシステム main system. パーソナルカード personal card. ホンコン分室 Hong Kong office. 地球防衛隊 in a caption is Earth Defenders, never G.E.O.
-- Phase 6, mission terms: ATN / アンチ・タンク・ネズミ取り ATN / Anti-Tank mouse-Nabber; ATN設置 Set ATN; 反対派グループ protest group; 警官隊 police; 機動隊 riot police; 避難勧告 evacuation warning; 大型輸送ヘリ heavy transport helicopter; 部隊編成 form the squads; オペレーター operator; 通信士 communications officer; ルート1 Route 1; 台風27号 Typhoon 27; ゴミ処理場 waste plant; 関東テレビ Kanto TV; 免許: Bike / Regular / Large / Heavy Machine License.
-- Phase 6, wave 2: 交通情報集積管理局 Traffic Information Collection and Control Bureau; 釣り竿式マルチセンサー Fishing-Rod Multi-Sensor; ゴム弾 rubber rounds; スモーク弾 smoke rounds; 閃光弾 flashbang; 目標地点 / 目標ポイント target point; 演習場 training ground; 地下電源 underground power plant; 変電所 substation; 堤防 levee; 避難場所 shelter; 土砂崩れ landslide; 自衛隊 Self-Defense Forces; 警察庁 National Police Agency; アイルランド独立戦線 Irish Independence Front; 爆発物処理班 bomb disposal team; 化学防護服 chemical protective suit; 万博会場 Expo site; リニア maglev; 隊長 (Dai, Aoi to Kiku) Captain; 班長代理 acting chief; 菊内はんちょ Kikuuchi-Chiefy; 企画第3課 Planning Section 3; 専用回線 private line; ポケベル pager; 立体映写機 3D projector; 新若洲港 Shin-Wakasu Harbor; 新横須賀港 New Yokosuka Harbor; 安全保障中央統制事務局 Central Security Control Bureau; 学術研究都市 Science City; プロテクト protection (on data), lock (on a robot).
+- Phase 6, wave 1: date spots are Harbor, Beach (海 as a place or caption; "the sea" for the water), Pool, Movie Theater. Kiku is "Big Brother Kiku" to the ones who call him キク兄さん. Captions read `~ Earth Defenders Entrance ~` (正面 dropped for width), `Hallway`, `Rooftop`, `Vegetable Garden`. パパ Papa. 地球防衛隊 in a caption is Earth Defenders, never G.E.O.
+- Phase 6, words without a row, since the lint matches whole kana or kanji runs: 部隊編成 form the squads; ATN設置 Set ATN; 菊内はんちょ Kikuuchi-Chiefy; プロテクト protection (on data), lock (on a robot).

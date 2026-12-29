@@ -1,0 +1,21 @@
+# image	rect	fill	text	style	align
+# Ability labels of the small-font sheet, in the order of the game's label tables (8009D488 and 80010D4C; docs/re/graphics.md).
+975:5	0,192,256,64	clear	-	-	-
+975:5	226,192,30,16	none	Athletics	label	l
+975:5	222,224,29,16	none	Shooting	label	l
+975:5	69,208,54,16	none	Data Processing	label	l
+975:5	140,224,42,16	none	Bike License	label	l
+975:5	123,208,53,16	none	Regular License	label	l
+975:5	50,224,47,16	none	Large License	label	l
+975:5	228,208,24,16	none	Singing	label	l
+975:5	68,240,21,16	none	Acting	label	l
+975:5	39,240,29,16	none	Manners	label	l
+975:5	157,192,69,16	none	Vehicle Maintenance	label	l
+975:5	79,192,78,16	none	Heavy Machine License	label	l
+975:5	0,240,39,16	none	Negotiation	label	l
+975:5	0,192,79,16	none	Mechanical Engineering	label	l
+975:5	0,224,50,16	none	Basic Medicine	label	l
+975:5	0,208,69,16	none	Hazardous Materials	label	l
+975:5	176,208,52,16	none	Toxic Materials	label	l
+975:5	182,224,40,16	none	Martial Arts	label	l
+975:5	97,224,43,16	none	Self-Defense	label	l

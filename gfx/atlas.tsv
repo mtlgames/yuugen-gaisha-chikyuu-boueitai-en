@@ -21,23 +21,36 @@
 979	2,154,44,12	#0818ac	Mono	tab	c
 979	2,170,44,12	#0818ac	Stereo	tab	c
 979	2,186,44,12	#0818ac	Vibrate	tab	c
+# strokes of the old labels on the frames between the buttons
+979	4,166,42,1	row:3	-	-	l
+979	4,169,42,1	row:3	-	-	l
+979	4,182,42,1	row:3	-	-	l
+979	5,184,40,1	row:5	-	-	l
+979	4,185,42,1	row:3	-	-	l
+979	4,198,42,1	row:3	-	-	l
 979	34,59,12,12	#082952	I	count	c
 979	50,59,12,12	#082952	II	count	c
 979	66,59,12,12	#082952	III	count	c
 979	34,74,12,12	#082952	All	count	c
+979	81,121,14,14	#0818ac	O	icon	c
+979	97,121,14,14	#0818ac	Ku	icon	c
+979	113,121,14,14	#0818ac	Re	icon	c
 979	80,137,42,14	clear	Confirm	hint	l
 979	80,153,58,15	clear	Select/Undo	hint	l
 979	157,153,36,15	clear	Exit	hint	l
 963	17,13,63,14	#413139	Change Pilot	amber	c
-963	97,160,14,15	#201810	Kn	amber	c
-963	137,160,14,15	#201810	An	amber	c
-963	97,178,14,15	#201810	In	amber	c
-963	137,178,14,15	#201810	At	amber	c
+# Pilot stats: four stacked rows, values moved to the right of the names by the build (docs/re/graphics.md, Pilot panel)
+963	97,159,78,34	#201810	-	-	l
+963	97,160,44,7	none	KNOWLEDGE	amber7	l
+963	97,168,44,7	none	INTUITION	amber7	l
+963	97,176,44,7	none	ANALYSIS	amber7	l
+963	97,184,44,7	none	ATHLETICS	amber7	l
+# A spare strip of the same four labels; no screen seen so far draws it
 963	192,161,53,14	clear	-	-	-
-963	193,162,13,13	none	Kn	stats	c
-963	206,162,13,13	none	An	stats	c
-963	219,162,13,13	none	In	stats	c
-963	232,162,13,13	none	At	stats	c
+963	192,162,14,13	none	KNO	amber7	c
+963	206,162,14,13	none	ANA	amber7	c
+963	219,162,14,13	none	INT	amber7	c
+963	232,162,14,13	none	ATH	amber7	c
 964	52,66,52,14	#180800	Equipment	amber	c
 964	167,175,52,14	#180800	Squads	amber	c
 964	167,196,52,14	#180800	Weapons	amber	c

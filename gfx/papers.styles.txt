@@ -58,3 +58,26 @@ serifbold10_f8f8f8_n LiberationSerif-Bold.ttf 10 #f8f8f8 - v=t
 serifbold10_f8f8f8_n_v LiberationSerif-Bold.ttf 10 #f8f8f8 - v=t rot=3
 serifbold9_f8f8f8_n LiberationSerif-Bold.ttf 9 #f8f8f8 - v=t
 serifbold9_f8f8f8_n_v LiberationSerif-Bold.ttf 9 #f8f8f8 - v=t rot=3
+c7 condensed 7 #101010 - v=m
+c7v condensed 7 #101010 - v=m rot=3
+c7w condensed 7 #f8f8f8 - v=m
+c10v_t80 condensed 10 #101010 - v=m rot=3 tilt=0.08
+c10v_t110 condensed 10 #101010 - v=m rot=3 tilt=0.11
+c10v_t150 condensed 10 #101010 - v=m rot=3 tilt=0.15
+c7v_banner condensed 7 #484858 - v=m rot=3
+c7_web condensed 7 #101010 - v=m tilt=0.27
+c7_webblue condensed 7 #3858e0 - v=m tilt=0.27
+c7_webbody condensed 7 #203048 - v=m tilt=0.27
+c7_task condensed 7 #101010 - v=m tilt=0.36
+snb14_ed LiberationSansNarrow-Bold.ttf 14 #101010 - v=m tilt=0.158
+c7_t120 condensed 7 #101010 - v=m tilt=0.12
+snb10_mast LiberationSansNarrow-Bold.ttf 10 #101010 - v=m tilt=0.12
+snb17_bravo LiberationSansNarrow-Bold.ttf 17 #101010 - v=m tilt=0.146
+c7w_adv condensed 7 #f8f8f8 - v=m tilt=0.068
+sansnarrowbold13_f8f8f8_n_adv LiberationSansNarrow-Bold.ttf 13 #f8f8f8 - v=m tilt=0.068
+c7_t108 condensed 7 #101010 - v=m tilt=0.108
+c7_t121 condensed 7 #101010 - v=m tilt=0.121
+c7_t76 condensed 7 #101010 - v=m tilt=0.076
+c7_t88 condensed 7 #101010 - v=m tilt=0.088
+c7_t94 condensed 7 #101010 - v=m tilt=0.094
+c7v_t115 condensed 7 #101010 - v=m rot=3 tilt=0.115

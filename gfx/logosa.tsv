@@ -11,6 +11,7 @@
 931+932	280,114,29,15	col:113	K yen	money	c
 931+932	280,140,29,13	col:139	K yen	money	c
 931+932	280,162,29,15	col:161	K yen	money	c
+933+934	29,183,263,1	row:28	-	-	l
 933+934	29,184,135,12	row:28	L1: Save/Load	help	l
 933+934	46,196,59,12	row:28	: Back	back	l
 933+934	170,184,122,12	row:28	R1: Sound	help	l

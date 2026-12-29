@@ -355,21 +355,44 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [x] m32_0099 - Replace “They've been jerkin' us around all day!” with “They've jerked us around long enough!” to preserve the dawn timeline.
 - [x] m33_0029 - Use the opening sentence from m34_0029 to avoid the unintentionally comic “gorge themselves on sleep.”
 - [x] m36_0138 - Restore Evely's mocking elegance with “Sooner or later, you'd get in our way. I'll do you the favor of disposing of you first.”
-- [x] x9adc0 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
-- [x] x9adf0 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
-- [x] x9ae20 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
-- [x] x9ae3c - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
-- [x] x9ae80 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
-- [x] x9ae9c - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
-- [x] x9aee0 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
-- [x] x9b03c - Use Heavy Machine License Received to match m99_0043. (kept: too wide for its box)
-- [x] x9c7a8 - Use Heavy Machine License to match the approval messages. (kept: too wide for its box)
-- [x] x9c0a0 - Use the glossary term Stamina. (kept: too wide for its box)
-- [x] x9c0a8 - Use the glossary term Knowledge. (kept: too wide for its box)
-- [x] x9c0b0 - Use the glossary term Intuition. (kept: too wide for its box)
-- [x] x9c0b8 - Use the glossary term Analysis. (kept: too wide for its box)
-- [x] x9c0c4 - Use the glossary term Athletics. (kept: too wide for its box)
-- [x] x9c0d0 - Use the glossary term Willpower. (kept: too wide for its box)
-- [x] x99fa0 - Use Line Drop to distinguish it from x99f98. (kept: too wide for its box)
-- [x] x99fb4 - Use Fan Drop to distinguish it from x99fac. (kept: too wide for its box)
-- [x] x99fc8 - Use Spread Drop to distinguish it from x99fc0. (kept: too wide for its box)
+- [x] x9adc0 - Use Heavy Machine License Approved to match the mail body. (applied as a condensed strip)
+- [x] x9adf0 - Use Heavy Machine License Approved to match the mail body. (applied as a condensed strip)
+- [x] x9ae20 - Use Heavy Machine License Approved to match the mail body. (applied as a condensed strip)
+- [x] x9ae3c - Use Heavy Machine License Approved to match the mail body. (applied as a condensed strip)
+- [x] x9ae80 - Use Heavy Machine License Approved to match the mail body. (applied as a condensed strip)
+- [x] x9ae9c - Use Heavy Machine License Approved to match the mail body. (applied as a condensed strip)
+- [x] x9aee0 - Use Heavy Machine License Approved to match the mail body. (applied as a condensed strip)
+- [x] x9b03c - Use Heavy Machine License Received to match m99_0043. (applied as a condensed strip)
+- [x] x9c7a8 - Use Heavy Machine License to match the approval messages. (applied as a condensed strip)
+- [x] x9c0a0 - Use the glossary term Stamina. (applied as a condensed strip)
+- [x] x9c0a8 - Use the glossary term Knowledge. (applied as a condensed strip)
+- [x] x9c0b0 - Use the glossary term Intuition. (applied as a condensed strip)
+- [x] x9c0b8 - Use the glossary term Analysis. (applied as a condensed strip)
+- [x] x9c0c4 - Use the glossary term Athletics. (applied as a condensed strip)
+- [x] x9c0d0 - Use the glossary term Willpower. (applied as a condensed strip)
+- [x] x99fa0 - Use Line Drop to distinguish it from x99f98. (applied as a condensed strip)
+- [x] x99fb4 - Use Fan Drop to distinguish it from x99fac. (applied as a condensed strip)
+- [x] x99fc8 - Use Spread Drop to distinguish it from x99fc0. (applied as a condensed strip)
+- [x] m06_1059 - Restore "tomorrow". (kept: the later briefing sets the visit and the attack on the same day, so the English leaves the day out)
+- [x] m36_0000 - Restore "tomorrow". (kept: same as m06_1059)
+- [x] m01_1616 - Split Harbor, Beach and Flower Park into choices. (kept: the original stores them as one row; phase 8 looks at this menu on screen)
+- [x] m01_1618 - Split Harbor, Nature Park, Beach and Flower Park into choices. (kept: same as m01_1616)
+- [x] m01_1620 - Split Harbor, Beach, Pool and Flower Park into choices. (kept: same as m01_1616)
+- [x] m21_0700 - Remove the numbers 20 to 25 from m21_0700 to m21_0705. (kept: the original prints them)
+- [x] m36_1081 - Drop "the" before New City. (kept: the glossary writes 新都市 with "the"; only Boso New City goes without)
+- [x] m36_1082 - Drop "the" before New City. (kept: same as m36_1081)
+- [x] m36_1086 - Drop "the" before New City. (kept: same as m36_1081)
+- [x] m36_1088 - Drop "the" before New City. (kept: same as m36_1081)
+- [x] m04_0203 - Use "talk to you in person". (kept: the line must keep both {NAME} codes)
+- [ ] m00_0292 - Clarify that Moegi wishes rationalizing Wells' troubles were enough to put her worries aside.
+- [ ] m01_1974 - “Always packed” overstates the steady flow of visitors and clashes with m01_1575. Suggest “So there's always someone here, no matter when you come.”
+- [ ] m01_2031 - The third choice loses the poetic sentiment behind Miki's reaction at m01_1999. Suggest “The scent's best left on the flower”.
+- [ ] m02_0508 - Replace “I will be kind and not wake you...” with “I will let you sleep...” to preserve Aoi's understated tenderness.
+- [ ] m04_0415 - “Which of them” suggests two absent people despite the Chief being one of Aoi's romantic interests. Use “Which one do I truly...”
+- [ ] m04_0452 - “For getting Aoi to turn your way” obscures Kiku's romantic acknowledgment. Use “Thanks. For winning Aoi's heart.”
+- [ ] m06_0115 - Jeena's appeal sounds stiff after her emotional pause. Consider “They just happen to disagree. It breaks my heart to think they'd hurt each other over that.”
+- [ ] m08_0383 - Preserve the uncle's explicit acknowledgment of Michiru as their daughter with "Thank you for looking after our daughter."
+- [ ] m08_0392 - Replace "I just assumed everything" with "I jumped to conclusions about everything" to clarify Michiru's remorse.
+- [ ] m11_0048 - Fix the dangling modifier in “as management, their pay” while preserving Yuri's sincere appreciation of the employees.
+- [ ] m11_0374 - Refer to the positive audience response without implying the entire Idol Squad appeared on yesterday's show.
+- [ ] m35_0074 - “I said” implies an earlier directional instruction that m35_0067 never gave. Suggest “...I meant the other way.”

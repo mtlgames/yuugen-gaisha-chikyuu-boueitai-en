@@ -14,7 +14,7 @@ def run(cmd):
 
 
 jobs = [["-m", "pytest", "-q", "-p", "no:cacheprovider", f"tests/{t.name}"] for t in sorted((ROOT / "tests").glob("test_*.py"))]
-jobs.append(["tools/batches.py", "check"])
+jobs.append(["tools/phase6_check.py", "--commit"])  # strict text lint and the review records
 failed = 0
 with ThreadPoolExecutor(4) as pool:
     for cmd, p in pool.map(run, jobs):

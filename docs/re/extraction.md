@@ -6,7 +6,7 @@ Run `python -X utf8 -m pytest -q tests/test_extract.py` for the phase check. It 
 
 ## TSV conventions
 
-Each of the 15,147 rows represents one physical string in a distinct pool. Identical text at different addresses keeps separate IDs. All references to a shared address belong to the same row.
+Each of the 15,150 rows represents one physical string in a distinct pool. Three of them (`x10c5c`, `x10c94`, `x10ccc`, kind `tiles`) are the headings of the database pages, stored as rows of 8×8 tile numbers. Identical text at different addresses keeps separate IDs. All references to a shared address belong to the same row.
 
 - `id` uses the first decimal message slot in the block, or `u` plus the block-relative hex offset for a string with no pointer. Block 98 uses the record number. EXE IDs use the low five digits of the RAM address, except for the two save titles, which use file offsets.
 - `file`, `offset` and comma-separated `pointers` identify the source file, start of the record (including its header) and locations of all pointer **slots**. Both offsets and slot locations are hexadecimal byte offsets in that file. For repeated blocks use the canonical block 12 offsets.

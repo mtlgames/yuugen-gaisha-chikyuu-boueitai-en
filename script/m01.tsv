@@ -146,7 +146,7 @@ m01_1361	MESS.MPD	25278	mess	736	21544	{color3}ハルカ{color0}{n}「歩きま�
 m01_1362	MESS.MPD	252d0	mess	736	21548	{color3}ハルカ{color0}{n}「今日海に行くって言ったら{n}　お兄ちゃん、なんて言ったと{n}　思います？{end}	When I told my big brother I was going to the beach today, what do you think he said?
 m01_1363	MESS.MPD	25324	mess	736	2154c	{color3}ハルカ{color0}{n}『この季節にか⁉　{n}　ハ！　酔狂なことだな』{end}	"At this time of year!? Ha! You must be out of your mind."
 m01_1364	MESS.MPD	2535e	mess	736	21550	{color3}ハルカ{color0}{n}「なんて言うんですよ？{n}　ひどいですよね、もう。{end}	Can you believe that? He's so mean, honestly.
-m01_1365	MESS.MPD	2539c	mess	736	21554	{color3}ハルカ{color0}{n}「初めてなんです。誰かと{n}　一緒って。{n}　来るのはいつも一人だったから…{end}	This is a first for me, being here with someone. I've always come alone...
+m01_1365	MESS.MPD	2539c	mess	736	21554	{color3}ハルカ{color0}{n}「初めてなんです。誰かと{n}　一緒って。{n}　来るのはいつも一人だったから…{end}	This is a first for me, coming at this time of year with someone. I've always come alone...
 m01_1367	MESS.MPD	253f2	mess	736	2155c	{color3}ハルカ{color0}{n}「あの、{NAME}班長？{n}　私も、ここは好きですけど{n}　こう頻繁に来るのはちょっと……{end}	Um, Chief {NAME}? I like it here too, but coming quite this often is a bit...
 m01_1368	MESS.MPD	2544e	mess	736	21560	{color3}ハルカ{color0}{n}「夏の海より、私はこういう{n}　誰もいない海の方がいいなぁ……{end}	I prefer the beach like this, with nobody around, to the way it is in summer...
 m01_0337	MESS.MPD	25498	mess	736	20544	どうして？{n}賑やかな方が楽しくないか？{keep}	Why's that? / Isn't it more fun when it's lively?
@@ -613,7 +613,7 @@ m01_1846	MESS.MPD	30da6	mess	736	21cd8	{color3}ミキ{color0}{n}「……さて�
 m01_1847	MESS.MPD	30e28	mess	736	21cdc	{color3}ミキ{color0}{n}「まさかとは思うけど、本当に{n}　忘れているわけじゃないよね？{end}	Don't tell me you've actually forgotten?
 m01_1848	MESS.MPD	30e70	mess	736	21ce0	{color3}ミキ{color0}{n}「念のために言うと{n}　この前来たのも、ここなんだけど{end}	Just so you know, the last place we came to was right here.
 m01_1849	MESS.MPD	30eb0	mess	736	21ce4	{color3}ミキ{color0}{n}「う～ん……本が今一つ、かな？{n}　ね、そう思いません？{end}	Hmm... The writing was kinda weak, maybe? Don't you think?
-m01_1850	MESS.MPD	30ef2	mess	736	21ce8	本？　何のことだ？{n}そうか？　よかったと思うけど{n}うん、同感だね{keep}	Writing? What writing? / You think so? I thought it was good / Yeah, I'm with you there
+m01_1850	MESS.MPD	30ef2	mess	736	21ce8	本？　何のことだ？{n}そうか？　よかったと思うけど{n}うん、同感だね{keep}	Writing? You mean the subtitles? / You think so? I thought it was good / Yeah, I'm with you there
 m01_1851	MESS.MPD	30f34	mess	736	21cec	{color3}ミキ{color0}{n}「あらら……やだなぁ、もう。{n}　この場合、本、っていうのは{n}　脚本のことを指すんだよ。{end}	Oh, come on! When I say the writing, I mean the script!
 m01_1852	MESS.MPD	30f96	mess	736	21cf0	{color3}ミキ{color0}{n}「そうですか？{n}　ん～、あたしが変わってるだけ{n}　なのかなぁ？{end}	You think so? Hmm, maybe I'm just the odd one out?
 m01_1853	MESS.MPD	30fe0	mess	736	21cf4	{color3}ミキ{color0}{n}「やっぱり？　よかったぁ{n}　あたしだけじゃなくて。{end}	You too? Phew, so it's not just me!
@@ -698,7 +698,7 @@ m01_1934	MESS.MPD	32d8e	mess	736	21e38	{color3}ミキ{color0}{n}「っと、い�
 m01_1935	MESS.MPD	32de2	mess	736	21e3c	{color3}ミキ{color0}{n}「そう言えば、{NAME}班長と{n}　ここに来るのって初めてだよね？{n}{n}{wait}{scroll}　学生の頃は、友達と一緒に{scroll}　ちょくちょく来てたんだよ{scroll}{scroll}{end}	Come to think of it, this is the first time I've been here with you, Chief {NAME}. || Back when I was a student, I used to come here with my friends all the time.
 m01_1937	MESS.MPD	32e68	mess	736	21e44	{color3}ミキ{color0}{n}「何だって、二度も続けてここに{n}　来れるわけ？{end}	Why on earth would you wanna come here twice in a row?
 m01_1938	MESS.MPD	32ea2	mess	736	21e48	{color3}ミキ{color0}{n}「{NAME}班長も幸せだよねぇ。{n}　現役のアイドルとプールで{n}　デートできるなんて。{end}	You're a lucky guy, Chief {NAME}. A date at the pool with a real live idol!
-m01_1939	MESS.MPD	32efa	mess	736	21e4c	普通、自分でそこまで言うか？{n}ファンに見つかったら、大変だね{n}幸せか…そうだな{keep}	Who says that about themselves? / If a fan spots us, we're in trouble / Lucky, huh... Yeah, I guess I am
+m01_1939	MESS.MPD	32efa	mess	736	21e4c	普通、自分でそこまで言うか？{n}ファンに見つかったら、大変だね{n}幸せか…そうだな{keep}	Who says that about themselves? / If a fan spots us, we're in trouble / Lucky, huh... Yeah, I really am
 m01_1940	MESS.MPD	32f4a	mess	736	21e50	{color3}ミキ{color0}{n}「いいじゃない。あたしはこういう{n}　性格だってことくらい{n}　今さら言うまでもないでしょ？{end}	So what? I shouldn't have to tell you by now that this is just how I am, right?
 m01_1941	MESS.MPD	32fae	mess	736	21e54	{color3}ミキ{color0}{n}「あはっ、そうだね。{n}{n}{n}{wait}{scroll}　でも、あたしのファンにそんな{scroll}　危険な人はいないし{scroll}　大丈夫だって。{scroll}{n}{wait}{scroll}　それに……{scroll}{scroll}{scroll}{end}	Ahaha, true. || But none of my fans are dangerous like that, so we're fine. || Besides...
 m01_1942	MESS.MPD	33038	mess	736	21e58	{color3}ミキ{color0}{n}「あたしが好きでしている{n}　ことだもん。{n}{n}{wait}{scroll}　たとえファンの人であっても{scroll}　何も言わせたりしないよ。{scroll}　それでファンが減っちゃってもね{scroll}{end}	I'm doing this because I want to. || Even if it's a fan, I won't let anyone say a word about it. Not even if it costs me some fans.
@@ -716,7 +716,7 @@ m01_1953	MESS.MPD	333fc	mess	736	21e84	{color3}ミキ{color0}{n}「それはそ�
 m01_1954	MESS.MPD	334c2	mess	736	21e88	{color3}ミキ{color0}{n}「ん～、素直に喜べないなぁ……{n}{n}{n}{wait}{scroll}　それって、子供、って意味で？{scroll}　それとも{scroll}　カップル、って意味なのかな？{scroll}{end}	Hmm, I don't know if I should be happy about that... || Do you mean we're the same as the kids? Or the same as the couples?
 m01_1955	MESS.MPD	33542	mess	736	21e8c	{color3}ミキ{color0}{n}「あ、ごめんね。{n}　別にそういう意味じゃないんだ。{n}{n}{wait}{scroll}　ただ、二人きりにはなれないな{scroll}　なんて思っちゃって……{scroll}{scroll}{end}	Oh, sorry. I didn't mean it like that. || I was just thinking we can't really be alone together here...
 m01_1956	MESS.MPD	335c4	mess	736	21e90	{color3}ミキ{color0}{n}「ねえ？　会社の他の子とも{n}　こういう風に出かけることって{n}　あるの？{n}{wait}{scroll}　そうだなぁ……例えば{scroll}　チカちゃんとか{scroll}{scroll}{end}	Hey, do you ever go out like this with the other girls at work? || Let's see... Like Chika-chan, for example?
-m01_1957	MESS.MPD	33648	mess	736	21e94	あいつとだけは有り得ない{n}何でそんなことを？{n}ミキとだけ{keep}	Her? Absolutely not / Why do you ask? / Only with you, Miki
+m01_1957	MESS.MPD	33648	mess	736	21e94	あいつとだけは有り得ない{n}何でそんなことを？{n}ミキとだけ{keep}	Not with her, that's for sure / Why do you ask? / Only with you, Miki
 m01_1958	MESS.MPD	33682	mess	736	21e98	{color3}ミキ{color0}{n}「そう……{n}{n}{n}{wait}{scroll}　でもそれって、チカちゃん{scroll}　以外の子とだったら{scroll}　わからないってことじゃない？{scroll}{end}	I see... || But doesn't that mean you can't say for sure when it's anyone other than Chika-chan?
 m01_1959	MESS.MPD	336f4	mess	736	21e9c	{color3}ミキ{color0}{n}「え……あ、ちょっとね。{n}　ふと、思っただけ。{n}　あまり気にしないで。{end}	Huh...? Oh, no reason. It just crossed my mind. Don't worry about it.
 m01_1960	MESS.MPD	33746	mess	736	21ea0	{color3}ミキ{color0}{n}「……ずいぶん簡単に言うけど{n}　ホントにそうなの？{end}	...You say that pretty easily, but is it really true?
@@ -727,7 +727,7 @@ m01_1965	MESS.MPD	3387c	mess	736	21eb4	{color3}ミキ{color0}{n}「楽しかっ�
 m01_1966	MESS.MPD	3391a	mess	736	21eb8	{color3}ミキ{color0}{n}「また、明日から頑張らないと。{n}　こうやって遊んでばかりいる{n}　わけにもいかないしね{end}	Gotta get back to work tomorrow. We can't just play around like this all the time.
 m01_1967	MESS.MPD	3397a	mess	736	21ebc	{color3}ミキ{color0}{n}「おまちどうさまぁ。{n}　それじゃ、行こうか？{end}	Thanks for waiting! Shall we go?
 m01_1968	MESS.MPD	339b2	mess	736	21ec0	{color3}ミキ{color0}{n}「遅いぞ、{NAME}班長。{n}　着替えてくるだけなのに{n}　何分かかってるんですか？{end}	You're late, Chief {NAME}! You only had to get changed. How many minutes does that take?
-m01_1969	MESS.MPD	33a06	mess	736	21ec4	{color3}ミキ{color0}{n}「あれ、{NAME}班長{n}　眠そうだよ？{n}{n}{wait}{scroll}　ダメだよ、あまり無理しちゃ。{scroll}　自分で平気だと思っても{scroll}　身体は確実に疲れてるんだから。{scroll}{end}	Huh? You look sleepy, Chief {NAME}. || You mustn't push yourself too hard. Even if you think you're fine, your body's definitely getting worn out.
+m01_1969	MESS.MPD	33a06	mess	736	21ec4	{color3}ミキ{color0}{n}「あれ、{NAME}班長{n}　眠そうだよ？{n}{n}{wait}{scroll}　ダメだよ、あまり無理しちゃ。{scroll}　自分で平気だと思っても{scroll}　身体は確実に疲れてるんだから。{scroll}{end}	Huh? You look sleepy, Chief {NAME}. || Don't push yourself so hard! Even if you think you're fine, your body's definitely getting worn out.
 m01_1970	MESS.MPD	33a94	mess	736	21ec8	{color3}ミキ{color0}{n}「こっちだよ、{NAME}班長。{end}	Over here, Chief {NAME}!
 m01_1971	MESS.MPD	33ab6	mess	736	21ecc	{color3}ミキ{color0}{n}「えへへ、なんかいいよね。{n}　デートの相手を待ってるのって。{end}	Heehee, this is kinda nice. Waiting for your date to show up, I mean.
 m01_1972	MESS.MPD	33afe	mess	736	21ed0	{color3}ミキ{color0}{n}「あれ？　何、ボーッとしてるの？{n}　ほら、早く行こうよ。{end}	Huh? What are you spacing out for? C'mon, let's get going!
