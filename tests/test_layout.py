@@ -52,6 +52,9 @@ def test_rows_keep_the_skeleton():
 
 def test_encoding():
     raw = layout.encode('Hi♪{NAME}{n}{end}')
-    assert raw == b'Hi\x02\xfb\xfc\xfe' or raw == b'Hi\x02\xfb\xfc\xff'
+    note = bytes([latin.byte('♪')])
+    assert raw in (b'Hi' + note + b'\xfb\xfc\xfe', b'Hi' + note + b'\xfb\xfc\xff')
     assert marker.sprite_peak(raw) == 8
-    assert all(len(bytes.fromhex(g)) == 5 for g in latin.SYMBOLS.values())
+    # the first WIDE symbols fill a 12 px cell, the rest a 6 px one
+    widths = [len(bytes.fromhex(g)) for g in latin.SYMBOLS.values()]
+    assert all(6 < w <= 12 for w in widths[:latin.WIDE]) and set(widths[latin.WIDE:]) == {5}

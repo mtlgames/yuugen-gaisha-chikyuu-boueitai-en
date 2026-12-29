@@ -1,6 +1,6 @@
 id	file	offset	kind	font	pointers	jp	en
-save_0edc	SLPS_020.24	edc	save	save		（有）地球防衛隊{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}	Earth Defenders
-save_2d48	SLPS_020.24	2d48	save	save		（有）地球防衛隊{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}	Earth Defenders
+save_0edc	SLPS_020.24	edc	save	save		（有）地球防衛隊{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}	Earth Defenders Corp.
+save_2d48	SLPS_020.24	2d48	save	save		（有）地球防衛隊{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}{pad}	Earth Defenders Corp.
 x98cfc	SLPS_020.24	894fc	mess	exe	899a8	スロット{color3}1、2{color0}にセーブ可能な{n}メモリーカードが差さっていません。{n}このゲームのセーブには{color3}2ブロック{color0}の{n}空き容量が必要です。{end}	No usable memory card found in / memory card slot {color3}1 or 2{color0}. / Saving this game requires / {color3}2 free blocks{color0}.
 x98d80	SLPS_020.24	89580	mess	exe	899ac	スロット1{n}スロット2{keep}	Slot 1 / Slot 2
 x98d98	SLPS_020.24	89598	mess	exe	899b0	はじめから{n}つづきから{n}ミッション再開{n}おまけ{keep}	New Game / Continue / Resume Mission / Extras
@@ -114,7 +114,7 @@ x99ee0	SLPS_020.24	8a6e0	mess	exe	8a97c	これでいいかしら？{keep}	All ri
 x99ef4	SLPS_020.24	8a6f4	mess	exe	8a980	ええ。{n}いや、じつは。{keep}	Yes. / Not quite.
 x99f0c	SLPS_020.24	8a70c	mess	exe	8a984	再検討が必要ね{keep}	Needs work
 x99f1c	SLPS_020.24	8a71c	mess	exe	8a988	考え直す{n}あきらめる{keep}	Rethink / Give up
-x99f34	SLPS_020.24	8a734	static	exe	8a98c	兵器開発	Research
+x99f34	SLPS_020.24	8a734	static	exe	8a98c	兵器開発	Weapons
 x99f40	SLPS_020.24	8a740	static	exe	8a990	経費残高	Balance
 x99f4c	SLPS_020.24	8a74c	static	exe	8a994	開発費	Cost
 x99f58	SLPS_020.24	8a758	static	exe	8a998	{color3}攻撃範囲{color0}	{color3}Area{color0}
@@ -153,16 +153,16 @@ x9a228	SLPS_020.24	8aa28	static	exe	8ab90	運動	Exercise
 x9a230	SLPS_020.24	8aa30	static	exe	8ab94	技術講習	Workshop
 x9a23c	SLPS_020.24	8aa3c	static	exe	8ab98	操縦演習	Piloting
 x9a248	SLPS_020.24	8aa48	static	exe	8ab9c	射撃演習	Shooting
-x9a254	SLPS_020.24	8aa54	static	exe	8aba0	挨拶回り	Greetings
+x9a254	SLPS_020.24	8aa54	static	exe	8aba0	挨拶回り	Courtesy Calls
 x9a260	SLPS_020.24	8aa60	static	exe	8aba4	サイン会	Autographs
 x9a26c	SLPS_020.24	8aa6c	static	exe	8aba8	オーディション	Audition
 x9a280	SLPS_020.24	8aa80	static	exe	8abac	人員整理{color3}行楽地	Crowd {color3}Park
 x9a294	SLPS_020.24	8aa94	static	exe	8abb0	人員整理{color3}市街地	Crowd {color3}City
 x9a2a8	SLPS_020.24	8aaa8	static	exe	8abb4	人命救助{color3}行楽地	Rescue {color3}Park
 x9a2bc	SLPS_020.24	8aabc	static	exe	8abb8	人命救助{color3}市街地	Rescue {color3}City
-x9a2d0	SLPS_020.24	8aad0	static	exe	8abbc	物資輸送{color3}市街地	Deliver {color3}City
-x9a2e4	SLPS_020.24	8aae4	static	exe	8abc0	物資輸送{color3}工場	Deliver {color3}Plant
-x9a2f8	SLPS_020.24	8aaf8	static	exe	8abc4	物資輸送{color3}研究所	Deliver {color3}Lab
+x9a2d0	SLPS_020.24	8aad0	static	exe	8abbc	物資輸送{color3}市街地	Supply {color3}City
+x9a2e4	SLPS_020.24	8aae4	static	exe	8abc0	物資輸送{color3}工場	Supply {color3}Plant
+x9a2f8	SLPS_020.24	8aaf8	static	exe	8abc4	物資輸送{color3}研究所	Supply {color3}Lab
 x9a30c	SLPS_020.24	8ab0c	static	exe	8abc8	要人警護{color3}市街地	Guard {color3}City
 x9a320	SLPS_020.24	8ab20	static	exe	8abcc	要人警護{color3}研究所	Guard {color3}Lab
 x9a334	SLPS_020.24	8ab34	static	exe	8abd0	要人警護{color3}空港	Guard {color3}Airport
@@ -255,20 +255,20 @@ x9ad2c	SLPS_020.24	8b52c	static	exe+4e0c	8bf04	{color3}ヘルプ{color0}Schedule
 x9ad4c	SLPS_020.24	8b54c	static	exe+4e0c	8bf08	{color3}ヘルプ{color0}Schedule2	{color3}Help{color0} Schedule 2
 x9ad6c	SLPS_020.24	8b56c	static	exe+4513+4b00	8bf0c	{color3}ヘルプ{color0}Database1	{color3}Help{color0} Database 1
 x9ad8c	SLPS_020.24	8b58c	static	exe+4513+4b00	8bf10	{color3}ヘルプ{color0}Database2	{color3}Help{color0} Database 2
-x9adac	SLPS_020.24	8b5ac	static	exe+3807+4105	8bf14	大型免許申請受理	Large License Approved
-x9adc0	SLPS_020.24	8b5c0	static	exe	8bf18	作業用重機免許申請受理	Machine License Approved
-x9addc	SLPS_020.24	8b5dc	static	exe+3807+4105	8bf1c	大型免許申請受理	Large License Approved
-x9adf0	SLPS_020.24	8b5f0	static	exe	8bf20	作業用重機免許申請受理	Machine License Approved
-x9ae0c	SLPS_020.24	8b60c	static	exe+3807+4105	8bf24	大型免許申請受理	Large License Approved
-x9ae20	SLPS_020.24	8b620	static	exe	8bf28	作業用重機免許申請受理	Machine License Approved
-x9ae3c	SLPS_020.24	8b63c	static	exe	8bf2c	作業用重機免許申請受理	Machine License Approved
-x9ae58	SLPS_020.24	8b658	static	exe+3807+4105	8bf30	普通免許申請受理	Regular License Approved
-x9ae6c	SLPS_020.24	8b66c	static	exe+3807+4105	8bf34	大型免許申請受理	Large License Approved
-x9ae80	SLPS_020.24	8b680	static	exe	8bf38	作業用重機免許申請受理	Machine License Approved
-x9ae9c	SLPS_020.24	8b69c	static	exe	8bf3c	作業用重機免許申請受理	Machine License Approved
-x9aeb8	SLPS_020.24	8b6b8	static	exe+3807+4105	8bf40	普通免許申請受理	Regular License Approved
-x9aecc	SLPS_020.24	8b6cc	static	exe+3807+4105	8bf44	大型免許申請受理	Large License Approved
-x9aee0	SLPS_020.24	8b6e0	static	exe	8bf48	作業用重機免許申請受理	Machine License Approved
+x9adac	SLPS_020.24	8b5ac	static	exe+3807+4105	8bf14	大型免許申請受理	Large License Pending
+x9adc0	SLPS_020.24	8b5c0	static	exe	8bf18	作業用重機免許申請受理	Machine License Pending
+x9addc	SLPS_020.24	8b5dc	static	exe+3807+4105	8bf1c	大型免許申請受理	Large License Pending
+x9adf0	SLPS_020.24	8b5f0	static	exe	8bf20	作業用重機免許申請受理	Machine License Pending
+x9ae0c	SLPS_020.24	8b60c	static	exe+3807+4105	8bf24	大型免許申請受理	Large License Pending
+x9ae20	SLPS_020.24	8b620	static	exe	8bf28	作業用重機免許申請受理	Machine License Pending
+x9ae3c	SLPS_020.24	8b63c	static	exe	8bf2c	作業用重機免許申請受理	Machine License Pending
+x9ae58	SLPS_020.24	8b658	static	exe+3807+4105	8bf30	普通免許申請受理	Regular License Pending
+x9ae6c	SLPS_020.24	8b66c	static	exe+3807+4105	8bf34	大型免許申請受理	Large License Pending
+x9ae80	SLPS_020.24	8b680	static	exe	8bf38	作業用重機免許申請受理	Machine License Pending
+x9ae9c	SLPS_020.24	8b69c	static	exe	8bf3c	作業用重機免許申請受理	Machine License Pending
+x9aeb8	SLPS_020.24	8b6b8	static	exe+3807+4105	8bf40	普通免許申請受理	Regular License Pending
+x9aecc	SLPS_020.24	8b6cc	static	exe+3807+4105	8bf44	大型免許申請受理	Large License Pending
+x9aee0	SLPS_020.24	8b6e0	static	exe	8bf48	作業用重機免許申請受理	Machine License Pending
 x9aefc	SLPS_020.24	8b6fc	static	exe	8bf4c	業務連絡	Work Notice
 x9af08	SLPS_020.24	8b708	static	exe	8bf50	ちょっといいか？	Got a minute?
 x9af1c	SLPS_020.24	8b71c	static	exe	8bf54	強気だな	Bold, aren't you?
@@ -277,7 +277,7 @@ x9af38	SLPS_020.24	8b738	static	exe	8bf5c	遊びじゃないだろうな	You'd b
 x9af50	SLPS_020.24	8b750	static	exe	8bf60	ケガのないように	Try not to get hurt
 x9af64	SLPS_020.24	8b764	static	exe	8bf64	1号機、完成や	Unit 1's finished
 x9af78	SLPS_020.24	8b778	static	exe	8bf68	2号機、大切に使うてくれ	Take good care of Unit 2
-x9af94	SLPS_020.24	8b794	static	exe	8bf6c	ついに、2機揃ったで	We finally got two units
+x9af94	SLPS_020.24	8b794	static	exe	8bf6c	ついに、2機揃ったで	Finally got 'em both!
 x9afac	SLPS_020.24	8b7ac	static	exe	8bf70	しばらく、頑張ってくれ	Hold the fort for now
 x9afc8	SLPS_020.24	8b7c8	static	exe	8bf74	高圧放電車、完成や！	Discharge Truck's done!
 x9afe0	SLPS_020.24	8b7e0	static	exe	8bf78	男のロマンや！	It's a man's dream!

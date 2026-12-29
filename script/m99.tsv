@@ -41,7 +41,7 @@ m99_0039	MESS.MPD	c6114a	mess	736	c6009c	{color3}ドリルは男のロマンや�
 m99_0040	MESS.MPD	c611b8	mess	736	c600a0	免許って言っても{n}免許証じゃなくて免状なんですね。{n}携帯はムリですから{n}コクピット内に置いておきます。{keep}	So the license isn't a card, but a certificate. I can't carry it around with me, so I'll keep it in the cockpit.
 m99_0041	MESS.MPD	c61220	mess	736	c600a4	ついに乗れるのね！　これで{n}あたしも、正義の味方ってヤツね！{n}バリバリ活躍するわよ！{n}出動の時は、よ・ろ・し・く♪{keep}	I can finally pilot it! Now I'm a hero of justice too! I'm gonna kick some serious butt! When we roll out, take care of me♪
 m99_0042	MESS.MPD	c61294	mess	736	c600a8	I　STUDIED　HARD{n}TO　BECOME{n}A　PILOT．AND{n}COULD　HACK　IT！{keep}	
-m99_0043	MESS.MPD	c612fc	mess	736	c600ac	作業用重機免許を確かに{n}受理しました。{n}他の車両とは違いますけど{n}うまく使えるように頑張ります。{keep}	I have received my heavy machine license. It differs from other vehicles, but I will do my best to operate it well.
+m99_0043	MESS.MPD	c612fc	mess	736	c600ac	作業用重機免許を確かに{n}受理しました。{n}他の車両とは違いますけど{n}うまく使えるように頑張ります。{keep}	I have received my Heavy Machine License. The robot handles differently from other vehicles, but I will do my best to master it.
 m99_0044	MESS.MPD	c6135e	mess	736	c600b0	ロボットに乗るのも{n}仕事の内です。{n}免許をもらった以上{n}やるべき仕事はやります。{keep}	Piloting the robot is part of the job. I have the license now, so I'll do the work I'm supposed to do.
 m99_0045	MESS.MPD	c613b0	mess	736	c600b4	免許も取れたし、これからは{n}メンテから操縦まで{n}ディダクティの面倒は{n}あたいにお任せって事で！{keep}	Got my license, so from now on, fixin' or pilotin', lookin' after Didacty is all on me! Leave it to me!
 m99_0046	MESS.MPD	c61410	mess	736	c600b8	それなりに覚悟はできてたケド{n}ホントに乗るのね、あのロボット。{n}ま、これもアイドル訓練の{n}一つと思えばいいんだけど。{keep}	I was kinda prepared, but I really have to ride that robot, huh. Oh well. Guess I'll just call it part of idol training.
@@ -131,7 +131,7 @@ m99_0129	MESS.MPD	c635cc	mess	736	c60204	ディダクティの基本装備{n}威
 m99_0130	MESS.MPD	c635f8	mess	736	c60208	より、土木作業能力を高めた{n}大型スコップ{n}{keep}	For improved earthwork: / Large shovel
 m99_0131	MESS.MPD	c63624	mess	736	c6020c	より、土木作業能力を高めた{n}大型ツルハシ{n}{keep}	For improved earthwork: / Large pickaxe
 m99_0132	MESS.MPD	c63650	mess	736	c60210	より、土木作業能力を高めた{n}大型地ならし機{n}{keep}	For improved earthwork: / Large ground leveler
-m99_0133	MESS.MPD	c6367e	mess	736	c60214	消化剤の詰まった缶で{n}振ってから使うと効果的{n}{keep}	Canister of fire retardant / Works best when shaken
+m99_0133	MESS.MPD	c6367e	mess	736	c60214	消化剤の詰まった缶で{n}振ってから使うと効果的{n}{keep}	Fire suppressant canister / Works best when shaken
 m99_0134	MESS.MPD	c636ae	mess	736	c60218	対大型車両用のネズミ取り{n}圧力センサーで動作する{n}{keep}	Mousetrap for big vehicles / Set off by pressure sensor
 m99_0135	MESS.MPD	c636e2	mess	736	c6021c	バッテリー式の大型電磁石{n}金属兵器の動きを止める{n}{keep}	Big battery electromagnet / Stops metal weapons cold
 m99_0136	MESS.MPD	c63716	mess	736	c60220	オプションの付け替えで{n}あらゆる物が感知できる{n}{keep}	Swap its options to detect / all kinds of things
@@ -160,7 +160,7 @@ m99_0158	MESS.MPD	c63ac6	mess	736	c60278	センサーをかく乱させる粒子
 m99_0159	MESS.MPD	c63afe	mess	736	c6027c	ジェットドリルの標準装備{n}　{n}{keep}	Standard: Jet Drill
 m99_0160	MESS.MPD	c63b1e	mess	736	c60280	高圧放電車の標準装備{n}高電圧のレーザーを射出{n}{keep}	Standard: Discharge Truck / Fires a high-voltage laser
 m99_0161	MESS.MPD	c63b4e	mess	736	c60284	工兵トラクターの標準装備{n}地ならし前進可能{n}{keep}	Standard: Engineer Tractor / Levels ground as it drives
-m99_0162	MESS.MPD	c63b7c	mess	736	c60288	大型多砲塔戦車、標準装備{n}誘導ミサイル{n}{keep}	Standard: multiturret tank / Guided missile
+m99_0162	MESS.MPD	c63b7c	mess	736	c60288	大型多砲塔戦車、標準装備{n}誘導ミサイル{n}{keep}	Large multi-turret tank / Guided missile (standard)
 m99_0163	MESS.MPD	c63ba6	mess	736	c6028c	説明34　　　1行目{n}　　　　　　　2行目{n}{keep}	Description 34 Line 1 / Line 2
 m99_0164	MESS.MPD	c63bd4	mess	736	c60290	説明35　　　1行目{n}　　　　　　　2行目{n}{keep}	Description 35 Line 1 / Line 2
 m99_0165	MESS.MPD	c63c02	mess	736	c60294	説明36　　　1行目{n}　　　　　　　2行目{n}{keep}	Description 36 Line 1 / Line 2

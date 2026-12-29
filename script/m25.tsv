@@ -35,7 +35,7 @@ m25_0031	MESS.MPD	3229b6	mess	746	32007c	{color3}ミキ{color0}{n}「まぁね�
 m25_0032	MESS.MPD	322a2a	mess	746	320080	{color3}ダイ{color0}{n}「仕方ないさ。{n}　こんな嵐の中で、ロボなんて{n}　動かせないんだから。{end}	Can't be helped. No way you could run a robot in a storm like this.
 m25_0033	MESS.MPD	322a7a	mess	746	320084	{color3}ミキ{color0}{n}「そりゃまあ{n}　そうかも知れないけど……{n}{end}	Well, sure, maybe not, but still...
 m25_0034	MESS.MPD	322ab0	mess	746	320088	{color3}ジーナ{color0}{n}「なんだか{n}　前に進んでいるのかさえ{n}　分からないですネ。{page}　こんなスゴイ台風を見るのは{n}　初めて。{end}	I cannot even tell if we are moving forward. || This is the first time I have seen such an amazing typhoon.
-m25_0035	MESS.MPD	322b22	mess	746	32008c	{color3}キク{color0}{n}「日本でも、これだけの台風は{n}　滅多にないさ。だから{n}　これだけ大騒ぎしてるんだ。{page}　恐らく、この台風で死傷者が{n}　出るだろう。{end}	Even in Japan you rarely get one this big. That's why there's such an uproar. || This typhoon will probably cost lives.
+m25_0035	MESS.MPD	322b22	mess	746	32008c	{color3}キク{color0}{n}「日本でも、これだけの台風は{n}　滅多にないさ。だから{n}　これだけ大騒ぎしてるんだ。{page}　恐らく、この台風で死傷者が{n}　出るだろう。{end}	Even in Japan you rarely get one this big. That's why there's such an uproar. || This typhoon will probably cause casualties.
 m25_0036	MESS.MPD	322bae	mess	746	320090	{color3}ジーナ{color0}{n}「……そうでしょうね。{page}　でも、ワタシたちの頑張りで{n}　人が救えるのなら{n}　すばらしい事だと思いマス。{page}　それにしても{n}　急ぎたいですケド{n}　この嵐では……{end}	...Yes, I suppose it will. || But if our hard work can save people, I think that is a wonderful thing. || Still, I would like to hurry, but in this storm...
 m25_0037	MESS.MPD	322c58	mess	746	320094	{color3}キク{color0}{n}「焦りは禁物だぞ、ジーナ。{n}　俺たちが事故を起こしたら{n}　笑い話にもならない。{page}　まずは、安全に現地まで{n}　到着する事だけを{n}　考えてくれ。{end}	Don't get impatient, Jeena. If we have an accident ourselves, it won't even be funny. || For now, think only about getting to the site safely.
 m25_0038	MESS.MPD	322cf0	mess	746	320098	{color3}ジーナ{color0}{n}「わかりました。{end}	I understand.
@@ -141,7 +141,7 @@ m25_0138	MESS.MPD	3252f8	mess	746	320228	{color3}リュウ{color0}{n}「そう�
 m25_0139	MESS.MPD	325320	mess	746	32022c	{color3}クロ{color0}{n}「龍見さん{n}　今のところ、順調です。{end}	Tatsumi-san, we're doing fine so far.
 m25_0140	MESS.MPD	325350	mess	746	320230	{color3}チカ{color0}{n}「ま、山道に入ったら{n}　大変だろ～と思うけど。{n}　頑張ってね～ん。{end}	Weeell, it's gonna be tough once you're on the mountain road, but good luuuck!
 m25_0141	MESS.MPD	32539e	mess	746	320234	{color3}リュウ{color0}{n}「チカの言う通りだな{n}　まぁ、頑張ってくれ。{end}	It's like Chika says. Anyway, hang in there.
-m25_0142	MESS.MPD	3253d8	mess	746	320238	{color3}ダイ{color0}{n}「今の所、快調っス。{n}　山道に差し掛かったら{n}　そうも言ってられないっスけど。{end}	Smooth sailing so far! Won't be able to say that once we hit the mountain road, though.
+m25_0142	MESS.MPD	3253d8	mess	746	320238	{color3}ダイ{color0}{n}「今の所、快調っス。{n}　山道に差し掛かったら{n}　そうも言ってられないっスけど。{end}	Smooth sailing so far, sir! Can't say that'll last once we hit the mountain road, though!
 m25_0143	MESS.MPD	325432	mess	746	32023c	{color3}リュウ{color0}{n}「そうだな{n}　頑張ってくれ。{end}	Yeah. Hang in there.
 m25_0144	MESS.MPD	32545c	mess	746	320240	{color3}タカ{color0}{n}「今日は大変な天候ですな。{n}　これだけの台風は{n}　今までに無かったですよ。{end}	Dreadful weather today, indeed. We have never had a typhoon quite like this one.
 m25_0145	MESS.MPD	3254b2	mess	746	320244	{color3}キク{color0}{n}「そうだな、だからこそ{n}　大きな水害が発生する危険が{n}　あるんだ。{page}　気を引き締めて行こう。{end}	Right. That's exactly why there's a danger of major flooding. || Let's stay focused.
@@ -262,7 +262,7 @@ m25_0260	MESS.MPD	327cdc	mess	746	320410	{color3}リュウ{color0}{n}「おい�
 m25_0261	MESS.MPD	327d3c	mess	746	320414	{color3}ダイ{color0}{n}「まぁ、それはそれでイヤですね。{page}　やっぱヒーローロボは{n}　1台に限るって事か……{n}　惜しいなぁ。{end}	Yeah, I guess that'd be no good either. || So there can only be one hero robot, huh... Aw, man.
 m25_0262	MESS.MPD	327daa	mess	746	320418	{color3}タカ{color0}{n}「救助はみんなの{n}　共同作業ですからな。{n}　みんながヒーローですよ。{end}	A rescue is a joint effort by all of us. Everyone is a hero, I dare say!
 m25_0263	MESS.MPD	327dfa	mess	746	32041c	{color3}ダイ{color0}{n}「まぁ、そうですけどね。{n}　独り舞台って訳には{n}　いかないか。{end}	Well, yeah, true. Guess I can't make it a one-man show.
-m25_0264	MESS.MPD	327e44	mess	746	320420	{color3}クロ{color0}{n}「そんな訳ないって。{n}　一人で何とかなるような{n}　そんな甘い作戦じゃないよ。{end}	Of course you can't. This operation isn't so easy that one person could manage it alone.
+m25_0264	MESS.MPD	327e44	mess	746	320420	{color3}クロ{color0}{n}「そんな訳ないって。{n}　一人で何とかなるような{n}　そんな甘い作戦じゃないよ。{end}	I don't think so. This operation's too tough for one person to handle alone.
 m25_0265	MESS.MPD	327e9c	mess	746	320424	{color3}ダイ{color0}{n}「まぁ、わかってるけどよ。{n}　言ってみたくなる時が{n}　あるじゃんか。{end}	Yeah, I know that. But sometimes you just wanna say it, right?
 m25_0266	MESS.MPD	327eec	mess	746	320428	{color3}クロ{color0}{n}「ダイって子供みたいな事{n}　言うなぁ。{end}	You do say some childish things, Dai.
 m25_0267	MESS.MPD	327f1e	mess	746	32042c	{color3}ダイ{color0}{n}「そういうの好きなんだよ。{n}　憧れってのがあるじゃん。{end}	I like that kinda stuff. Everybody's got a dream, y'know?
@@ -697,8 +697,8 @@ m25_0689	MESS.MPD	32f06c	mess	746	320ac4	{color3}タカ{color0}{n}「やっと�
 m25_0690	MESS.MPD	32f0ae	mess	746	320ac8	{color3}クロ{color0}{n}「こっちのワイヤーも掛かった{n}　作業終了だ。引き上げよう。{end}	This side's wire is on too. Work's done. Let's pull out.
 m25_0691	MESS.MPD	32f0f4	mess	746	320acc	{color3}ダイ{color0}{n}「うまくいった。{n}　これで作業終了だな。{n}　引き上げるか。{end}	That went great. Guess that's the job done. Time to pull out!
 m25_0692	MESS.MPD	32f13a	mess	746	320ad0	{color3}ハルカ{color0}{n}「このままいけば、{n}　うまく引っかかると思うけど……{end}	If it stays like this, I think it'll catch nicely...
-m25_0693	MESS.MPD	32f17c	mess	746	320ad4	{color3}ミキ{color0}{n}「ん～、これでどうだ！{page}　よし、このままでいれば{n}　大丈夫よね！{n}{end}	Hmm, how's this!? || Okay, if it stays like this, we're good!
-m25_0694	MESS.MPD	32f1ca	mess	746	320ad8	{color3}ジーナ{color0}{n}「……フゥ、これでOKですネ。{n}　このままでいれば、{n}　平気でしょう。　{end}	...Phew, this is OK now, yes? If it stays like this, it should be fine.
+m25_0693	MESS.MPD	32f17c	mess	746	320ad4	{color3}ミキ{color0}{n}「ん～、これでどうだ！{page}　よし、このままでいれば{n}　大丈夫よね！{n}{end}	Hmm, how's this!? || Okay, if I hold it like this, we're good!
+m25_0694	MESS.MPD	32f1ca	mess	746	320ad8	{color3}ジーナ{color0}{n}「……フゥ、これでOKですネ。{n}　このままでいれば、{n}　平気でしょう。　{end}	...Phew, this is OK now, yes? If I hold it like this, it should be fine.
 m25_0695	MESS.MPD	32f220	mess	746	320adc	{color3}アオイ{color0}{n}「よし、このまま少し{n}　支えていれば大丈夫ね。{end}	Good. If I support it like this a little longer, it will be fine.
 m25_0696	MESS.MPD	32f25c	mess	746	320ae0	{color3}ミチル{color0}{n}「…何で、こんな面倒なこと……{page}　……{page}　望んで始めたのよね。{page}　……できた。{n}　少しの間支えていれば{n}　問題ないわね。{n}{end}	...Why am I doing something this tedious... || ... || Right. I chose this. || ...Done. If I support it for a bit, there won't be a problem.
 m25_0697	MESS.MPD	32f2e4	mess	746	320ae4	{color3}ユカリ{color0}{n}「おしっ、成功。{n}　念のためだ。{n}　しばらく支えておこう。{end}	All riiight, got it! Just to be safe, I'll hold it up a while.
@@ -777,7 +777,7 @@ m25_0769	MESS.MPD	330706	mess	746	320c04	{color3}ダイ{color0}{n}「もうす�
 m25_0770	MESS.MPD	330734	mess	746	320c08	{color3}キク{color0}{n}「ダイ、作業中の妖精像は{n}　そのまま放置していいぞ。{end}	Dai, you can leave the fairy statue you're working on as it is.
 m25_0771	MESS.MPD	330774	mess	746	320c0c	{color3}チカ{color0}{n}「{color3}川の水位が上がってるよ！{color0}{n}　まだ、大丈夫だけど{n}　十分に気を付けてね！{end}	{color3}The river's rising!{color0} It's still okay, but be super careful!
 m25_0772	MESS.MPD	3307cc	mess	746	320c10	{color3}キク{color0}{n}「わかった。{end}	Understood.
-m25_0773	MESS.MPD	3307e4	mess	746	320c14	{color3}チカ{color0}{n}「{color3}川の水位は、なおも上昇中{color0}です。{n}　まだまだ大丈夫だね。{n}　危険になったら知らせま～す。{end}	{color3}The river's still rising{color0}, everybody! We've got a ways to go yet. I'll let you know when it gets dangerous!
+m25_0773	MESS.MPD	3307e4	mess	746	320c14	{color3}チカ{color0}{n}「{color3}川の水位は、なおも上昇中{color0}です。{n}　まだまだ大丈夫だね。{n}　危険になったら知らせま～す。{end}	{color3}The river's still rising{color0}, everybody! We're still plenty safe. I'll let you know if it gets dangerous, okaaay?
 m25_0774	MESS.MPD	33084c	mess	746	320c18	{color3}キク{color0}{n}「わかった、注意しよう。{end}	Understood. We'll be careful.
 m25_0775	MESS.MPD	330870	mess	746	320c1c	{color3}チカ{color0}{n}「{color3}川の方は、もう限界！！{color0}{page}　流れも速くなってるし{n}　いつ堤防が決壊しても{n}　おかしくないよ！{n}　すぐに避難して！！{end}	{color3}The river can't take any more!!{color0} || It's flowing faster too! The levee could break any minute now! Evacuate right away!!
 m25_0776	MESS.MPD	3308f2	mess	746	320c20	{color3}キク{color0}{n}「わかった！{page}　全員！聞いてるな⁉{n}　これより撤収する！{end}	Understood! || Everyone! You hear that!? We're pulling out now!

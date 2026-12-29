@@ -7,7 +7,7 @@ m98_0004	MESS.MPD	c40090	static	736		より、土木作業能力を高めた　�
 m98_0005	MESS.MPD	c400b4	static	736		大型ツルハシ　　　　　　　　　　	Large pickaxe
 m98_0006	MESS.MPD	c400d8	static	736		より、土木作業能力を高めた　　　	For improved earthwork:
 m98_0007	MESS.MPD	c400fc	static	736		大型地ならし機　　　　　　　　　	Large ground leveler
-m98_0008	MESS.MPD	c40120	static	736		消化剤の詰まった缶で、　　　　　	Canister of fire retardant
+m98_0008	MESS.MPD	c40120	static	736		消化剤の詰まった缶で、　　　　　	Fire suppressant canister
 m98_0009	MESS.MPD	c40144	static	736		振ってから使うと効果的　　　　　	Works best when shaken
 m98_0010	MESS.MPD	c40168	static	736		対大型車両用のネズミ取り　　　　	Mousetrap for big vehicles
 m98_0011	MESS.MPD	c4018c	static	736		圧力センサーで作動する　　　　　	Set off by pressure sensor
@@ -16,7 +16,7 @@ m98_0013	MESS.MPD	c401d4	static	736		金属兵器の動きを止める　　　�
 m98_0014	MESS.MPD	c401f8	static	736		オプションの付け替えで、　　　　	Swap its options to detect
 m98_0015	MESS.MPD	c4021c	static	736		あらゆる物が感知できる　　　　　	all kinds of things
 m98_0016	MESS.MPD	c40240	static	736		煙で視界をさえぎり、　　　　　　	Blocks vision with smoke
-m98_0017	MESS.MPD	c40264	static	736		移動不可能にする　　　　　　　　	to hinder movement
+m98_0017	MESS.MPD	c40264	static	736		移動不可能にする　　　　　　　　	to prevent movement
 m98_0018	MESS.MPD	c40288	static	736		車両の牽引に使用　　　　　　　　	Used to tow vehicles
 m98_0019	MESS.MPD	c402ac	static	736		接近して撃ち込む　　　　　　　　	Fire it at close range
 m98_0020	MESS.MPD	c402d0	static	736		対大型車両用トリモチ　　　　　　	Glue for large vehicles
@@ -40,7 +40,7 @@ m98_0037	MESS.MPD	c40534	static	736		攻撃能力が高い　　　　　　　�
 m98_0038	MESS.MPD	c40558	static	736		ナパーム弾　　　　　　　　　　　	Napalm round
 m98_0039	MESS.MPD	c4057c	static	736		広範囲を高熱で焼く　　　　　　　	Scorches a wide area
 m98_0040	MESS.MPD	c405a0	static	736		煙で視界をさえぎり　　　　　　　	Blocks vision with smoke
-m98_0041	MESS.MPD	c405c4	static	736		移動不可能にする　　　　　　　　	to hinder movement
+m98_0041	MESS.MPD	c405c4	static	736		移動不可能にする　　　　　　　　	to prevent movement
 m98_0042	MESS.MPD	c405e8	static	736		対大型車両用トリモチ　　　　　　	Glue for large vehicles
 m98_0043	MESS.MPD	c4060c	static	736		相手の動きを鈍らせる　　　　　　	Slows the target down
 m98_0044	MESS.MPD	c40630	static	736		強力な電気ショック攻撃　　　　　	Powerful electric shock

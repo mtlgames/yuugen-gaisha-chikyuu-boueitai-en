@@ -10,9 +10,9 @@ m35_0008	MESS.MPD	462178	mess	745	460020	{color3}マサキ{color0}{n}「何だ�
 m35_0009	MESS.MPD	4621bc	mess	745	460024	{color3}徹夜組{color0}{n}「⁉　男の声だぜ！！{n}　このヤロゥ！　それはアイドルの{n}　乗るモンだぞ！！{end}	!? That's a guy's voice!! Why, you! That thing's for the idols to ride!!
 m35_0010	MESS.MPD	462214	mess	745	460028	{color3}モトコ{color0}{n}「うわ、これはまた……💧{n}　知らずにやってるとは言え、{n}　マサキに刃向かってる💧{end}	Oh, wow, would you look at that...💧 They may not know what they're doing, but they're standing up to Masaki💧
 m35_0011	MESS.MPD	462272	mess	745	46002c	{color3}モエギ{color0}{n}「まったく……徹夜なんて{n}　百害あって一理無しだと{n}　いうのに……💧{end}	Honestly... Staying up all night does a hundred kinds of harm and not one bit of good, and yet...💧
-m35_0012	MESS.MPD	4622c4	mess	745	460030	{color3}シバ{color0}{n}「！　ちょっと待って下さい！{n}　もしかしたら、二号機を{n}　止められるかも知れません！{page}　ヤベさん、音声プロテクトは{n}　外からでも反応しますよね？{n}{end}	! P-please wait a second! We might be able to stop Unit 2! || Yabe-san, the voice protection responds from outside too, doesn't it?
+m35_0012	MESS.MPD	4622c4	mess	745	460030	{color3}シバ{color0}{n}「！　ちょっと待って下さい！{n}　もしかしたら、二号機を{n}　止められるかも知れません！{page}　ヤベさん、音声プロテクトは{n}　外からでも反応しますよね？{n}{end}	! P-please wait a second! We might be able to stop Unit 2! || Yabe-san, the voice lock can be triggered from outside too, right?
 m35_0013	MESS.MPD	462362	mess	745	460034	{color3}ヤベ{color0}{n}「そらまあ……{page}　そうか！　シバ、お前さすがや！{n}{end}	Well, sure it does... || That's it! Shiba, you're a genius!
-m35_0014	MESS.MPD	4623a0	mess	745	460038	{color3}キク{color0}{n}「音声プロテクト？{n}{end}	Voice protection?
+m35_0014	MESS.MPD	4623a0	mess	745	460038	{color3}キク{color0}{n}「音声プロテクト？{n}{end}	Voice lock?
 m35_0015	MESS.MPD	4623c0	mess	745	46003c	{color3}ヤベ{color0}{n}「コンサートの時、ロボの胸で{n}　歌うことがあるやろ？{page}　あん時、アイドルの歌に反応して{n}　バランサーを覗いた全ての{n}　駆動系がロックされるんや。{page}　万が一の場合でも、ロボが{n}　動き出したりしないように{n}　コンサートの時だけ{n}　取り付けるシステムや。{end}	Ya know how the girls sometimes sing on the robot's chest at concerts? || When they do, it reacts to the idol's singin' and locks the whole drive system, all but the balancer. || It's a system we only fit for concerts, so the robot can't start movin' on 'em, even if the worst happens.
 m35_0016	MESS.MPD	4624c4	mess	745	460040	{color3}シバ{color0}{n}「アイドルの安全性を考慮して{n}　付けたシステムなんですが{n}　うまく使えそうです。{page}　早い話が、{n}　二号機に聞こえるように{n}　歌えば、その間は{n}　二号機が止まるんです。{page}　ただ、二号機の上で歌うことを{n}　前提にしたシステムですから……{n}{end}	We put that system in with the idols' safety in mind, but it looks like we can make good use of it. || To put it simply, if they sing so that Unit 2 can hear it, Unit 2 will stop for as long as they're singing. || Only, the system was made for singing on top of Unit 2, so...
 m35_0017	MESS.MPD	4625ba	mess	745	460044	{color3}ダイ{color0}{n}「じゃあ、今から外に出て{n}　歌えってことッスか⁉{n}　危なすぎるッスよ！{end}	So you're telling 'em to go outside and sing, right now!? That's way too dangerous!
@@ -52,7 +52,7 @@ m35_0050	MESS.MPD	462de8	mess	745	4600c8	{color3}クミコ{color0}{n}「もち�
 m35_0051	MESS.MPD	462e14	mess	745	4600cc	{color3}モトコ{color0}{n}「あなた達に、全て任せたわ。{n}　お願いね。{n}{end}	I'm leaving it all in your hands. Please.
 m35_0052	MESS.MPD	462e4e	mess	745	4600d0	{color3}ハシ{color0}{n}「社長、聞こえますか？{n}　音響設備、起動完了しました。{n}　あとは彼女たちの歌だけです。{end}	President, can you hear me? The sound equipment is up and running. All we need now is their singing.
 m35_0053	MESS.MPD	462eb0	mess	745	4600d4	{color3}モトコ{color0}{n}「ありがとう、橋口君。{n}　アイドル班も、{n}　ステージに向かったわ。{end}	Thank you, Hashiguchi-kun. The Idol Squad is on their way to the stage, too.
-m35_0054	MESS.MPD	462f00	mess	745	4600d8	{color3}ハルカ{color0}{n}「責任重大ね……{n}　お願い、届いて。{n}{end}	This is a heavy responsibility... Please, let it reach.
+m35_0054	MESS.MPD	462f00	mess	745	4600d8	{color3}ハルカ{color0}{n}「責任重大ね……{n}　お願い、届いて。{n}{end}	So much depends on this... Please, let our song reach Unit 2.
 m35_0055	MESS.MPD	462f34	mess	745	4600dc	{color3}ミキ{color0}{n}「大丈夫、絶対に上手くいく。{n}{end}	It's okay. This is definitely gonna work.
 m35_0056	MESS.MPD	462f5e	mess	745	4600e0	{color3}ジーナ{color0}{n}「今までのどのステージよりも{n}　緊張しますネ。{n}{end}	I am more nervous than on any stage before now.
 m35_0057	MESS.MPD	462f9c	mess	745	4600e4	{color3}アオイ{color0}{n}「失敗は許されない。{n}　私の、出来る限りの歌を！{n}{end}	Failure is not permitted. I will sing the very best that I can!

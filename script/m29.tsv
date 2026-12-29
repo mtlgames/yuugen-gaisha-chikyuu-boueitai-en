@@ -23,7 +23,7 @@ m29_0073	MESS.MPD	3a2402	mess	745	3a0124	{color3}ミキ{color0}{n}「朝まで�
 m29_0074	MESS.MPD	3a2440	mess	745	3a0128	{color3}ジーナ{color0}{n}「朝までに止めなければ{n}　新都市に向かって{n}　しまうのですネ？{end}	If we do not stop it by morning, it will head for the New City, yes?
 m29_0075	MESS.MPD	3a248c	mess	745	3a012c	{color3}アオイ{color0}{n}「だから、陽が昇る前に{n}　止めなくては{n}　ならないのですね？{end}	So that is why we must stop it before the sun rises.
 m29_0076	MESS.MPD	3a24d6	mess	745	3a0130	{color3}ミチル{color0}{n}「……陽が昇るまでに止めないと{n}　新都市に移動してしまうのね。{n}{end}	...If we don't stop it before sunrise, it moves on the New City.
-m29_0077	MESS.MPD	3a2524	mess	745	3a0134	{color3}ユカリ{color0}{n}「じゃあ、朝日までに止めなきゃ{n}　新都市に行っちまうのか⁉{n}{end}	So if we don't stop it by sunup, it's gonna go for the New City!?
+m29_0077	MESS.MPD	3a2524	mess	745	3a0134	{color3}ユカリ{color0}{n}「じゃあ、朝日までに止めなきゃ{n}　新都市に行っちまうのか⁉{n}{end}	So if we don't stop it by sunup, it's gonna head for the New City!?
 m29_0078	MESS.MPD	3a256e	mess	745	3a0138	{color3}クミコ{color0}{n}「じゃあ、朝までに止めなきゃ{n}　新都市に行っちゃうって事？{n}　冗談じゃないわよ！{end}	So if we don't stop it by morning, it goes to the New City? You have GOT to be kidding me!
 m29_0079	MESS.MPD	3a25cc	mess	745	3a013c	{color3}ハシ{color0}{n}「だが、良い知らせもある。{page}　試作兵器に積まれている武装は{n}　演習用のもので{n}　火薬の少ない弱装弾なんだ。{n}　ミサイルにも信管はない。{page}　だが、安心するなよ。{n}　直撃を食らえば{n}　自動車くらい{n}　軽く吹き飛ばす威力はある。{page}　GEOの車両には{n}　対弾処理が施されているから{n}　何とか防げるだろう。{n}　無茶せずに、頑張ってくれ。{end}	There's good news, though. || The prototype is armed for exercises. It's firing reduced-charge rounds, light on powder. The missiles have no fuses, either. || But don't relax. A direct hit still packs enough punch to send a car flying. || G.E.O. vehicles are bulletproofed, so they should hold up. Do what you can, and don't be reckless.
 m29_0080	MESS.MPD	3a271e	mess	745	3a0140	{color3}ハルカ{color0}{n}「少しは、危険が減った……{n}　って考えていいのかしら？{n}{end}	Um, may I take that to mean we're in a little less danger...?
@@ -61,7 +61,7 @@ m29_0112	MESS.MPD	3a31ce	mess	745	3a01c0	{color3}クミコ{color0}{n}「見つ�
 m29_0200	MESS.MPD	3a3202	mess	745	3a0320	{color3}キク{color0}{n}「クレーンのスイッチの{n}　あるところまできたぞ！！{n}{end}	I've made it to the crane switch!!
 m29_0201	MESS.MPD	3a3242	mess	745	3a0324	{color3}リュウ{color0}{n}「スイッチまで{n}　来たぜ！！{n}{end}	I'm at the switch!!
 m29_0202	MESS.MPD	3a326e	mess	745	3a0328	{color3}タカ{color0}{n}「よっしゃ！！{n}　スイッチィ！{n}{end}	Splendid!! The switch!
-m29_0203	MESS.MPD	3a329a	mess	745	3a032c	{color3}クロ{color0}{n}「スイッチっス！{n}　来たっス！！{n}{end}	It's the switch! I made it!!
+m29_0203	MESS.MPD	3a329a	mess	745	3a032c	{color3}クロ{color0}{n}「スイッチっス！{n}　来たっス！！{n}{end}	There's the switch, Chief! I made it!!
 m29_0204	MESS.MPD	3a32c8	mess	745	3a0330	{color3}ダイ{color0}{n}「スイッチだ！{n}　よし！{n}{end}	The switch! All right!
 m29_0113	MESS.MPD	3a32ee	mess	745	3a01c4	{color3}ハルカ{color0}{n}「来たわ！{n}　行きます！！{n}{end}	Here it comes! I'm going!!
 m29_0114	MESS.MPD	3a3318	mess	745	3a01c8	{color3}ミキ{color0}{n}「来たわ！{n}　行くよ！！{n}{end}	Here it comes! Let's go!!
@@ -86,7 +86,7 @@ m29_0205	MESS.MPD	3a361a	mess	745	3a0334	{color3}キク{color0}{n}「よし、�
 m29_0206	MESS.MPD	3a363e	mess	745	3a0338	{color3}リュウ{color0}{n}「よぉし！！{n}　引っかかったぜ！！{n}{end}	All right!! It fell for it!!
 m29_0207	MESS.MPD	3a3670	mess	745	3a033c	{color3}タカ{color0}{n}「よおし！！{n}　かかりましたぞ！！{n}{end}	Splendid!! It walked right into it!!
 m29_0208	MESS.MPD	3a36a0	mess	745	3a0340	{color3}クロ{color0}{n}「やった！！{n}{end}	We did it!!
-m29_0209	MESS.MPD	3a36ba	mess	745	3a0344	{color3}ダイ{color0}{n}「これで、終わりっス！！{n}{end}	And that's the end of that!!
+m29_0209	MESS.MPD	3a36ba	mess	745	3a0344	{color3}ダイ{color0}{n}「これで、終わりっス！！{n}{end}	That's it, Chief! It's done for!!
 m29_0132	MESS.MPD	3a36e0	mess	745	3a0210	{color3}ハルカ{color0}{n}「捕まえたわよ！！{n}　えい！！{n}{end}	I've caught it!! Take that!!
 m29_0133	MESS.MPD	3a370e	mess	745	3a0214	{color3}ミキ{color0}{n}「捕まえたわ！！{n}　これで終わりよ！！{n}{end}	Gotcha!! And now it's over!!
 m29_0134	MESS.MPD	3a3742	mess	745	3a0218	{color3}ジーナ{color0}{n}「捕まえた！！{n}　止まりなさい！！{n}{end}	I caught it!! Stop right there!!

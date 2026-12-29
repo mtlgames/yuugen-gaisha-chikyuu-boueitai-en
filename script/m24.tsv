@@ -619,7 +619,7 @@ m24_0767	MESS.MPD	30cf92	mess	746	300bfc	{color3}ジーナ{color0}{n}「頑張�
 m24_0768	MESS.MPD	30cfb8	mess	746	300c00	{color3}ハルカ{color0}{n}「ええ。{n}{end}	I will.
 m24_0769	MESS.MPD	30cfd0	mess	746	300c04	{color3}キク{color0}{n}「ここは相手の要求通り{n}　ジーナにやってもらおう。{page}　ハルカ{n}　申し出はうれしいが{n}　そういう事だ。{n}{end}	We'll do as they demand and have Jeena handle it. || Haruka, I appreciate the offer, but that's how it is.
 m24_0770	MESS.MPD	30d042	mess	746	300c08	{color3}ハルカ{color0}{n}「わかりました。{n}{end}	I understand.
-m24_0771	MESS.MPD	30d062	mess	746	300c0c	{color3}ジーナ{color0}{n}「ハルカさんの分も{n}　頑張ってきマス。{n}{end}	I will go and do my best for your share too, Haruka-san.
+m24_0771	MESS.MPD	30d062	mess	746	300c0c	{color3}ジーナ{color0}{n}「ハルカさんの分も{n}　頑張ってきマス。{n}{end}	I will do my best for both of us, Haruka-san.
 m24_0772	MESS.MPD	30d098	mess	746	300c10	{color3}チカ{color0}{n}「キクはんちょ{n}　警官隊から連絡があって{n}　アオイさんを出せって。{page}　反対派グループの要求だって。{n}{end}	Kiku-Chiefy, the police called. They said to bring out Aoi-san. || It's what the protest group's demanding.
 m24_0773	MESS.MPD	30d108	mess	746	300c14	{color3}アオイ{color0}{n}「わ、私がですか⁉{n}{end}	M-me!?
 m24_0774	MESS.MPD	30d12a	mess	746	300c18	ここはハルカにやってもらおう{n}要求通りアオイに任せてみよう{n}{keep}	Let's have Haruka handle this / Let Aoi try it, as they demand
@@ -672,7 +672,7 @@ m24_0820	MESS.MPD	30de60	mess	746	300cd0	{color3}ミキ{color0}{n}「相手が�
 m24_0821	MESS.MPD	30de9a	mess	746	300cd4	{color3}キク{color0}{n}「アオイもアイドル班なんだから{n}　こういう事件の処理には{n}　慣れてもらわないとな。{end}	Aoi's part of the Idol Squad, too. She needs to get used to handling incidents like this.
 m24_0822	MESS.MPD	30def8	mess	746	300cd8	{color3}アオイ{color0}{n}「はい、善処します。{n}{end}	Yes, sir. I will do my best.
 m24_0823	MESS.MPD	30df1c	mess	746	300cdc	{color3}アオイ{color0}{n}「ミキさん、ありがとう。{n}　でも、向こうが{n}　私を呼んでいるなら。{end}	Thank you, Miki-san. But if I am the one they are calling for...
-m24_0824	MESS.MPD	30df6c	mess	746	300ce0	{color3}ミキ{color0}{n}「ううん。{n}　ぜんぜん、気にしてないから。{page}　アオイさんも頑張ってきてよ！{n}　あたしの分もね。{n}{end}	Nah, it doesn't bother me one bit. || You go do your best too, Aoi-san! For my share as well!
+m24_0824	MESS.MPD	30df6c	mess	746	300ce0	{color3}ミキ{color0}{n}「ううん。{n}　ぜんぜん、気にしてないから。{page}　アオイさんも頑張ってきてよ！{n}　あたしの分もね。{n}{end}	Nah, it doesn't bother me one bit. || Go give it your all, Aoi-san! For both of us, okay?
 m24_0825	MESS.MPD	30dfd8	mess	746	300ce4	{color3}アオイ{color0}{n}「はい！{n}{end}	Yes!
 m24_0826	MESS.MPD	30dff0	mess	746	300ce8	{color3}ジーナ{color0}{n}「菊内班長。{n}　反対派の説得{n}　ワタシに任せてもらえませんカ？{page}　ワタシが説得してみマス。{n}{end}	Chief Kikuuchi. Would you leave the persuading of the protesters to me? || I will try to talk with them.
 m24_0827	MESS.MPD	30e05a	mess	746	300cec	{color3}チカ{color0}{n}「キクはんちょ{n}　警官隊から連絡があって{n}　{color3}ジーナ{color0}ちゃんを出せって。{page}　反対派グループの要求だって。{n}{end}	Kiku-Chiefy, the police called. They said to bring out {color3}Jeena{color0}-chan. || It's what the protest group's demanding.
@@ -930,7 +930,7 @@ m24_1074	MESS.MPD	31275e	mess	746	3010c8	{color3}タカ{color0}{n}「落ち着�
 m24_1075	MESS.MPD	312790	mess	746	3010cc	{color3}ハルカ{color0}{n}「ミキちゃん{n}　がんばってください。{n}{end}	Good luck, Miki-chan.
 m24_1076	MESS.MPD	3127c4	mess	746	3010d0	{color3}ジーナ{color0}{n}「ミキさん{n}　がんばってくださいネ。{n}{end}	Please do your best, Miki-san.
 m24_1077	MESS.MPD	3127f8	mess	746	3010d4	{color3}アオイ{color0}{n}「お願いします。{n}{end}	We are counting on you.
-m24_1078	MESS.MPD	312818	mess	746	3010d8	ミッキちゃ～ん！！{n}{end}	Miki-chaaan!!
+m24_1078	MESS.MPD	312818	mess	746	3010d8	ミッキちゃ～ん！！{n}{end}	Mickey-chaaan!!
 m24_1079	MESS.MPD	31282e	mess	746	3010dc	出てきてくれよ～っ！{n}{end}	Come on ouuut!
 m24_1080	MESS.MPD	312846	mess	746	3010e0	えむ！{n}あい！{n}けい！{n}あい！{page}ミッキー！！{n}{end}	M! I! K! I! || Mickey!!
 m24_1081	MESS.MPD	312876	mess	746	3010e4	こっち向いて～！！{n}{end}	Look this waaay!!
@@ -994,7 +994,7 @@ m24_1138	MESS.MPD	313fd0	mess	746	3011c8	{color3}ミキ{color0}{n}「ごめん�
 m24_1139	MESS.MPD	31401a	mess	746	3011cc	{color3}アオイ{color0}{n}「ミキさんのせいじゃありません。{n}　だれが説得をやっても{n}　結果は同じだったでしょう。{page}　あの人達は最初から{n}　自分たちを犠牲に{n}　反対を広く訴えるつもり{n}　だったと思います。{end}	It is not your fault, Miki-san. The result would have been the same, whoever tried to persuade them. || I believe they intended from the start to sacrifice themselves in order to publicize their cause.
 m24_1140	MESS.MPD	3140d8	mess	746	3011d0	{color3}キク{color0}{n}「アオイの言うとおりだろう。{n}　誰が説得しても結果は{n}　同じだったはずだ。{page}　ミキには{n}　つらい役をまかせてしまったな。{n}　すまない。{n}{end}	Aoi's right. The result would've been the same no matter who tried. || We gave you a tough role, Miki. I'm sorry.
 m24_1141	MESS.MPD	31416c	mess	746	3011d4	{color3}ミキ{color0}{n}「いえ、あたしは大丈夫です。{page}　でもなんだか、みんなの期待に{n}　応えられなかったみたいで……{page}　それだけが{n}　ちょっと残念だったな。{n}{end}	No, I'm okay. || But it feels like I couldn't live up to what everybody was hoping for... || That's the only thing I kinda regret.
-m24_1142	MESS.MPD	3141fe	mess	746	3011d8	{color3}ミキ{color0}{n}「無駄な阪抗はやめなさい！{n}　結局、あなた達のしている事は{n}　犯罪行為なのよ！{page}　だから、今この場所で{n}　あなた達の要求を聞くわけには{n}　いかないの。{page}　もし、あなた達が解散せずに{n}　強硬手段に出るというのなら{n}　あたしたちは……{page}　あたしたちは、あなた達を{n}　取り押さえてでも{n}　止めてみせるわ！！{n}{end}	Stop this useless resistance! When it comes down to it, what you're doing is a crime! || So we can't listen to your demands here and now. || If you won't break it up, and you're gonna resort to force, then we'll... || We'll stop you, even if we have to hold you down to do it!!
+m24_1142	MESS.MPD	3141fe	mess	746	3011d8	{color3}ミキ{color0}{n}「無駄な阪抗はやめなさい！{n}　結局、あなた達のしている事は{n}　犯罪行為なのよ！{page}　だから、今この場所で{n}　あなた達の要求を聞くわけには{n}　いかないの。{page}　もし、あなた達が解散せずに{n}　強硬手段に出るというのなら{n}　あたしたちは……{page}　あたしたちは、あなた達を{n}　取り押さえてでも{n}　止めてみせるわ！！{n}{end}	Stop this useless resistance! When it comes down to it, what you're doing is a crime! || So we can't agree to your demands here and now. || If you won't break it up, and you're gonna resort to force, then we'll... || We'll stop you, even if we have to hold you down to do it!!
 m24_1143	MESS.MPD	314338	mess	746	3011dc	{color3}反対派{color0}{n}「上等だ！！やれるもんなら{n}　やってみやがれ！！{n}{end}	Fine by us!! Go ahead and try it, if you can!!
 m24_1144	MESS.MPD	314378	mess	746	3011e0	{color3}ミキ{color0}{n}「ごめん、交渉決裂しちゃった。{n}{end}	Sorry. Negotiations fell through.
 m24_1145	MESS.MPD	3143a4	mess	746	3011e4	{color3}キク{color0}{n}「……{page}　相手は自分たちを犠牲に{n}　建設反対を{n}　広く訴えるつもりらしいな。{page}　マスコミの目を引く俺たちを{n}　呼んだのは、その為だろう。{n}　ミキのせいじゃない。{n}　気にするな。{end}	... || It seems they mean to sacrifice themselves to publicize their fight against the plant. || We draw the media. That must be why they called us. It's not your fault, Miki. Don't let it bother you.
@@ -1137,7 +1137,7 @@ m24_1283	MESS.MPD	317b40	mess	746	30140c	{color3}チカ{color0}{n}「反対派�
 m24_1284	MESS.MPD	317be0	mess	746	301410	{color3}キク{color0}{n}「は⁉{n}{end}	Huh!?
 m24_1285	MESS.MPD	317bf4	mess	746	301414	{color3}リュウ{color0}{n}「は⁉{n}{end}	Huh!?
 m24_1286	MESS.MPD	317c0a	mess	746	301418	{color3}タカ{color0}{n}「は⁉{n}{end}	Huh!?
-m24_1287	MESS.MPD	317c1e	mess	746	30141c	{color3}チカ{color0}{n}「簡単に説明すると{n}　ハルカちゃんの拳の力が{n}　奇跡を生んだんです。{end}	To put it simply, the power of Haruka-chan's fist made a miracle!
+m24_1287	MESS.MPD	317c1e	mess	746	30141c	{color3}チカ{color0}{n}「簡単に説明すると{n}　ハルカちゃんの拳の力が{n}　奇跡を生んだんです。{end}	To put it simply, the power of Haruka-chan's tears worked a miracle!
 m24_1288	MESS.MPD	317c6e	mess	746	301420	{color3}リュウ{color0}{n}「……なんだかなぁ💧{n}{end}	...Oh, brother💧
 m24_1289	MESS.MPD	317c92	mess	746	301424	{color3}チカ{color0}{n}「警官隊が動き出します。{n}　警戒してください！{n}{end}	The police are making their move. Stay on guard!
 m24_1290	MESS.MPD	317cce	mess	746	301428	{color3}隠れファン{color0}{n}「そこまで言うこと{n}　なかっただろ！！{page}　黙って聞いてりゃ{n}　いい気になりやがって！！{n}{end}	You didn't have to go that far!! || I keep quiet and listen, and you get all full of yourself!!
@@ -1183,7 +1183,7 @@ m24_1329	MESS.MPD	3187ea	mess	746	3014c4	{color3}リュウ{color0}{n}「終わ�
 m24_1330	MESS.MPD	318840	mess	746	3014c8	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1331	MESS.MPD	318884	mess	746	3014cc	{color3}リュウ{color0}{n}「わかった、任せろ！{n}{end}	Got it. Leave it to me!
 m24_1332	MESS.MPD	3188a8	mess	746	3014d0	{color3}ハルカ{color0}{n}「すいません、龍見さん。{n}　頑張ってください。{n}{end}	I'm sorry, Tatsumi-san. Please do your best.
-m24_1333	MESS.MPD	3188e6	mess	746	3014d4	{color3}タカ{color0}{n}「こうなりゃ、やるしかないっす！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Now there's nothing for it but to fight! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
+m24_1333	MESS.MPD	3188e6	mess	746	3014d4	{color3}タカ{color0}{n}「こうなりゃ、やるしかないっす！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Guess we've got no choice but to act! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
 m24_1334	MESS.MPD	31894c	mess	746	3014d8	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1335	MESS.MPD	318990	mess	746	3014dc	{color3}タカ{color0}{n}「任せてください！！{n}{end}	Leave it to me, sir!!
 m24_1336	MESS.MPD	3189b2	mess	746	3014e0	{color3}ハルカ{color0}{n}「すいません、鷹崎さん。{n}　頑張ってください。{n}{end}	I'm sorry, Takazaki-san. Please do your best.
@@ -1196,7 +1196,7 @@ m24_1342	MESS.MPD	318bb4	mess	746	3014f8	{color3}リュウ{color0}{n}「終わ�
 m24_1343	MESS.MPD	318c0e	mess	746	3014fc	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1344	MESS.MPD	318c52	mess	746	301500	{color3}リュウ{color0}{n}「わかった、任せろ！{n}{end}	Got it. Leave it to me!
 m24_1345	MESS.MPD	318c76	mess	746	301504	{color3}ミキ{color0}{n}「ごめんなさい、龍見さん。{n}　頑張ってください。{n}{end}	I'm sorry, Tatsumi-san. Go get 'em.
-m24_1346	MESS.MPD	318cb4	mess	746	301508	{color3}タカ{color0}{n}「こうなりゃ、やるしかないっす！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Now there's nothing for it but to fight! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
+m24_1346	MESS.MPD	318cb4	mess	746	301508	{color3}タカ{color0}{n}「こうなりゃ、やるしかないっす！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Guess we've got no choice but to act! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
 m24_1347	MESS.MPD	318d1a	mess	746	30150c	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1348	MESS.MPD	318d5e	mess	746	301510	{color3}タカ{color0}{n}「任せてください！！{n}{end}	Leave it to me, sir!!
 m24_1349	MESS.MPD	318d80	mess	746	301514	{color3}ミキ{color0}{n}「ごめんなさい、鷹崎さん。{n}　頑張ってください。{n}{end}	I'm sorry, Takazaki-san. Go get 'em.
@@ -1209,7 +1209,7 @@ m24_1355	MESS.MPD	318f76	mess	746	30152c	{color3}リュウ{color0}{n}「終わ�
 m24_1356	MESS.MPD	318fe0	mess	746	301530	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1357	MESS.MPD	319024	mess	746	301534	{color3}リュウ{color0}{n}「わかった、任せろ！{n}{end}	Got it. Leave it to me!
 m24_1358	MESS.MPD	319048	mess	746	301538	{color3}ジーナ{color0}{n}「すいません、龍見さん。{n}　お願いします。{n}{end}	I am sorry, Tatsumi-san. Please, take care of it.
-m24_1359	MESS.MPD	319082	mess	746	30153c	{color3}タカ{color0}{n}「こうなりゃ、やるしかないですな！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Now there is nothing for it but to fight, indeed! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
+m24_1359	MESS.MPD	319082	mess	746	30153c	{color3}タカ{color0}{n}「こうなりゃ、やるしかないですな！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Well then, we have no choice but to act! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
 m24_1360	MESS.MPD	3190ea	mess	746	301540	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1361	MESS.MPD	31912e	mess	746	301544	{color3}タカ{color0}{n}「任せてください！！{n}{end}	Leave it to me, sir!!
 m24_1362	MESS.MPD	319150	mess	746	301548	{color3}ジーナ{color0}{n}「すいません、鷹崎さん。{n}　お願いします。{n}{end}	I am sorry, Takazaki-san. Please, take care of it.
@@ -1222,7 +1222,7 @@ m24_1368	MESS.MPD	319302	mess	746	301560	{color3}リュウ{color0}{n}「済ん�
 m24_1369	MESS.MPD	319388	mess	746	301564	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1370	MESS.MPD	3193cc	mess	746	301568	{color3}リュウ{color0}{n}「わかった、任せろ！{n}{end}	Got it. Leave it to me!
 m24_1371	MESS.MPD	3193f0	mess	746	30156c	{color3}アオイ{color0}{n}「すみません、リュウ先輩。{n}　頑張ってください。{n}{end}	I apologize, Ryu-senpai. Good luck.
-m24_1372	MESS.MPD	319430	mess	746	301570	{color3}タカ{color0}{n}「こうなりゃ、やるしかないっす！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Now there's nothing for it but to fight! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
+m24_1372	MESS.MPD	319430	mess	746	301570	{color3}タカ{color0}{n}「こうなりゃ、やるしかないっす！{n}　菊内班長！　第2、第3部隊の{n}　到着は間に合いますか⁉{end}	Guess we've got no choice but to act! Chief Kikuuchi! Will Squad 2 and Squad 3 arrive in time!?
 m24_1373	MESS.MPD	319496	mess	746	301574	{color3}キク{color0}{n}「すまんが間に合わん。{n}　できるだけ時間を稼いでくれ。{n}{end}	Sorry, they won't. Buy us as much time as you can.
 m24_1374	MESS.MPD	3194da	mess	746	301578	{color3}タカ{color0}{n}「任せてください！！{n}{end}	Leave it to me, sir!!
 m24_1375	MESS.MPD	3194fc	mess	746	30157c	{color3}アオイ{color0}{n}「すみません、鷹崎さん。{n}　頑張ってください。{n}{end}	I apologize, Takazaki-san. Good luck.

@@ -1,5 +1,6 @@
 """Half-width font and R3000 instruction edits for SLPS_020.24."""
-from struct import pack_into, unpack_from
+import re
+from struct import pack, pack_into, unpack_from
 from string import ascii_letters, digits
 
 # Five columns, bit 0 at top. Stretch ascenders and stems to 10 scanlines.
@@ -18,11 +19,18 @@ GLYPHS = """
 7c14141408 081414147c 7c08040408 4854545424 043f444420 3c4040207c 1c2040201c 3c4030403c
 4428102844 0c5050503c 4464544c44 0008364100 00007f0000 0041360800 0804081008
 """.split()
-# Message bytes 01.. on the free first row of page 2
-SYMBOLS = dict(zip("💧♪♥○×△□¥", "183c3f3c18 30303f0204 0e1f3e1f0e 1c2222221c 2214081422 302c222c30 3e2222223e 15167c1615".split()))
+# Message bytes 01.. on the free first row of page 2. The first two fill a 12 px cell in static text:
+# ㍋ reads "00M" and ㌔ "0K". The game splits money at 億 and 万, so "1 ㍋ 2345 ㌔" is 100M 23450K yen.
+WIDE = 2
+SYMBOLS = dict(zip("㍋㌔💧♪♥○×△□¥", (
+    "7f417f007f417f007f067f 003e4141413e007f08146300 183c3f3c18 30303f0204 0e1f3e1f0e 1c2222221c 2214081422 "
+    "302c222c30 3e2222223e 15167c1615").split()))
 KEYS = " " + ascii_letters + digits + "-.!?'&/+*#@:$%<>"
 GRIDS = ("x998cc", "x999a4", "x99a7c")
-LOOKUP = 0x99A10
+LOOKUP = 0x99A10            # name entry: key -> halfword, in the space of the kana grids
+STUB = 0x99AB0              # behind the 80 keys: code of draw_static_str, up to SPARE
+SPARE = STUB + 29 * 4       # free again up to 0x99B54
+BYTES = 0x4000              # StaticStr count flag: one byte per code
 SPRITES = 144
 
 
@@ -40,6 +48,18 @@ def byte(c):
     if not ' ' <= c <= '~':
         raise ValueError(f"no glyph for {c!r}")
     return ord(c)
+
+
+def static(text):
+    """A StaticStr record in the byte form of the patched draw_static_str. NUL is a blank 12 px cell for a digit."""
+    raw, glyphs = bytearray(), 0
+    for part in re.split(r"(\{color\d\})", text):
+        if part.startswith("{color"):
+            raw.append(0xD0 + int(part[6]))
+        else:
+            raw.extend(0 if c == "\0" else byte(c) for c in part)
+            glyphs += len(part)
+    return pack("<HH", len(raw) | BYTES, glyphs) + raw + b"\0" * (len(raw) & 1)
 
 
 def keyboard(index):
@@ -64,7 +84,7 @@ def font(earth):
     for code in [*range(1, 1+len(SYMBOLS)), *range(32, 127), *range(128, 128+len(KEYS))]:
         c = chr(code) if code < 128 else KEYS[code-128]
         cols = bytes.fromhex([*SYMBOLS.values()][code-1] if code < 32 else GLYPHS[ord(c)-32])
-        assert len(cols) == 5 and max(cols) < 128
+        assert len(cols) == 5 or code <= WIDE and len(cols) < 13 and max(cols) < 128
         for y in range(16):
             start = base+552+((code & 240)+y)*128+(code & 15)*6
             pixels = [1]*12
@@ -118,15 +138,50 @@ def engine(exe):
     edit(0x16404, *uv, *([0]*(34-len(uv))))
     edit(0x16548, 0x00481021)  # addu v0,v0,t0
     immediate(0x15f70, 12, 6)
-    # StaticStr count bit 15 selects 12 px for numeric templates. The game
-    # overwrites sprites at fixed indices with 12px digits after drawing.
-    edit(0x178cc, 0x00124bc2,  # srl t1,s2,15
-         0x00061040, 0x00461021,  # sll v0,a2,1 / addu v0,v0,a2
-         0x01221004,  # sllv v0,v0,t1
-         0x97a30038, 0x00021040,  # lhu v1,38(sp) / sll v0,v0,1
-         0x00621821, 0xa483ffee,  # addu v1,v1,v0 / sh v1,-18(a0)
+    # draw_static_str: count bit 14 marks our byte strings. Strings the game builds itself (digit templates)
+    # keep halfwords and 12 px. The stub turns a byte into the halfword code (t3) and keeps the cursor (t4).
+    # The game overwrites the sprites of blank cells with 12 px digits after drawing.
+    edit(0x178a4, 0x08000000 | STUB >> 2, 0x96030000)  # j STUB / lhu v1,0(s0)
+    edit(STUB,
+         0x32494000,  # andi t1,s2,4000
+         0x15200005,  # bne t1,zero,bytes
+         0x00065840,  # sll t3,a2,1
+         0x01665821,  # addu t3,t3,a2
+         0x000b5080,  # sll t2,t3,2           original strings: x = index * 12
+         0x08000000 | STUB + 26*4 >> 2,  # j out
+         0x00605821,  # move t3,v1
+         # bytes:
+         0x14e00002,  # bne a3,zero,next
+         0x92030000,  # lbu v1,0(s0)
+         0x00006021,  # move t4,zero          first code: cursor = 0
+         # next:
+         0x2610ffff,  # addiu s0,s0,-1        the loop adds 2
+         0x2c6200d0,  # sltiu v0,v1,d0
+         0x1040000d,  # beq v0,zero,out
+         0x346bff00,  # ori t3,v1,ff00        a colour as the original halfword
+         0x01805021,  # move t2,t4
+         0x2c620000 | WIDE+1,  # sltiu v0,v1,WIDE+1
+         0x10400002,  # beq v0,zero,narrow
+         0x258c0006,  # addiu t4,t4,6
+         0x258c0006,  # addiu t4,t4,6         blank digit cells and the wide tiles
+         # narrow:
+         0x10600006,  # beq v1,zero,out
+         0x00005821,  # move t3,zero          blank cell: original page, first tile
+         0x306b00f0,  # andi t3,v1,f0
+         0x000b5900,  # sll t3,t3,4
+         0x3062000f,  # andi v0,v1,f
+         0x01625825,  # or t3,t3,v0
+         0x356b2000,  # ori t3,t3,2000
+         # out:
+         0x01601821,  # move v1,t3
+         0x08005e2b,  # j 800178ac
+         0x3402ffd4)  # ori v0,zero,ffd4
+    edit(0x178cc, 0x97a20038, 0, 0x004a1021, 0xa482ffee, 0, 0, 0, 0,  # sprite x = lhu 38(sp) + t2
          0x97a2003a, 0xaca00000)  # lhu v0,3a(sp) / sw zero,0(a1)
-    edit(0x17964, 0x32427fff, 0x00e2102b)  # andi v0,s2,7fff / sltu v0,a3,v0
+    edit(0x178f8, 0x316300ff)  # andi v1,t3,ff
+    edit(0x17910, 0x01601821)  # move v1,t3
+    edit(0x17938, 0x01601021)  # move v0,t3
+    edit(0x17964, 0x32423fff, 0x00e2102b)  # andi v0,s2,3fff / sltu v0,a3,v0
     immediate(0x154ac, 102, SPRITES)
     # Schedule writes the date directly to 80099824 before opening slot 0.
     # Change each sh (including the four blank tens) to sb at the new index.

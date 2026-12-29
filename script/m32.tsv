@@ -71,7 +71,7 @@ m32_0066	MESS.MPD	40184c	mess	745	400108	{color3}クロ{color0}{n}「第1部隊{
 m32_0067	MESS.MPD	401880	mess	745	40010c	{color3}ダイ{color0}{n}「第1部隊{n}　目標地点に到着したッス。{n}{end}	Squad 1's at the target point, Chief!
 m32_0068	MESS.MPD	4018b4	mess	745	400110	{color3}ハルカ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	This is Squad 1. We have arrived at the target point.
 m32_0069	MESS.MPD	4018ea	mess	745	400114	{color3}ミキ{color0}{n}「第1部隊{n}　目標地点に着きました～！！{n}{end}	Squad 1, we made it to the target pooint!!
-m32_0070	MESS.MPD	401920	mess	745	400118	{color3}ジーナ{color0}{n}「第1部隊{n}　目標地点に着きマシタ。{n}{end}	Squad 1 is arrived at the target point.
+m32_0070	MESS.MPD	401920	mess	745	400118	{color3}ジーナ{color0}{n}「第1部隊{n}　目標地点に着きマシタ。{n}{end}	Squad 1 has arrived at the target point.
 m32_0071	MESS.MPD	401954	mess	745	40011c	{color3}アオイ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	Squad 1, arrival at target point confirmed.
 m32_0072	MESS.MPD	40198a	mess	745	400120	{color3}ミチル{color0}{n}「第1部隊{n}　目標地点に到着……{n}{end}	Squad 1. At the target point...
 m32_0073	MESS.MPD	4019ba	mess	745	400124	{color3}ユカリ{color0}{n}「第1部隊{n}　目標地点に到着したぜ！！{n}{end}	Squad 1's made it to the target point!!
@@ -87,7 +87,7 @@ m32_0082	MESS.MPD	401bf6	mess	745	400148	{color3}キク{color0}{n}「当たり�
 m32_0083	MESS.MPD	401c30	mess	745	40014c	{color3}キク{color0}{n}「しまった！{n}　的が外れたか⁉{n}{end}	Damn! Did we guess wrong!?
 m32_0084	MESS.MPD	401c5c	mess	745	400150	{color3}ハシ{color0}{n}「相手は市街地の中に{n}　逃げ込む気だ。{page}　日も昇りはじめて{n}　そろそろ交通量が増える{n}　時間帯だ。{page}　このまま追い回しても{n}　追撃は難しいな。{n}{end}	They mean to escape into the city streets. || The sun's coming up, and the traffic's about to get heavy. || Even if we keep chasing them around, we'll have a hard time catching them.
 m32_0085	MESS.MPD	401cf8	mess	745	400154	{color3}キク{color0}{n}「仕方ない。{n}　だが、もう1台のトラックは{n}　まだ間に合うんだろう？{end}	No choice, then. But we can still make it to the other truck, can't we?
-m32_0086	MESS.MPD	401d48	mess	745	400158	{color3}チカ{color0}{n}「まだ、アクアラインを出てない{n}　ですぅ。{n}　今なら、間に合うかも。{end}	It's not out of the Aqua-Line yet. If you go now, you might make it!
+m32_0086	MESS.MPD	401d48	mess	745	400158	{color3}チカ{color0}{n}「まだ、アクアラインを出てない{n}　ですぅ。{n}　今なら、間に合うかも。{end}	It's still in the Aqua-Line! You might make it if you go riiight now!
 m32_0087	MESS.MPD	401d98	mess	745	40015c	{color3}キク{color0}{n}「よし、予定変更だ。{n}　第1部隊は、{color3}アクアラインの出口に{n}　先回り{color0}してくれ。{page}　第2部隊は、{color3}湾岸線を通って現場に{n}　急行{color0}する。{n}{end}	All right, change of plan. Squad 1, {color3}get to the Aqua-Line exit ahead of them.{color0} || Squad 2 will {color3}take the Bayshore Route and rush to the scene.{color0}
 m32_0088	MESS.MPD	401e2c	mess	745	400160	{color3}チカ{color0}{n}「アクアラインから{n}　出てきました！！{n}　西に向かってます。{end}	They came out of the Aqua-Line!! They're heading west.
 m32_0089	MESS.MPD	401e74	mess	745	400164	{color3}キク{color0}{n}「何とか間に合うな。{n}　第1部隊は、{color3}橋の上に急行{color0}{n}　待ち伏せてくれ。{end}	We'll just make it. Squad 1, {color3}hurry to the bridge{color0} and lie in wait.
@@ -106,7 +106,7 @@ m32_0101	MESS.MPD	4021b6	mess	745	400194	{color3}キク{color0}{n}「よし！{n
 m32_0102	MESS.MPD	4021e2	mess	745	400198	{color3}キク{color0}{n}「しまった！{n}　的が外れたか⁉{n}{end}	Damn! Did we guess wrong!?
 m32_0103	MESS.MPD	40220e	mess	745	40019c	{color3}ハシ{color0}{n}「……このまま追い回しても{n}　追撃は不可能だろう。{n}　そろそろ渋滞を起こす時間帯だ。{end}	...Even if we keep chasing them around, we'll never catch them. The roads are about to jam up.
 m32_0104	MESS.MPD	40226e	mess	745	4001a0	{color3}キク{color0}{n}「アクアラインの方は{n}　どうなってるんだ？{n}{end}	What's happening on the Aqua-Line side?
-m32_0105	MESS.MPD	4022a6	mess	745	4001a4	{color3}チカ{color0}{n}「警察の包囲網に囲まれて{n}　まもなく取り押さえました～{n}{end}	The police have them surrounded! They'll be under arrest any minute nowww!
+m32_0105	MESS.MPD	4022a6	mess	745	4001a4	{color3}チカ{color0}{n}「警察の包囲網に囲まれて{n}　まもなく取り押さえました～{n}{end}	The police surrounded them and caught them in no timeee!
 m32_0106	MESS.MPD	4022ea	mess	745	4001a8	{color3}キク{color0}{n}「そうか……{n}{end}	I see...
 m32_0107	MESS.MPD	402304	mess	745	4001ac	{color3}モトコ{color0}{n}「ふぅ、今回は良いトコなしね。{n}{end}	*Sigh* Not our finest hour, was it?
 m32_0108	MESS.MPD	402332	mess	745	4001b0	{color3}キク{color0}{n}「……すみませんでした。{n}{end}	...I'm sorry.

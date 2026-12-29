@@ -224,7 +224,7 @@ m20_0724	MESS.MPD	284d08	mess	742	280b50	{color3}リュウ{color0}{n}「シバ�
 m20_0725	MESS.MPD	284d44	mess	742	280b54	{color3}タカ{color0}{n}「シバさん、こんな所で{n}　寝てちゃいけないです。{n}{end}	Shiba-san, you mustn't sleep in a place like this.
 m20_0726	MESS.MPD	284d82	mess	742	280b58	{color3}シバ{color0}{n}「あぁ、ねむい………{n}　一号機、直すので{n}　ぜんぜん寝てないんですよ。{page}　演習が終わったら起こしに{n}　来てもらえませんか？{n}　おやすみ……{n}{end}	Ahh, so sleepy... I haven't slept at all, you know. I was fixing Unit 1... || Could you come wake me when the drill's over? Good night...
 m20_0727	MESS.MPD	284e1a	mess	742	280b5c	{color3}ハシ{color0}{n}「遅かったな。{n}　待ちくたびれたぞ。{n}{end}	Took you long enough. I got tired of waiting.
-m20_0728	MESS.MPD	284e4c	mess	742	280b60	{color3}ハルカ{color0}{n}「お、お兄ちゃん！！{n}{end}	B-big brother!!
+m20_0728	MESS.MPD	284e4c	mess	742	280b60	{color3}ハルカ{color0}{n}「お、お兄ちゃん！！{n}{end}	B-Big Bro!!
 m20_0729	MESS.MPD	284e70	mess	742	280b64	{color3}ミキ{color0}{n}「橋口さん、じゃないですか⁉{n}{end}	Hey, isn't that Hashiguchi-san!?
 m20_0730	MESS.MPD	284e9a	mess	742	280b68	{color3}ジーナ{color0}{n}「アラ？{n}　橋口さん、じゃないですカ？{n}{end}	Oh? Is it not Hashiguchi-san?
 m20_0731	MESS.MPD	284ed0	mess	742	280b6c	{color3}アオイ{color0}{n}「橋口さんですか⁉{n}{end}	Hashiguchi-san!?
@@ -232,7 +232,7 @@ m20_0732	MESS.MPD	284ef2	mess	742	280b70	{color3}キク{color0}{n}「ハシ、�
 m20_0733	MESS.MPD	284f14	mess	742	280b74	{color3}リュウ{color0}{n}「橋口、救助に来たぜ。{n}{end}	Hashiguchi, here to rescue you.
 m20_0734	MESS.MPD	284f3a	mess	742	280b78	{color3}タカ{color0}{n}「橋口さん、救助に来ました！{n}{end}	Hashiguchi-san, I've come to your rescue!
 m20_0735	MESS.MPD	284f64	mess	742	280b7c	{color3}ハシ{color0}{n}「頑張ってるみたいだな。{n}　しっかりやれよ！{n}{end}	Looks like you're working hard. Do it right!
-m20_0736	MESS.MPD	284f9e	mess	742	280b80	{color3}ハルカ{color0}{n}「はい、お兄ちゃん。{n}{end}	Yes, big brother.
+m20_0736	MESS.MPD	284f9e	mess	742	280b80	{color3}ハルカ{color0}{n}「はい、お兄ちゃん。{n}{end}	Yes, Big Bro.
 m20_0737	MESS.MPD	284fc2	mess	742	280b84	{color3}ハシ{color0}{n}「このGEOが100億、稼げるか{n}　どうかは、お前達、アイドルに{n}　かかってるんだからな？{page}　しっかり頑張ってくれ。{n}{end}	Whether G.E.O. can earn that 10 billion yen comes down to you idols, got it? || So put your backs into it.
 m20_0738	MESS.MPD	285044	mess	742	280b88	{color3}ハシ{color0}{n}「こんな所で寝転がっている{n}　ものじゃないな、身体の{n}　あちこちが痛い。{end}	Lying around in a place like this is a bad idea. I ache all over.
 m20_0739	MESS.MPD	285098	mess	742	280b8c	救助した事にしておいた{n}{end}	Counted as a rescue

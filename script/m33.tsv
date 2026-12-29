@@ -30,11 +30,11 @@ m33_0028	MESS.MPD	4207a2	mess	745	420070	{color3}ジーナ{color0}{n}「くだ�
 m33_0029	MESS.MPD	4207cc	mess	745	420074	{color3}イヴリー{color0}{n}「何の目的もなく、日々睡眠をむ{n}　さぼっている愚かな民衆。{page}　そんなのを救って一体何が得ら{n}　れると言うの？{page}　彼らには自分たちの言う平和が{n}　どれほどもろい物か…。{n}　それを思い知らせてやれば良い{n}　のよ！{end}	Foolish masses who gorge themselves on sleep, day after day, without any purpose. || What could you possibly gain by saving the likes of them? || They should be made to learn just how fragile this peace they speak of really is...!
 m33_0030	MESS.MPD	4208ac	mess	745	420078	{color3}ジーナ{color0}{n}「！！{n}　イヴリー、まさかこんなヒドイ{n}　コト、あなたが！？{end}	!! Evely, this terrible thing... Don't tell me it was you!?
 m33_0031	MESS.MPD	4208f6	mess	745	42007c	{color3}イヴリー{color0}{n}「…だったら？{n}　だったらどうだって言うの？{n}　ジーナ。{end}	...And if it was? If it was, what then, Jeena?
-m33_0032	MESS.MPD	42093e	mess	745	420080	{color3}ジーナ{color0}{n}「違う…チガウヨ！{n}　昔のアナタはこんなヒドイ事し{n}　なかった！{page}　自分の民族を愛し、誇りを持っ{n}　てた。{n}　ダカラ、そんなアナタだったか{n}　らワタシも…！{end}	No... No! The old you never did such terrible things! || You loved your people, and you had pride. You were that kind of person, so I also...!
+m33_0032	MESS.MPD	42093e	mess	745	420080	{color3}ジーナ{color0}{n}「違う…チガウヨ！{n}　昔のアナタはこんなヒドイ事し{n}　なかった！{page}　自分の民族を愛し、誇りを持っ{n}　てた。{n}　ダカラ、そんなアナタだったか{n}　らワタシも…！{end}	No... No! You'd never have done anything this awful back then! || You loved your people. You were proud to be one of them. That's why... That's why I...!
 m33_0033	MESS.MPD	4209e8	mess	745	420084	{color3}イヴリー{color0}{n}「わたしは変わってなんかいない{n}　わ。もし変わったとすればそれ{n}　はジーナ、あなたの方よ。{page}　私たちの目的は民族の誇り、富{n}　を支配者から取り戻す事。{n}　例えどんな手段を使っても！{n}　そうでしょ！忘れたのジーナ！{end}	I have not changed at all. If anyone has changed, Jeena, it is you. || Our goal is to take back our people's pride and wealth from those who rule us. By any means necessary! Isn't that so!? Have you forgotten, Jeena!?
 m33_0034	MESS.MPD	420acc	mess	745	420088	{color3}ジーナ{color0}{n}「そんな…。{n}{end}	No...
 m33_0035	MESS.MPD	420ae8	mess	745	42008c	{color3}イヴリー{color0}{n}「遙か昔に誇りも、何も全てを失{n}　ったユダヤの民は、その手に自{n}　分達の聖地と国を取り戻したわ。{page}　その姿を、その歴史をわたしは{n}　忘れない。{page}　フフ。今のあなたにこんな事を{n}　いくら言っても分からないわね。{n}　…ジーナ、また会いましょう。{n}{end}	The Jewish people lost their pride and everything else, in ages long past. Yet with their own hands, they took back their holy land and their country. || I will never forget the sight of them, nor that history. || Heh heh. But however much I say, the person you are now would never understand. ...We shall meet again, Jeena.
-m33_0036	MESS.MPD	420bea	mess	745	420090	{color3}ジーナ{color0}{n}「イヴリー！！マッテ！{page}　………{page}　……{page}　…{page}　イヴリー。間違ってるヨ。{n}　こんなやり方じゃ何も得る物は{n}　無いのに。{n}　イヴリー…。{end}	Evely!! Wait! || ......... || ...... || ... || Evely. You are wrong. There is nothing to be gained by doing it this way. Evely...
+m33_0036	MESS.MPD	420bea	mess	745	420090	{color3}ジーナ{color0}{n}「イヴリー！！マッテ！{page}　………{page}　……{page}　…{page}　イヴリー。間違ってるヨ。{n}　こんなやり方じゃ何も得る物は{n}　無いのに。{n}　イヴリー…。{end}	Evely!! Wait! || ......... || ...... || ... || Evely... You're wrong. You won't gain anything this way. Evely...
 m33_0037	MESS.MPD	420c80	mess	745	420094	{color3}イヴリー{color0}{n}「フフ。{n}　地球防衛隊の皆さん、お久しぶ{n}　り。{end}	Heh heh. It has been a while, my dear Earth Defenders.
 m33_0038	MESS.MPD	420cc0	mess	745	420098	{color3}ハルカ{color0}{n}「！{n}　あなた、イヴリー！？{n}{end}	! You're... Evely!?
 m33_0039	MESS.MPD	420cec	mess	745	42009c	{color3}イヴリー{color0}{n}「覚えててくれて光栄だわ。{n}　ハルカさん、でしたっけ？{n}{end}	I am honored that you remember me. Haruka-san, was it?
@@ -91,7 +91,7 @@ m33_0089	MESS.MPD	421bde	mess	745	420164	{color3}マサキ{color0}{n}「ハハ�
 m33_0090	MESS.MPD	421c62	mess	745	420168	{color3}キク{color0}{n}「なにぃ！{n}　どういう事だ、マサキッ！{n}{end}	What!? What do you mean, Masaki!?
 m33_0091	MESS.MPD	421c96	mess	745	42016c	{color3}マサキ{color0}{n}「どうもこうも、爆弾を仕掛けさ{n}　せて貰ったんだよ。{n}　その部屋に。{page}　後、一分もしない内に爆発する{n}　けどね。{n}{end}	What do I mean? I went and planted a bomb, that's what. In that very room. || It'll blow in less than a minute, though.
 m33_0092	MESS.MPD	421d16	mess	745	420170	{color3}キク{color0}{n}「なっ！！{n}{end}	Wha--!!
-m33_0093	MESS.MPD	421d2e	mess	745	420174	{color3}マサキ{color0}{n}「ハハ。{n}　ごきげんよう、諸君。{n}{end}	Haha! Farewell, gentlemen.
+m33_0093	MESS.MPD	421d2e	mess	745	420174	{color3}マサキ{color0}{n}「ハハ。{n}　ごきげんよう、諸君。{n}{end}	Haha! I bid you all farewell.
 m33_0094	MESS.MPD	421d5e	mess	745	420178	{color3}ハシ{color0}{n}「キクッ！{n}　早くそこを離れろっ！{n}{end}	Kiku! Get out of there, now!
 m33_0095	MESS.MPD	421d8e	mess	745	42017c	{color3}キク{color0}{n}「もう遅いっ！{n}　南無三！{n}{end}	It's too late! Heaven help us!
 m33_0096	MESS.MPD	421db6	mess	745	420180	{color3}キク{color0}{n}「………{n}{end}	
@@ -108,7 +108,7 @@ m33_0106	MESS.MPD	42207c	mess	745	4201a8	{color3}キク{color0}{n}「…まっ�
 m33_0107	MESS.MPD	4220be	mess	745	4201ac	{color3}チカ{color0}{n}「キクはんちょ。{n}　しゃちょから通信だよ。{n}{end}	Kiku-Chiefy! There's a call from Prezzy.
 m33_0108	MESS.MPD	4220f6	mess	745	4201b0	{color3}モトコ{color0}{n}「菊内さん。{n}　良くやってくれたわ。{n}　だけど…。{end}	Kikuuchi-san. You did a wonderful job. But...
 m33_0109	MESS.MPD	422136	mess	745	4201b4	{color3}キク{color0}{n}「……{n}{end}	
-m33_0110	MESS.MPD	42214a	mess	745	4201b8	{color3}モトコ{color0}{n}「…一部の医療施設等の非常電源{n}　のタイムリミットをオーバーし{n}　てしまったわ。{page}　残念だけど、結構な被害よ。{n}{end}	...The emergency power at some of the hospitals and other facilities went past its time limit. || I'm sorry to say the damage is considerable.
+m33_0110	MESS.MPD	42214a	mess	745	4201b8	{color3}モトコ{color0}{n}「…一部の医療施設等の非常電源{n}　のタイムリミットをオーバーし{n}　てしまったわ。{page}　残念だけど、結構な被害よ。{n}{end}	...Some hospitals and other facilities ran out of backup power before we could restore electricity. || I'm sorry to say the damage is considerable.
 m33_0111	MESS.MPD	4221c8	mess	745	4201bc	{color3}キク{color0}{n}「そうですか…。{n}　自分の力不足です。{n}　本当に申し訳ありません。{end}	I see... I wasn't good enough. I'm truly sorry.
 m33_0112	MESS.MPD	422216	mess	745	4201c0	{color3}ハシ{color0}{n}「キク、お前は全力を尽くした。{n}　それはみんな知っている。{page}　だから誰もお前を責めやしない{n}　さ。安心して帰って来い。{n}{end}	Kiku, you gave it everything you had. Everybody knows that. || So nobody's going to blame you. Relax and come on home.
 m33_0113	MESS.MPD	42229a	mess	745	4201c4	{color3}キク{color0}{n}「スマン。{n}　そう言って貰えると助かる。{n}{end}	Sorry. It helps to hear you say that.

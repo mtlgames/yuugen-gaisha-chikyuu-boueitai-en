@@ -1,0 +1,325 @@
+# Polish
+Minor notes from the review. Tick each one after it is applied or rejected (phase 7).
+
+- [ ] m00_0007 - Change "In a net conference" to "In an online meeting."
+- [ ] m00_0084 - Suggest "Head Office set us up to save on taxes and improve its public image."
+- [ ] m00_0099 - Replace "We were founded for the sake of image strategy" with "We were founded to improve the company's image."
+- [ ] m00_0107 - Replace "You'll be going out to real scenes, after all." with "You'll be going out on actual rescue calls, after all."
+- [ ] m00_0111 - Suggest "As far as Head Office is concerned, we're here to improve their public image."
+- [ ] m00_0156 - Suggest "Now that I see it in print, I keep thinking of all the things I could have done better..."
+- [ ] m00_0240 - Mismatched question tag. Suggested EN: Rejected. || You can make it walk on two legs, can't you?
+- [ ] m00_0318 - Restore the incredulous punctuation in "He is a criminal!?"
+- [ ] m00_0370 - Smooth Evely's fragmented list to "I couldn't care less what happens to anyone, whatever country they're from."
+- [ ] m00_0437 - Use "You make us fight with the odds stacked against us" for 不利な舞台で戦わせて.
+- [ ] m00_0467 - "Chika gives you a gold star♥" captures the playful ホメたげる♥ more naturally.
+- [ ] m00_0478 - Use "They're opening a pilot branch this summer!" for the trial branch.
+- [ ] m00_0483 - Use "They're opening a pilot branch this summer!" for the trial branch.
+- [ ] m00_0501 - Use "They're opening a pilot branch this summer!" for the trial branch.
+- [ ] m00_0509 - Use "They're opening a pilot branch this summer!" for the trial branch.
+- [ ] m00_0526 - Use "They're opening a pilot branch this summer!" for the trial branch.
+- [ ] m00_0530 - Use "They're opening a pilot branch this summer." for the trial branch.
+- [ ] m00_0533 - Use "This is a first for me..." to introduce the following disclosure about people outside her family.
+- [ ] m00_0540 - Use "They're opening a pilot branch this summer." for the trial branch.
+- [ ] m00_0548 - Use "They're opening a pilot branch this summer." for the trial branch.
+- [ ] m00_0552 - Use "They're opening a pilot branch this summer!" for the trial branch.
+- [ ] m00_0564 - Use "They're opening a pilot branch this summer." for the trial branch.
+- [ ] m00_0588 - Use "I'd rather turn to other companies only as a last resort."
+- [ ] m00_0592 - Use "For now, it's back to learning the ropes as an office lady."
+- [ ] m00_0617 - Change "send you a mail" to "send you an email".
+- [ ] m00_1329 - Use "But Christmas night is coming to an end, isn't it?" to avoid the repetitive opening.
+- [ ] m00_1354 - Integrate the detached address into Jeena's question. "I will do my best, so please watch me, Chief {NAME}, yes?"
+- [ ] m00_1357 - Integrate the detached address into Jeena's question. "Please watch me, Chief {NAME}, yes?"
+- [ ] m00_1380 - Keep Haruka addressing the Chief directly. "I'll pick out your present, Chief {NAME}. And you, Chief {NAME}, can pick out mine."
+- [ ] m00_1405 - "That's just your prejudice" is a calque. Use "That's an unfair assumption".
+- [ ] m00_1605 - Replace "do the pilot practice" with "Right. So we want you, {NAME}, to pick which idol will learn to pilot it."
+- [ ] m01_1225 - The closing apology reads awkwardly. Suggest "I'm sorry, especially after you were kind enough to ask me."
+- [ ] m01_1236 - "Please let me decline today" is overly literal. Suggest "I'm afraid I'll have to say no today."
+- [ ] m01_1294 - "Nature that's been torn down" is unnatural. Suggest "Once we destroy a natural habitat, we can't bring it back..."
+- [ ] m01_1306 - "Will you lend me your lap?" is a calque. Suggest "Can I rest my head in your lap?"
+- [ ] m01_1339 - Fix comma splice with "You wouldn't believe how few people there are."
+- [ ] m01_1384 - Fix comma splice with "I can't say why. I just have a feeling."
+- [ ] m01_1518 - Restore the hesitant reversal with "I'm all right... No, I'm not💧"
+- [ ] m01_1519 - Use "Please don't talk like Miki-chan💧" for more natural English.
+- [ ] m01_1613 - The fragment "Supervising us, too." reads awkwardly. Try "Supervising us is pretty tough, too, huh?"
+- [ ] m01_1622 - "And I haven't been shopping in forever, too" reads awkwardly. Try "And it's been forever since I went shopping..."
+- [ ] m01_1642 - Use "have you been waiting long?" for the natural concern behind 待ちました？
+- [ ] m01_1659 - Awkward second choice. Try "That's how it is when you're single".
+- [ ] m01_1677 - "This is where I get off" suggests a vehicle. Try "Well, I'd better head home."
+- [ ] m01_1808 - Third choice reads awkwardly. Try "Bet you'll get lost like a kid".
+- [ ] m01_1815 - Avoid "don't just never shrink". Try "But what if the crowds actually keep getting bigger?"
+- [ ] m01_1825 - "Whose eyes" is overly literal. Try "Honestly, whose opinion do you think I was worried about?"
+- [ ] m01_1915 - The reassurance sounds overly literal. Try "It's no sin to splurge on that!"
+- [ ] m01_1998 - "I'm a girl at that age" is awkward. Use "A girl my age wants to dress up at least a little, you know."
+- [ ] m02_2030 - "Please let me decline" is overly literal. Use "I am very sorry, but I must decline."
+- [ ] m02_0036 - "If we stay tired" is awkward. Use "If we do not get enough rest, we will feel it tomorrow, yes?"
+- [ ] m02_0056 - 意外に expresses surprise. Use "Heehee, I did not know you were so shy!"
+- [ ] m02_0096 - Second choice sounds unnatural. Use "I've never been to a beach abroad".
+- [ ] m02_0149 - Awkward literal greeting. Use "Thank you for all your hard work today."
+- [ ] m02_0159 - Simplify the double negative to "Do you really think we should come here so often? We were here only the other day."
+- [ ] m02_0167 - Third choice is a calque. Use "Feel like a kid again, huh?"
+- [ ] m02_0171 - Match the revised choice with "Like a child again... || So I still remember what that feels like. Somehow, that is a relief."
+- [ ] m02_0175 - Use "Hmm, that is a rather vague answer..." to convey her suspicion.
+- [ ] m02_0180 - Replace the unclear trade-off with "But Didacty sacrifices speed || for better balance and durability, so it cannot be helped."
+- [ ] m02_0209 - Remove "too" to avoid implying the Chief is also half Japanese.
+- [ ] m02_0286 - Replace "because I can move my body" with "because I can get more exercise."
+- [ ] m02_0333 - "Please excuse me here" is an awkward farewell. Use "I must say goodbye here."
+- [ ] m02_0454 - "I would not call it a trade" sounds transactional. Use "It would hardly make up for it, but..."
+- [ ] m02_0490 - "Staff" is collective. Use "Just what we are, boss and employee" for the second choice.
+- [ ] m02_0522 - Avoid the tautology about cleaning. Use "The bay is only this clean because of human intervention."
+- [ ] m02_0531 - "Being here with you is one" is awkward. Distinguish her first visit with the Chief from her first visit to this pool.
+- [ ] m02_0538 - Use "training program" for the spoken reference to 訓練メニュー.
+- [ ] m02_0548 - "If I stay too tired" is unnatural. Use "If I am still tired tomorrow, it will affect my work."
+- [ ] m02_0566 - Replace "I do not want to stay tired" with "I want to be well rested."
+- [ ] m03_0010 - "Only just on the line" is awkward. Use "That said, we're barely on track to meet it."
+- [ ] m03_0048 - "Have the say over" should be "have the final say on".
+- [ ] m03_0063 - "As a reference for the future" is a calque. Use "At least we'll know what to expect next time."
+- [ ] m03_0086 - Render the maxim naturally as "It's people who keep a company running, not the other way around."
+- [ ] m03_0122 - Use "And here's who we hired..." to introduce either one name or several.
+- [ ] m03_0134 - "Wants G.E.O.?" risks suggesting acquisition. Use "wants to work with G.E.O.?"
+- [ ] m03_0135 - "They want G.E.O.?" risks suggesting acquisition. Use "They want to work with G.E.O.?"
+- [ ] m03_0199 - Use "after we formed that business alliance" for the awkward "after we signed that partnership."
+- [ ] m04_0049 - Clarify the double "it" with "even knowin' that, I can't get my heart to listen."
+- [ ] m04_0083 - Use "You're working on your day off too, President!?" for more natural word order.
+- [ ] m04_0103 - "I already knew if it suited me or not" sounds mechanical. Try "Deep down, I knew how it looked on me."
+- [ ] m04_0175 - "Don't hire" sounds incomplete in spoken dialogue. Try "No. She's not right for G.E.O."
+- [ ] m04_0199 - "Let you off with this much for today" is a calque. Try "I'll let you off with a warning this time."
+- [ ] m04_0298 - "Everything she's been up to now was denied" is awkward and ambiguous. Try "It's like being told everything she thought she was was a lie."
+- [ ] m04_0310 - Make the distinction explicit with "Awards and ability aren't the same."
+- [ ] m04_0316 - Normalize the nine-dot pause to three dots.
+- [ ] m04_0319 - Normalize the nine-dot pause to three dots.
+- [ ] m04_0344 - Replace the awkward scandal and mercy metaphors with "G.E.O. now faces a potential scandal" and "The least I can do is dismiss her and leave it at that."
+- [ ] m04_0354 - Normalize the six-dot pause to three dots.
+- [ ] m04_0372 - Consider "G.E.O. isn't careless enough to let reporters uncover our internal affairs with a little digging."
+- [ ] m04_0415 - Use "Which of them do I truly..." for the unfinished thought.
+- [ ] m04_0420 - Normalize the nine-dot pause to three dots.
+- [ ] m04_0423 - Separate the prolonged silence from "...I will go back." with a page break and normalize the ellipsis.
+- [ ] m04_0425 - Normalize the six-dot pause to three dots.
+- [ ] m04_0433 - Normalize the six-dot pause to three dots.
+- [ ] m04_0465 - Consider "Just for a little while... Please... let me lean on you..." to convey emotional support.
+- [ ] m05_0052 - "Power mine up" suggests switching it on. Use "Even if you upgrade mine, I'm not sure I could make the most of it."
+- [ ] m05_0101 - Replace "It's the middle of working hours!" with "It's the middle of the workday!"
+- [ ] m05_0163 - "They went through a dummy" is unclear. Use "They used an intermediary."
+- [ ] m05_0217 - Replace the awkward second page with "And yet we hold confidential information concerning your company, given your support for our development..."
+- [ ] m05_0236 - "For today..." is awkward before the farewell. Try "Well, that's it for today..."
+- [ ] m05_0249 - "A copy of the media data" is a calque. Try "a copy of the news report."
+- [ ] m05_0272 - "Just as the planner calculated" sounds mechanical. Try "Just as whoever planned this intended."
+- [ ] m05_0357 - The farewell acknowledges leaving first without specifying tomorrow. Try "I'll be heading out now!"
+- [ ] m05_1154 - "Is your injury all right?" is awkward. Try "How's your injury healing?"
+- [ ] m05_1161 - "Got myself more pressure" is unidiomatic. Try "Shoot, I might've just put more pressure on myself."
+- [ ] m06_0033 - "Loosen your shoulders" is overly literal. Use "There's no need to be so tense. Just relax."
+- [ ] m06_0066 - "Thrown a written demand at" sounds overly literal. Use "They've issued the prefectural governor a written demand to halt construction."
+- [ ] m06_0658 - "Take the last resort" is unidiomatic. Use "The protest group says it has one last resort if its demands aren't met."
+- [ ] m06_0193 - Make the anger behind the horns idiom explicit with "Bet Kiku-Chiefy's so mad he's sprouted horns by now!"
+- [ ] m06_0196 - First choice sounds stiff. Suggest "What are you going on about...?"
+- [ ] m06_0248 - Use "Route 1 takes the shortest possible path to the site." for the first page.
+- [ ] m06_0316 - Replace "It's how the strength's designed, can't be helped." with "Had to build 'em that way to keep 'em strong."
+- [ ] m06_0387 - Replace the redundant overnight description with "Apparently fans have been camped out around Carillon Dome since yesterday."
+- [ ] m06_0431 - Replace the awkward passive construction with "How do you feel about the formation of the Idol Squad, Chief {NAME}?"
+- [ ] m06_0437 - Avoid mixing "bubbling up" and "sinking in." Use "And once that really started sinking in, I got nervous, so, so nervous..."
+- [ ] m06_0444 - Recast the unmarked embedded question as "When I think about what might happen if I make a mistake, I do not know what to do..."
+- [ ] m06_0937 - Replace "operation meeting" with "mission briefing".
+- [ ] m06_0949 - Use "I must ask that you refrain from looking inside under any circumstances" for natural corporate formality.
+- [ ] m06_0667 - Drop the article before Science City.
+- [ ] m06_0780 - Use "So we just have to get out there and keep searching, right?" to smooth the syntax.
+- [ ] m06_0654 - Replace the awkward final sentence with "You'll be working under some pretty tough conditions, but do your best."
+- [ ] m06_0850 - Use "...What on earth happened here?" for a more natural, subdued Michiru.
+- [ ] m06_0870 - Use "But is this not beyond G.E.O.'s responsibilities?" to retain Aoi's formal register.
+- [ ] m06_1054 - Use "Hashiguchi-kun, keep track of their movements at all times and back them up." to avoid the loanword calques.
+- [ ] m06_0999 - それしかねぇよ！ means "That's all we can do!" Preserve the sense of having no other option.
+- [ ] m06_1072 - Restore the drawn-out exasperation of またぁ⁉ with "Agaaain!?"
+- [ ] m06_1076 - "Still locked by its protection" is redundant. Use "the Imperial's system lock is still in place."
+- [ ] m06_1080 - "It isn't anything..." is awkward. Use "Why today? It's just an ordinary... Oh!?"
+- [ ] m06_1707 - "Both..." reads as the unrelated word. Use "Roger. Oh, and something's been bother..."
+- [ ] m07_0015 - Second choice reads unnaturally. Use "Sorry. That came out wrong."
+- [ ] m07_0024 - "The me who couldn't trust anyone" is a calque. Use "Maybe I can change... Maybe I can learn to trust someone..."
+- [ ] m07_0057 - Recast the second page as "For the first time, I realized I'm so much happier with someone I care about than I am alone."
+- [ ] m07_0158 - Use "Kinda feel bad havin' the day off when you had to work."
+- [ ] m07_0183 - Use "'Cause you're one unusual guy, Chief {NAME}." to preserve the teasing callback naturally.
+- [ ] m07_0190 - Avoid "Like a van like that." Use "No kiddin'. There's no way that van can handle sand..."
+- [ ] m07_0191 - Remove one extra standalone ellipsis page. The Japanese has two.
+- [ ] m07_0243 - Second choice sounds dismissive. Use "Tricky. We can't use robots at sea."
+- [ ] m07_0263 - "For once" loses the sense of returning to an activity after a while. Suggest "All right, it's been a while since I timed myself..."
+- [ ] m07_0441 - The third choice has an awkward double negative. Suggest "There's gotta be something here."
+- [ ] m08_0012 - "It depends on the effort" is awkward. Use "But I think it depends on how hard I try."
+- [ ] m08_0176 - Replace the calque with "You think what works for you works for everyone else."
+- [ ] m08_0188 - "Dragging everyone around" sounds literal. Use "Quit expecting everyone to work around you."
+- [ ] m08_0195 - Use "Head a different way from Dai" for the first choice.
+- [ ] m08_0236 - Use "But if you keep this up, I'll have a hard time believing you meant it."
+- [ ] m08_0245 - Use "There's time. Give it some thought."
+- [ ] m08_0434 - Use "... || Stupid..." to follow the ellipsis convention and preserve the trailing pause.
+- [ ] m08_0490 - Replace the second choice with "Does the attack ring a bell?" for natural English.
+- [ ] m08_0562 - Replace "The price for that doesn't come cheap." with "There's a steep price to pay for that."
+- [ ] m08_0619 - "If your hands are free" is too literal. Use "If you have a moment, could you help me tend the herbs?"
+- [ ] m08_0631 - "Again from tomorrow" is awkward. Use "Let us give it our best again tomorrow, yes?"
+- [ ] m09_0106 - Replace the dangling "Saying it in that strange way..." with "Why did you say my name like that...?"
+- [ ] m09_0139 - "You frivolous fool!" sounds theatrical. Try "Don't make it sound so easy, you show-off!"
+- [ ] m09_0218 - The second choice should reassure Aoi more naturally. Try "I'd say you're plenty attractive".
+- [ ] m09_0242 - Use fishing terminology for the approaching bite. Try "...I feel a nibble..."
+- [ ] m09_0344 - The disaster idiom reads literally. Try "Disasters can strike anywhere, anytime."
+- [ ] m09_0404 - Unnecessarily nested phrasing. Try "We didn't use to have to come all the way out here to see them..."
+- [ ] m09_0432 - The isolated "This, too" weakens the callback. Try "...Maybe I just sort of feel like it, too?"
+- [ ] m09_0572 - "This time, too" ambiguously suggests repeating last year's destination. Try "I went to the beach last year, so this year I'm going to the mountains, just like you."
+- [ ] m09_0584 - "This year as well" ambiguously suggests repeating last year's destination. Try "I did not want to visit the same place twice in a row, so you and I are both going to the mountains this year."
+- [ ] m09_0655 - Replace the second choice with "Sorry, I'm heading home now."
+- [ ] m09_0696 - Replace "The me from before would have..." with "The old me would have..."
+- [ ] m09_0709 - Replace "I'd like to do everything we can" with "I'd like to do everything I can."
+- [ ] m09_0713 - "Weird story" is too literal. Try "When ya really think about it, it makes no sense, does it?"
+- [ ] m09_0842 - Use "The god of machines always answers a mechanic's prayers!" for the unnatural "never lets down a mechanic's prayer."
+- [ ] m10_0030 - Use "At that price, I can't very well say, "I like it, so I'll just buy it!"" to avoid "a price where."
+- [ ] m10_0041 - Use "But it's so precious, I may never bring myself to use it..." to clarify why she hesitates to use the gift.
+- [ ] m10_0064 - Use "But it really does worry me, you know." for Haruka's personal concern.
+- [ ] m10_0106 - Use "Are you free on your next day off, Chief {NAME}?" to restore the missing possessive.
+- [ ] m10_0150 - "Thank you for the whole day today" is awkward. Use "Thank you for spending the day with me."
+- [ ] m10_0168 - "I will be depressed about it later" sounds unintentionally comic. Use "I can feel bad about it later. For now, let us get back to base."
+- [ ] m10_0715 - "Show a very tired face" is a calque. Use "Because sometimes you look so very tired."
+- [ ] m10_0187 - Smooth the mechanical invitation to "I am sorry to keep asking for your help. || Shall we have dinner on the way home, as usual?"
+- [ ] m10_0190 - Clarify the modest qualification with "It is only a small thank-you for helping me today, but I will show you around, yes?"
+- [ ] m10_0720 - "Answers my voice" is unnatural. Use "I'll keep trying. Until Evely answers me..."
+- [ ] m10_0290 - The needle metaphor is muddled. Use "To pull it off, your aim's gotta be dead-on, like shootin' through the eye of a needle."
+- [ ] m10_0295 - "Those eyes don't believe me" is overly literal. Use "Nah, I can see it in your eyes! Ya don't believe me one bit! That does it, you're gonna see my skills for yourself!"
+- [ ] m10_0356 - Awkward tense combination. Use "I feel bad since you came all this way, but..."
+- [ ] m10_0736 - "The looks" is unnatural here. Use "I'll show you our outfits weren't the only thing we worked hard on."
+- [ ] m10_0364 - Stiff phrasing for Kumiko. Use "With your job, you could've gotten called away at any minute."
+- [ ] m10_0803 - Literal workplace farewell. Use "Good work today. If you'll excuse me, I have something to take care of."
+- [ ] m10_0823 - "My mom's my ideal, you see" sounds stiff. Use "My mom's the kind of person I want to be."
+- [ ] m10_0848 - Redundant "in there inside ya." Use "So Unit 1's engine's inside ya, huh..."
+- [ ] m10_0884 - "The top idol's throne" is a calque. Try "I'm serious! You could make it all the way to the top!"
+- [ ] m11_0171 - "Are your injuries all right?" sounds unnatural. Try "How are you feeling now?"
+- [ ] m11_0010 - "But so they did report on it" is awkward. Try "No. So they did cover it... I thought they might."
+- [ ] m11_0061 - "Even for them" suggests unexpected speed. Try "Oh? Quick as ever, I see."
+- [ ] m11_0130 - Avoid the repeated "big" with "And with a client that size, this is a major success for us."
+- [ ] m11_0062 - "The wonders of Mother Nature" sounds appreciative in a disaster scene. Suggest "That's the power of nature for you."
+- [ ] m11_0067 - "Somewhere in us" is unnatural. Suggest "Deep down, we'd let our guard down."
+- [ ] m11_0154 - "Society wasn't thrown into needless confusion" is stiff. Suggest "we avoided causing a public panic."
+- [ ] m11_0100 - "They were driven off safely" has an ambiguous referent. Suggest "I'm just glad our people drove them off without getting hurt."
+- [ ] m11_0267 - "The truth cannot be glimpsed from outside" is overly literal. Suggest "From out here, there's no telling what really happened."
+- [ ] m11_0271 - Use clearer broadcast English: "In the wrong hands, it could be a deadly weapon. Some are calling for the Earth Defenders to be held accountable for failing to keep it secure."
+- [ ] m11_0266 - "Bow our heads to the courage" is a calque. Suggest "We can only admire the courage of those who faced terrorists in robots built for disaster relief."
+- [ ] m11_0303 - Use "They turned out really well, didn't they?" to maintain continuity with the two sculptures.
+- [ ] m11_0309 - Use "They really did turn out well, though." for the same plural continuity.
+- [ ] m11_0375 - "You're more than welcome" sounds like a response to thanks. Use "Of course, we'd love to!"
+- [ ] m11_0435 - "Ka-chiiing" suggests a cash register. Use "ka-CLAAANG!!" for the metallic transformation sound.
+- [ ] m11_0515 - Replace "the truth cannot be glimpsed from outside" with "there's no way to tell from outside what really happened."
+- [ ] m11_0522 - Use "Her reason is that we weren't as {color3}well equipped{color0} as she'd thought." Equipment itself cannot naturally be described as well stocked.
+- [ ] m20_0015 - The Japanese only says Yabe was bleeding. Remove the unsupported detail about blood running down his face.
+- [ ] m20_0017 - Use "behind the scenes" for the awkward "where we don't see it."
+- [ ] m20_0217 - Stretch the vowel instead of the consonant in "It's teeerrible!!"
+- [ ] m20_0604 - "Are your injuries all right?" sounds unnatural. Use "Yabe-san? How are your injuries?"
+- [ ] m20_0605 - "Is your injury all right?" sounds unnatural. Use "Yabe-san!? How's that injury of yours?"
+- [ ] m21_0120 - Awkward broadcast phrasing. Suggest "G.E.O. was first on the scene. Rescuing the truck will be..."
+- [ ] m21_0500 - Literal duplication sounds unnatural. Suggest "What's going on!?"
+- [ ] m22_0009 - Keep the cooking metaphor idiomatic: "Now then. What shall we cook up for this car?"
+- [ ] m23_0214 - Use "could still be operational" for the fire suppression system.
+- [ ] m23_0224 - Use "We'll have to hope the other one works..."
+- [ ] m23_0227 - Use "It's broken... All we can do now is hope the next one works..."
+- [ ] m23_0231 - Use "This fire suppression system still works!" and retain the existing pauses.
+- [ ] m23_0709 - Normalize the nine periods to ... while retaining the page break.
+- [ ] m24_0153 - Use "still in a standoff" and "aren't having much luck talking them down" for the two overly literal expressions.
+- [ ] m24_0155 - Replace "start the persuasion" with "start talking them down".
+- [ ] m24_0178 - Replace "That is the judgment from above" with "That is what my superiors have decided."
+- [ ] m24_0185 - Replace "even if the persuasion fails" with "even if we can't talk them down".
+- [ ] m24_0188 - Replace "This is not a very good atmosphere" with "Things seem rather tense."
+- [ ] m24_0622 - "Please do" is disconnected after Miki's acknowledgment. Use "My apologies, Miki-san. I am counting on you."
+- [ ] m24_0675 - "I got praised!" sounds literal. Use "Eheheh! He said I did great!"
+- [ ] m24_0826 - "Leave the persuading of the protesters to me" is cumbersome. Use "Chief Kikuuchi, may I handle the negotiations with the protesters? || I will try to persuade them."
+- [ ] m24_0902 - Replace "for your share too" with "for both of us".
+- [ ] m24_0911 - Make Nakata's request explicit. "Nakata-san from the police asked us to destroy the bridge, didn't he?"
+- [ ] m24_1022 - Use "Haruka-san, try to relax a little." for the idiom.
+- [ ] m24_1028 - Second choice should read "We've been briefed on the situation".
+- [ ] m24_1037 - Use "We've been briefed on the situation." instead of "We've heard the circumstances."
+- [ ] m24_1092 - First choice should read "Even protesters need manners".
+- [ ] m24_1093 - Use "Even protesters need to mind their manners!"
+- [ ] m24_1120 - Preserve the sit-in reference with "A sit-in out here isn't gonna solve anything."
+- [ ] m24_1137 - Use "They simply felt too strongly for us to change their minds."
+- [ ] m24_1173 - Second choice should read "We have heard what happened".
+- [ ] m24_1207 - Restore Jeena's uncertainty with "I believe they intend to sacrifice themselves."
+- [ ] m24_1229 - Use "Take it easy, now." to avoid the unintended double meaning.
+- [ ] m24_1261 - Use "Why aren't you still trying to talk them down?"
+- [ ] m24_1262 - Use "Continuing this standoff will accomplish nothing."
+- [ ] m24_1266 - Use "If these talks drag on" for natural spoken English.
+- [ ] m24_1302 - Use "worked a miracle" instead of "made a miracle."
+- [ ] m24_1324 - Use "I'm sorry. It seems {color3}I couldn't persuade them{color0}."
+- [ ] m24_1350 - Use "I am sorry. It seems I could not persuade them."
+- [ ] m24_1363 - Use "I apologize. Negotiations have failed..."
+- [ ] m24_1388 - Use "I'm sorry. It seems I couldn't persuade them."
+- [ ] m24_1397 - Use "I apologize. Negotiations have failed."
+- [ ] m24_1418 - Use "It is a shame the negotiations failed, but you did well."
+- [ ] m24_1704 - Use "I'm the one talking them down, right?"
+- [ ] m24_1708 - Use "It is all right to start talking to them, yes?"
+- [ ] m24_1712 - Use "May I begin negotiations?"
+- [ ] m24_1762 - Replace "Looks like this persuasion might work out." with "Looks like we might just talk them into it."
+- [ ] m24_1776 - Replace "It seems that quick-witted CD plan did the trick." with "It seems your quick thinking with those CDs paid off."
+- [ ] m25_0057 - Replace the second page with "Every little effort adds up. It'll pay off in the end."
+- [ ] m25_0185 - Add "have" before "a nice cold beer" to avoid awkward verb sharing.
+- [ ] m25_0199 - "All we can do is what we can" is tautological. Use "we can only do our best."
+- [ ] m25_0206 - "I'll do my best, as far as I can" is redundant. Use "I'll give it everything I've got."
+- [ ] m25_0218 - "I was only saying it" sounds translated. Use "I was just saying..."
+- [ ] m25_0228 - "I was only saying it" sounds translated. Use "I was just saying..."
+- [ ] m25_0243 - Use "I was only kidding, that's all" for Dai's embarrassed retreat.
+- [ ] m25_0246 - Use "I wasn't serious" instead of "I was just saying it."
+- [ ] m25_0249 - Use "I was only kidding, okay?" instead of "I was just saying it, okay?"
+- [ ] m25_0253 - Use "I was only kidding" instead of "I was just saying it."
+- [ ] m25_0462 - "No crying forever!" is unnatural. Use "C'mon, enough crying!"
+- [ ] m25_0513 - The second child's gender is unspecified. Use "That's the spirit." instead of "What a good boy."
+- [ ] m25_0515 - The second child's gender is unspecified. Use "Very good." instead of "Good boy."
+- [ ] m25_0517 - The second child's gender is unspecified. Use "Well done." instead of "Good boy."
+- [ ] m25_0594 - "Is your injury all right?" is awkward. Use "How is your leg?"
+- [ ] m25_0658 - "Problem fairy statue" misreads the identifying sense of 問題の. Use "So that's the fairy statue everyone's talking about."
+- [ ] m25_0742 - "My ears are ringing somehow" sounds unnatural. Drop "somehow."
+- [ ] m25_0752 - "That's Aoi, you get it" switches awkwardly between third and second person. Use "I knew you'd understand, Aoi."
+- [ ] m26_0042 - Buildings come down or collapse. Use "Another building just came down..."
+- [ ] m26_0055 - Awkward idiom and unnecessary "too." Use "Now we've got Unit 2 right where we want it."
+- [ ] m26_0143 - "We did the tricking first" is a calque. Use "Well, we tricked you first, so I can't complain..."
+- [ ] m26_0161 - Use "Why are you stopping me!?" for the immediate protest.
+- [ ] m26_0242 - Use "She's with Ofira Carna!" to clarify organizational membership.
+- [ ] m26_0852 - Drop "all" from "You all did wonderful work today, everyone."
+- [ ] m26_0857 - Use "our opponent identified herself as Evely" instead of "the other side called herself Evely."
+- [ ] m27_0055 - Restore the surprised question in the opening with "Oh, no!?"
+- [ ] m27_0066 - "We were just now stuck here" is awkward. Use "We'd just gotten stuck here."
+- [ ] m27_0132 - Replace "We need to hurry the rescue" with "We need to get them out fast."
+- [ ] m27_0148 - "I just wrecked one" points back to the parking lot. Use "I just wrecked a car."
+- [ ] m27_0152 - Use "I've damaged a car" for collision damage.
+- [ ] m27_0154 - Use "I have damaged a car" for collision damage.
+- [ ] m27_0188 - Restore Chika's stretched alarm with "Oh, nooo!! {NAME}-Chiefy's gone!"
+- [ ] m27_0210 - Use "I have the building's entrance in sight" for natural radio English.
+- [ ] m28_0501 - "I'm on the rescue" is unidiomatic. Use "Found somebody down, sir! I'm gettin' 'em out right now!"
+- [ ] m28_0112 - Avoid "planted in the plant" by using "Next, we {color3}search for the bombs{color0} hidden inside the plant."
+- [ ] m28_0202 - Evely is surprised Jeena is still there. Use "Jeena... Still hanging around with the likes of G.E.O.?"
+- [ ] m28_0254 - Remove the unsupported "I hear". Use "Unit 2 can crouch at long last. Might we perform rescues with it now?"
+- [ ] m28_0275 - Make the completed handoff explicit with "I've got the injured now. Leave the rest to me."
+- [ ] m29_0075 - Restore Aoi's confirmation question with "So that is why we must stop it before sunrise, correct?"
+- [ ] m29_0113 - Use "Here I go!!" for activating the crane rather than "I'm going!!"
+- [ ] m29_0135 - Replace the literal fragment "With this...!!" with "This should do it!!"
+- [ ] m29_1002 - Smooth the double negative to "I know you're capable of judging that."
+- [ ] m29_1004 - Use "Now ya gotta hit it with the sticky trap all over again!" while retaining the color codes.
+- [ ] m30_0091 - Restore the fire in 爆発炎上 with "goes kaboom and bursts into flames!"
+- [ ] m30_0105 - Replace "Just how much speed is it putting out?" with "Just how fast is it going?"
+- [ ] m30_0138 - Replace "Any squad with free hands" with "Any available squad".
+- [ ] m31_0008 - Awkward syntax. Use "At least, huh. So it's up to us to keep searching once we get there, right?"
+- [ ] m31_0035 - Replace "Finding people inside a landslide" with "Finding people buried under all that debris".
+- [ ] m31_0105 - Replace "C'mon, let's get out there and rescue like crazy!" with "C'mon, let's get out there and save some lives!"
+- [ ] m31_0144 - Replace "I'm so glad you stayed alive" with "I'm so glad you made it".
+- [ ] m32_0015 - Replace the redundant "the new one that's gonna be developed" with "the new robot they're planning to build!"
+- [ ] m32_0069 - Stretch "maaade" instead of "pooint" to avoid an unintended pronunciation.
+- [ ] m32_0079 - Clarify the second choice as "Keep Squad 1 in ambush on the bridge" to retain the causative.
+- [ ] m32_0158 - Use "Yes, I believe my aim was correct, but..." for more natural, careful English.
+- [ ] m34_0029 - Replace "gorge themselves on sleep" with "sleeping their lives away" to preserve Evely's contempt naturally.
+- [ ] m34_0050 - Use "Squad 2 at the underground power plant. Commencing the investigation."
+- [ ] m35_0006 - Use "Fans are lining up overnight for tomorrow's last concert! Now there's a pleasant surprise." for the opening page.
+- [ ] m35_0058 - Replace "Coming here changed me, and this is what the me of today does." with "Coming here changed me. This is what I'd do now."
+- [ ] m36_0000 - Drop "the" before Boso New City.
+- [ ] m36_1076 - Use "According to Wells, the Imperial's system is still locked."
+- [ ] m36_0005 - "Next instructions" is unnatural. Use "Awaiting orders."
+- [ ] m36_0011 - 大所帯 means a sizable group here. Use "Whoa... That's quite a crowd they've got there..."
+- [ ] m36_0115 - Restore Kumiko's drawn-out delivery with "...That's so weeeird... I feel like we're forgetting something..."
+- [ ] m36_0154 - Avoid the cumbersome double negative with "I thought that thing couldn't move!?"
+- [ ] m36_0181 - "Your persistence beat me" sounds stiff. Try "You certainly wore me down."
+- [ ] m36_1568 - "Sweet nonsense" softens Evely's contempt. Consider "You can't. Not you... || Not while you still cling to that naive drivel!"
+- [ ] x9c508 - Use "Cannot remove" for natural equipment restriction wording.
+- [ ] x9c518 - Use "or change it." to complete the preceding fragment.
+- [ ] x9c5ac - Use "Requirements not met." for the deployment condition.
+- [ ] x9c5ec - Use "Requirements met." to match the failure message.
+- [ ] m98_0014 - Use "Swap attachments to detect" for physical equipment.
+- [ ] m99_0033 - Replace the literal idiom with "You need to stay healthy in this line of work."
+- [ ] m99_0041 - Restore Miki's playful delivery with "When we roll out, I'm counting on youuu♪"
+- [ ] m99_0136 - Use "Swap attachments to detect / all kinds of things" to match m98_0014.
