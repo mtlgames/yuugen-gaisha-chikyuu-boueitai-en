@@ -13,7 +13,7 @@ m98_0010	MESS.MPD	c40168	static	736		対大型車両用のネズミ取り　　�
 m98_0011	MESS.MPD	c4018c	static	736		圧力センサーで作動する　　　　　	Set off by pressure sensor
 m98_0012	MESS.MPD	c401b0	static	736		バッテリー式の大型電磁石　　　　	Big battery electromagnet
 m98_0013	MESS.MPD	c401d4	static	736		金属兵器の動きを止める　　　　　	Stops metal weapons cold
-m98_0014	MESS.MPD	c401f8	static	736		オプションの付け替えで、　　　　	Swap its options to detect
+m98_0014	MESS.MPD	c401f8	static	736		オプションの付け替えで、　　　　	Swap attachments to detect
 m98_0015	MESS.MPD	c4021c	static	736		あらゆる物が感知できる　　　　　	all kinds of things
 m98_0016	MESS.MPD	c40240	static	736		煙で視界をさえぎり、　　　　　　	Blocks vision with smoke
 m98_0017	MESS.MPD	c40264	static	736		移動不可能にする　　　　　　　　	to prevent movement

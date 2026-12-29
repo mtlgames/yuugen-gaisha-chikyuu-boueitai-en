@@ -21,7 +21,7 @@ m29_0071	MESS.MPD	3a22f4	mess	745	3a011c	{color3}ハシ{color0}{n}「演習用�
 m29_0072	MESS.MPD	3a23b2	mess	745	3a0120	{color3}ハルカ{color0}{n}「じゃあ{n}　ここで止められなかったら{n}　新都市に向かってしまうの⁉{end}	Then if we can't stop it here, it will head for the New City!?
 m29_0073	MESS.MPD	3a2402	mess	745	3a0124	{color3}ミキ{color0}{n}「朝までに止めないと{n}　新都市に行ってしまうの⁉{n}{end}	If we don't stop it by morning, it'll go to the New City!?
 m29_0074	MESS.MPD	3a2440	mess	745	3a0128	{color3}ジーナ{color0}{n}「朝までに止めなければ{n}　新都市に向かって{n}　しまうのですネ？{end}	If we do not stop it by morning, it will head for the New City, yes?
-m29_0075	MESS.MPD	3a248c	mess	745	3a012c	{color3}アオイ{color0}{n}「だから、陽が昇る前に{n}　止めなくては{n}　ならないのですね？{end}	So that is why we must stop it before the sun rises.
+m29_0075	MESS.MPD	3a248c	mess	745	3a012c	{color3}アオイ{color0}{n}「だから、陽が昇る前に{n}　止めなくては{n}　ならないのですね？{end}	So that is why we must stop it before sunrise, correct?
 m29_0076	MESS.MPD	3a24d6	mess	745	3a0130	{color3}ミチル{color0}{n}「……陽が昇るまでに止めないと{n}　新都市に移動してしまうのね。{n}{end}	...If we don't stop it before sunrise, it moves on the New City.
 m29_0077	MESS.MPD	3a2524	mess	745	3a0134	{color3}ユカリ{color0}{n}「じゃあ、朝日までに止めなきゃ{n}　新都市に行っちまうのか⁉{n}{end}	So if we don't stop it by sunup, it's gonna head for the New City!?
 m29_0078	MESS.MPD	3a256e	mess	745	3a0138	{color3}クミコ{color0}{n}「じゃあ、朝までに止めなきゃ{n}　新都市に行っちゃうって事？{n}　冗談じゃないわよ！{end}	So if we don't stop it by morning, it goes to the New City? You have GOT to be kidding me!
@@ -63,7 +63,7 @@ m29_0201	MESS.MPD	3a3242	mess	745	3a0324	{color3}リュウ{color0}{n}「スイ�
 m29_0202	MESS.MPD	3a326e	mess	745	3a0328	{color3}タカ{color0}{n}「よっしゃ！！{n}　スイッチィ！{n}{end}	Splendid!! The switch!
 m29_0203	MESS.MPD	3a329a	mess	745	3a032c	{color3}クロ{color0}{n}「スイッチっス！{n}　来たっス！！{n}{end}	There's the switch, Chief! I made it!!
 m29_0204	MESS.MPD	3a32c8	mess	745	3a0330	{color3}ダイ{color0}{n}「スイッチだ！{n}　よし！{n}{end}	The switch! All right!
-m29_0113	MESS.MPD	3a32ee	mess	745	3a01c4	{color3}ハルカ{color0}{n}「来たわ！{n}　行きます！！{n}{end}	Here it comes! I'm going!!
+m29_0113	MESS.MPD	3a32ee	mess	745	3a01c4	{color3}ハルカ{color0}{n}「来たわ！{n}　行きます！！{n}{end}	Here it comes! Here I go!!
 m29_0114	MESS.MPD	3a3318	mess	745	3a01c8	{color3}ミキ{color0}{n}「来たわ！{n}　行くよ！！{n}{end}	Here it comes! Let's go!!
 m29_0115	MESS.MPD	3a333e	mess	745	3a01cc	{color3}ジーナ{color0}{n}「来ました！{n}　行きマス！！{n}{end}	It is coming! Here I go!!
 m29_0116	MESS.MPD	3a336a	mess	745	3a01d0	{color3}アオイ{color0}{n}「目標接近！{n}　行きます！！{n}{end}	Target approaching! Commencing!!
@@ -90,7 +90,7 @@ m29_0209	MESS.MPD	3a36ba	mess	745	3a0344	{color3}ダイ{color0}{n}「これで�
 m29_0132	MESS.MPD	3a36e0	mess	745	3a0210	{color3}ハルカ{color0}{n}「捕まえたわよ！！{n}　えい！！{n}{end}	I've caught it!! Take that!!
 m29_0133	MESS.MPD	3a370e	mess	745	3a0214	{color3}ミキ{color0}{n}「捕まえたわ！！{n}　これで終わりよ！！{n}{end}	Gotcha!! And now it's over!!
 m29_0134	MESS.MPD	3a3742	mess	745	3a0218	{color3}ジーナ{color0}{n}「捕まえた！！{n}　止まりなさい！！{n}{end}	I caught it!! Stop right there!!
-m29_0135	MESS.MPD	3a3774	mess	745	3a021c	{color3}アオイ{color0}{n}「捕まえた！！{n}　これで！！{n}{end}	Captured!! With this...!!
+m29_0135	MESS.MPD	3a3774	mess	745	3a021c	{color3}アオイ{color0}{n}「捕まえた！！{n}　これで！！{n}{end}	Captured!! This should do it!!
 m29_0136	MESS.MPD	3a37a0	mess	745	3a0220	{color3}ミチル{color0}{n}「……終わりよ。{n}{end}	...It's over.
 m29_0137	MESS.MPD	3a37c0	mess	745	3a0224	{color3}ユカリ{color0}{n}「よっし！　捕まえたぜ！！{n}　これで終いだ！！{n}{end}	All right! Gotcha!! That's a wrap!!
 m29_0138	MESS.MPD	3a37fe	mess	745	3a0228	{color3}クミコ{color0}{n}「捕まえたわよっ！！{n}　コイツね⁉{n}{end}	I caught it!! It's this thing, right!?
@@ -117,7 +117,7 @@ m29_0354	MESS.MPD	3a4008	mess	745	3a0588	{color3}キク{color0}{n}「ふ、了�
 m29_1999	MESS.MPD	3a4068	mess	745	3a1f3c	{page}　ウェルズ社の無人戦略機動兵器{n}インディペンデントの試作機が{n}暴走を始めた。{n}　我々は、この無人兵器による{n}被害が拡大しないうちに{n}{color3}破壊、もしくは完全に機能停止{color0}{n}させなくてはならない。{n}{end}	A prototype of Independent, Wells' unmanned strategic mobile weapon, has gone out of control. We must {color3}destroy it or shut it down completely{color0} before the damage it causes can spread.
 m29_1000	MESS.MPD	3a412a	mess	745	3a0fa0	{color3}ハシ{color0}{n}「キク！　撤退しろ！{n}　それ以上任務続行は無理だっ！！{n}{end}	Kiku! Pull out! You can't continue the mission any longer!!
 m29_1001	MESS.MPD	3a416e	mess	745	3a0fa4	{color3}キク{color0}{n}「何を！{n}　まだだっ！まだやれる！！{n}{end}	What!? Not yet! We can still do this!!
-m29_1002	MESS.MPD	3a41a0	mess	745	3a0fa8	{color3}モトコ{color0}{n}「撤収しなさい。{n}　これは命令よ。{page}　引き時を知りなさい。{n}　冷静に現状を判断し、{n}　それに最も適った行動は何か。{page}　それがわからない{n}　あなたではないでしょう。{page}　ウェルズからも連絡があったわ。{n}　すでに搬入済みのプロトタイプ{n}　インディペンデントを{n}　ぶつけるそうよ。{page}　目標はそこにいる{n}　インディペンデントのみ。{n}　損害は甚大だけど、{n}　仕方ないと言っていたわ。{page}　これ以上そこにいても、{n}　ただの障害物にしか{n}　ならないのよ。{n}　もう一度言います。{page}　撤退しなさい。{n}{end}	Withdraw. That's an order. || Know when to pull back. Judge the situation calmly, and ask yourself what action suits it best. || You're not a man who can't see that. || Wells has contacted us, too. They'll be sending in another prototype Independent, one they've already delivered, to fight it. || Their only target is the Independent in front of you. The losses are enormous, but they said it can't be helped. || If you stay there any longer, you'll be nothing but an obstacle. I'll say it once more. || Withdraw.
+m29_1002	MESS.MPD	3a41a0	mess	745	3a0fa8	{color3}モトコ{color0}{n}「撤収しなさい。{n}　これは命令よ。{page}　引き時を知りなさい。{n}　冷静に現状を判断し、{n}　それに最も適った行動は何か。{page}　それがわからない{n}　あなたではないでしょう。{page}　ウェルズからも連絡があったわ。{n}　すでに搬入済みのプロトタイプ{n}　インディペンデントを{n}　ぶつけるそうよ。{page}　目標はそこにいる{n}　インディペンデントのみ。{n}　損害は甚大だけど、{n}　仕方ないと言っていたわ。{page}　これ以上そこにいても、{n}　ただの障害物にしか{n}　ならないのよ。{n}　もう一度言います。{page}　撤退しなさい。{n}{end}	Withdraw. That's an order. || Know when to pull back. Judge the situation calmly, and ask yourself what action suits it best. || I know you're capable of judging that. || Wells has contacted us, too. They'll be sending in another prototype Independent, one they've already delivered, to fight it. || Their only target is the Independent in front of you. The losses are enormous, but they said it can't be helped. || If you stay there any longer, you'll be nothing but an obstacle. I'll say it once more. || Withdraw.
 m29_1003	MESS.MPD	3a438c	mess	745	3a0fac	{color3}キク{color0}{n}「……{n}　どうかしていました。{page}　…総員{n}　現場から速やかに撤収。{n}　我々は最善を尽くしたんだ……{n}{end}	... I don't know what came over me. || ...All hands, clear the area at once. We did everything we could...
 m29_0999	MESS.MPD	3a43fc	mess	745	3a0f9c	{color3}キク{color0}{n}「そのスイッチをロボで{n}　動作させるのは難しい。{page}　その作業は別の隊員に任せて、{n}　インディペンデントに{n}　対応してくれ。{n}{end}	It'd be hard to work that switch with the robot. || Leave that job to another member, and deal with Independent.
-m29_1004	MESS.MPD	3a4484	mess	745	3a0fb0	{color3}ヤベ{color0}{n}「はずしおった！{page}　また{color3}トリモチ当てるとこから{n}　からやり直しや！{color0}{n}{end}	Ya missed! || Now ya gotta {color3}start all over from hittin' it with the sticky trap!{color0}
+m29_1004	MESS.MPD	3a4484	mess	745	3a0fb0	{color3}ヤベ{color0}{n}「はずしおった！{page}　また{color3}トリモチ当てるとこから{n}　からやり直しや！{color0}{n}{end}	Ya missed! || Now ya gotta {color3}hit it with the sticky trap all over again!{color0}

@@ -44,7 +44,7 @@ m26_0038	MESS.MPD	342d16	mess	746	340098	{color3}チカ{color0}{n}「また二�
 m26_0039	MESS.MPD	342d48	mess	746	34009c	{color3}チカ{color0}{n}「あ～あ、やっちゃった……{n}　もう⁉{n}　もっとうまく誘導してよぉ！！{end}	Awww, there it goes... Jeez!? Lead it along better than thaaat!!
 m26_0040	MESS.MPD	342d98	mess	746	3400a0	{color3}ユーリ{color0}{n}「ふふふっ{n}　また、1つ壊れた……{page}　あの規模から察するに{n}　しばらくみんなのお給料は{n}　出ないわね……{page}　ふふっ…うふふふふ……{n}{end}	Heheheh. There goes another one... || Judging by the size of it, no one will be getting paid for a while... || Heheh... Heh heh heh heh...
 m26_0041	MESS.MPD	342e2a	mess	746	3400a4	{color3}モトコ{color0}{n}「ユーリ💧{page}　あなた、向こうで休んでなさい。{n}　私1人で大丈夫だから。{n}　今のあなたがいると{n}　心臓に悪いわ💧{end}	Yuri💧 || Go lie down over there. I can manage by myself. Having you here like this is bad for my heart💧
-m26_0042	MESS.MPD	342ea6	mess	746	3400a8	{color3}チカ{color0}{n}「また、ビルが壊れ……{end}	Another building just broke...
+m26_0042	MESS.MPD	342ea6	mess	746	3400a8	{color3}チカ{color0}{n}「また、ビルが壊れ……{end}	Another building just came down...
 m26_0043	MESS.MPD	342ec8	mess	746	3400ac	{color3}チカ{color0}{n}「あ～あ……どうしよう💧{page}　……ま、いっか。{n}　今回はウチのせいじゃないよね♪{end}	Awww... What do we do💧 || ...Oh, well. This time it's not our fault, right♪
 m26_0044	MESS.MPD	342f22	mess	746	3400b0	{color3}キク{color0}{n}「これ以上{n}　破壊させるワケにはいかないぞ！{end}	We can't let it destroy any more than this!
 m26_0045	MESS.MPD	342f5a	mess	746	3400b4	{color3}モトコ{color0}{n}「お願い💧{n}　勘弁して……💧{end}	Please💧 Have mercy...💧
@@ -57,7 +57,7 @@ m26_0051	MESS.MPD	3430f2	mess	746	3400cc	{color3}チカ{color0}{n}「二号機�
 m26_0052	MESS.MPD	34312e	mess	746	3400d0	{color3}キク{color0}{n}「よし、第1部隊と第2部隊とで{n}　挟み撃ち。{page}　一号機で二号機を{n}　取り押さえるぞ！{end}	Good. Squad 1 and Squad 2, catch it in a pincer. || We'll seize Unit 2 with Unit 1!
 m26_0053	MESS.MPD	34318e	mess	746	3400d4	{color3}リュウ{color0}{n}「よし、これで挟み撃ちだな。{end}	All right, that's our pincer.
 m26_0054	MESS.MPD	3431b8	mess	746	3400d8	{color3}タカ{color0}{n}「これで挟み撃ちにすれば{n}　勝ったも同然ですな。{end}	With this pincer, victory is as good as ours, I dare say.
-m26_0055	MESS.MPD	3431f4	mess	746	3400dc	{color3}クロ{color0}{n}「これで二号機も{n}　我々の手の中ですね{end}	Now Unit 2 is in the palm of our hands too.
+m26_0055	MESS.MPD	3431f4	mess	746	3400dc	{color3}クロ{color0}{n}「これで二号機も{n}　我々の手の中ですね{end}	Now we've got Unit 2 right where we want it.
 m26_0056	MESS.MPD	343226	mess	746	3400e0	{color3}ダイ{color0}{n}「よっしゃ、これで挟み撃ちだ！{n}　勝ったも同然だぜ！{end}	All right, we got it in a pincer! This one's as good as won!
 m26_0057	MESS.MPD	343266	mess	746	3400e4	{color3}ハルカ{color0}{n}「これから{n}　挟み撃ちにするんですね？{n}　頑張らなきゃ。{end}	So now we catch it from both sides? I have to do my best.
 m26_0058	MESS.MPD	3432ac	mess	746	3400e8	{color3}ミキ{color0}{n}「さあ、これで逃げられないわ！{n}　覚悟しなさいよ！！{end}	There, now you can't get away! Better be ready!!
@@ -147,7 +147,7 @@ m26_0139	MESS.MPD	3446e2	mess	746	34022c	{color3}アオイ{color0}{n}「ジー�
 m26_0140	MESS.MPD	344720	mess	746	340230	{color3}クミコ{color0}{n}「おあいにく様。{n}　ここにはいないわよ{n}　待機中だもん。{end}	Too bad for you. She's not here. She's on standby, duh!
 m26_0141	MESS.MPD	344766	mess	746	340234	{color3}ユカリ{color0}{n}「ジーナは、いねぇよ。{n}　待機中だからな。{end}	Jeena ain't here. She's on standby.
 m26_0142	MESS.MPD	34479e	mess	746	340238	{color3}ミチル{color0}{n}「…待機中よ。{end}	...She's on standby.
-m26_0143	MESS.MPD	3447ba	mess	746	34023c	{color3}テロリスト{color0}{n}「ハハハッ！{n}　無駄足だったわけか！{page}　まぁ、だましたのは{n}　こっちが先だし{n}　文句は言えないな……{end}	Hahaha! So I came all this way for nothing! || Well, we did the tricking first, so I can't complain...
+m26_0143	MESS.MPD	3447ba	mess	746	34023c	{color3}テロリスト{color0}{n}「ハハハッ！{n}　無駄足だったわけか！{page}　まぁ、だましたのは{n}　こっちが先だし{n}　文句は言えないな……{end}	Hahaha! So I came all this way for nothing! || Well, we tricked you first, so I can't complain...
 m26_0144	MESS.MPD	344830	mess	746	340240	{color3}キク{color0}{n}「観念したか？{end}	Ready to give up?
 m26_0145	MESS.MPD	34484a	mess	746	340244	{color3}テロリスト{color0}{n}「だから{n}　アンタ達は甘いってのさ。{end}	See, that's why you people are soft.
 m26_0146	MESS.MPD	344880	mess	746	340248	キャア！！{end}	Aaaah!!
@@ -165,7 +165,7 @@ m26_0157	MESS.MPD	3449a6	mess	746	340274	{color3}クロ{color0}{n}「許さな�
 m26_0158	MESS.MPD	3449c2	mess	746	340278	{color3}ダイ{color0}{n}「逃がすか！！{end}	You ain't gettin' away!!
 m26_0159	MESS.MPD	3449dc	mess	746	34027c	{color3}キク{color0}{n}「バカッ！！　撃つな！！{end}	You idiot!! Don't shoot!!
 m26_0160	MESS.MPD	344a00	mess	746	340280	{color3}リュウ{color0}{n}「……爆弾か。{n}　クソッ！！{end}	...The bomb, huh. Damn it!!
-m26_0161	MESS.MPD	344a2a	mess	746	340284	{color3}タカ{color0}{n}「菊内班長！！{n}　なんで、止めるんです！！{end}	Chief Kikuuchi!! Why do you stop me!?
+m26_0161	MESS.MPD	344a2a	mess	746	340284	{color3}タカ{color0}{n}「菊内班長！！{n}　なんで、止めるんです！！{end}	Chief Kikuuchi!! Why are you stopping me!?
 m26_0162	MESS.MPD	344a60	mess	746	340288	{color3}クロ{color0}{n}「撃てば爆弾に当たる……{n}　チクショウ！！{end}	If we shoot, we'll hit the bomb... Damn it!!
 m26_0163	MESS.MPD	344a96	mess	746	34028c	{color3}ダイ{color0}{n}「撃てば爆弾に……{n}　クソォ！！{end}	If I shoot, the bomb'll... Damn iiit!!
 m26_0164	MESS.MPD	344ac2	mess	746	340290	{color3}チカ{color0}{n}「レーダー有効範囲から出ます。{n}　もう、追いつけません。{end}	They're leaving radar range. We can't catch up anymore.
@@ -198,7 +198,7 @@ m26_0190	MESS.MPD	34521e	mess	746	3402f8	{color3}クロ{color0}{n}「許さな�
 m26_0191	MESS.MPD	34523a	mess	746	3402fc	{color3}ダイ{color0}{n}「逃がすか！！{end}	You ain't gettin' away!!
 m26_0192	MESS.MPD	345254	mess	746	340300	{color3}キク{color0}{n}「バカッ！！　撃つな！！{end}	You idiot!! Don't shoot!!
 m26_0193	MESS.MPD	345278	mess	746	340304	{color3}リュウ{color0}{n}「……爆弾か。{n}　クソッ！！{end}	...The bomb, huh. Damn it!!
-m26_0194	MESS.MPD	3452a2	mess	746	340308	{color3}タカ{color0}{n}「菊内班長！！{n}　なんで、止めるんです！！{end}	Chief Kikuuchi!! Why do you stop me!?
+m26_0194	MESS.MPD	3452a2	mess	746	340308	{color3}タカ{color0}{n}「菊内班長！！{n}　なんで、止めるんです！！{end}	Chief Kikuuchi!! Why are you stopping me!?
 m26_0195	MESS.MPD	3452d8	mess	746	34030c	{color3}クロ{color0}{n}「撃てば爆弾に当たる……{n}　チクショウ！！{end}	If we shoot, we'll hit the bomb... Damn it!!
 m26_0196	MESS.MPD	34530e	mess	746	340310	{color3}ダイ{color0}{n}「撃てば爆弾に……{n}　クソォ！！{end}	If I shoot, the bomb'll... Damn iiit!!
 m26_0197	MESS.MPD	34533a	mess	746	340314	{color3}チカ{color0}{n}「犯人は、どんどん遠ざかって{n}　いきます。{n}　もう、追いつけません。{end}	The culprit's getting farther and farther away. We can't catch up anymore.
@@ -246,7 +246,7 @@ m26_0238	MESS.MPD	346162	mess	746	3403b8	{color3}モトコ{color0}{n}「あの�
 m26_0239	MESS.MPD	34621e	mess	746	3403bc	{color3}ハシ{color0}{n}「了解。{end}	Roger.
 m26_0240	MESS.MPD	346232	mess	746	3403c0	{color3}キク{color0}{n}「主犯者はイヴリーと{n}　名乗ってました。{n}　撃ったのは、共犯者の女ですが。{end}	The ringleader called herself Evely. The one who fired was her accomplice, though, another woman.
 m26_0241	MESS.MPD	346288	mess	746	3403c4	{color3}ユーリ{color0}{n}「イヴリー？{n}　どこかで聞いた事があるわね。{n}　どこだったかしら？{end}	Evely? I've heard that name somewhere. Where was it?
-m26_0242	MESS.MPD	3462d8	mess	746	3403c8	{color3}モトコ{color0}{n}「イヴリー……{page}　！{n}　オフィラ・カーナ！！{n}　そうよ！　オフィラ・カーナよ！{end}	Evely... || ! Ofira Carna!! That's it! She's Ofira Carna!
+m26_0242	MESS.MPD	3462d8	mess	746	3403c8	{color3}モトコ{color0}{n}「イヴリー……{page}　！{n}　オフィラ・カーナ！！{n}　そうよ！　オフィラ・カーナよ！{end}	Evely... || ! Ofira Carna!! That's it! She's with Ofira Carna!
 m26_0243	MESS.MPD	346334	mess	746	3403cc	{color3}キク{color0}{n}「オフィラ・カーナ⁉{n}　あの、国際指名手配されている{n}　犯罪集団の！{end}	Ofira Carna!? That criminal organization on the international wanted list!?
 m26_0244	MESS.MPD	346384	mess	746	3403d0	{color3}ユーリ{color0}{n}「私も思い出しました。{n}　以前はアイルランド独立戦線で{n}　戦っていたのよね。{page}　今でこそ国際犯罪者だけど{n}　元は軍人よ。{n}　ケガ程度で済んだのは幸いね。{end}	Now I remember, too. They used to fight in the Irish Independence Front. || They're international criminals now, but they were soldiers once. We're lucky it ended with just an injury.
 m26_0245	MESS.MPD	34642a	mess	746	3403d4	{color3}モトコ{color0}{n}「死んじゃったら、運がなかったで{n}　済まないわよ！！{end}	If she had died, we couldn't just call it bad luck!!
@@ -323,12 +323,12 @@ m26_0848	MESS.MPD	347888	mess	746	340d40	{color3}キク{color0}{n}「はい、�
 m26_0849	MESS.MPD	3478ce	mess	746	340d44	{color3}モトコ{color0}{n}「実は、その子に大変な興味を{n}　持っている人がいるの。{page}　警察庁の方なんだけど{n}　引き取りに来たら{n}　受け渡してもらえる？{end}	Actually, there's someone who takes a great interest in that prisoner of yours. || They're from the National Police Agency. When they come to collect the prisoner, could you hand them over?
 m26_0850	MESS.MPD	347956	mess	746	340d48	{color3}キク{color0}{n}「了解しました。{end}	Understood.
 m26_0851	MESS.MPD	347972	mess	746	340d4c	{color3}ユーリ{color0}{n}「首謀者を逃したとはいえ{n}　当事件の、事実上の犯人を{n}　捕らえられたのは不幸中の幸い。{page}　被害額の賠償も{n}　保険と合わせて{n}　何とかなりそうよ。{page}　あの額を見たときは{n}　本当に卒倒するかと思ったわ。{end}	The mastermind may have escaped, but at least we caught the one who actually carried out the crime. || Between that and the insurance, it looks like we'll manage to cover the damages. || Though when I saw the figure, I honestly thought I'd faint.
-m26_0852	MESS.MPD	347a46	mess	746	340d50	{color3}モトコ{color0}{n}「みんな、本当に今日はご苦労様。{n}　早く帰って、休むといいわ。{end}	You all did wonderful work today, everyone. Go home early and get some rest.
+m26_0852	MESS.MPD	347a46	mess	746	340d50	{color3}モトコ{color0}{n}「みんな、本当に今日はご苦労様。{n}　早く帰って、休むといいわ。{end}	You did wonderful work today, everyone. Go home early and get some rest.
 m26_0853	MESS.MPD	347a92	mess	746	340d54	{color3}キク{color0}{n}「引き上げだ。{n}　本部に帰還する。{end}	We're pulling out. Return to HQ.
 m26_0854	MESS.MPD	347ac0	mess	746	340d58	{color3}モトコ{color0}{n}「みんな、ご苦労様。{n}　コンサートは潰れるし{n}　散々だったけど…{page}　とりあえず、無事で何よりよ。{n}{end}	Good work, everyone. The concert was ruined and it was a disaster, but... || For now, I'm just glad you're safe.
 m26_0855	MESS.MPD	347b30	mess	746	340d5c	{color3}キク{color0}{n}「しかし{n}　犯人には逃げられてしまいました。{n}{end}	But the culprit got away from us.
 m26_0856	MESS.MPD	347b6a	mess	746	340d60	{color3}ハシ{color0}{n}「二号機のシステムを{n}　ハックしての遠隔操作。{page}　事実上{n}　犯人の捕捉は不可能な状態だ。{n}　キク{n}　お前が気にする必要は無い。{end}	They hacked Unit 2's system and ran it by remote control. || Catching the culprit was as good as impossible. Kiku, it's nothing you need to worry about.
-m26_0857	MESS.MPD	347bf4	mess	746	340d64	{color3}キク{color0}{n}「まあ、それはそうだが。{page}　あ、それと相手は{n}　イヴリーと名乗っていました。{n}　もっとも名乗ったのは{n}　彼女の手下の人間でしたが…{end}	Well, that's true enough. || Oh, and the other side called herself Evely. Though the one who gave that name was one of her underlings...
+m26_0857	MESS.MPD	347bf4	mess	746	340d64	{color3}キク{color0}{n}「まあ、それはそうだが。{page}　あ、それと相手は{n}　イヴリーと名乗っていました。{n}　もっとも名乗ったのは{n}　彼女の手下の人間でしたが…{end}	Well, that's true enough. || Oh, and our opponent identified herself as Evely. Though the one who gave that name was one of her underlings...
 m26_0858	MESS.MPD	347c82	mess	746	340d68	{color3}モトコ{color0}{n}「イヴリー…{n}　どこかで聞いたような…{n}{end}	Evely... I feel like I've heard that somewhere...
 m26_0859	MESS.MPD	347cb8	mess	746	340d6c	{color3}ユーリ{color0}{n}「ああっ、あれよ！{n}　アイルランド独立戦線の！{n}{end}	Aah, that's it! From the Irish Independence Front!
 m26_0860	MESS.MPD	347cf6	mess	746	340d70	{color3}モトコ{color0}{n}「！{n}　独立運動の勇士、イヴリー！{page}　今は国際テログループ{n}　オフィラ・カーナの一員！{n}{end}	! Evely, the hero of the independence movement! || And now a member of the international terrorist group Ofira Carna!

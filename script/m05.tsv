@@ -72,7 +72,7 @@ m05_0048	MESS.MPD	a351a	mess	736	a00c0	{color3}モトコ{color0}{n}「今日も�
 m05_0049	MESS.MPD	a3562	mess	736	a00c4	{color3}ハシ{color0}{n}「社長、端末を調整しますから{n}　開いているシステムがあれば{n}　電源を落として下さい。{end}	President, I'm going to adjust the terminals. If you have anything open, please shut it down.
 m05_0050	MESS.MPD	a35c2	mess	736	a00c8	{color3}モトコ{color0}{n}「あら、何かあったの？{n}{end}	Oh, did something happen?
 m05_0051	MESS.MPD	a35e8	mess	736	a00cc	{color3}ハシ{color0}{n}「いいユニットが手に入ったので{n}　バージョンアップですよ。{n}　ついでにセキュリティも強化。{n}{wait}{scroll}　前回のような事がないように{scroll}　念には念を入れておかないと{scroll}　いけませんから。{scroll}{end}	I got hold of some good units, so it's upgrade time. I'm beefing up security while I'm at it. || We can't have a repeat of last time. Better safe than sorry.
-m05_0052	MESS.MPD	a36a4	mess	736	a00d0	{color3}モトコ{color0}{n}「じゃ、{NAME}君のマシンから{n}　先にお願いするわ。{n}{n}{wait}{scroll}　私のは、パワーアップしても{scroll}　使いこなせるかどうか。{scroll}{scroll}{end}	Then start with {NAME}-kun's machine, please. || Even if you power mine up, I'm not sure I could handle it.
+m05_0052	MESS.MPD	a36a4	mess	736	a00d0	{color3}モトコ{color0}{n}「じゃ、{NAME}君のマシンから{n}　先にお願いするわ。{n}{n}{wait}{scroll}　私のは、パワーアップしても{scroll}　使いこなせるかどうか。{scroll}{scroll}{end}	Then start with {NAME}-kun's machine, please. || Even if you upgrade mine, I'm not sure I could make the most of it.
 m05_0053	MESS.MPD	a3722	mess	736	a00d4	{color3}ハシ{color0}{n}「同じスペックに統一するのが{n}　俺のやり方です。{n}　慣れてもらいますよ。{n}{wait}{scroll}　あと、パーソナルカードは{scroll}　所持していますか？{scroll}　机の上に放置したり{scroll}　しないようにしてください。{end}	Same specs for everyone, that's how I do things. You'll just have to get used to it. || Also, do you have your personal card on you? Please don't leave it lying around on your desk.
 m05_0054	MESS.MPD	a37e0	mess	736	a00d8	{color3}モトコ{color0}{n}「どうかしたの？{n}{end}	Is something wrong?
 m05_0055	MESS.MPD	a3800	mess	736	a00dc	{color3}ハシ{color0}{n}「業務時間外にメインシステムへ{n}　不法アクセスがあるんです。{n}{end}	Someone's been illegally accessing the main system outside working hours.
@@ -121,7 +121,7 @@ m05_0097	MESS.MPD	a4620	mess	736	a0184	{color3}ハシ{color0}{n}「チカ、ち�
 m05_0098	MESS.MPD	a4668	mess	736	a0188	{color3}モトコ{color0}{n}「橋口君、この件の報告書{n}　提出してちょうだい。{n}{end}	Hashiguchi-kun, I want a report on this, please.
 m05_0099	MESS.MPD	a46a8	mess	736	a018c	{color3}ハシ{color0}{n}「ええ、わかっています。{n}{end}	Yes, I know.
 m05_0100	MESS.MPD	a46ce	mess	736	a0190	{color3}モトコ{color0}{n}「…さてと、仕事片づけなきゃ。{n}{end}	...Now then, I've got work to finish.
-m05_0101	MESS.MPD	a46fc	mess	736	a0194	{color3}モトコ{color0}{n}「いなかった、って……{n}　今は業務時間中よ？{n}{end}	What do you mean, he wasn't there...? It's the middle of working hours!
+m05_0101	MESS.MPD	a46fc	mess	736	a0194	{color3}モトコ{color0}{n}「いなかった、って……{n}　今は業務時間中よ？{n}{end}	What do you mean, he wasn't there...? It's the middle of the workday!
 m05_0102	MESS.MPD	a4738	mess	736	a0198	{color3}モトコ{color0}{n}「……はぁ、もういいわ。{n}　ユーリのマシンを借りて{n}　何とかするしかなさそうね。{end}	...Haah, never mind. I guess I'll have to borrow Yuri's machine and make do.
 m05_0103	MESS.MPD	a4796	mess	736	a019c	{color3}ハルカ{color0}{n}「{NAME}班長…{n}　お話があるのですが…{n}　よろしいでしょうか？{end}	Chief {NAME}... There's something I need to talk to you about. Would that be all right?
 m05_0104	MESS.MPD	a47de	mess	736	a01a0	相談に乗ろう{n}今、手が離せないんだ{n}{keep}	I'm all ears. / I'm tied up right now.
@@ -141,7 +141,7 @@ m05_0117	MESS.MPD	a4b52	mess	736	a01d4	{color3}ハシ{color0}{n}「お前が社�
 m05_0118	MESS.MPD	a4bf2	mess	736	a01d8	{color3}ハシ{color0}{n}「誰なんだ！！{n}{end}	Who was it!?
 m05_0119	MESS.MPD	a4c0e	mess	736	a01dc	{color3}ハルカ{color0}{n}「…………………{n}{end}	
 m05_0120	MESS.MPD	a4c2e	mess	736	a01e0	{color3}ハシ{color0}{n}「ハルカ{n}　話してくれないのか？{n}{end}	Haruka, won't you tell me?
-m05_0121	MESS.MPD	a4c5c	mess	736	a01e4	{color3}ハルカ{color0}{n}「…………ごめんなさい。{n}{end}	......I'm sorry.
+m05_0121	MESS.MPD	a4c5c	mess	736	a01e4	{color3}ハルカ{color0}{n}「…………ごめんなさい。{n}{end}	...I'm sorry.
 m05_0122	MESS.MPD	a4c84	mess	736	a01e8	どうしてこんな事を？{n}落ち着いてから話を聞かせてくれ{n}被害がないなら、もういいだろ？{n}{keep}	Why did you do this? / Tell us once you've calmed down. / No harm done, so let it go, okay?
 m05_0125	MESS.MPD	a4cdc	mess	736	a01f4	{color3}ハルカ{color0}{n}「ごめんなさい{n}　本当に、ごめんなさい！{page}　落ち着いたら……{n}　いえ、きっと話しますから……{n}{end}	I'm sorry. I'm really, truly sorry! || Once I've calmed down... No, I promise I'll tell you...
 m05_0126	MESS.MPD	a4d48	mess	736	a01f8	{color3}ハルカ{color0}{n}「……すみません。{n}　{NAME}班長。{n}{n}{wait}{scroll}　私、必ず……{scroll}{scroll}{scroll}{end}	...I'm sorry, Chief {NAME}. || I promise, I'll...
@@ -188,7 +188,7 @@ m05_0159	MESS.MPD	a5ed4	mess	736	a027c	{color3}ハシ{color0}{n}「チカ、席�
 m05_0160	MESS.MPD	a5efc	mess	736	a0280	{color3}チカ{color0}{n}「ん……ハイですぅ。{n}{end}	Mm... Okaaay.
 m05_0161	MESS.MPD	a5f1e	mess	736	a0284	{color3}ハシ{color0}{n}「さぁ、用件をどうぞ。{n}{end}	Now then, what can I do for you?
 m05_0162	MESS.MPD	a5f42	mess	736	a0288	{color3}モトコ{color0}{n}「報告書を見たわ。{n}　本当にウェルズ社からの{n}　侵入があったの？{end}	I saw your report. Was there really a break-in from Wells?
-m05_0163	MESS.MPD	a5f90	mess	736	a028c	{color3}ハシ{color0}{n}「当然、ダイレクトではなく{n}　ダミーを介してです。{n}{n}{wait}{scroll}　さすがに、相手を特定するのに{scroll}　骨が折れましたがね。{scroll}{scroll}{end}	Not directly, of course. They went through a dummy. || Pinning down who it was took some real work, I can tell you.
+m05_0163	MESS.MPD	a5f90	mess	736	a028c	{color3}ハシ{color0}{n}「当然、ダイレクトではなく{n}　ダミーを介してです。{n}{n}{wait}{scroll}　さすがに、相手を特定するのに{scroll}　骨が折れましたがね。{scroll}{scroll}{end}	Not directly, of course. They went through a front. || Pinning down who it was took some real work, I can tell you.
 m05_0164	MESS.MPD	a6010	mess	736	a0290	{color3}モトコ{color0}{n}「ウェルズ社とGEOは{n}　業務提携を結んでいるのよ？{n}　そんなこと……{end}	Wells and G.E.O. have a business alliance, you know. They wouldn't...
 m05_0165	MESS.MPD	a6064	mess	736	a0294	{color3}ハシ{color0}{n}「社長のそういう態度を相手は{n}　良く知っている。{n}{n}{wait}{scroll}　ウェルズはこちらを甘く{scroll}　見ているんですよ。{scroll}　そうでなければ、こんなマネは{scroll}　しないでしょう。{n}{wait}{scroll}　情報管理の責任者として{scroll}　この決着はつけます。{scroll}{scroll}{end}	They know all too well that you think that way, President. || Wells is taking us lightly. Otherwise they'd never pull a stunt like this. || I'm the one responsible for our information. I'm going to settle this.
 m05_0166	MESS.MPD	a6144	mess	736	a0298	{color3}モトコ{color0}{n}「何をするの⁉{n}　交渉なら私に任せてちょうだい。{n}{end}	What are you going to do!? If it's negotiating, leave that to me.
@@ -241,7 +241,7 @@ m05_0213	MESS.MPD	a7022	mess	736	a0354	{color3}モトコ{color0}{n}「いえ、�
 m05_0214	MESS.MPD	a7070	mess	736	a0358	{color3}ディック{color0}{n}「そうですか？{n}　で、話と言うのは……{n}{end}	Is that so? And what did you wish to discuss...?
 m05_0215	MESS.MPD	a70a8	mess	736	a035c	{color3}モトコ{color0}{n}「これを…{n}　見ていただけますか？{n}{end}	Would you... take a look at this?
 m05_0216	MESS.MPD	a70da	mess	736	a0360	{color3}ディック{color0}{n}「…………{n}　ネットの接続記録ですね？{n}　これが何か？{end}	... These are network connection logs, I take it? What about them?
-m05_0217	MESS.MPD	a7120	mess	736	a0364	{color3}モトコ{color0}{n}「おはずかしいことに{n}　外部からの不法侵入を{n}　ゆるしてしまいました。{n}{wait}{scroll}　開発援助をいただいている{scroll}　貴社に関係する機密も{scroll}　保持しているのに……{scroll}{n}{wait}{scroll}　このようなことがあったと{scroll}　なると……{scroll}{scroll}{end}	I'm ashamed to say that we allowed someone from outside to break into our system. || And that's when we hold secrets that concern your company too, since you're supporting our development... || Now that something like this has happened...
+m05_0217	MESS.MPD	a7120	mess	736	a0364	{color3}モトコ{color0}{n}「おはずかしいことに{n}　外部からの不法侵入を{n}　ゆるしてしまいました。{n}{wait}{scroll}　開発援助をいただいている{scroll}　貴社に関係する機密も{scroll}　保持しているのに……{scroll}{n}{wait}{scroll}　このようなことがあったと{scroll}　なると……{scroll}{scroll}{end}	I'm ashamed to say that we allowed someone from outside to break into our system. || And yet we hold confidential information concerning your company, given your support for our development... || Now that something like this has happened...
 m05_0218	MESS.MPD	a71f8	mess	736	a0368	{color3}ディック{color0}{n}「手短にどうぞ。{n}{end}	Do keep it brief.
 m05_0219	MESS.MPD	a721a	mess	736	a036c	{color3}モトコ{color0}{n}「……提携の解消が{n}　ふさわしいのではないかと{n}　考えているのです。{end}	...I'm wondering if it wouldn't be proper to dissolve our alliance.
 m05_0220	MESS.MPD	a726c	mess	736	a0370	{color3}ディック{color0}{n}「……なるほど。{n}　しかし、データの漏涙は{n}　無かったのではないですか？{n}{wait}{scroll}　正直な所{scroll}　私があなたがたの立場なら{scroll}　このように、公に報告する{scroll}　ことはしませんね。{n}{wait}{scroll}　実直さは、ほめられるべき{scroll}　美徳ですが……{scroll}{scroll}{end}	...I see. But no data was actually leaked, was it? || To be frank, if I were in your position, I would not report this so openly. || Honesty is an admirable virtue, of course, but...
@@ -259,7 +259,7 @@ m05_0231	MESS.MPD	a777a	mess	736	a039c	{color3}モトコ{color0}{n}「ええ、�
 m05_0232	MESS.MPD	a7872	mess	736	a03a0	{color3}ディック{color0}{n}「……わかりました。{n}　ご忠告ありがとうございます。{n}{n}{wait}{scroll}　さっそく、この件の対応について{scroll}　検討しますので、近日中には{scroll}　報告させていただきます。{scroll}{end}	...I see. Thank you for the warning. || We shall discuss our response at once, and I will report back to you within a few days.
 m05_0233	MESS.MPD	a791a	mess	736	a03a4	{color3}ユーリ{color0}{n}「モトコ、明らかに挑戦状を{n}　叩きつけてしまったみたいよ。{n}　横で聞いててヒヤヒヤしたわ。{end}	Motoko, I'd say you just threw down the gauntlet. I was on pins and needles listening to that.
 m05_0235	MESS.MPD	a7982	mess	736	a03ac	{color3}モトコ{color0}{n}「会社の利益を守るためには{n}　ああ言うしか……{n}{end}	To protect the company's interests, I had no choice but to say it...
-m05_0236	MESS.MPD	a79c0	mess	736	a03b0	{color3}モトコ{color0}{n}「あとは、結果を待つだけね。{n}　同行してくれてありがとう。{n}　助かったわ。今日は……{end}	Now all we can do is wait for the result. Thank you for coming with me. It was a big help. For today...
+m05_0236	MESS.MPD	a79c0	mess	736	a03b0	{color3}モトコ{color0}{n}「あとは、結果を待つだけね。{n}　同行してくれてありがとう。{n}　助かったわ。今日は……{end}	Now all we can do is wait for the result. Thank you for coming with me. It was a big help. Well, that's it for today...
 m05_0237	MESS.MPD	a7a22	mess	736	a03b4	{color3}モトコ{color0}{n}「ごくろうさま、また会社でね？{n}{end}	Good work. See you back at the office, okay?
 m05_0238	MESS.MPD	a7a50	mess	736	a03b8	{color3}モエギ{color0}{n}「気になるニュースが{n}　発表されてますよ。{n}{n}{wait}{scroll}　ウェルズ社のコンピュータが{scroll}　ハッキングされて、データの{scroll}　一部が破壊されたそうです。{scroll}{end}	There's some worrying news going around. || It seems Wells' computers were hacked and part of their data was destroyed.
 m05_0239	MESS.MPD	a7aea	mess	736	a03bc	{color3}ミキ{color0}{n}「社長～！！{n}　大変なニュースが流れてるよ！！{n}{end}	Madam President!! There's some huge news going around!!
@@ -272,7 +272,7 @@ m05_0245	MESS.MPD	a7d24	mess	736	a03d4	{color3}モトコ{color0}{n}「ありが�
 m05_0246	MESS.MPD	a7d5e	mess	736	a03d8	{color3}ミチル{color0}{n}「ウェルズ社のコンピュータが{n}　ハッキングを受け、データの{n}　一部に被害を受けたそうです。{end}	Wells' computers were hacked. Part of their data was damaged.
 m05_0247	MESS.MPD	a7dc6	mess	736	a03dc	{color3}ユカリ{color0}{n}「社長ォ～、なんだかさ{n}　ウェルズの方でなんか{n}　事件が起こったみたいだよ。{end}	Heeey, President! Sounds like somethin' went down over at Wells.
 m05_0248	MESS.MPD	a7e20	mess	736	a03e0	{color3}モトコ{color0}{n}「ウェルズ？　{n}　いったい何があったの？{n}{end}	Wells? What on earth happened?
-m05_0249	MESS.MPD	a7e58	mess	736	a03e4	{color3}ユカリ{color0}{n}「ハッカーに重要な{n}　データを壊されたらしくて{n}　大騒ぎしてるみたい。{n}{wait}{scroll}　メディアのデータコピー{scroll}　持ってきといたよ。{scroll}　班長に、渡して来いって{scroll}　言われてきたんだ。{end}	Some hacker wrecked their important data, and they're all freakin' out over it. || I brought ya a copy of the media data. The Chief told me to come hand it over.
+m05_0249	MESS.MPD	a7e58	mess	736	a03e4	{color3}ユカリ{color0}{n}「ハッカーに重要な{n}　データを壊されたらしくて{n}　大騒ぎしてるみたい。{n}{wait}{scroll}　メディアのデータコピー{scroll}　持ってきといたよ。{scroll}　班長に、渡して来いって{scroll}　言われてきたんだ。{end}	Some hacker wrecked their important data, and they're all freakin' out over it. || I brought ya a copy of the news report. The Chief told me to come hand it over.
 m05_0250	MESS.MPD	a7f10	mess	736	a03e8	{color3}クミコ{color0}{n}「社長。{n}　今、大変なニュースやってる{n}　わよ。{end}	Madam President. There's some huge news on right now.
 m05_0251	MESS.MPD	a7f4e	mess	736	a03ec	{color3}モトコ{color0}{n}「えっ⁉{n}　大変なニュースって？{n}{end}	Huh!? What huge news?
 m05_0252	MESS.MPD	a7f7e	mess	736	a03f0	{color3}クミコ{color0}{n}「あのウェルズ社が{n}　コンピューターハッキング{n}　されたんだって。{n}{wait}{scroll}　データの一部に重大な損傷を{scroll}　受けたって。{scroll}{scroll}{end}	You know Wells? They got their computers hacked! || They say part of their data took some serious damage.
@@ -295,7 +295,7 @@ m05_0268	MESS.MPD	a87e8	mess	736	a0430	{color3}ユカリ{color0}{n}「ちょっ�
 m05_0269	MESS.MPD	a8830	mess	736	a0434	{color3}クミコ{color0}{n}「ウェルズ社って、うちと関係が{n}　深いみたいだから、ちょっと{n}　気になったの。{n}{wait}{scroll}　じゃ、失礼します。{scroll}{scroll}{scroll}{end}	Wells seems pretty tight with us, so I was kinda curious. || Okay, bye!
 m05_0270	MESS.MPD	a88ac	mess	736	a0438	{color3}ユーリ{color0}{n}「ウェルズ社のような大企業は{n}　テロの対象にされやすいわ。{n}{n}{wait}{scroll}　誰に狙われてもおかしくないし{scroll}　そんな工作を代行する人物も{scroll}　多いんじゃないかしら？{scroll}{end}	A big corporation like Wells makes an easy target for terrorism. || Anyone could be after them, and there must be plenty of people who would do that kind of job for hire, don't you think?
 m05_0271	MESS.MPD	a8954	mess	736	a043c	{color3}モトコ{color0}{n}「つまり、犯人の特定は{n}　難しいと言うこと？{n}{end}	So you're saying it'll be hard to pin down the culprit?
-m05_0272	MESS.MPD	a8990	mess	736	a0440	{color3}ユーリ{color0}{n}「すべて、立案者の{n}　計算通りというわけね。{n}{end}	Everything is going just as the planner calculated.
+m05_0272	MESS.MPD	a8990	mess	736	a0440	{color3}ユーリ{color0}{n}「すべて、立案者の{n}　計算通りというわけね。{n}{end}	Everything is going just as whoever planned this intended.
 m05_0273	MESS.MPD	a89cc	mess	736	a0444	{color3}モトコ{color0}{n}「……………{n}{end}	
 m05_0274	MESS.MPD	a89e8	mess	736	a0448	{color3}ユーリ{color0}{n}「どちらにせよ{n}　この事件はネットスイーパーが{n}　やった事……{n}{wait}{scroll}　うちも気を付けておかないとね。{scroll}　ハッキングされないように……{scroll}{scroll}{end}	Either way, Net Sweeper is the one who did this... || We'd better watch out too, so we don't get hacked...
 m05_0275	MESS.MPD	a8a7e	mess	736	a044c	{color3}モトコ{color0}{n}「ユーリ……{n}　そう簡単に割り切れる{n}　あなたが、うらやましいわ。{end}	Yuri... I envy how easily you can leave it at that.
@@ -332,14 +332,14 @@ m05_1150	MESS.MPD	a934c	mess	736	a11f8	{color3}ミキ{color0}{n}「あ、{NAME}�
 m05_1151	MESS.MPD	a9396	mess	736	a11fc	{color3}ヤベ{color0}{n}「改修て言うても、ほんの気持ち{n}　ていどのモンやで。{n}{n}{wait}{scroll}　パイロットの安全性を重視して{scroll}　内部構造を変えてみたんや。{scroll}{scroll}{end}	I say refit, but it ain't much more than a touch-up. || I changed the insides around a bit, puttin' the pilot's safety first.
 m05_1152	MESS.MPD	a941e	mess	736	a1200	{color3}ハルカ{color0}{n}「ヤベさん、ケガしましたからね。{n}　もう大丈夫なんですか？{n}{end}	You were hurt, weren't you, Yabe-san? Are you all right now?
 m05_1153	MESS.MPD	a9468	mess	736	a1204	{color3}ヤベ{color0}{n}「大丈夫やって。{n}　あんなのケガした内に入らんわ。{n}{end}	I'm fine, I tell ya. That don't even count as an injury.
-m05_1154	MESS.MPD	a94a8	mess	736	a1208	{color3}ジーナ{color0}{n}「そういえば、ケガの具合は{n}　大丈夫なんですか？{n}{end}	That reminds me, is your injury all right?
+m05_1154	MESS.MPD	a94a8	mess	736	a1208	{color3}ジーナ{color0}{n}「そういえば、ケガの具合は{n}　大丈夫なんですか？{n}{end}	That reminds me, how's your injury healing?
 m05_1155	MESS.MPD	a94e8	mess	736	a120c	{color3}ヤベ{color0}{n}「大丈夫やって。{n}　たいしたケガやないのに{n}　寝かされとっただけや。{end}	I'm fine, I tell ya. It weren't nothin' much. They just made me lie down, is all.
 m05_1156	MESS.MPD	a9538	mess	736	a1210	{color3}ミキ{color0}{n}「ヤベさん？{n}　もっと操縦席から周囲が{n}　見えるようにならないんですか？{end}	Yabe-san? Can't you make it so we can see more around us from the cockpit?
 m05_1157	MESS.MPD	a958c	mess	736	a1214	{color3}ヤベ{color0}{n}「あんまり、モニターを増やすと{n}　ワケわからんようになるで。{n}{n}{wait}{scroll}　光学モニターの{scroll}　ええのを使うたら、視野は格段に{scroll}　広がるんやけどなぁ。{scroll}{n}{wait}{scroll}　いかんせん、資金が足りてへんわ。{scroll}　これに関しては、{NAME}に{scroll}　ゆうずう利かせてもらわんとな。{scroll}{end}	Stick in too many monitors and ya won't know what's what. || Now, if I could use some good optical monitors, you'd see a whole lot more. || Trouble is, we ain't got the money. I'll need {NAME} to pull some strings for us there.
 m05_1158	MESS.MPD	a968c	mess	736	a1218	{color3}ミキ{color0}{n}「そうなんだ？　じゃあ、私からも{n}　お願いします。{n}{n}{wait}{scroll}　整備班への開発費{scroll}　多目に回して下さいね。{scroll}{scroll}{end}	Oh, is that it? Then I'm asking you too! || Please send lots of development money the Maintenance Team's way, okay?
 m05_1159	MESS.MPD	a9702	mess	736	a121c	{color3}ヤベ{color0}{n}「よっしゃよっしゃ{n}　もっと言うたってや。{n}{end}	Attagirl, attagirl! You tell 'em!
 m05_1160	MESS.MPD	a973a	mess	736	a1220	{color3}ミキ{color0}{n}「ただし、その分{n}　ちゃぁんと研究と開発を{n}　お願いしますね。ヤベさん。{end}	But in return, you'd better do some proper research and development, okay, Yabe-san?
-m05_1161	MESS.MPD	a978e	mess	736	a1224	{color3}ヤベ{color0}{n}「なんや、プレッシャーを{n}　増やしてしもたかもな。{n}{end}	Shoot, I think I just got myself more pressure.
+m05_1161	MESS.MPD	a978e	mess	736	a1224	{color3}ヤベ{color0}{n}「なんや、プレッシャーを{n}　増やしてしもたかもな。{n}{end}	Shoot, I might've just put more pressure on myself.
 m05_1162	MESS.MPD	a97ce	mess	736	a1228	{color3}ミキ{color0}{n}「ヤベさんも、{NAME}班長も{n}　頑張ってね？{n}{end}	Do your best, Yabe-san! You too, Chief {NAME}!
 m05_1163	MESS.MPD	a9802	mess	736	a122c	{color3}ミキ{color0}{n}「あ、{NAME}班長。{n}{end}	Oh, Chief {NAME}!
 m05_1164	MESS.MPD	a981e	mess	736	a1230	{color3}ハルカ{color0}{n}「お仕事、ごくろうさまです。{n}{end}	Thank you for all your hard work.
@@ -417,7 +417,7 @@ m05_0352	MESS.MPD	ab0a4	mess	736	a0580	{color3}ミキ{color0}{n}「そうです�
 m05_0354	MESS.MPD	ab0e4	mess	736	a0588	{color3}ディック{color0}{n}「{NAME}さんじゃないですか。{n}{n}{n}{wait}{scroll}　……え？　違いますよ。{scroll}　今日は、プライベートです。{scroll}　そういつも、仕事ばかりしている{scroll}　わけじゃありません。{end}	Why, if it isn't {NAME}-san. || ...Hm? No, no. Today is strictly private. I assure you, I am not always working.
 m05_0355	MESS.MPD	ab186	mess	736	a058c	{color3}ミキ{color0}{n}「お待たせしました。{n}{n}{n}{wait}{scroll}　あ、{NAME}班長。{scroll}　お疲れさまです。{scroll}{scroll}{end}	Sorry to keep you waiting! || Oh, Chief {NAME}. Good work today!
 m05_0356	MESS.MPD	ab1d6	mess	736	a0590	{color3}ディック{color0}{n}「では、行きましょうか？{n}　{NAME}さん、また。{n}{end}	Shall we be going, then? Until next time, {NAME}-san.
-m05_0357	MESS.MPD	ab212	mess	736	a0594	{color3}ミキ{color0}{n}「お先に失礼します。{n}{end}	See you tomorrow!
+m05_0357	MESS.MPD	ab212	mess	736	a0594	{color3}ミキ{color0}{n}「お先に失礼します。{n}{end}	I'll be heading out now!
 m05_0358	MESS.MPD	ab234	mess	736	a0598	{color3}ハルカ{color0}{n}「今のは、ミキさんと…{n}{end}	Wasn't that Miki-san just now, with...?
 m05_0359	MESS.MPD	ab25a	mess	736	a059c	{color3}ジーナ{color0}{n}「あら？{n}　今のは、ミキさんと…{n}{end}	Oh? Was that not Miki-san just now, with...?
 m05_0360	MESS.MPD	ab28a	mess	736	a05a0	{color3}アオイ{color0}{n}「社長。　{n}　今の人、もしかして…{n}{end}	President. That man just now, was he perhaps...?

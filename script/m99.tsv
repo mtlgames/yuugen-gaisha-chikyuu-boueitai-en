@@ -31,7 +31,7 @@ m99_0029	MESS.MPD	c60d4a	mess	736	c60074	最近、ハルカと仲がいいよう
 m99_0030	MESS.MPD	c60db2	mess	736	c60078	余計なお世話、か。{n}ずいぶん強気だな。{n}まあいいさ。{n}じっくり見せてもらうからな。{keep}	Mind my own business, huh? Pretty bold of you. Fine. I'll be watching you very closely.
 m99_0031	MESS.MPD	c60e06	mess	736	c6007c	まあ、俺としては{n}ハルカが幸せならそれでいいのさ。{n}特に邪魔がしたいワケじゃない。{n}誤解はしないでくれよ？{keep}	Look, as long as Haruka's happy, that's good enough for me. I'm not out to get in your way. Don't get me wrong, all right?
 m99_0032	MESS.MPD	c60e72	mess	736	c60080	ハルカは色恋沙汰には{n}殆ど慣れていない。{n}泣かせるようなことがあれば{n}許さんからな。{keep}	Haruka has almost no experience with romance. If you ever make her cry, I won't forgive you.
-m99_0033	MESS.MPD	c60ec8	mess	736	c60084	初仕事お疲れ様でした。{n}この仕事は、身体が資本です。{n}今回は無事にすんだけど{n}ケガには気を付けるように。{keep}	Good work on your first job. Your body is everything in this work. This time went fine, but do be careful not to get hurt.
+m99_0033	MESS.MPD	c60ec8	mess	736	c60084	初仕事お疲れ様でした。{n}この仕事は、身体が資本です。{n}今回は無事にすんだけど{n}ケガには気を付けるように。{keep}	Good work on your first job. You need to stay healthy in this line of work. This time went fine, but do be careful not to get hurt.
 m99_0034	MESS.MPD	c60f32	mess	736	c60088	巨大ロボなんてムチャクチャや{n}思っとったけど、何とかなったわ。{n}あとは、生かすも殺すも{n}{NAME}次第。期待しとるで。{keep}	Thought a giant robot was plain nuts, but it worked out somehow. Make or break, it's up to you now, {NAME}. I'm countin' on ya.
 m99_0035	MESS.MPD	c60fa2	mess	736	c6008c	一号機は残念やったけど{n}二号機が無事だっただけでも{n}感謝せなあかん。{n}一号機の分まで、大事に使うてや。{keep}	Shame about Unit 1, but we gotta be thankful Unit 2 came out okay. Take good care of her, for Unit 1's sake too.
 m99_0036	MESS.MPD	c6100a	mess	736	c60090	早いモンや、もう3機目やで。{n}すっかり、ウチの看板やな。{n}ロボ同士の共同作業もできるし{n}頑張ってくれや。{keep}	Time flies! This is our third one already. They're the face of the company now. The robots can even team up, so give it yer all!
@@ -39,7 +39,7 @@ m99_0037	MESS.MPD	c61074	mess	736	c60094	急に穴を空けることになって
 m99_0038	MESS.MPD	c610e4	mess	736	c60098	前に見せたんやけど{n}覚えとるか？　高圧放電車。{n}ついに完成したで！{n}苦労したさかい、大事に使うてや！{keep}	Remember that Discharge Truck I showed ya? She's finally done! Took a lotta sweat, so treat her right!
 m99_0039	MESS.MPD	c6114a	mess	736	c6009c	{color3}ドリルは男のロマンや！{color0}{n}ちゅうワケで、完成や。{n}名付けてジェットドリル！{n}性能は使うてからのお楽しみや！{keep}	{color3}A drill is a man's dream!{color0} So here she is, all done. I call her the Jet Drill! What can she do? Use her and find out!
 m99_0040	MESS.MPD	c611b8	mess	736	c600a0	免許って言っても{n}免許証じゃなくて免状なんですね。{n}携帯はムリですから{n}コクピット内に置いておきます。{keep}	So the license isn't a card, but a certificate. I can't carry it around with me, so I'll keep it in the cockpit.
-m99_0041	MESS.MPD	c61220	mess	736	c600a4	ついに乗れるのね！　これで{n}あたしも、正義の味方ってヤツね！{n}バリバリ活躍するわよ！{n}出動の時は、よ・ろ・し・く♪{keep}	I can finally pilot it! Now I'm a hero of justice too! I'm gonna kick some serious butt! When we roll out, take care of me♪
+m99_0041	MESS.MPD	c61220	mess	736	c600a4	ついに乗れるのね！　これで{n}あたしも、正義の味方ってヤツね！{n}バリバリ活躍するわよ！{n}出動の時は、よ・ろ・し・く♪{keep}	I can finally pilot it! Now I'm a hero of justice too! I'm gonna kick some serious butt! When we roll out, I'm counting on youuu♪
 m99_0042	MESS.MPD	c61294	mess	736	c600a8	I　STUDIED　HARD{n}TO　BECOME{n}A　PILOT．AND{n}COULD　HACK　IT！{keep}	
 m99_0043	MESS.MPD	c612fc	mess	736	c600ac	作業用重機免許を確かに{n}受理しました。{n}他の車両とは違いますけど{n}うまく使えるように頑張ります。{keep}	I have received my Heavy Machine License. The robot handles differently from other vehicles, but I will do my best to master it.
 m99_0044	MESS.MPD	c6135e	mess	736	c600b0	ロボットに乗るのも{n}仕事の内です。{n}免許をもらった以上{n}やるべき仕事はやります。{keep}	Piloting the robot is part of the job. I have the license now, so I'll do the work I'm supposed to do.
@@ -134,7 +134,7 @@ m99_0132	MESS.MPD	c63650	mess	736	c60210	より、土木作業能力を高めた
 m99_0133	MESS.MPD	c6367e	mess	736	c60214	消化剤の詰まった缶で{n}振ってから使うと効果的{n}{keep}	Fire suppressant canister / Works best when shaken
 m99_0134	MESS.MPD	c636ae	mess	736	c60218	対大型車両用のネズミ取り{n}圧力センサーで動作する{n}{keep}	Mousetrap for big vehicles / Set off by pressure sensor
 m99_0135	MESS.MPD	c636e2	mess	736	c6021c	バッテリー式の大型電磁石{n}金属兵器の動きを止める{n}{keep}	Big battery electromagnet / Stops metal weapons cold
-m99_0136	MESS.MPD	c63716	mess	736	c60220	オプションの付け替えで{n}あらゆる物が感知できる{n}{keep}	Swap its options to detect / all kinds of things
+m99_0136	MESS.MPD	c63716	mess	736	c60220	オプションの付け替えで{n}あらゆる物が感知できる{n}{keep}	Swap attachments to detect / all kinds of things
 m99_0137	MESS.MPD	c63748	mess	736	c60224	煙で視界をさえぎり、動きを{n}鈍らせる事ができる{n}{keep}	Blocks vision with smoke / to hinder movement
 m99_0138	MESS.MPD	c6377a	mess	736	c60228	車両の牽引に使用{n}接近して撃ち込む{n}{keep}	Used to tow vehicles / Fire it at close range
 m99_0139	MESS.MPD	c637a0	mess	736	c6022c	対大型車両用トリモチ{n}相手の動きを鈍らせる{n}{keep}	Glue for large vehicles / Slows the target down

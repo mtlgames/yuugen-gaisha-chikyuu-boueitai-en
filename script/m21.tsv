@@ -146,7 +146,7 @@ m21_0117	MESS.MPD	2a432c	mess	742	2a01d4	{color3}ミキ{color0}{n}「そんな�
 m21_0118	MESS.MPD	2a4356	mess	742	2a01d8	{color3}ジーナ{color0}{n}「は、ハイ！！{n}　スミマセン、気を付けマス。{n}{end}	Y-yes!! I am sorry. I will be careful.
 m21_0172	MESS.MPD	2a4392	mess	742	2a02b0	{color3}アオイ{color0}{n}「申し訳ありません。{n}　以後、気を付けます。{n}{end}	I apologize. I will be careful from now on.
 m21_1001	MESS.MPD	2a43ce	mess	742	2a0fa4	{color3}キク{color0}{n}「もう限界だぞ！{n}　あまり刺激するな！{n}{end}	It's at its limit! Don't jolt it too much!
-m21_0120	MESS.MPD	2a4402	mess	742	2a01e0	{color3}レポーター{color0}{n}「GEOが　いち早く現場に{n}　駆けつけております。{n}　事故車を救出する事が……{end}	G.E.O. has been the first to rush to the scene. Rescuing the truck will be...
+m21_0120	MESS.MPD	2a4402	mess	742	2a01e0	{color3}レポーター{color0}{n}「GEOが　いち早く現場に{n}　駆けつけております。{n}　事故車を救出する事が……{end}	G.E.O. was first on the scene. Rescuing the truck will be...
 m21_0121	MESS.MPD	2a4462	mess	742	2a01e4	{color3}キク{color0}{n}「ハシ、あのマスコミのヘリを{n}　何とかしてくれ！{n}　下手に近付かれると危険だ！{end}	Hashi, do something about that news helicopter! It's dangerous if they get too close!
 m21_0122	MESS.MPD	2a44bc	mess	742	2a01e8	{color3}ハシ{color0}{n}「わかってる、無線なんて旧式を{n}　使いやがって……{n}　あと、もう少しだ。{end}	I know. They would have to use something as ancient as radio... Almost got it.
 m21_0123	MESS.MPD	2a4510	mess	742	2a01ec	{color3}キク{color0}{n}「やれやれ、迷惑な連中だ。{n}{end}	Good grief. What a nuisance.
@@ -235,7 +235,7 @@ m21_0215	MESS.MPD	2a5c46	mess	742	2a035c	{color3}アオイ{color0}{n}「了解�
 m21_1999	MESS.MPD	2a5c5e	mess	742	2a1f3c	　{n}{end}	
 m21_2000	MESS.MPD	2a5c64	mess	742	2a1f40	エラーです。{n}{end}	Error.
 m21_0001	MESS.MPD	2a5c74	mess	742	2a0004	{page}　新都市に向かう高速道路上で{n}事故が発生した。{n}　ガードレールを突き破り、落下{n}直前の大型トラックは、微妙な{n}バランスで落下をまぬがれている。{n}　{color3}第1部隊は大型輸送ヘリで{n}一号機を先行して現地に投入して{n}時間を稼ぎ{color0}、その間に後続の第2{n}部隊が実際の救助にあたる。{n}{end}	There has been an accident on the highway to the New City. A large truck smashed through the guardrail and is on the verge of falling, held up only by a delicate balance. {color3}Squad 1 will buy time by sending Unit 1 ahead to the site by heavy transport helicopter{color0}, while Squad 2 follows and carries out the actual rescue.
-m21_0500	MESS.MPD	2a5d84	mess	742	2a07d0	「なんだなんだ⁉{n}{end}	What the, what the!?
+m21_0500	MESS.MPD	2a5d84	mess	742	2a07d0	「なんだなんだ⁉{n}{end}	What's going on!?
 m21_0501	MESS.MPD	2a5d98	mess	742	2a07d4	「おい！　マジか⁉{n}{end}	Hey! Are you serious!?
 m21_0502	MESS.MPD	2a5dae	mess	742	2a07d8	「なんなんだ⁉{n}　やべえ！！{n}{end}	What is this!? Oh, crap!!
 m21_0503	MESS.MPD	2a5dce	mess	742	2a07dc	「キャア！！！！{n}{end}	Eeeeek!!!!

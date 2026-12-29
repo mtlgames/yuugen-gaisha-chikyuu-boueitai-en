@@ -16,7 +16,7 @@ m31_0509	MESS.MPD	3e2210	mess	745	3e07f4	{color3}タカ{color0}{n}「…？{n}�
 m31_0510	MESS.MPD	3e2244	mess	745	3e07f8	{color3}クロ{color0}{n}「あれ？{n}　何か踏んだ様です。{n}{end}	Huh? I seem to have run over something.
 m31_0511	MESS.MPD	3e2270	mess	745	3e07fc	{color3}ダイ{color0}{n}「おっ！{n}　何か踏んだっス！{n}{end}	Whoa! I ran over somethin', Chief!
 m31_0512	MESS.MPD	3e229a	mess	745	3e0800	{color3}キク{color0}{n}「まいったなあ。{n}　一体何だこりゃ。{n}　ハシ、そっちで分からないか？{end}	Well, this is a fix. What on earth is this? Hashi, can you tell from there?
-m31_0513	MESS.MPD	3e22ea	mess	745	3e0804	{color3}ハシ{color0}{n}「ん…、少し待ってくれ。{page}　…………{page}　………{page}　……{page}　…キク。{n}{end}	Hm... Give me a moment. || ............ || ......... || ...... || ...Kiku.
+m31_0513	MESS.MPD	3e22ea	mess	745	3e0804	{color3}ハシ{color0}{n}「ん…、少し待ってくれ。{page}　…………{page}　………{page}　……{page}　…キク。{n}{end}	Hm... Give me a moment. || ... || ... || ... || ...Kiku.
 m31_0514	MESS.MPD	3e233a	mess	745	3e0808	{color3}キク{color0}{n}「何だ分かったのか？{n}　俺も見てみたんだが{n}　ただのいた切れにしか見えん。{end}	What, did you figure it out? I had a look at it too, but it just looks like a scrap of board to me.
 m31_0515	MESS.MPD	3e2390	mess	745	3e080c	{color3}ハシ{color0}{n}「キク、そのいた切れの状態は！{n}{end}	Kiku, what condition is that scrap of board in!?
 m31_0516	MESS.MPD	3e23bc	mess	745	3e0810	{color3}キク{color0}{n}「ああ、真ん中から真っ二つだ。{n}　何だ？そんな重要な物なのか？{n}{end}	Oh, it's snapped clean in two down the middle. Why? Is it that important?
@@ -31,7 +31,7 @@ m31_0004	MESS.MPD	3e26e4	mess	745	3e0010	{color3}クロ{color0}{n}「ゆとり�
 m31_0005	MESS.MPD	3e2734	mess	745	3e0014	{color3}ダイ{color0}{n}「オレの実家も大変らしいんだが…{n}　こっちは{n}　もっと大変な事になってるなぁ。{end}	Sounds like my folks' place has it rough too, but... things are way worse over here, huh.
 m31_0006	MESS.MPD	3e278e	mess	745	3e0018	{color3}キク{color0}{n}「土砂崩れによる被害により{n}　{color3}住宅4棟が倒壊。{n}　住人は土砂の下{color0}だ。{page}　現在、確認されているだけで{n}　少なくとも{color3}住民3名{color0}が{n}　行方不明になっている。{n}　実際はもっと多いだろうな。{end}	The landslide {color3}knocked down 4 houses. The residents are under the debris{color0}. || Going by what's been confirmed so far, at least {color3}3 residents{color0} are missing. The real number's probably higher.
 m31_0007	MESS.MPD	3e2854	mess	745	3e001c	{color3}ハルカ{color0}{n}「少なくとも？{n}　では、行方不明者の{n}　確かな人数はわからないと？{end}	At least? Then we don't know for certain how many people are missing?
-m31_0008	MESS.MPD	3e28a4	mess	745	3e0020	{color3}ミキ{color0}{n}「少なくとも、か。{n}　あとは現場で{n}　根気よく探せってことね？{end}	At least, huh. So the rest is up to us to search the site and not give up, right?
+m31_0008	MESS.MPD	3e28a4	mess	745	3e0020	{color3}ミキ{color0}{n}「少なくとも、か。{n}　あとは現場で{n}　根気よく探せってことね？{end}	At least, huh. So it's up to us to keep searching once we get there, right?
 m31_0009	MESS.MPD	3e28ee	mess	745	3e0024	{color3}ジーナ{color0}{n}「被害者の捜索は{n}　困難になりそうですネ。{page}　全員、見つけられると{n}　良いのですが……{n}{end}	It looks like the search for the victims will be difficult. || I hope that we can find every one of them...
 m31_0010	MESS.MPD	3e2954	mess	745	3e0028	{color3}アオイ{color0}{n}「少なくとも5人ですか。{n}　全員、見つけられると{n}　いいのですが……{end}	At least 3 people, then. I hope that we can find them all...
 m31_0011	MESS.MPD	3e29a6	mess	745	3e002c	{color3}クミコ{color0}{n}「何だか、聞いただけでも{n}　全身、泥まみれになりそう……{page}　ま、仕方ないけどね。{n}　わたしが助けてあげなきゃ{n}　みんな生き埋めなんだから。{n}{end}	Just hearing about it, I feel like I'm covered in mud from head to toe... || Oh well, what can you do. If I don't go save them, they'll all stay buried.
@@ -58,7 +58,7 @@ m31_0031	MESS.MPD	3e30c6	mess	745	3e007c	{color3}クロ{color0}{n}「土に埋�
 m31_0032	MESS.MPD	3e3102	mess	745	3e0080	{color3}ダイ{color0}{n}「当てもなく土砂の下を{n}　捜し回るのは効率悪いっスね？{n}　何かいい方法は……{end}	Searchin' around under the dirt with nothing to go on is a waste of time, huh? Isn't there some better way...?
 m31_0033	MESS.MPD	3e315a	mess	745	3e0084	{color3}ハルカ{color0}{n}「土砂に埋もれた人を捜すのが{n}　一番大変ですね？{n}　間に合うといいんですけど……{end}	Finding the people buried in the landslide will be the hardest part, won't it? I do hope we make it in time...
 m31_0034	MESS.MPD	3e31b8	mess	745	3e0088	{color3}ミキ{color0}{n}「やみくもに土砂をさらっても{n}　なかなか人は見つからないよ。{n}　何か効率のいい方法はないかな？{end}	We could shovel dirt at random and still not find anybody. Isn't there some more efficient way?
-m31_0035	MESS.MPD	3e3222	mess	745	3e008c	{color3}ジーナ{color0}{n}「土砂の中から人を捜し出すのは{n}　並大抵の事ではありません。{n}　間に合うでしょうカ？{end}	Finding people inside a landslide is no ordinary task. Will we be in time?
+m31_0035	MESS.MPD	3e3222	mess	745	3e008c	{color3}ジーナ{color0}{n}「土砂の中から人を捜し出すのは{n}　並大抵の事ではありません。{n}　間に合うでしょうカ？{end}	Finding people buried under all that debris is no ordinary task. Will we be in time?
 m31_0036	MESS.MPD	3e3284	mess	745	3e0090	{color3}アオイ{color0}{n}「土砂の中から人を救助するのは{n}　大変ですが{n}　全力を尽くしましょう。{end}	Rescuing people from under the landslide will be hard, but let us do everything in our power.
 m31_0037	MESS.MPD	3e32d8	mess	745	3e0094	{color3}クミコ{color0}{n}「あの土砂の中から{n}　人を捜すだけでも大変よ。{n}　何とかならないの？{end}	Just finding people in all that dirt is gonna be awful. Can't somebody do something about it?
 m31_0038	MESS.MPD	3e332a	mess	745	3e0098	{color3}ユカリ{color0}{n}「とにかく、土砂をさらって{n}　人を捜すしかないんだよな？{n}　がんばらなきゃ……{end}	So all we can do is shovel dirt and look for people, right? Gotta give it my all...
@@ -111,7 +111,7 @@ m31_0082	MESS.MPD	3e4182	mess	745	3e0148	{color3}キク{color0}{n}「第1部隊�
 m31_0083	MESS.MPD	3e41ca	mess	745	3e014c	{color3}リュウ{color0}{n}「第1部隊、到着だ。{page}　にしても、こりゃヒドイな。{n}　どこをどう進んでいいのか……{n}{end}	Squad 1's on the scene. || Still, what a mess. Where are we even supposed to go through...?
 m31_0084	MESS.MPD	3e422c	mess	745	3e0150	{color3}タカ{color0}{n}「第1部隊、到着しました。{page}　思ったよりヒドイですね。{n}　ここに行方不明者が？{n}{end}	Squad 1 has arrived, sir. || This is worse than I imagined. The missing people are in here?
 m31_0085	MESS.MPD	3e4288	mess	745	3e0154	{color3}クロ{color0}{n}「第1部隊、到着しました。{page}　これはヒドイですね……{n}　どこから手をつけましょう？{n}{end}	Squad 1 here. We've arrived. || This is terrible... Where should we start?
-m31_0086	MESS.MPD	3e42e8	mess	745	3e0158	{color3}ダイ{color0}{n}「第1部隊、到着っス。{n}　さてと……{page}　……{page}　どこから{n}　手をつけりゃいいんだ💧{n}{end}	Squad 1, here and ready! Now then... || ...... || Where the heck do we start?💧
+m31_0086	MESS.MPD	3e42e8	mess	745	3e0158	{color3}ダイ{color0}{n}「第1部隊、到着っス。{n}　さてと……{page}　……{page}　どこから{n}　手をつけりゃいいんだ💧{n}{end}	Squad 1, here and ready! Now then... || ... || Where the heck do we start?💧
 m31_0087	MESS.MPD	3e4348	mess	745	3e015c	{color3}ハルカ{color0}{n}「第1部隊、到着しました。{page}　それにしてもひどいわ………{n}　ここのどこかに{n}　行方不明者がいるんですね？{n}{end}	This is Squad 1. We've arrived. || Oh, this is awful... The missing people are somewhere in here, aren't they?
 m31_0088	MESS.MPD	3e43c0	mess	745	3e0160	{color3}ミキ{color0}{n}「第1部隊、到着。{page}　さてと………{n}　ウデのみせどころだね。{n}{end}	Squad 1 is here! || Now then... Time to show what we can do.
 m31_0089	MESS.MPD	3e440a	mess	745	3e0164	{color3}ジーナ{color0}{n}「第1部隊、到着です。{page}　早く探しましょう。{n}　みんな急いで！{n}{end}	Squad 1, arrived. || Let us start the search quickly. Everyone, hurry!
@@ -130,7 +130,7 @@ m31_0101	MESS.MPD	3e48c4	mess	745	3e0194	{color3}ミキ{color0}{n}「第2部隊�
 m31_0102	MESS.MPD	3e4912	mess	745	3e0198	{color3}ジーナ{color0}{n}「第2部隊、到着です。{page}　急いで捜索しましょう！{n}{end}	Squad 2, arrived. || Let us hurry and search!
 m31_0103	MESS.MPD	3e4952	mess	745	3e019c	{color3}アオイ{color0}{n}「第2部隊、到着。{page}　ただちに救助活動に移ります。{n}{end}	Squad 2 has arrived. || Proceeding to rescue work immediately.
 m31_0104	MESS.MPD	3e4994	mess	745	3e01a0	{color3}クミコ{color0}{n}「第2部隊、到着です。{page}　これからが本番ね？{n}　大変そう……{n}{end}	Squad 2, we made it. || So now the real work starts, huh? Looks like a pain...
-m31_0105	MESS.MPD	3e49e0	mess	745	3e01a4	{color3}ユカリ{color0}{n}「第2部隊、やっと到着！{page}　さぁ、ガンガン救助するぜ！{n}{end}	Squad 2's here at last! || C'mon, let's get out there and rescue like crazy!
+m31_0105	MESS.MPD	3e49e0	mess	745	3e01a4	{color3}ユカリ{color0}{n}「第2部隊、やっと到着！{page}　さぁ、ガンガン救助するぜ！{n}{end}	Squad 2's here at last! || C'mon, let's get out there and save some lives!
 m31_0106	MESS.MPD	3e4a26	mess	745	3e01a8	{color3}ミチル{color0}{n}「第2部隊、到着……{page}　救助活動を始めます。{n}{end}	Squad 2, here... || Starting rescue work.
 m31_0107	MESS.MPD	3e4a62	mess	745	3e01ac	{color3}キク{color0}{n}「よし、見つかった！！{n}{end}	Good, we found someone!!
 m31_0108	MESS.MPD	3e4a86	mess	745	3e01b0	{color3}リュウ{color0}{n}「発見した！　この下だ！{n}{end}	Found one! Right under here!
@@ -170,7 +170,7 @@ m31_0140	MESS.MPD	3e5090	mess	745	3e0230	{color3}ハルカ{color0}{n}「大丈�
 m31_0141	MESS.MPD	3e50c4	mess	745	3e0234	{color3}ミキ{color0}{n}「大丈夫？{n}　今、助けるからね？{n}{end}	Are you okay? I'm getting you out now, all right?
 m31_0142	MESS.MPD	3e50f2	mess	745	3e0238	{color3}ジーナ{color0}{n}「大丈夫ですカ？{n}　今、助けます。安心して下さい。{n}{end}	Are you all right? I will help you now. Please do not worry.
 m31_0143	MESS.MPD	3e5134	mess	745	3e023c	{color3}アオイ{color0}{n}「大丈夫ですか？{n}　今、助けます。{n}{end}	Are you all right? I will get you out now.
-m31_0144	MESS.MPD	3e5166	mess	745	3e0240	{color3}クミコ{color0}{n}「だいじょうぶ？{n}　よく生きててくれたわ。{n}　今、助けるから安心して。{end}	You okay? I'm so glad you stayed alive. I'm getting you out now, so relax.
+m31_0144	MESS.MPD	3e5166	mess	745	3e0240	{color3}クミコ{color0}{n}「だいじょうぶ？{n}　よく生きててくれたわ。{n}　今、助けるから安心して。{end}	You okay? I'm so glad you made it. I'm getting you out now, so relax.
 m31_0145	MESS.MPD	3e51ba	mess	745	3e0244	{color3}ユカリ{color0}{n}「大丈夫か？{n}　もう、安心だぜ！{n}{end}	You okay? You're safe now!
 m31_0146	MESS.MPD	3e51ea	mess	745	3e0248	{color3}ミチル{color0}{n}「しっかりして。{n}　もう安心よ……{n}{end}	Hang in there. You're safe now...
 m31_0147	MESS.MPD	3e521c	mess	745	3e024c	{color3}キク{color0}{n}「？{n}　これは……{n}{end}	Hm? This is...

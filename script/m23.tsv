@@ -150,7 +150,7 @@ m23_0210	MESS.MPD	2e3070	mess	746	2e0348	{color3}ダイ{color0}{n}「ちいっ�
 m23_0211	MESS.MPD	2e309e	mess	746	2e034c	{color3}キク{color0}{n}「くっ…{n}　このままじゃキリが無いな。{n}　どうしたら…{end}	Khh... There's no end to this. What do we do...
 m23_0212	MESS.MPD	2e30e0	mess	746	2e0350	{color3}ハシ{color0}{n}「キク、{color3}消火装置{color0}を探すんだ！{end}	Kiku, look for the {color3}fire suppression system{color0}!
 m23_0213	MESS.MPD	2e310c	mess	746	2e0354	{color3}キク{color0}{n}「{color3}消火装置{color0}？{end}	{color3}Fire suppression system{color0}?
-m23_0214	MESS.MPD	2e3128	mess	746	2e0358	{color3}ハシ{color0}{n}「そうだ。{page}　工場自体は停止していても{n}　{color3}消火装置{color0}は生きてる可能性{n}　がある。{n}　チカ！{end}	Right. || The factory may be shut down, but the {color3}fire suppression system{color0} could still be alive. Chika!
+m23_0214	MESS.MPD	2e3128	mess	746	2e0358	{color3}ハシ{color0}{n}「そうだ。{page}　工場自体は停止していても{n}　{color3}消火装置{color0}は生きてる可能性{n}　がある。{n}　チカ！{end}	Right. || The factory may be shut down, but the {color3}fire suppression system{color0} could still be operational. Chika!
 m23_0215	MESS.MPD	2e3190	mess	746	2e035c	{color3}チカ{color0}{n}「はい！{page}　A－SATから取得した{n}　セキュリティ情報を送信します。{end}	Yes, sir! || Sending you the security data I got from A-SAT.
 m23_0216	MESS.MPD	2e31e0	mess	746	2e0360	{color3}キク{color0}{n}「了解！{end}	Roger!
 m23_0217	MESS.MPD	2e31f4	mess	746	2e0364	{color3}ハルカ{color0}{n}「ああ……ダメです。{n}　ここのは壊れてる。{end}	Oh... It's no good. This one is broken.
@@ -160,23 +160,23 @@ m23_0220	MESS.MPD	2e32a0	mess	746	2e0370	{color3}アオイ{color0}{n}「こっ�
 m23_0221	MESS.MPD	2e32d4	mess	746	2e0374	{color3}ミチル{color0}{n}「壊れてる…{n}　これも……ダメね。{end}	Broken... This one's... no good either.
 m23_0222	MESS.MPD	2e3304	mess	746	2e0378	{color3}ユカリ{color0}{n}「何だあ？　壊れてるじゃんか！{n}{end}	What the heck? It's busted!
 m23_0223	MESS.MPD	2e3332	mess	746	2e037c	{color3}クミコ{color0}{n}「ダメ！{n}　作動しない！{end}	No good! It won't turn on!
-m23_0224	MESS.MPD	2e3358	mess	746	2e0380	{color3}キク{color0}{n}「駄目だ、完全に壊れてる。{n}　もう一方に期待か…{end}	No good, it's completely broken. We'll have to hope for the other one...
+m23_0224	MESS.MPD	2e3358	mess	746	2e0380	{color3}キク{color0}{n}「駄目だ、完全に壊れてる。{n}　もう一方に期待か…{end}	No good, it's completely broken. We'll have to hope the other one works...
 m23_0225	MESS.MPD	2e3394	mess	746	2e0384	{color3}リュウ{color0}{n}「こりゃ完全におしゃかだな。{n}　残るは一個か…{end}	Yeah, this one's had it. That leaves just one...
 m23_0226	MESS.MPD	2e33d0	mess	746	2e0388	{color3}タカ{color0}{n}「駄目だ、壊れちまってる。{n}　もう一方に期待か…{end}	No good, it's broken. We must pin our hopes on the other one...
-m23_0227	MESS.MPD	2e340c	mess	746	2e038c	{color3}クロ{color0}{n}「壊れてる…{n}　もう、次に期待するしかない…{end}	It's broken... All we can do now is hope for the next one...
+m23_0227	MESS.MPD	2e340c	mess	746	2e038c	{color3}クロ{color0}{n}「壊れてる…{n}　もう、次に期待するしかない…{end}	It's broken... All we can do now is hope the next one works...
 m23_0228	MESS.MPD	2e3444	mess	746	2e0390	{color3}ダイ{color0}{n}「ありゃ？{n}　動かないぞ。壊れてるのか？{end}	Huh? It's not movin'. Is it busted?
-m23_0229	MESS.MPD	2e3478	mess	746	2e0394	{color3}ハルカ{color0}{n}「動いた！{page}　…………{page}　………{page}　……{page}　って、え？{end}	It's working! || ............ || ......... || ...... || Wait, what?
-m23_0230	MESS.MPD	2e34bc	mess	746	2e0398	{color3}ミキ{color0}{n}「やった、消火装置が！{page}　……{page}　あれ？{end}	Yes! The fire suppression system's on! || ...... || Huh?
-m23_0231	MESS.MPD	2e34f0	mess	746	2e039c	{color3}ジーナ{color0}{n}「この消火装置は生きてマス！{n}　…………{page}　……{page}　？{end}	This fire suppression system is alive! ............ || ...... || Hm?
-m23_0232	MESS.MPD	2e3534	mess	746	2e03a0	{color3}アオイ{color0}{n}「この消火装置動きます！{n}　………{page}　……{page}　なに？{end}	This fire suppression system works! ......... || ...... || What?
-m23_0233	MESS.MPD	2e3576	mess	746	2e03a4	{color3}ミチル{color0}{n}「あ、この消火装置なら……{page}　…………{page}　………{page}　……{page}　？{end}	Oh. This fire suppression system might... || ............ || ......... || ...... || Hm?
-m23_0234	MESS.MPD	2e35c2	mess	746	2e03a8	{color3}ユカリ{color0}{n}「おっ、この消火装置まだ壊れて{n}　ないぞ！{page}　…………{page}　って、おい？{end}	Hey, this fire suppression system ain't busted yet! || ............ || Hey, what gives?
-m23_0235	MESS.MPD	2e3616	mess	746	2e03ac	{color3}クミコ{color0}{n}「あ、動いた、動いた！{page}　…………{page}　………{page}　……{page}　あれ？{end}	Oh, it's on, it's on! || ............ || ......... || ...... || Huh?
-m23_0236	MESS.MPD	2e3662	mess	746	2e03b0	{color3}キク{color0}{n}「良かった。まだ壊れてない。{n}　これで大丈夫！{page}　…………{page}　………{page}　……{page}　あ？{end}	Good, it's not broken yet. This should do it! || ............ || ......... || ...... || Hm?
-m23_0237	MESS.MPD	2e36c2	mess	746	2e03b4	{color3}リュウ{color0}{n}「おっ！{n}　こいつはまだ動きそうだ。{page}　…………{page}　………{page}　……{page}　ありゃ…どういう事？{end}	Heh! Looks like this one's still got some life in it. || ............ || ......... || ...... || Huh... What gives?
-m23_0238	MESS.MPD	2e372a	mess	746	2e03b8	{color3}タカ{color0}{n}「よし、こいつはまだ動くぞ！{n}　ん？{page}　…………{page}　………{page}　……{page}　止まった？{end}	Splendid, this one still works! Hm? || ............ || ......... || ...... || It stopped?
-m23_0239	MESS.MPD	2e3786	mess	746	2e03bc	{color3}クロ{color0}{n}「よし、こいつはまだ動くぞ！{page}　…………{page}　………{page}　……{page}　あれ？　おかしいなあ。{end}	Good, this one still works! || ............ || ......... || ...... || Huh? That's odd.
-m23_0240	MESS.MPD	2e37e6	mess	746	2e03c0	{color3}ダイ{color0}{n}「おっ！{n}　こいつはまだ動きそうだな。{page}　…………{page}　………{page}　……{page}　って、あれ？{end}	Whoa! Looks like this one still runs! || ............ || ......... || ...... || Wait, huh?
+m23_0229	MESS.MPD	2e3478	mess	746	2e0394	{color3}ハルカ{color0}{n}「動いた！{page}　…………{page}　………{page}　……{page}　って、え？{end}	It's working! || ... || ... || ... || Wait, what?
+m23_0230	MESS.MPD	2e34bc	mess	746	2e0398	{color3}ミキ{color0}{n}「やった、消火装置が！{page}　……{page}　あれ？{end}	Yes! The fire suppression system's on! || ... || Huh?
+m23_0231	MESS.MPD	2e34f0	mess	746	2e039c	{color3}ジーナ{color0}{n}「この消火装置は生きてマス！{n}　…………{page}　……{page}　？{end}	This fire suppression system still works! ... || ... || Hm?
+m23_0232	MESS.MPD	2e3534	mess	746	2e03a0	{color3}アオイ{color0}{n}「この消火装置動きます！{n}　………{page}　……{page}　なに？{end}	This fire suppression system works! ... || ... || What?
+m23_0233	MESS.MPD	2e3576	mess	746	2e03a4	{color3}ミチル{color0}{n}「あ、この消火装置なら……{page}　…………{page}　………{page}　……{page}　？{end}	Oh. This fire suppression system might... || ... || ... || ... || Hm?
+m23_0234	MESS.MPD	2e35c2	mess	746	2e03a8	{color3}ユカリ{color0}{n}「おっ、この消火装置まだ壊れて{n}　ないぞ！{page}　…………{page}　って、おい？{end}	Hey, this fire suppression system ain't busted yet! || ... || Hey, what gives?
+m23_0235	MESS.MPD	2e3616	mess	746	2e03ac	{color3}クミコ{color0}{n}「あ、動いた、動いた！{page}　…………{page}　………{page}　……{page}　あれ？{end}	Oh, it's on, it's on! || ... || ... || ... || Huh?
+m23_0236	MESS.MPD	2e3662	mess	746	2e03b0	{color3}キク{color0}{n}「良かった。まだ壊れてない。{n}　これで大丈夫！{page}　…………{page}　………{page}　……{page}　あ？{end}	Good, it's not broken yet. This should do it! || ... || ... || ... || Hm?
+m23_0237	MESS.MPD	2e36c2	mess	746	2e03b4	{color3}リュウ{color0}{n}「おっ！{n}　こいつはまだ動きそうだ。{page}　…………{page}　………{page}　……{page}　ありゃ…どういう事？{end}	Heh! Looks like this one's still got some life in it. || ... || ... || ... || Huh... What gives?
+m23_0238	MESS.MPD	2e372a	mess	746	2e03b8	{color3}タカ{color0}{n}「よし、こいつはまだ動くぞ！{n}　ん？{page}　…………{page}　………{page}　……{page}　止まった？{end}	Splendid, this one still works! Hm? || ... || ... || ... || It stopped?
+m23_0239	MESS.MPD	2e3786	mess	746	2e03bc	{color3}クロ{color0}{n}「よし、こいつはまだ動くぞ！{page}　…………{page}　………{page}　……{page}　あれ？　おかしいなあ。{end}	Good, this one still works! || ... || ... || ... || Huh? That's odd.
+m23_0240	MESS.MPD	2e37e6	mess	746	2e03c0	{color3}ダイ{color0}{n}「おっ！{n}　こいつはまだ動きそうだな。{page}　…………{page}　………{page}　……{page}　って、あれ？{end}	Whoa! Looks like this one still runs! || ... || ... || ... || Wait, huh?
 m23_0241	MESS.MPD	2e3846	mess	746	2e03c4	{color3}キク{color0}{n}「ハシ、駄目だ。{n}　一瞬、動いたんだが…{end}	Hashi, it's no good. It ran for a second, but...
 m23_0242	MESS.MPD	2e387a	mess	746	2e03c8	{color3}ハシ{color0}{n}「吸水ポンプが作動して無い…{page}　こうなったら工場の{n}　{color3}吸水ポンプ{color0}を作動させるし{n}　か無い。{end}	The water pump isn't running... || In that case, we've got no choice but to start up the factory's {color3}water pump{color0}.
 m23_0243	MESS.MPD	2e38e4	mess	746	2e03cc	{color3}キク{color0}{n}「{color3}吸水ポンプ{color0}？{n}　しかし一体どうやって？{end}	{color3}Water pump{color0}? But how are we supposed to do that?
@@ -249,7 +249,7 @@ m23_0705	MESS.MPD	2e477a	mess	746	2e0b04	{color3}チカ{color0}{n}「キクは�
 m23_0706	MESS.MPD	2e47b2	mess	746	2e0b08	{color3}モトコ{color0}{n}「菊内さん、みんなは無事なの？{n}{end}	Kikuuchi-san, is everyone all right?
 m23_0707	MESS.MPD	2e47e0	mess	746	2e0b0c	{color3}キク{color0}{n}「はい。{n}　取りあえず、けが人はいません。{n}　しかし…{end}	Yes. No one's hurt, for now. But...
 m23_0708	MESS.MPD	2e4822	mess	746	2e0b10	{color3}モトコ{color0}{n}「ふー…{n}　それが不幸中の幸いね。{page}　とにかく無事で良かったわ。{n}　早く帰って来て、ゆっくり休ん{n}　でちょうだい。{n}{end}	*Sigh*... That's one mercy, at least. || Anyway, I'm glad you're all safe. Hurry on home and get some good rest.
-m23_0709	MESS.MPD	2e48a4	mess	746	2e0b14	{color3}キク{color0}{n}「………{page}　了解、帰投します。{n}{end}	......... || Roger. Returning to base.
+m23_0709	MESS.MPD	2e48a4	mess	746	2e0b14	{color3}キク{color0}{n}「………{page}　了解、帰投します。{n}{end}	... || Roger. Returning to base.
 m23_0145	MESS.MPD	2e48d0	mess	746	2e0244	{color3}キク{color0}{n}「しまった！{n}　積み荷が！！{n}　くそっ！こうなれば実弾でっ！{end}	Damn! The cargo!! Dammit! Then it'll have to be live rounds!
 m23_0730	MESS.MPD	2e4918	mess	746	2e0b68	{color3}ハシ{color0}{n}「待て、キク！{n}　落ち着くんだ！{n}{end}	Wait, Kiku! Calm down!
 m23_0731	MESS.MPD	2e4946	mess	746	2e0b6c	{color3}キク{color0}{n}「しかし！{n}{end}	But!

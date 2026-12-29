@@ -60,7 +60,7 @@ m28_0056	MESS.MPD	382c84	mess	742	3800e0	{color3}キク{color0}{n}「倒れて�
 m28_0057	MESS.MPD	382cba	mess	742	3800e4	{color3}リュウ{color0}{n}「倒れている男を発見した。{n}　救助するぜ！{end}	Found a guy down. I'm pullin' him out!
 m28_0058	MESS.MPD	382cf2	mess	742	3800e8	{color3}タカ{color0}{n}「倒れている人を発見しました。{n}　ただちに救助します。{end}	I have found someone collapsed. Commencing rescue at once!
 m28_0059	MESS.MPD	382d34	mess	742	3800ec	{color3}クロ{color0}{n}「倒れている人を発見しました。{n}　ただちに救助します。{end}	I've found someone collapsed. I'll rescue them right away.
-m28_0501	MESS.MPD	382d76	mess	742	3807d4	{color3}ダイ{color0}{n}「倒れている人を発見したッス。{n}　ただちに救助します。{end}	Found somebody down, sir! I'm on the rescue right now!
+m28_0501	MESS.MPD	382d76	mess	742	3807d4	{color3}ダイ{color0}{n}「倒れている人を発見したッス。{n}　ただちに救助します。{end}	Found somebody down, sir! Getting 'em out right now!
 m28_0060	MESS.MPD	382db8	mess	742	3800f0	{color3}モエギ{color0}{n}「助けた人は{n}　{color3}私の所に連れてきてね。{color0}{n}{end}	{color3}Bring the people you save to me{color0}, all right?
 m28_0061	MESS.MPD	382df2	mess	742	3800f4	{color3}従業員{color0}{n}「……うっ………く………{end}	...Ugh... Ngh...
 m28_0062	MESS.MPD	382e18	mess	742	3800f8	{color3}ハルカ{color0}{n}「大丈夫ですか⁉{n}　しっかりして下さい！{end}	Are you all right!? Please, hang in there!
@@ -114,7 +114,7 @@ m28_0108	MESS.MPD	3837aa	mess	742	3801b0	{color3}クロ{color0}{n}「火は消�
 m28_0109	MESS.MPD	3837ec	mess	742	3801b4	{color3}ダイ{color0}{n}「火は消し止めたッス！{n}　他は、ないんですか？{end}	Fire's out, sir! Any others?
 m28_0110	MESS.MPD	383826	mess	742	3801b8	{color3}キク{color0}{n}「メインの消火作業に関しては{n}　ここだけだ。{n}　あとは、{color3}従業員の救出{color0}に移る。{page}　その他の残り火に関してはロボで{n}　その都度消してやってくれ。{n}{end}	That's it for the main fire. Next, we {color3}rescue the employees{color0}. || As for the small fires still burning, put them out with the robot as you find them.
 m28_0111	MESS.MPD	3838c4	mess	742	3801bc	{color3}キク{color0}{n}「メインの消火作業は関しては{n}　ここだけだ。{page}　あとは、{color3}従業員の救出と{n}　爆弾の捜索を手分けして行う。{color0}{page}　その他の残り火に関してはロボで{n}　その都度消してやってくれ。{n}{end}	That's it for the main fire. || Next, we split up to {color3}rescue the employees and search for the bombs.{color0} || As for the small fires still burning, put them out with the robot as you find them.
-m28_0112	MESS.MPD	38397c	mess	742	3801c0	{color3}キク{color0}{n}「メインの消火作業は関しては{n}　ここだけだ。{page}　あとは、工場内に仕掛けられた{n}　{color3}爆弾を捜索{color0}する。{page}　その他の残り火に関してはロボで{n}　その都度消してやってくれ。{n}{end}	That's it for the main fire. || Next, we {color3}search for the bombs{color0} planted in the plant. || As for the small fires still burning, put them out with the robot as you find them.
+m28_0112	MESS.MPD	38397c	mess	742	3801c0	{color3}キク{color0}{n}「メインの消火作業は関しては{n}　ここだけだ。{page}　あとは、工場内に仕掛けられた{n}　{color3}爆弾を捜索{color0}する。{page}　その他の残り火に関してはロボで{n}　その都度消してやってくれ。{n}{end}	That's it for the main fire. || Next, we {color3}search for the bombs{color0} hidden inside the plant. || As for the small fires still burning, put them out with the robot as you find them.
 m28_0113	MESS.MPD	383a2e	mess	742	3801c4	{color3}従業員{color0}{n}「……っく……{page}　……ひょっ…として{n}　GEOの…方ですか？{n}{end}	...Ngh... || ...Are you... by any chance... from G.E.O.?
 m28_0114	MESS.MPD	383a7a	mess	742	3801c8	{color3}ハルカ{color0}{n}「大丈夫ですか？{n}　しっかりして下さい。{n}{end}	Are you all right? Please hang in there.
 m28_0115	MESS.MPD	383ab2	mess	742	3801cc	{color3}ミキ{color0}{n}「大丈夫？{n}　しっかりして。{n}{end}	Are you okay? Hang in there.
@@ -206,7 +206,7 @@ m28_0198	MESS.MPD	384ee2	mess	742	380318	{color3}クロ{color0}{n}「そんな�
 m28_0199	MESS.MPD	384f08	mess	742	38031c	{color3}ダイ{color0}{n}「そんな事はさせねぇ！！{n}{end}	No way we'll let you do that!!
 m28_0200	MESS.MPD	384f2e	mess	742	380320	{color3}イヴリー{color0}{n}「それじゃあ、1つ{n}　ゲームをしましょうか？{page}　仕掛けられている{n}　{color3}3つの爆弾を制限時間内に解除{color0}{n}　できれば、あなた達の勝ちよ。{n}　できなければ、ワタシの勝ち。{page}　でも残念ながら{n}　いつ爆発するかは教えられないわ。{n}　せいぜい、頑張りなさい。{n}{end}	Then shall we play a little game? || If you can {color3}disarm the three bombs planted here within the time limit{color0}, you win. If you cannot, I win. || But I'm afraid I can't tell you when they will explode. Do try your best.
 m28_0201	MESS.MPD	385036	mess	742	380324	{color3}キク{color0}{n}「何としてでも{n}　爆弾を発見し、除去するんだ！！{page}　テロに負けてはいけないっ！{n}　絶対にだっ！！{n}{end}	Find those bombs and remove them, whatever it takes!! || We can't lose to terrorism! Not ever!!
-m28_0202	MESS.MPD	3850a4	mess	742	380328	{color3}イヴリー{color0}{n}「ジーナ……{n}　まだ、GEOなんかに{n}　残ってたの？{end}	Jeena... You were still hanging around with the likes of G.E.O.?
+m28_0202	MESS.MPD	3850a4	mess	742	380328	{color3}イヴリー{color0}{n}「ジーナ……{n}　まだ、GEOなんかに{n}　残ってたの？{end}	Jeena... Still hanging around with the likes of G.E.O.?
 m28_0203	MESS.MPD	3850e8	mess	742	38032c	{color3}ジーナ{color0}{n}「イヴリー⁉{n}　どうして……{n}{end}	Evely!? Why...?
 m28_0204	MESS.MPD	385114	mess	742	380330	{color3}ハルカ{color0}{n}「あなたは⁉{n}{end}	You're...!?
 m28_0205	MESS.MPD	385130	mess	742	380334	{color3}ミキ{color0}{n}「あんたは⁉{n}{end}	It's you!?
@@ -255,7 +255,7 @@ m28_0250	MESS.MPD	385be6	mess	742	3803e8	{color3}ユカリ{color0}{n}「そう�
 m28_0251	MESS.MPD	385c40	mess	742	3803ec	{color3}クミコ{color0}{n}「二号機って、ようやく{n}　しゃがめるようになった{n}　みたいだけど、救助できるの？{end}	So Unit 2 can finally crouch or whatever, but can it rescue people?
 m28_0252	MESS.MPD	385c9e	mess	742	3803f0	{color3}キク{color0}{n}「二号機はしゃがめるように{n}　なったが、力の加減ができない{n}　から救助できんな……{end}	Unit 2 can crouch now, but it can't control its strength, so it's no good for rescues...
 m28_0253	MESS.MPD	385cfc	mess	742	3803f4	{color3}リュウ{color0}{n}「二号機はしゃがめるように{n}　なったが{n}　これで救助もできるのか？{end}	Unit 2 can crouch now. That mean it can do rescues, too?
-m28_0254	MESS.MPD	385d4c	mess	742	3803f8	{color3}タカ{color0}{n}「二号機で、ようやくしゃがめる{n}　ようになったのですが{n}　これで救助できるんですか？{end}	Unit 2 can crouch at long last, I hear. Might we perform rescues with it now?
+m28_0254	MESS.MPD	385d4c	mess	742	3803f8	{color3}タカ{color0}{n}「二号機で、ようやくしゃがめる{n}　ようになったのですが{n}　これで救助できるんですか？{end}	Unit 2 can crouch at long last. Might we perform rescues with it now?
 m28_0255	MESS.MPD	385dac	mess	742	3803fc	{color3}クロ{color0}{n}「二号機でようやくしゃがめる{n}　ようになった　そうですけど{n}　これで救助できるんですか？{end}	I heard that Unit 2 can finally crouch. Does that mean we can use it for rescues?
 m28_0256	MESS.MPD	385e10	mess	742	380400	{color3}ダイ{color0}{n}「二号機はしゃがめるけど{n}　うまく救助できるんッスか？{n}{end}	Unit 2 can crouch and all, but can it really pull off a rescue?
 m28_0257	MESS.MPD	385e54	mess	742	380404	{color3}キク{color0}{n}「二号機は力の加減が利かない{n}　から人を汲みあげる事はでき{n}　ない。{page}　そこは他の者に任せて{n}　場所をあけてくれ。{n}{end}	Unit 2 can't control its strength, so it can't pick people up. || Leave that to someone else and clear the area.
@@ -287,7 +287,7 @@ m28_0270	MESS.MPD	3864e2	mess	742	380438	{color3}ダイ{color0}{n}「了解！�
 m28_0271	MESS.MPD	38651a	mess	742	38043c	{color3}キク{color0}{n}「モエギ先生が{n}　まだ到着していない。{n}{page}　救出したケガ人は、すぐに{n}　モエギ先生に引き渡せるよう{n}　入口付近に移動だ。{n}{end}	Dr. Moegi hasn't arrived yet. || Move the injured you've rescued near the entrance, so we can hand them over to her right away.
 m28_0272	MESS.MPD	3865a0	mess	742	380440	{color3}モエギ{color0}{n}「救助した人は、早急に{n}　私の所まで連れてきて！{n}{end}	Bring the people you've rescued to me, as quickly as you can!
 m28_0273	MESS.MPD	3865e0	mess	742	380444	{color3}キク{color0}{n}「1人ずつ救助だ。{n}　モエギ先生に引き渡せるよう{n}　入口付近で待機する。{end}	One rescue at a time. Wait near the entrance, so we can hand them over to Dr. Moegi.
-m28_0275	MESS.MPD	386634	mess	742	38044c	{color3}モエギ{color0}{n}「ケガ人は預かったわ。{n}　あとは任せて。{n}{end}	I'll look after the injured. Leave the rest to me.
+m28_0275	MESS.MPD	386634	mess	742	38044c	{color3}モエギ{color0}{n}「ケガ人は預かったわ。{n}　あとは任せて。{n}{end}	I've got the injured now. Leave the rest to me.
 m28_0400	MESS.MPD	38666c	mess	742	380640	『化学工場の火災を消し止めろ！』{n}{end}	"Put out the chemical plant fire!"
 m28_0401	MESS.MPD	386690	mess	742	380644	『工場内に残された人を{n}　　　　　　　　救助せよ！！』{n}{end}	"Rescue everyone left / inside the plant!!"
 m28_0402	MESS.MPD	3866ca	mess	742	380648	『爆弾を探し出し{n}　　　　　　除去せよ！！』{n}{end}	"Find the bombs / and remove them!!"

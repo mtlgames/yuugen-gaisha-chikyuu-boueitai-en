@@ -14,7 +14,7 @@ m32_0011	MESS.MPD	400540	mess	745	40002c	{color3}ユカリ{color0}{n}「了解�
 m32_0012	MESS.MPD	400568	mess	745	400030	{color3}クミコ{color0}{n}「了解です。{n}{end}	Roger.
 m32_0013	MESS.MPD	400584	mess	745	400034	{color3}チカ{color0}{n}「大変ですぅ～！！{n}{end}	This is terribllle!!
 m32_0014	MESS.MPD	4005a4	mess	745	400038	{color3}キク{color0}{n}「今度は何だ？{n}{end}	What is it this time?
-m32_0015	MESS.MPD	4005c0	mess	745	40003c	{color3}チカ{color0}{n}「犯人に強奪された物の中に{n}　新しく開発予定されてる{n}{color3}三号機のパーツ{color0}も入ってるって！{end}	They say the stuff the culprits stole includes {color3}parts for Unit 3{color0}, the new one that's gonna be developed!
+m32_0015	MESS.MPD	4005c0	mess	745	40003c	{color3}チカ{color0}{n}「犯人に強奪された物の中に{n}　新しく開発予定されてる{n}{color3}三号機のパーツ{color0}も入ってるって！{end}	They say the stuff the culprits stole includes {color3}parts for Unit 3{color0}, the new robot they're planning to build!
 m32_0016	MESS.MPD	400624	mess	745	400040	{color3}ハルカ{color0}{n}「えっ⁉{n}　じゃあ、犯人から積み荷を{n}　取り返せなければ三号機は……{end}	What!? Then if we can't get the cargo back from the culprits, Unit 3 will be...
 m32_0017	MESS.MPD	400676	mess	745	400044	{color3}ミキ{color0}{n}「へぇ……{n}　三号機なんて作ってたんだぁ。{n}{n}{wait}{scroll}　……って、ちょっと！{scroll}　冗談でしょ⁉{scroll}　なんてコトしてくれんのよ！！{scroll}{end}	Huh... So they were building a Unit 3. || ...Wait, hold on! You're kidding, right!? What do they think they're doing!!
 m32_0018	MESS.MPD	4006fc	mess	745	400048	{color3}ジーナ{color0}{n}「ロボ三号機のパーツが⁉{n}　何としても取り返さなくては！{n}{end}	Parts for robot Unit 3!? We must get them back, no matter what!
@@ -70,7 +70,7 @@ m32_0065	MESS.MPD	401818	mess	745	400104	{color3}タカ{color0}{n}「第1部隊{
 m32_0066	MESS.MPD	40184c	mess	745	400108	{color3}クロ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	Squad 1 here. We've arrived at the target point.
 m32_0067	MESS.MPD	401880	mess	745	40010c	{color3}ダイ{color0}{n}「第1部隊{n}　目標地点に到着したッス。{n}{end}	Squad 1's at the target point, Chief!
 m32_0068	MESS.MPD	4018b4	mess	745	400110	{color3}ハルカ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	This is Squad 1. We have arrived at the target point.
-m32_0069	MESS.MPD	4018ea	mess	745	400114	{color3}ミキ{color0}{n}「第1部隊{n}　目標地点に着きました～！！{n}{end}	Squad 1, we made it to the target pooint!!
+m32_0069	MESS.MPD	4018ea	mess	745	400114	{color3}ミキ{color0}{n}「第1部隊{n}　目標地点に着きました～！！{n}{end}	Squad 1, we maaade it to the target point!!
 m32_0070	MESS.MPD	401920	mess	745	400118	{color3}ジーナ{color0}{n}「第1部隊{n}　目標地点に着きマシタ。{n}{end}	Squad 1 has arrived at the target point.
 m32_0071	MESS.MPD	401954	mess	745	40011c	{color3}アオイ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	Squad 1, arrival at target point confirmed.
 m32_0072	MESS.MPD	40198a	mess	745	400120	{color3}ミチル{color0}{n}「第1部隊{n}　目標地点に到着……{n}{end}	Squad 1. At the target point...
@@ -80,7 +80,7 @@ m32_0075	MESS.MPD	401a24	mess	745	40012c	{color3}キク{color0}{n}「第1部隊�
 m32_0076	MESS.MPD	401a5e	mess	745	400130	{color3}チカ{color0}{n}「大変ですぅ！！{n}　犯人のトラックが、{color3}湾岸線を{n}　降りて、一般道に入りました。{color0}{end}	This is terribllle!! The culprits' truck {color3}got off the Bayshore Route and onto the regular roads!{color0}
 m32_0077	MESS.MPD	401abc	mess	745	400134	{color3}キク{color0}{n}「感づかれたか？{n}{end}	Did they catch on?
 m32_0078	MESS.MPD	401ada	mess	745	400138	{color3}ハシ{color0}{n}「どうかな？{n}　蛇行して引っかけようと{n}　しているだけかも知れん。{end}	Who knows? They may just be weaving around to throw us off.
-m32_0079	MESS.MPD	401b28	mess	745	40013c	第1部隊を先回りさせる{n}このまま橋で待ち伏せさせる{n}{keep}	Send Squad 1 to cut them off / Keep lying in wait at the bridge
+m32_0079	MESS.MPD	401b28	mess	745	40013c	第1部隊を先回りさせる{n}このまま橋で待ち伏せさせる{n}{keep}	Send Squad 1 to cut them off / Keep them in ambush at the bridge
 m32_0080	MESS.MPD	401b5e	mess	745	400140	{color3}キク{color0}{n}「変更なしだ。{n}　予定通り、橋の上で待ち伏せ{n}　する。{end}	No change. We'll lie in wait on the bridge as planned.
 m32_0081	MESS.MPD	401ba0	mess	745	400144	{color3}キク{color0}{n}「予定を変更して先回りする。{n}　第1部隊は、犯人の進路を{n}　ふさいでくれ。{end}	Change of plan. We'll get ahead of them. Squad 1, block the culprits' path.
 m32_0082	MESS.MPD	401bf6	mess	745	400148	{color3}キク{color0}{n}「当たりだな、ハシ。{n}　このまま挟み撃ちだ。{n}{end}	Good call, Hashi. We'll catch them in the pincer, just like this.
@@ -159,7 +159,7 @@ m32_0154	MESS.MPD	402e66	mess	745	400268	{color3}クロ{color0}{n}「善処し�
 m32_0155	MESS.MPD	402eb2	mess	745	40026c	{color3}ダイ{color0}{n}「ダイジョウブッスよ！{n}{end}	No prob, Chief!
 m32_0156	MESS.MPD	402ed6	mess	745	400270	{color3}ハルカ{color0}{n}「いちおう……{n}　でも、みんな撃つの{n}　止めないから……{end}	More or less... But nobody would stop shooting, so...
 m32_0157	MESS.MPD	402f1c	mess	745	400274	{color3}ミキ{color0}{n}「まぁね。{n}　大丈夫よ、たぶん……{n}{end}	Sure did. It's fine! Probably...
-m32_0158	MESS.MPD	402f4c	mess	745	400278	{color3}ジーナ{color0}{n}「ええ、照準は間違ってないと{n}　思いますケド。{n}{end}	Yes, I think the aim was not wrong, but...
+m32_0158	MESS.MPD	402f4c	mess	745	400278	{color3}ジーナ{color0}{n}「ええ、照準は間違ってないと{n}　思いますケド。{n}{end}	Yes, I believe my aim was correct, but...
 m32_0159	MESS.MPD	402f8a	mess	745	40027c	{color3}アオイ{color0}{n}「もちろんですが……{n}{end}	Of course. However...
 m32_0160	MESS.MPD	402fae	mess	745+3604	400280	{color3}ミチル{color0}{n}「ええ……狙って撃ちましたが。{n}{end}	Yes... I did aim before firing.
 m32_0161	MESS.MPD	402fdc	mess	745	400284	{color3}ユカリ{color0}{n}「あはは……{n}　まぁ、一応……{n}{end}	Ahaha... Well, y'know, sorta...

@@ -456,8 +456,8 @@ x9c4dc	SLPS_020.24	8ccdc	static	exe	8d0cc	弾数	Ammo
 x9c4e4	SLPS_020.24	8cce4	static	exe	8d0d0	精度	Aim
 x9c4ec	SLPS_020.24	8ccec	static	exe	8d0d4	威力	Power
 x9c4f4	SLPS_020.24	8ccf4	static	exe	8d0d8	固定装備です。	Fixed equipment.
-x9c508	SLPS_020.24	8cd08	static	exe	8d0dc	解除・変更は	No removing or
-x9c518	SLPS_020.24	8cd18	static	exe	8d0e0	　　出来ません。	changing it.
+x9c508	SLPS_020.24	8cd08	static	exe	8d0dc	解除・変更は	Cannot remove
+x9c518	SLPS_020.24	8cd18	static	exe	8d0e0	　　出来ません。	or change.
 x9c52c	SLPS_020.24	8cd2c	static	exe	8d0e4	○:装備変更	○: Change Gear
 x9c53c	SLPS_020.24	8cd3c	static	exe	8d0e8	△:装備解除	△: Remove Gear
 x9c54c	SLPS_020.24	8cd4c	static	exe	8d0ec	×:装備選択終了	×: End Selection
@@ -467,9 +467,9 @@ x9c568	SLPS_020.24	8cd68	static	exe	8d0f8
 x9c56c	SLPS_020.24	8cd6c	static	exe	8d0fc	△:出動　　○:兵装選択　　左右:部隊選択	△: Deploy  ○: Weapons  Left/Right: Squad
 x9c59c	SLPS_020.24	8cd9c	static	exe	8d100	:　／	
 x9c5a8	SLPS_020.24	8cda8	static	exe	8d104		
-x9c5ac	SLPS_020.24	8cdac	static	exe	8d108	必要条件を満たしていません。	Needs not met.
+x9c5ac	SLPS_020.24	8cdac	static	exe	8d108	必要条件を満たしていません。	Conditions unmet
 x9c5cc	SLPS_020.24	8cdcc	static	exe	8d10c	このままでは出撃できません。	Cannot deploy.
-x9c5ec	SLPS_020.24	8cdec	static	exe	8d110	必要条件を満たしました。	Needs met.
+x9c5ec	SLPS_020.24	8cdec	static	exe	8d110	必要条件を満たしました。	Conditions met
 x9c608	SLPS_020.24	8ce08	static	exe	8d114	いつでも出撃可能です。	Ready to deploy.
 x9c628	SLPS_020.24	8ce28	static	exe	8d118	×:キャラクタセレクト	×: Crew Select
 x9c648	SLPS_020.24	8ce48	static	exe	8d11c	OK？	

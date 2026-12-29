@@ -4,7 +4,7 @@ m35_0002	MESS.MPD	461f80	mess	745	460008	{color3}マサキ{color0}{n}「へっ�
 m35_0003	MESS.MPD	46200e	mess	745	46000c	{color3}タカ{color0}{n}「逃がさん！{n}{end}	You shall not escape!
 m35_0004	MESS.MPD	462028	mess	745	460010	{color3}タカ{color0}{n}「なんだ⁉{page}　……しまった！　燃料が空だ！{n}　ガ、ガソリンは⁉{n}{end}	What's this!? || ...Blast! The fuel tank is empty! G-gasoline! Where is the gasoline!?
 m35_0005	MESS.MPD	462074	mess	745	460014	{color3}タカ{color0}{n}「な、なんだぁ⁉{n}{end}	Wh-what in blazes!?
-m35_0006	MESS.MPD	462092	mess	745	460018	{color3}ハシ{color0}{n}「徹夜組だ！{n}　明日のラストコンサートの！{n}　こいつは、うれしい誤算だな。{page}　格納庫！{n}　ここのカメラで捕らえた映像だ。{n}　そっちのモニターにも転送する。{n}　確認してくれ。{end}	It's the all-nighters! They're in line for tomorrow's last concert! Now there's a lucky miscalculation. || Hangar! This is footage from the cameras here. I'll send it to your monitor, too. Take a look.
+m35_0006	MESS.MPD	462092	mess	745	460018	{color3}ハシ{color0}{n}「徹夜組だ！{n}　明日のラストコンサートの！{n}　こいつは、うれしい誤算だな。{page}　格納庫！{n}　ここのカメラで捕らえた映像だ。{n}　そっちのモニターにも転送する。{n}　確認してくれ。{end}	Fans are lining up overnight for tomorrow's last concert! Now there's a pleasant surprise. || Hangar! This is footage from the cameras here. I'll send it to your monitor, too. Take a look.
 m35_0007	MESS.MPD	46214a	mess	745	46001c	{color3}徹夜組{color0}{n}「すっげぇ！！{n}　本物だぜ！！{n}{end}	Holy cow!! It's the real thing!!
 m35_0008	MESS.MPD	462178	mess	745	460020	{color3}マサキ{color0}{n}「何だ、テメェら⁉{n}　どきやがれ！{n}　踏みつぶすぞ！！{end}	Who the hell are you people!? Outta the way! I'll squash you flat!!
 m35_0009	MESS.MPD	4621bc	mess	745	460024	{color3}徹夜組{color0}{n}「⁉　男の声だぜ！！{n}　このヤロゥ！　それはアイドルの{n}　乗るモンだぞ！！{end}	!? That's a guy's voice!! Why, you! That thing's for the idols to ride!!
@@ -56,7 +56,7 @@ m35_0054	MESS.MPD	462f00	mess	745	4600d8	{color3}ハルカ{color0}{n}「責任�
 m35_0055	MESS.MPD	462f34	mess	745	4600dc	{color3}ミキ{color0}{n}「大丈夫、絶対に上手くいく。{n}{end}	It's okay. This is definitely gonna work.
 m35_0056	MESS.MPD	462f5e	mess	745	4600e0	{color3}ジーナ{color0}{n}「今までのどのステージよりも{n}　緊張しますネ。{n}{end}	I am more nervous than on any stage before now.
 m35_0057	MESS.MPD	462f9c	mess	745	4600e4	{color3}アオイ{color0}{n}「失敗は許されない。{n}　私の、出来る限りの歌を！{n}{end}	Failure is not permitted. I will sing the very best that I can!
-m35_0058	MESS.MPD	462fdc	mess	745	4600e8	{color3}ミチル{color0}{n}「…らしくないわ、こんなの……{page}(でも、これが今の私。{n}　ここに来たおかげで変わった、{n}　今の私がやること){n}{end}	...This isn't like me at all... || (But this is who I am now. Coming here changed me, and this is what the me of today does.)
+m35_0058	MESS.MPD	462fdc	mess	745	4600e8	{color3}ミチル{color0}{n}「…らしくないわ、こんなの……{page}(でも、これが今の私。{n}　ここに来たおかげで変わった、{n}　今の私がやること){n}{end}	...This isn't like me at all... || (But this is who I am now. Coming here changed me. This is what I'd do now.)
 m35_0059	MESS.MPD	463058	mess	745	4600ec	{color3}ユカリ{color0}{n}「目の前で大事なモン{n}　奪われてたまるか！{n}　頼む、反応してくれ！{end}	Like hell I'm lettin' somethin' this precious get stolen right in front of me! C'mon, please work!
 m35_0060	MESS.MPD	4630a8	mess	745	4600f0	{color3}クミコ{color0}{n}「ここで決めてこそアイドルよ！{n}{end}	Nailing it right here is what makes you an idol!
 m35_0061	MESS.MPD	4630d6	mess	745	4600f4	{color3}徹夜組{color0}{n}「何だ何だ⁉{n}{end}	What's goin' on!?

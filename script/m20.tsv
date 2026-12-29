@@ -10,9 +10,9 @@ m20_0011	MESS.MPD	2812a8	mess	742	28002c	{color3}ハルカ{color0}{n}「えっ�
 m20_0012	MESS.MPD	2812e0	mess	742	280030	{color3}ミキ{color0}{n}「えっ⁉{n}　ヤベさんが乗っていたんですか？{n}{end}	What!? Yabe-san was riding in it?
 m20_0013	MESS.MPD	281318	mess	742	280034	{color3}ジーナ{color0}{n}「そんな話、初めて聞きました。{n}　ヤベさん大丈夫なんでしょうカ？{n}{end}	This is the first I have heard of it. Is Yabe-san all right?
 m20_0014	MESS.MPD	281368	mess	742	280038	{color3}アオイ{color0}{n}「ケガって、大丈夫なんですか？{n}{end}	He was injured? Is he all right?
-m20_0015	MESS.MPD	281396	mess	742	28003c	{color3}リュウ{color0}{n}「ケガの方は心配ない。{n}　ちょっとした打ち身だ。{n}　血、流しながら言ってたぜ。{page}『ディダクティの安全性を自ら{n}　証明した！』{page}　……ってな。{page}　おかげでシバなんか{n}　ぶっ壊れた一号機{n}　一人で修理するハメに{n}　なっちまって、大変だったんだ。{end}	Don't worry about the injury. Just a little bruise. He said this with blood running down his face: || "I've proved Didacty's safety with my own body!" || ...Yeah, that. || Thanks to him, poor Shiba got stuck fixing the busted Unit 1 all by himself. He had a rough time of it.
+m20_0015	MESS.MPD	281396	mess	742	28003c	{color3}リュウ{color0}{n}「ケガの方は心配ない。{n}　ちょっとした打ち身だ。{n}　血、流しながら言ってたぜ。{page}『ディダクティの安全性を自ら{n}　証明した！』{page}　……ってな。{page}　おかげでシバなんか{n}　ぶっ壊れた一号機{n}　一人で修理するハメに{n}　なっちまって、大変だったんだ。{end}	Don't worry about the injury. Just a little bruise. He was bleeding the whole time he said it: || "I've proved Didacty's safety with my own body!" || ...Yeah, that. || Thanks to him, poor Shiba got stuck fixing the busted Unit 1 all by himself. He had a rough time of it.
 m20_0016	MESS.MPD	281494	mess	742	280040	{color3}タカ{color0}{n}「ヤベさん{n}　今度、新しいパイロットスーツを{n}　作るって言ってましたよ。{page}　対衝撃用ジェルを封入した{n}　新型スーツを作るって。{n}{end}	Yabe-san tells me he'll be making a new pilot suit next. || A new model, filled with shock-absorbing gel, I dare say.
-m20_0017	MESS.MPD	281520	mess	742	280044	{color3}ハルカ{color0}{n}「私たちの知らない所で{n}　いろいろ、やっているのですね？{n}{end}	So they do all sorts of things where we don't see it, don't they?
+m20_0017	MESS.MPD	281520	mess	742	280044	{color3}ハルカ{color0}{n}「私たちの知らない所で{n}　いろいろ、やっているのですね？{n}{end}	So they do all sorts of things behind the scenes, don't they?
 m20_0018	MESS.MPD	281568	mess	742	280048	{color3}ミキ{color0}{n}「いろいろと大変なんだね？{n}　整備班って。{n}{end}	They've really got it tough, huh? The Maintenance Team, I mean.
 m20_0019	MESS.MPD	2815a0	mess	742	28004c	{color3}ジーナ{color0}{n}「大変そうですネ。{n}　ワタシたちの見えない所で……{n}{end}	It sounds like hard work, yes? And all where we do not see it...
 m20_0020	MESS.MPD	2815e2	mess	742	280050	{color3}アオイ{color0}{n}「そういう方たちがバックアップ{n}　してくれるから、安心して{n}　任務に集中できるんですね。{end}	Because people like that back us up, we can concentrate on our mission with peace of mind.
@@ -95,7 +95,7 @@ m20_0083	MESS.MPD	282d00	mess	742	28014c	{color3}アオイ{color0}{n}「あの�
 m20_0084	MESS.MPD	282d24	mess	742	280150	{color3}キク{color0}{n}「ん⁉{n}　なんだ？{n}{end}	Hm!? What is it?
 m20_0085	MESS.MPD	282d44	mess	742	280154	{color3}アオイ{color0}{n}「その……私には無いんですか？{n}　クマのぬいぐるみ……{n}{end}	Well... Is there not one for me? A teddy bear...
 m20_0086	MESS.MPD	282d8a	mess	742	280158	{color3}キク{color0}{n}「……欲しかったのか？{n}{end}	...You wanted one?
-m20_0087	MESS.MPD	282dae	mess	742	28015c	{color3}アオイ{color0}{n}「………………(コクン){n}{end}	...... (Nod)
+m20_0087	MESS.MPD	282dae	mess	742	28015c	{color3}アオイ{color0}{n}「………………(コクン){n}{end}	... (Nod)
 m20_0088	MESS.MPD	282dd6	mess	742	280160	{color3}キク{color0}{n}「………………………💧{n}{end}	
 m20_0090	MESS.MPD	282dfa	mess	742	280168	救助しました{n}{end}	Rescued
 m20_0200	MESS.MPD	282e0a	mess	742	280320	{color3}チカ{color0}{n}「緊急連絡ですぅ！！{page}　{color3}3番地点で{n}　救助を求めている人{color0}がいます！{page}　ただちに現場に{n}　向かってください！！{n}{end}	Emergency caaall!! || {color3}Someone needs rescuing at Point 3{color0}! || Please head to the scene right awaaay!!
@@ -106,7 +106,7 @@ m20_0204	MESS.MPD	28300a	mess	742	280330	{color3}リュウ{color0}{n}「まぁ�
 m20_0205	MESS.MPD	28304e	mess	742	280334	{color3}タカ{color0}{n}「そうでしょうなぁ。{n}　ここは、他に任せて先に進みます。{n}{end}	I dare say that's so. I'll leave this to the others and press on.
 m20_0206	MESS.MPD	283094	mess	742	280338	{color3}アオイ{color0}{n}「言われてみれば　そうですね。{n}　ここは、他の方に任せましょう。{n}{end}	Now that you mention it, that is true. I will leave this to the others.
 m20_0207	MESS.MPD	2830e4	mess	742	28033c	{color3}ハルカ{color0}{n}「え⁉{page}　まぁ……考えてみれば{n}　当然の事かも知れませんね。{n}{end}	What!? || Well... When I think about it, I suppose that's only natural.
-m20_0208	MESS.MPD	283130	mess	742	280340	{color3}ミキ{color0}{n}「え～っ！{page}　……………{page}　……でも、わからないでも{n}　ないかな。{n}　ヤベさんも苦労してた訳だし。{n}{end}	Whaaat!? || ...... || ...But I guess I kinda get it. Yabe-san had a hard time with it, too.
+m20_0208	MESS.MPD	283130	mess	742	280340	{color3}ミキ{color0}{n}「え～っ！{page}　……………{page}　……でも、わからないでも{n}　ないかな。{n}　ヤベさんも苦労してた訳だし。{n}{end}	Whaaat!? || ... || ...But I guess I kinda get it. Yabe-san had a hard time with it, too.
 m20_0209	MESS.MPD	2831a0	mess	742	280344	{color3}ジーナ{color0}{n}「そうなんですカ？{page}　でも、言われてみれば{n}　そうなのかも……{n}{end}	Is that so? || But now that you say it, perhaps it is true...
 m20_0210	MESS.MPD	2831ee	mess	742	280348	{color3}キク{color0}{n}「よし！{n}　救助したぞ！{n}{end}	Good! Got them!
 m20_0211	MESS.MPD	283214	mess	742	28034c	{color3}リュウ{color0}{n}「よっし！助けたぞ！{n}{end}	All right! Got 'em out!
@@ -115,7 +115,7 @@ m20_0213	MESS.MPD	283256	mess	742	280354	{color3}アオイ{color0}{n}「目標�
 m20_0214	MESS.MPD	283288	mess	742	280358	{color3}ハルカ{color0}{n}「えっ……と。{n}　怪我人を救助します。{n}{end}	Um, let's see... I'll rescue the injured person now.
 m20_0215	MESS.MPD	2832be	mess	742	28035c	{color3}ミキ{color0}{n}「怪我人を救助します。{n}　まかせて！{n}{end}	I'll rescue the injured person. Leave it to me!
 m20_0216	MESS.MPD	2832f0	mess	742	280360	{color3}ジーナ{color0}{n}「では、怪我人を救助しますネ？{n}{end}	Then I will rescue the injured person, yes?
-m20_0217	MESS.MPD	28331e	mess	742	280364	{color3}チカ{color0}{n}「大変ですぅ！！{page}　{color3}1番地点にて、事故でケガをした{n}　人が1名います。{color0}{page}　ただちに救助に向かってください。{n}{end}	It's terribllle!! || {color3}One person's been hurt in an accident at Point 1.{color0} || Please go rescue them right away.
+m20_0217	MESS.MPD	28331e	mess	742	280364	{color3}チカ{color0}{n}「大変ですぅ！！{page}　{color3}1番地点にて、事故でケガをした{n}　人が1名います。{color0}{page}　ただちに救助に向かってください。{n}{end}	It's teeerrible!! || {color3}One person's been hurt in an accident at Point 1.{color0} || Please go rescue them right away.
 m20_0218	MESS.MPD	28339a	mess	742	280368	{color3}キク{color0}{n}「{color3}1番地点{color0}だ。{n}　急げ！！{n}{end}	It's {color3}Point 1{color0}. Hurry!!
 m20_0219	MESS.MPD	2833c6	mess	742	28036c	{color3}チカ{color0}{n}「{color3}2番地点にて、倒れている人が{n}　1名見つかりました。{color0}{page}　救助に向かってください。{n}{end}	{color3}One person's been found collapsed at Point 2.{color0} || Please head to the rescue.
 m20_0220	MESS.MPD	28342a	mess	742	280370	{color3}キク{color0}{n}「近くの者は{color3}2番地点{color0}に{n}　向かってくれ。{n}{end}	Whoever's close, head to {color3}Point 2{color0}.
@@ -160,8 +160,8 @@ m20_0600	MESS.MPD	283db0	mess	742	280960	「こらぁ！{n}　何をゴチャゴ
 m20_0601	MESS.MPD	283de0	mess	742	280964	{color3}ハルカ{color0}{n}「あっ、ヤベさん⁉{n}　だ、大丈夫なんですか？{n}{end}	Oh, Yabe-san!? A-are you all right?
 m20_0602	MESS.MPD	283e1c	mess	742	280968	{color3}ミキ{color0}{n}「ヤベさん⁉{n}　だいじょうぶなの？{n}{end}	Yabe-san!? Are you okay?
 m20_0603	MESS.MPD	283e4c	mess	742	28096c	{color3}ジーナ{color0}{n}「ヤベさん、大丈夫なんですカ？{n}{end}	Yabe-san, are you all right?
-m20_0604	MESS.MPD	283e7a	mess	742	280970	{color3}アオイ{color0}{n}「ヤベさん？{n}　ケガの方は大丈夫なんですか？{n}{end}	Yabe-san? Are your injuries all right?
-m20_0605	MESS.MPD	283eb6	mess	742	280974	{color3}キク{color0}{n}「ヤベさん⁉{n}　ケガは大丈夫なのか？{n}{end}	Yabe-san!? Is your injury all right?
+m20_0604	MESS.MPD	283e7a	mess	742	280970	{color3}アオイ{color0}{n}「ヤベさん？{n}　ケガの方は大丈夫なんですか？{n}{end}	Yabe-san? How are your injuries?
+m20_0605	MESS.MPD	283eb6	mess	742	280974	{color3}キク{color0}{n}「ヤベさん⁉{n}　ケガは大丈夫なのか？{n}{end}	Yabe-san!? How's that injury of yours?
 m20_0606	MESS.MPD	283ee8	mess	742	280978	{color3}リュウ{color0}{n}「ヤベさん⁉{n}　ケガは大丈夫なのか？{n}{end}	Yabe-san!? You okay with that injury?
 m20_0607	MESS.MPD	283f1c	mess	742	28097c	{color3}タカ{color0}{n}「ヤベさん⁉{n}　無事だったんですか！{n}{end}	Yabe-san!? You're safe and sound!
 m20_0608	MESS.MPD	283f4e	mess	742	280980	{color3}ヤベ{color0}{n}「こんなん、ケガのうちに{n}　入らへんわ！{page}　一号機の晴れ舞台に{n}　ワシが出えへんわけ無い{n}　やろが！{n}{end}	This little thing? Don't even count as an injury! || It's Unit 1's big day! Ya think I'd sit that out!?

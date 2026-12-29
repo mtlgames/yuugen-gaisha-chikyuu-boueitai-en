@@ -53,7 +53,7 @@ m27_0051	MESS.MPD	363076	mess	742	3600cc	{color3}リュウ{color0}{n}「なん�
 m27_0052	MESS.MPD	363098	mess	742	3600d0	{color3}タカ{color0}{n}「悔しいですな……{n}{end}	How vexing...
 m27_0053	MESS.MPD	3630b8	mess	742	3600d4	{color3}クロ{color0}{n}「仕方ないのか……くそっ！{n}{end}	So there's nothing we can do...? Damn it!
 m27_0054	MESS.MPD	3630e0	mess	742	3600d8	{color3}ダイ{color0}{n}「シャレにならないッスよ！{n}{end}	Man, this is no joke!
-m27_0055	MESS.MPD	363108	mess	742	3600dc	{color3}ハルカ{color0}{n}「そんな⁉{n}　待ってる人がいるのに！{n}{end}	Oh, no! But there are people waiting for us!
+m27_0055	MESS.MPD	363108	mess	742	3600dc	{color3}ハルカ{color0}{n}「そんな⁉{n}　待ってる人がいるのに！{n}{end}	Oh, no!? But there are people waiting for us!
 m27_0056	MESS.MPD	36313c	mess	742	3600e0	{color3}ミキ{color0}{n}「それじゃあ{n}　間に合わないじゃん！{n}{end}	But then we won't make it in time!
 m27_0057	MESS.MPD	36316e	mess	742	3600e4	{color3}ジーナ{color0}{n}「待つしかないなんて……{n}　悔しいですネ。{n}{end}	That we can do nothing but wait... It is frustrating, no?
 m27_0058	MESS.MPD	3631a8	mess	742	3600e8	{color3}アオイ{color0}{n}「そんな！{n}{end}	That cannot be!
@@ -64,7 +64,7 @@ m27_0062	MESS.MPD	36324a	mess	742	3600f8	{color3}ディック{color0}{n}「ず�
 m27_0063	MESS.MPD	363278	mess	742	3600fc	{color3}キク{color0}{n}「あなたは、確かウェルズ社の……{n}　ディックさんでしたね{n}{end}	You're from Wells, if I recall... Dick-san, wasn't it?
 m27_0064	MESS.MPD	3632be	mess	742	360100	{color3}ディック{color0}{n}「よく覚えていて下さいましたね。{n}　お手伝いに参りましたよ。{n}{end}	How good of you to remember me. I have come to offer our assistance.
 m27_0065	MESS.MPD	36330c	mess	742+3e00	360104	{color3}モトコ{color0}{n}「菊内さん。{n}　GEOは{color3}除雪装備に乏しいので{n}　ウェルズ社に増援を頼んだ{color0}の。{page}　小1時間ほどで{n}　災害現場まで行けるように{n}　なるはずよ。{n}{end}	Kikuuchi-san. {color3}G.E.O. is short on snow removal gear, so I asked Wells for backup.{color0} || You should be able to reach the disaster site in just under an hour.
-m27_0066	MESS.MPD	3633aa	mess	742	360108	{color3}キク{color0}{n}「そいつは助かる。{n}　ちょうど{n}　立ち往生していたところだ。{end}	That's a big help. We were just now stuck here with nowhere to go.
+m27_0066	MESS.MPD	3633aa	mess	742	360108	{color3}キク{color0}{n}「そいつは助かる。{n}　ちょうど{n}　立ち往生していたところだ。{end}	That's a big help. We'd just gotten stuck here.
 m27_0067	MESS.MPD	3633f2	mess	742	36010c	{color3}ディック{color0}{n}「私共も、応援しておりますので{n}　頑張って下さい。{n}{end}	We at Wells are cheering you on as well. I wish you every success.
 m27_0068	MESS.MPD	363436	mess	742+3e00	360110	{color3}チカ{color0}{n}「お待たせ！{n}　除雪が済んで{n}　通過できるようになったよ。{end}	Thanks for waiting! The snow's all cleared, so you can get through now!
 m27_0069	MESS.MPD	36347c	mess	742	360114	{color3}キク{color0}{n}「よし！{n}　これより現場に急行する。{n}{end}	Good! We're heading to the site at full speed.
@@ -129,7 +129,7 @@ m27_0128	MESS.MPD	364484	mess	742	360200	{color3}ハルカ{color0}{n}「よか�
 m27_0129	MESS.MPD	3644ea	mess	742+3e00	360204	{color3}ミキ{color0}{n}「ふぅ……やれやれ。{page}(けど、これじゃあ{n}　その場しのぎにしかならない。{n}　早く雪の方を何とかしなきゃ){n}{end}	Whew... Good grief. || (But this only buys us a little time. We've gotta do something about that snow, and fast!)
 m27_0130	MESS.MPD	364560	mess	742+3e00	360208	{color3}ジーナ{color0}{n}「もう{n}　マンションの人たちも限界ネ。{n}　急いで除雪を進めなくては。{end}	The people in the building are at their limit already. We must hurry with the snow removal.
 m27_0131	MESS.MPD	3645b2	mess	742+3e00	36020c	{color3}アオイ{color0}{n}「マンションの住人も{n}　限界に達してきています。{n}　除雪を急がないといけないわ。{end}	The residents are also reaching their limit. We must hurry with the snow removal.
-m27_0132	MESS.MPD	364610	mess	742	360210	{color3}ミチル{color0}{n}「もう住人も限界ね……{n}　救助を急がないと。{n}{end}	The residents are at their limit too... We need to hurry the rescue.
+m27_0132	MESS.MPD	364610	mess	742	360210	{color3}ミチル{color0}{n}「もう住人も限界ね……{n}　救助を急がないと。{n}{end}	The residents are at their limit too... We need to get them out fast.
 m27_0133	MESS.MPD	36464c	mess	742	360214	{color3}ユカリ{color0}{n}「ヤバイな。{n}　その場しのぎにはなったが{n}　もう限界じゃねえか？{end}	This is bad. That bought us some time, but ain't they about at their limit?
 m27_0134	MESS.MPD	36469a	mess	742	360218	{color3}クミコ{color0}{n}「まったく、世話の焼ける……{page}　けど、無理もないか。{n}　急いだ方がいいわね。{n}{end}	Honestly, what a handful... || But I guess you can't blame them. We'd better hurry.
 m27_0135	MESS.MPD	3646f6	mess	742	36021c	{color3}キク{color0}{n}「これでは前に進めないな。{n}　撤去作業を行おう。{n}{end}	We can't move forward like this. Let's clear the way.
@@ -145,13 +145,13 @@ m27_0144	MESS.MPD	364988	mess	742	360240	{color3}ミチル{color0}{n}「道が�
 m27_0145	MESS.MPD	3649ca	mess	742	360244	{color3}ユカリ{color0}{n}「道が通れなくなってるぜ。{n}　仕方ない、撤去するか。{n}{end}	Can't get through here. Oh well, guess we'll haul it away.
 m27_0146	MESS.MPD	364a0e	mess	742	360248	{color3}クミコ{color0}{n}「もう！{n}　通れないじゃないのよ！{page}　中に人は……いないわね。{n}　よし、撤去しちゃえ！{n}{end}	Jeez! I can't get through! || Anyone inside...? Nope. Okay, get it outta here!
 m27_0147	MESS.MPD	364a74	mess	742+3e00	36024c	{color3}キク{color0}{n}「こんな雪の中に{n}　自動車が埋もれてるとはな…{n}　うかつだった💧{end}	A car, buried under all this snow... That was careless of me💧
-m27_0148	MESS.MPD	364ac0	mess	742	360250	{color3}リュウ{color0}{n}「まさか、ここ駐車場か？{n}　壊しちまったぜ。{n}{end}	Don't tell me this is a parking lot? I just wrecked one.
+m27_0148	MESS.MPD	364ac0	mess	742	360250	{color3}リュウ{color0}{n}「まさか、ここ駐車場か？{n}　壊しちまったぜ。{n}{end}	Don't tell me this is a parking lot? I just wrecked a car.
 m27_0149	MESS.MPD	364afc	mess	742	360254	{color3}タカ{color0}{n}「こんな所に自動車があるとは……{n}　やっちゃいましたよ💧{n}{end}	A car, in a place like this... I'm afraid I've done it now💧
 m27_0150	MESS.MPD	364b42	mess	742	360258	{color3}クロ{color0}{n}「この辺は駐車場ですか？{n}　こんな所に自動車があるなんて…{n}{end}	Is this area a parking lot? I didn't expect a car in a place like this...
 m27_0151	MESS.MPD	364b8a	mess	742	36025c	{color3}ダイ{color0}{n}「あ～あ……{n}　車、壊しちゃったよ。{n}　今度は気を付けるっス。{end}	Aw, man... I busted a car. I'll be careful next time, sir.
-m27_0152	MESS.MPD	364bd4	mess	742	360260	{color3}ハルカ{color0}{n}「やっちゃった……{n}　すいません。{n}　車を壊してしまいました💧{end}	Oh, no... I'm so sorry. I broke a car💧
+m27_0152	MESS.MPD	364bd4	mess	742	360260	{color3}ハルカ{color0}{n}「やっちゃった……{n}　すいません。{n}　車を壊してしまいました💧{end}	Oh, no... I'm so sorry. I've damaged a car💧
 m27_0153	MESS.MPD	364c20	mess	742	360264	{color3}ミキ{color0}{n}「あっちゃあ……{n}　こんな所にあるから……{n}　壊しちゃったよ。{end}	Oh, shoot... What's it doing in a place like this...? I totaled it.
-m27_0154	MESS.MPD	364c6a	mess	742	360268	{color3}ジーナ{color0}{n}「すみません。{n}　自動車、壊してしまいました。{n}{end}	I am sorry. I have broken a car.
+m27_0154	MESS.MPD	364c6a	mess	742	360268	{color3}ジーナ{color0}{n}「すみません。{n}　自動車、壊してしまいました。{n}{end}	I am sorry. I have damaged a car.
 m27_0155	MESS.MPD	364ca8	mess	742	36026c	{color3}アオイ{color0}{n}「申し訳ありません。{n}　車を1台壊してしまいました。{n}{end}	My apologies. I have destroyed one car.
 m27_0156	MESS.MPD	364cec	mess	742	360270	{color3}ミチル{color0}{n}「あっ……{n}　踏んじゃった？{n}{end}	Ah... Did I step on it?
 m27_0157	MESS.MPD	364d18	mess	742	360274	{color3}ユカリ{color0}{n}「あっ！　やっちまったぜ……{n}　よりによって{n}　車を壊すなんて……{end}	Ah! Now I've done it... I just had to go and wreck a car, of all things...
@@ -190,14 +190,14 @@ m27_0206	MESS.MPD	365486	mess	742	360338	{color3}クミコ{color0}{n}「やっ�
 m27_0207	MESS.MPD	3654c0	mess	742+3e00	36033c	{color3}キク{color0}{n}「よし、マンションの入口まで{n}　除雪は終了したぞ！{n}{end}	Good, the snow's cleared up to the building's entrance!
 m27_0208	MESS.MPD	365500	mess	742	360340	{color3}リュウ{color0}{n}「やれやれ……{n}　やっと入口まで来たか。{n}{end}	Good grief... Finally made it to the entrance.
 m27_0209	MESS.MPD	365538	mess	742+3e00	360344	{color3}タカ{color0}{n}「おっし！！{n}　マンションの入口まで{n}　除雪しましたぞ！{end}	Splendid!! We have cleared the snow up to the building's entrance!
-m27_0210	MESS.MPD	36557c	mess	742+3e00	360348	{color3}クロ{color0}{n}「よし！！{page}　除雪完了。{n}　マンションの入口を{n}　確認しました。{n}{end}	Yes!! || Snow removal complete. I've confirmed the building's entrance.
+m27_0210	MESS.MPD	36557c	mess	742+3e00	360348	{color3}クロ{color0}{n}「よし！！{page}　除雪完了。{n}　マンションの入口を{n}　確認しました。{n}{end}	Yes!! || Snow removal complete. I have the building's entrance in sight.
 m27_0211	MESS.MPD	3655ca	mess	742+3e00	36034c	{color3}ダイ{color0}{n}「よっし！{n}　マンションの入口まで{n}　除雪を終了させたッス！{end}	All right! Finished clearin' the snow up to the building's entrance, sir!
 m27_0183	MESS.MPD	365612	mess	742	3602dc	{color3}チカ{color0}{n}「{NAME}はんちょ、おつかれ！{n}　もうレスキュー隊が到着するよ。{n}　住民の保護をしてくれるって。{page}　あと{n}　しゃちょから通信も来てるよ。{n}{end}	Nice work, {NAME}-Chiefy! The rescue team's almost there. They say they'll look after the residents. || Oh, and there's a call from Prezzy too!
 m27_0184	MESS.MPD	3656a2	mess	742	3602e0	{color3}モトコ{color0}{n}「おつかれさま。{page}　たった今{n}　『メゾン・ド・リモナード』の{n}　管理会社から連絡があったわ。{n}　予想以上の高収入よ。{page}　これで、また{n}　私たちの評判もあがるわね。{n}　本当にご苦労さま。{n}　気をつけて戻ってちょうだい。{end}	Good work. || I just heard from the company that manages "Maison de Limonade." We're getting paid even more than I expected! || This will boost our reputation again, too. Really, well done. Be careful on your way back.
 m27_0185	MESS.MPD	365788	mess	742	3602e4	{color3}チカ{color0}{n}「良かったね{n}　{NAME}はんちょ。{n}{end}	Isn't that great, {NAME}-Chiefy?
 m27_0186	MESS.MPD	3657b2	mess	742	3602e8	{color3}キク{color0}{n}「よし、みんな本部に戻るぞ。{n}{end}	All right, everyone, back to G.E.O. HQ.
 m27_0187	MESS.MPD	3657dc	mess	742	3602ec	{color3}モエギ{color0}{n}「ちょっと、ごめんなさい。{n}　{NAME}さんはいるかしら？{page}　私、カゼ薬のつもりで{n}　間違えて下剤を渡してしまって💧{n}　{NAME}さん………{n}　大丈夫かしら？{end}	Excuse me, I'm so sorry. Is {NAME}-san there? || I meant to give him cold medicine, but I handed him a laxative by mistake💧 {NAME}-san... Is he all right, I wonder?
-m27_0188	MESS.MPD	365878	mess	742	3602f0	{color3}チカ{color0}{n}「大変！！{n}　{NAME}はんちょが{n}　いないよ～！{end}	Oh, no!! {NAME}-Chiefy's gone!
+m27_0188	MESS.MPD	365878	mess	742	3602f0	{color3}チカ{color0}{n}「大変！！{n}　{NAME}はんちょが{n}　いないよ～！{end}	Oh, nooo!! {NAME}-Chiefy's gone!
 m27_0189	MESS.MPD	3658ae	mess	742	3602f4	{color3}ハルカ{color0}{n}「うふふ{n}　{NAME}班長ったら………{n}{end}	Hee hee, oh, Chief {NAME}...
 m27_0190	MESS.MPD	3658dc	mess	742	3602f8	{color3}ミキ{color0}{n}「ハハハ………{n}{end}	Hahaha...
 m27_0191	MESS.MPD	3658f8	mess	742	3602fc	{color3}ジーナ{color0}{n}「クスクス………{n}{end}	*Giggle*...

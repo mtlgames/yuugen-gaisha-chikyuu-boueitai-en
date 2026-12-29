@@ -90,7 +90,7 @@ m30_0087	MESS.MPD	3c369c	mess	743	3c015c	{color3}リュウ{color0}{n}「電源�
 m30_0088	MESS.MPD	3c36e2	mess	743	3c0160	{color3}タカ{color0}{n}「チューブライナーの電源を{n}　落とす事はできないんですか？{n}　そうすればイヤでも止まるはず。{end}	Can the Tube Liner's power not be cut? Then it would have to stop, willing or not.
 m30_0089	MESS.MPD	3c374a	mess	743+3d0b	3c0164	{color3}クロ{color0}{n}「チューブライナーの電源は{n}　落とせないんですか？{n}　そうすれば停止するのでは？{end}	Um, can't we cut the Tube Liner's power? Wouldn't it stop then?
 m30_0090	MESS.MPD	3c37a6	mess	743	3c0168	{color3}ダイ{color0}{n}「単純にチューブライナーの{n}　電源を落としゃいいじゃん。{n}　そうすれば止まるだろ？{end}	Just cut the Tube Liner's power, easy. Then it'll stop, right?
-m30_0091	MESS.MPD	3c3804	mess	743	3c016c	{color3}チカ{color0}{n}「と～んでもない！！{page}　そんなコトしたら{n}　地面に接触した時のマサツ熱で{n}　爆発炎上しちゃうよ！{n}{end}	No waaay!! || Do that, and when it touches the ground, the friction will heat it up till it goes kaboom!
+m30_0091	MESS.MPD	3c3804	mess	743	3c016c	{color3}チカ{color0}{n}「と～んでもない！！{page}　そんなコトしたら{n}　地面に接触した時のマサツ熱で{n}　爆発炎上しちゃうよ！{n}{end}	No waaay!! || Do that, and when it touches the ground, the friction will heat it up till it goes kaboom and bursts into flames!
 m30_0092	MESS.MPD	3c3872	mess	743	3c0170	{color3}キク{color0}{n}「ゆっくり{n}　デリケートに止めるしかない。{n}　そういう事か……{page}　よし、第2部隊は場所を変えて{n}　{color3}別の地点で同じ作業{color0}をやろう。{n}{end}	So we can only stop it slowly and delicately. That's how it is, huh... || All right. Squad 2, move and {color3}do the same thing at another point{color0}.
 m30_0093	MESS.MPD	3c3902	mess	743	3c0174	{color3}チカ{color0}{n}「もうすぐ、万博会場を{n}　チューブライナーが{n}　通過……{end}	Any second now, the Tube Liner will pass the Expo site...
 m30_0094	MESS.MPD	3c3946	mess	743	3c0178	{color3}チカ{color0}{n}「ごめん、遅かった。{n}　もう、通過しちゃった💧{n}{end}	Sorry, too late. It already went by💧
@@ -104,7 +104,7 @@ m30_0101	MESS.MPD	3c3b28	mess	743	3c0194	{color3}クミコ{color0}{n}「ちょ�
 m30_0102	MESS.MPD	3c3b6a	mess	743	3c0198	{color3}キク{color0}{n}「何だって？{n}　いったい何キロ出てるんだ！{n}{end}	What? How many kilometers an hour is it doing!?
 m30_0103	MESS.MPD	3c3ba2	mess	743	3c019c	{color3}リュウ{color0}{n}「もう、通り過ぎたのか？{n}　どんだけスピード出てるんだ？{n}{end}	It's gone by already? How fast is that thing movin'?
 m30_0104	MESS.MPD	3c3bea	mess	743	3c01a0	{color3}タカ{color0}{n}「えっ⁉{n}　いったい何キロ出てるんですか？{n}{end}	What!? How many kilometers an hour is it doing, pray tell?
-m30_0105	MESS.MPD	3c3c22	mess	743	3c01a4	{color3}クロ{color0}{n}「もう通り過ぎたんですか⁉{n}　いったい、どれだけのスピード{n}　が出てるんです？{end}	It's gone past already!? Just how much speed is it putting out?
+m30_0105	MESS.MPD	3c3c22	mess	743	3c01a4	{color3}クロ{color0}{n}「もう通り過ぎたんですか⁉{n}　いったい、どれだけのスピード{n}　が出てるんです？{end}	It's gone past already!? Just how fast is it going?
 m30_0106	MESS.MPD	3c3c7c	mess	743	3c01a8	{color3}ダイ{color0}{n}「えっ⁉　マジ？{n}　どんだけスピード出てるんだよ！{n}{end}	Whoa!? Seriously? How fast is that thing goin'!?
 m30_0107	MESS.MPD	3c3cbc	mess	743	3c01ac	{color3}チカ{color0}{n}「時速590kmくらいかな？{n}　ハネが付いてたら空が飛べる{n}　速度だよ。{page}　ハシちゃんが{n}　交通情報集積管理局の{n}　コンピュータ触ってくれたら{n}　何とかなるかも知れないけど……{end}	About 590 kilometers an hour, maybe? If it had wings, it could fly! || If Hashi-chan can get his hands on the computer at the Traffic Information Collection and Control Bureau, he might be able to do something...
 m30_0108	MESS.MPD	3c3d78	mess	743	3c01b0	{color3}ハシ{color0}{n}「ちゃん付けは{n}　止めろと言ってるだろうが！{page}　こっちは何とか{n}　コントロールシステムに{n}　割り込んだところだ。{page}　だが{n}　解析に少々時間が掛かりそうだ。{page}　そっちで何とか時間稼ぎをして{n}　くれないか。{n}　これ以上、速度が上がりすぎる{n}　とヤバイ。{page}　この調子だと10分以内には{n}　また万博会場前を通過するぞ！{n}{end}	I told you to quit calling me "-chan"! || I've just managed to break into the control system over here. || But the analysis is going to take a little time. || Can you buy me some on your end? It'll be bad if it gets much faster than this. || At this rate, it'll pass the Expo site again in under 10 minutes!
@@ -137,7 +137,7 @@ m30_0134	MESS.MPD	3c4790	mess	743	3c0218	{color3}タカ{color0}{n}「第3部隊�
 m30_0135	MESS.MPD	3c47b8	mess	743	3c021c	{color3}クロ{color0}{n}「第3部隊、到着しました。{n}{end}	Squad 3 here. We've arrived.
 m30_0136	MESS.MPD	3c47e0	mess	743	3c0220	{color3}ダイ{color0}{n}「第3部隊、到着っス。{n}{end}	Squad 3, here and ready!
 m30_0137	MESS.MPD	3c4804	mess	743	3c0224	{color3}ディック{color0}{n}「何とか渋滞を抜けて{n}　トラックが到着できたようです。{n}{end}	It appears the trucks have made it through the traffic and arrived.
-m30_0138	MESS.MPD	3c484c	mess	743	3c0228	{color3}キク{color0}{n}「よし、{color3}手の空いている部隊は{n}　トラックを牽引して{n}　万博会場前に集中{color0}させる！{end}	All right. {color3}Any squad with free hands, tow the trucks and mass them in front of the Expo site{color0}!
+m30_0138	MESS.MPD	3c484c	mess	743	3c0228	{color3}キク{color0}{n}「よし、{color3}手の空いている部隊は{n}　トラックを牽引して{n}　万博会場前に集中{color0}させる！{end}	All right. {color3}Any available squad, tow the trucks and mass them in front of the Expo site{color0}!
 m30_0139	MESS.MPD	3c48aa	mess	743	3c022c	{color3}キク{color0}{n}「よし、第3部隊は{n}　チューブライナーの路線上に{n}　トリモチを設置。{page}　第2部隊と同様に{n}　チューブライナーを{n}　減速させる。{n}{end}	All right. Squad 3, set sticky traps on the Tube Liner's track. || Slow it down, same as Squad 2 did.
 m30_0140	MESS.MPD	3c4936	mess	743	3c0230	{color3}ハルカ{color0}{n}「チューブライナー{n}　トリモチ設置地点を{n}　通過しました。{end}	The Tube Liner has passed the sticky trap point.
 m30_0141	MESS.MPD	3c497e	mess	743	3c0234	{color3}ミキ{color0}{n}「チューブライナー通過。{n}　さて、効くかな？{n}{end}	Tube Liner's gone by. Now, will it work?
