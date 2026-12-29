@@ -1,0 +1,8 @@
+# cold boot -> opening narration: Start skips the opening movie, Start at PRESS START BUTTON, circle on はじめから
+1500 -
+10 start
+500 -
+10 start
+500 -
+10 circle
+900 -
