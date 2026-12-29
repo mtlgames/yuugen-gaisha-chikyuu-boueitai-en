@@ -87,7 +87,7 @@ m31_0059	MESS.MPD	3e3ac2	mess	745	3e00ec	{color3}キク{color0}{n}「雨の方�
 m31_0060	MESS.MPD	3e3af6	mess	745	3e00f0	{color3}チカ{color0}{n}「気象情報によると{n}　もうすぐ晴れてくるよ。{n}{end}	The weather report says it's gonna clear up soon!
 m31_0061	MESS.MPD	3e3b30	mess	745	3e00f4	{color3}ハシ{color0}{n}「キク、わかってると思うが{n}　大雨による地盤のゆるみが{n}　{color3}二次災害{color0}につながる。{page}　十分に注意しろよ。{n}{end}	Kiku, I'm sure you know this, but ground loosened by heavy rain leads to {color3}secondary disasters{color0}. || Watch yourselves.
 m31_0062	MESS.MPD	3e3ba6	mess	745	3e00f8	{color3}キク{color0}{n}「了解だ。{n}{end}	Roger.
-m31_0063	MESS.MPD	3e3bbe	mess	745	3e00fc	{color3}チカ{color0}{n}「菊内班長！{n}　そこから約1km前方の道路が{n}　{color3}土砂で遮断{color0}されてますぅ！{end}	Chief Kikuuchi! The road's {color3}blocked by a landslide{color0} about 1 km ahead of youuu!
+m31_0063	MESS.MPD	3e3bbe	mess	745	3e00fc	{color3}チカ{color0}{n}「菊内班長！{n}　そこから約1km前方の道路が{n}　{color3}土砂で遮断{color0}されてますぅ！{end}	Chief Kikuuchi! The road's {color3}blocked by a landslide{color0} about 1 kilometer ahead of youuu!
 m31_0064	MESS.MPD	3e3c16	mess	745	3e0100	{color3}キク{color0}{n}「なんだって⁉{page}　……そうだな{n}　{color3}土砂を撤去{color0}して進むか{n}　{color3}迂回{color0}するか……{n}{end}	What!? || ...Let's see. Do we {color3}clear the landslide{color0} and push on, or {color3}take a detour{color0}...?
 m31_0065	MESS.MPD	3e3c74	mess	745	3e0104	{color3}チカ{color0}{n}「ジェットドリルを使えば{n}　土砂の撤去には大した時間{n}　かからないと思うよ。{end}	If you use the Jet Drill, clearing the landslide shouldn't take much time at all!
 m31_0066	MESS.MPD	3e3ccc	mess	745	3e0108	{color3}チカ{color0}{n}「工兵トラクターを使えば{n}　土砂の撤去にはそれほど時間{n}　かからないと思うよ。{end}	If you use the Engineer Tractor, clearing the landslide shouldn't take all that long!
@@ -132,17 +132,17 @@ m31_0103	MESS.MPD	3e4952	mess	745	3e019c	{color3}アオイ{color0}{n}「第2部�
 m31_0104	MESS.MPD	3e4994	mess	745	3e01a0	{color3}クミコ{color0}{n}「第2部隊、到着です。{page}　これからが本番ね？{n}　大変そう……{n}{end}	Squad 2, we made it. || So now the real work starts, huh? Looks like a pain...
 m31_0105	MESS.MPD	3e49e0	mess	745	3e01a4	{color3}ユカリ{color0}{n}「第2部隊、やっと到着！{page}　さぁ、ガンガン救助するぜ！{n}{end}	Squad 2's here at last! || C'mon, let's get out there and save some lives!
 m31_0106	MESS.MPD	3e4a26	mess	745	3e01a8	{color3}ミチル{color0}{n}「第2部隊、到着……{page}　救助活動を始めます。{n}{end}	Squad 2, here... || Starting rescue work.
-m31_0107	MESS.MPD	3e4a62	mess	745	3e01ac	{color3}キク{color0}{n}「よし、見つかった！！{n}{end}	Good, we found someone!!
+m31_0107	MESS.MPD	3e4a62	mess	745	3e01ac	{color3}キク{color0}{n}「よし、見つかった！！{n}{end}	Good, we've got a reading!!
 m31_0108	MESS.MPD	3e4a86	mess	745	3e01b0	{color3}リュウ{color0}{n}「発見した！　この下だ！{n}{end}	Found one! Right under here!
-m31_0109	MESS.MPD	3e4aae	mess	745	3e01b4	{color3}タカ{color0}{n}「やりましたぞ！{n}　発見しました！{n}{end}	Success! I have found someone!
-m31_0110	MESS.MPD	3e4ade	mess	745	3e01b8	{color3}クロ{color0}{n}「見つかりました！{n}{end}	I found someone!
-m31_0111	MESS.MPD	3e4afe	mess	745	3e01bc	{color3}ダイ{color0}{n}「見つけたっス！{n}{end}	Found somebody, Chief!
-m31_0112	MESS.MPD	3e4b1c	mess	745	3e01c0	{color3}ハルカ{color0}{n}「やった！{n}　見つかったわ！{n}{end}	Yes! I found someone!
+m31_0109	MESS.MPD	3e4aae	mess	745	3e01b4	{color3}タカ{color0}{n}「やりましたぞ！{n}　発見しました！{n}{end}	Success! I have a reading!
+m31_0110	MESS.MPD	3e4ade	mess	745	3e01b8	{color3}クロ{color0}{n}「見つかりました！{n}{end}	I've found something!
+m31_0111	MESS.MPD	3e4afe	mess	745	3e01bc	{color3}ダイ{color0}{n}「見つけたっス！{n}{end}	Found somethin', Chief!
+m31_0112	MESS.MPD	3e4b1c	mess	745	3e01c0	{color3}ハルカ{color0}{n}「やった！{n}　見つかったわ！{n}{end}	Yes! I found something!
 m31_0113	MESS.MPD	3e4b48	mess	745	3e01c4	{color3}ミキ{color0}{n}「やった！{n}　発見よ！！{n}{end}	Yes! Found one!!
-m31_0114	MESS.MPD	3e4b6e	mess	745	3e01c8	{color3}ジーナ{color0}{n}「Hit！！{n}　見つけたワ！{n}{end}	A hit!! I found someone!
-m31_0115	MESS.MPD	3e4b9a	mess	745	3e01cc	{color3}アオイ{color0}{n}「発見しました！！{n}{end}	I have located someone!!
+m31_0114	MESS.MPD	3e4b6e	mess	745	3e01c8	{color3}ジーナ{color0}{n}「Hit！！{n}　見つけたワ！{n}{end}	A hit!! I found something!
+m31_0115	MESS.MPD	3e4b9a	mess	745	3e01cc	{color3}アオイ{color0}{n}「発見しました！！{n}{end}	I have a reading!!
 m31_0116	MESS.MPD	3e4bbc	mess	745	3e01d0	{color3}クミコ{color0}{n}「み～つけた！！{n}{end}	Fooound you!!
-m31_0117	MESS.MPD	3e4bdc	mess	745	3e01d4	{color3}ユカリ{color0}{n}「よっしゃ！！{n}　見つけたぜ！！{n}{end}	Hell yeah!! Found somebody!!
+m31_0117	MESS.MPD	3e4bdc	mess	745	3e01d4	{color3}ユカリ{color0}{n}「よっしゃ！！{n}　見つけたぜ！！{n}{end}	Hell yeah!! Found somethin'!!
 m31_0118	MESS.MPD	3e4c0c	mess	745	3e01d8	{color3}ミチル{color0}{n}「……反応でました。{n}{end}	...Got a reading.
 m31_0119	MESS.MPD	3e4c30	mess	745	3e01dc	{color3}チカ{color0}{n}「確かに人の反応だよ。{n}　当たりだね？{end}	That's a human reading, all right. Bingo, huh?
 m31_0120	MESS.MPD	3e4c62	mess	745	3e01e0	{color3}チカ{color0}{n}「すいぶんと小さい反応だね？{n}　いったい何がいるんだろう。{n}{end}	That's an awfully tiny reading, isn't it? What in the world could be down there?
@@ -170,7 +170,7 @@ m31_0140	MESS.MPD	3e5090	mess	745	3e0230	{color3}ハルカ{color0}{n}「大丈�
 m31_0141	MESS.MPD	3e50c4	mess	745	3e0234	{color3}ミキ{color0}{n}「大丈夫？{n}　今、助けるからね？{n}{end}	Are you okay? I'm getting you out now, all right?
 m31_0142	MESS.MPD	3e50f2	mess	745	3e0238	{color3}ジーナ{color0}{n}「大丈夫ですカ？{n}　今、助けます。安心して下さい。{n}{end}	Are you all right? I will help you now. Please do not worry.
 m31_0143	MESS.MPD	3e5134	mess	745	3e023c	{color3}アオイ{color0}{n}「大丈夫ですか？{n}　今、助けます。{n}{end}	Are you all right? I will get you out now.
-m31_0144	MESS.MPD	3e5166	mess	745	3e0240	{color3}クミコ{color0}{n}「だいじょうぶ？{n}　よく生きててくれたわ。{n}　今、助けるから安心して。{end}	You okay? I'm so glad you made it. I'm getting you out now, so relax.
+m31_0144	MESS.MPD	3e5166	mess	745	3e0240	{color3}クミコ{color0}{n}「だいじょうぶ？{n}　よく生きててくれたわ。{n}　今、助けるから安心して。{end}	You okay? I'm so glad you're alive. Don't worry, I'm getting you out now.
 m31_0145	MESS.MPD	3e51ba	mess	745	3e0244	{color3}ユカリ{color0}{n}「大丈夫か？{n}　もう、安心だぜ！{n}{end}	You okay? You're safe now!
 m31_0146	MESS.MPD	3e51ea	mess	745	3e0248	{color3}ミチル{color0}{n}「しっかりして。{n}　もう安心よ……{n}{end}	Hang in there. You're safe now...
 m31_0147	MESS.MPD	3e521c	mess	745	3e024c	{color3}キク{color0}{n}「？{n}　これは……{n}{end}	Hm? This is...
@@ -184,7 +184,7 @@ m31_0154	MESS.MPD	3e532e	mess	745	3e0268	{color3}ジーナ{color0}{n}「なん�
 m31_0155	MESS.MPD	3e535c	mess	745	3e026c	{color3}アオイ{color0}{n}「？{n}　なんですか？{n}{end}	Hm? What is this?
 m31_0156	MESS.MPD	3e5380	mess	745	3e0270	{color3}クミコ{color0}{n}「なに？{n}　なんなの？{n}{end}	What? What is it?
 m31_0157	MESS.MPD	3e53a6	mess	745	3e0274	{color3}ユカリ{color0}{n}「なんだこりゃ？{n}{end}	What the heck's this?
-m31_0158	MESS.MPD	3e53c6	mess	745	3e0278	{color3}ミチル{color0}{n}「……？{n}{end}	
+m31_0158	MESS.MPD	3e53c6	mess	745	3e0278	{color3}ミチル{color0}{n}「……？{n}{end}	...?
 m31_0159	MESS.MPD	3e53de	mess	745	3e027c	{color3}チカ{color0}{n}「犬ですか？{n}　それ……{n}{end}	Is that... a dog?
 m31_0160	MESS.MPD	3e5404	mess	745	3e0280	{color3}チカ{color0}{n}「ペンギンですか？{n}　それ……{n}{end}	Is that... a penguin?
 m31_0161	MESS.MPD	3e5430	mess	745	3e0284	{color3}キク{color0}{n}「そうみたいだ{n}　救助しておこう。{n}{end}	Looks that way. Let's rescue it too.

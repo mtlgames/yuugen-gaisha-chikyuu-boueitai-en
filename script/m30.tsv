@@ -34,7 +34,7 @@ m30_0031	MESS.MPD	3c276e	mess	743	3c007c	{color3}ミキ{color0}{n}「了解で�
 m30_0032	MESS.MPD	3c278a	mess	743	3c0080	{color3}ジーナ{color0}{n}「了解です。{n}{end}	Yes, understood.
 m30_0033	MESS.MPD	3c27a6	mess	743	3c0084	{color3}アオイ{color0}{n}「了解。{n}{end}	Understood.
 m30_0034	MESS.MPD	3c27be	mess	743	3c0088	{color3}ミチル{color0}{n}「了解……{n}{end}	Roger...
-m30_0035	MESS.MPD	3c27d8	mess	743	3c008c	{color3}ユカリ{color0}{n}「OK！{n}{end}	
+m30_0035	MESS.MPD	3c27d8	mess	743	3c008c	{color3}ユカリ{color0}{n}「OK！{n}{end}	OK!
 m30_0036	MESS.MPD	3c27f0	mess	743	3c0090	{color3}クミコ{color0}{n}「わかったわ。{n}{end}	Okay, got it.
 m30_0037	MESS.MPD	3c280e	mess	743	3c0094	{color3}リュウ{color0}{n}「了解だ。{n}{end}	You got it.
 m30_0038	MESS.MPD	3c2828	mess	743	3c0098	{color3}タカ{color0}{n}「了解です。{n}{end}	Understood, sir.
@@ -158,7 +158,7 @@ m30_0155	MESS.MPD	3c4d44	mess	743+3d0b	3c026c	{color3}ハシ{color0}{n}「チュ
 m30_0156	MESS.MPD	3c4e1a	mess	743	3c0270	{color3}キク{color0}{n}「わかった。{n}　チューブライナー{color3}脱線に備えて{n}　トラックを移動{color0}させる。{end}	Got it. The Tube Liner's going to {color3}derail, so we'll move the trucks to prepare{color0}.
 m30_0157	MESS.MPD	3c4e70	mess	743	3c0274	{color3}キク{color0}{n}「よし、避難勧告は{n}　済んだようだな。{page}　ウェルズ社のトラックが{n}　到着するまでの間、{color3}待機{color0}だ。{n}　追って指示を出す。{n}{end}	Good, looks like the evacuation warning's done. || {color3}Stand by{color0} until the Wells trucks arrive. I'll give further orders then.
 m30_0158	MESS.MPD	3c4ef6	mess	743	3c0278	{color3}キク{color0}{n}「残り時間は少ない！{n}　やれるだけの事をやるんだ！{n}{end}	There's not much time left! Do everything you can!
-m30_0159	MESS.MPD	3c4f36	mess	743	3c027c	{color3}キク{color0}{n}「二号機を一時的に{n}　チューブライナーの上に{n}　運びあげてくれ。{page}　{color3}路線上にリニアほいほいの{n}　設置{color0}を行う{n}{end}	Carry Unit 2 up over the Tube Liner for the time being. || We're going to {color3}set the Linear Hoy-Hoy on the track{color0}.
+m30_0159	MESS.MPD	3c4f36	mess	743	3c027c	{color3}キク{color0}{n}「二号機を一時的に{n}　チューブライナーの上に{n}　運びあげてくれ。{page}　{color3}路線上にリニアほいほいの{n}　設置{color0}を行う{n}{end}	Lift Unit 2 over the Tube Liner's track for now. || We'll {color3}set the Linear Hoy-Hoy there{color0}.
 m30_0180	MESS.MPD	3c4fb2	mess	743	3c02d0	{color3}ハシ{color0}{n}「大型ヘリをそちらへ送った。{n}　{color3}所定の位置まで{n}　二号機を移動{color0}させてくれ。{page}　ヘリには{color3}リニアほいほい{color0}{n}　を搭載した。{n}　ロボ専用の装備だが、使用の{n}　コントロールはこちらで行う。{end}	I've sent a heavy helicopter your way. {color3}Move Unit 2 to the designated position{color0}. || The helicopter is loaded with the {color3}Linear Hoy-Hoy{color0}. It's robot-only equipment, but we'll control it from here.
 m30_0160	MESS.MPD	3c5078	mess	743	3c0280	{color3}キク{color0}{n}「リニアほいほいの設置を{n}　急いでくれ。{page}　チューブライナーが{n}　{color3}一周して戻ってくる前に{color0}{n}　そこから移動しないと{n}　危険だからな。{end}	Hurry and set the Linear Hoy-Hoy. || If you're not out of there {color3}before the Tube Liner comes back around{color0}, you'll be in danger.
 m30_0161	MESS.MPD	3c510a	mess	743	3c0284	{color3}チカ{color0}{n}「もう限界だよ～💧{n}　チューブライナーが{n}　万博会場に突っ込んじゃう～💧{end}	It can't take any mooore💧 The Tube Liner's gonna crash into the Expo siiite💧

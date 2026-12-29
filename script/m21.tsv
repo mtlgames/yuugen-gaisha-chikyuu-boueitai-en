@@ -164,7 +164,7 @@ m21_0133	MESS.MPD	2a477e	mess	742	2a0214	{color3}ハルカ{color0}{n}「キャ�
 m21_0134	MESS.MPD	2a47a8	mess	742	2a0218	{color3}ミキ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	Ah!! It's gonna fall!!
 m21_0135	MESS.MPD	2a47ce	mess	742	2a021c	{color3}ジーナ{color0}{n}「キャッ！！{n}　落ちマス！！{n}{end}	Eek!! It is falling!!
 m21_0174	MESS.MPD	2a47fa	mess	742	2a02b8	{color3}アオイ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	Ah!! It is falling!!
-m21_0136	MESS.MPD	2a4822	mess	742	2a0220	{color3}キク{color0}{n}「……………{n}{end}	
+m21_0136	MESS.MPD	2a4822	mess	742	2a0220	{color3}キク{color0}{n}「……………{n}{end}	...
 m21_0137	MESS.MPD	2a483c	mess	742	2a0224	{color3}キク{color0}{n}「よし！　引き上げたぞ！！{n}{end}	All right! It's up!!
 m21_0138	MESS.MPD	2a4864	mess	742	2a0228	{color3}リュウ{color0}{n}「引き上げたぞ！！{n}　うまくいった！{n}{end}	Pulled it up!! That went well!
 m21_0139	MESS.MPD	2a4898	mess	742	2a022c	{color3}タカ{color0}{n}「助けましたぞ！！{n}{end}	The rescue is a success, sir!!
@@ -201,7 +201,7 @@ m21_1123	MESS.MPD	2a52b8	mess	742	2a118c	{color3}ジーナ{color0}{n}「社、�
 m21_1124	MESS.MPD	2a5308	mess	742	2a1190	{color3}モトコ{color0}{n}「アオイちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	Aoi-chan, there's a hatch under the pilot's seat, right? Open it for me.
 m21_1125	MESS.MPD	2a535c	mess	742	2a1194	{color3}アオイ{color0}{n}「ハッチですか？{n}　何でこんな所に？{n}　非常口にしては、小さ……⁉{page}　…社長、これって……まさか💧{n}{end}	A hatch? Why in a place like this? It is too small for an emergency ex--!? || ...President, is this... It cannot be...💧
 m21_1126	MESS.MPD	2a53ce	mess	742	2a1198	{color3}モトコ{color0}{n}「そう、ステージ衣装よ。{page}　それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	That's right, a stage costume. || You'll be singing on board that thing sometimes, you know. It's nothing to be surprised about. || So, sorry it's such short notice, but you're doing a solo concert right now. Get changed quick and come out of the chest hatch. || After all, this is our very first deployment. We've got to show ourselves off in style!
-m21_1127	MESS.MPD	2a54ee	mess	742	2a119c	{color3}アオイ{color0}{n}「非、非常識すぎますっ！{n}　いきなり何を言い出すんですか！{n}{end}	Th-this is beyond irrational! What are you saying all of a sudden!?
+m21_1127	MESS.MPD	2a54ee	mess	742	2a119c	{color3}アオイ{color0}{n}「非、非常識すぎますっ！{n}　いきなり何を言い出すんですか！{n}{end}	Th-this is beyond thoughtless! What are you saying all of a sudden!?
 m21_1128	MESS.MPD	2a5538	mess	742	2a11a0	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	You'll be juuust fine. Go out there and sing with confidence.
 m21_1129	MESS.MPD	2a557e	mess	742	2a11a4	{color3}アオイ{color0}{n}「自信も何もありません！{page}　……ちょっと、社長！{n}　聞いてるんですか⁉{n}{end}	Confidence has nothing to do with it! || ...Wait, President! Are you listening to me!?
 m21_1130	MESS.MPD	2a55d4	mess	742	2a11a8	{color3}モトコ{color0}{n}「がんばってねぇ～♪{n}{end}	Good luuuck♪
@@ -213,7 +213,7 @@ m21_0148	MESS.MPD	2a5758	mess	742	2a0250	{color3}チカ{color0}{n}「交通渋�
 m21_0149	MESS.MPD	2a57e4	mess	742	2a0254	{color3}キク{color0}{n}「わかった……{n}　これより撤収する。{n}{end}	Understood... We're pulling out now.
 m21_0150	MESS.MPD	2a5816	mess	742	2a0258	{color3}ハルカ{color0}{n}「すみません……{n}　役に立てなかったみたいで。{n}{end}	I'm sorry... I don't think I was any help.
 m21_0151	MESS.MPD	2a5854	mess	742	2a025c	{color3}ミキ{color0}{n}「ごめんなさい……{n}　私、助けられなかった。{n}{end}	I'm sorry... I couldn't save him.
-m21_0152	MESS.MPD	2a588e	mess	742	2a0260	{color3}ジーナ{color0}{n}「……すみません。{n}　ワタシ、役に立てなかった。{n}{end}	...I am sorry. I could not be of help.
+m21_0152	MESS.MPD	2a588e	mess	742	2a0260	{color3}ジーナ{color0}{n}「……すみません。{n}　ワタシ、役に立てなかった。{n}{end}	...I'm sorry. I wasn't any help.
 m21_0153	MESS.MPD	2a58ce	mess	742	2a0264	{color3}キク{color0}{n}「いや、これも一つの現実だ。{n}　仕方ないだろう。{n}{end}	No. This is reality, too. It couldn't be helped.
 m21_0200	MESS.MPD	2a590c	mess	742	2a0320	『落下しそうなトラックを{n}　ロボを使って支えろ！』{n}{keep}	Use the robot to support the truck that's about to fall!
 m21_0201	MESS.MPD	2a5942	mess	742	2a0324	『落下しそうなトラックを{n}　ワイヤーで引き上げろ！』{n}{keep}	Use a wire to pull up the truck that's about to fall!

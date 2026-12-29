@@ -260,7 +260,8 @@ def edit(earth, group):
 
 
 def groups():
-    return sorted(p.stem for p in GFX.glob("*.tsv"))
+    # The staff roll (credits.py) and the movie captions have their own row format.
+    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("credits", "movie"))
 
 
 def twins(earth):
@@ -269,7 +270,8 @@ def twins(earth):
     for slot in range(SLOTS):
         base = slot * STRIDE
         if earth[base:base + 4] == b"TIM\0":
-            seen.setdefault(hashlib.sha1(earth[base:base + STRIDE]).digest(), []).append(slot)
+            # The 8-byte header holds the slot's own number.
+            seen.setdefault(hashlib.sha1(earth[base + 8:base + STRIDE]).digest(), []).append(slot)
     return {s[0]: s[1:] for s in seen.values() if len(s) > 1}
 
 
@@ -281,7 +283,7 @@ def apply(earth):
         first = next((a for a, rest in copies.items() if slot == a or slot in rest), slot)
         for other in [first, *copies.get(first, [])]:
             if other != slot and other not in changed:
-                earth[other * STRIDE:(other + 1) * STRIDE] = earth[slot * STRIDE:(slot + 1) * STRIDE]
+                earth[other * STRIDE + 8:(other + 1) * STRIDE] = earth[slot * STRIDE + 8:(slot + 1) * STRIDE]
 
 
 def original():

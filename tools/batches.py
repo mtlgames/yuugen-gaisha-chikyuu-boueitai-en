@@ -123,7 +123,9 @@ def write_doc(path, doc):
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    # A wordless line (「……) still opens with the speaker's Japanese name.
+    jp = entry.get("jp") or ""
+    return bool(jp and entry.get("speaker") or JAPANESE.search(TOKEN.sub("", jp))) and not entry.get("en")
 
 
 def group_of(entry):
@@ -516,11 +518,12 @@ def pairs(names, out, lang2=None):
 def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+    placed, written, never = set(), set(), kept()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries
+                if e.get("jp") and entry_key(e) not in never]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)

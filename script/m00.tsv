@@ -43,7 +43,7 @@ m00_0004	MESS.MPD	2a36	mess	736	10	「…って、もう聞こえてないな。
 m00_0005	MESS.MPD	2a58	mess	736	14	「あ、新しく入社された方ですね？{n}　お待ちしていました。{n}　さあ、こちらへ。{n}{end}	Ah, you must be our new employee. We've been expecting you. Please, come this way.
 m00_0125	MESS.MPD	2aa8	mess	736	1f4	　　　　～総務室～{n}{end}	~ General Affairs Office ~
 m00_0006	MESS.MPD	2abe	mess	736	18	「あら？　社長は？{n}{end}	Oh? Where is the president?
-m00_0007	MESS.MPD	2ad4	mess	736	1c	「本社代表とネット会議中よ。{n}{n}{n}{n}{wait}{scroll}　あら？{scroll}　あなたが新しく配属された方？{scroll}{scroll}{end}	I'm in an online meeting with the Head Office director. || Oh? Are you our new transfer?
+m00_0007	MESS.MPD	2ad4	mess	736	1c	「本社代表とネット会議中よ。{n}{n}{n}{n}{wait}{scroll}　あら？{scroll}　あなたが新しく配属された方？{scroll}{scroll}{end}	She's in an online meeting with the Head Office director. || Oh? Are you our new transfer?
 m00_0008	MESS.MPD	2b2a	mess	736	20	「はじめまして。{n}　経理担当の、桜木　　優莉です。{n}　　　　　(さくらぎ　ゆうり){n}{n}{wait}{scroll}　あなたのデスクは{scroll}　ここになります。{scroll}{scroll}{end}	How do you do? I'm Yuri Sakuragi. I handle the accounts. || This will be your desk.
 m00_1427	MESS.MPD	2bb0	mess	736	164c	{color3}ユーリ{color0}{n}「さて、早速ですけど、初仕事よ。{n}　この机は、社内ネットワーク用の{n}　端末も兼ねています。{n}{wait}{scroll}　申し訳ないんだけど{scroll}　名前を登録してもらえるかしら？{scroll}{scroll}{end}	Now, this is sudden, but here's your first job. This desk doubles as a terminal for the company network. || Sorry to trouble you, but would you register your name?
 m00_0009	MESS.MPD	2c58	mess	736	24	{color3}ユーリ{color0}{n}「はい、結構です。{n}　では、残りの手続きは{n}　こちらで済ませておきます。{n}{wait}{scroll}　ハルカちゃん{scroll}　モトコが戻るまで{scroll}　軽く社内を案内してあげて。{scroll}　みんなへの紹介も兼ねてね。{end}	Good, that will do. I'll take care of the rest of the paperwork. || Haruka-chan, show him around the company until Motoko gets back. You can introduce him to everyone, too.
@@ -158,7 +158,7 @@ m00_0102	MESS.MPD	4f80	mess	736	198	{color3}ハシ{color0}{n}「申し訳ない�
 m00_0103	MESS.MPD	500a	mess	736	19c	{color3}モトコ{color0}{n}「ええ、いいわ。{n}{n}{n}{wait}{scroll}　要は利益を上げるか{scroll}　つぶされないだけの名声を{scroll}　手に入れればいいの。{scroll}{n}{wait}{scroll}　つまり、会社の名前を広く{scroll}　知らしめる事が重要なのよ。{scroll}　そこで……{scroll}{n}{wait}{scroll}　ハルカちゃん。{scroll}　ミキちゃん。{scroll}　ジーナちゃん。{scroll}{n}{wait}{scroll}　あなたたち3人{scroll}　最前線で活動してもらえる？{scroll}{scroll}{end}	All right, sure. || We either turn a profit, or get famous enough that they can't shut us down. || In other words, what matters is getting the company's name out there. And so... || Haruka-chan. Miki-chan. Jeena-chan. || Would you three work on the front lines for us?
 m00_0104	MESS.MPD	513c	mess	736	1a0	{color3}ハルカ{color0}{n}「えっ⁉{n}{keep}	{color3}Haruka{color0} / What!?
 m00_0105	MESS.MPD	5154	mess	736	1a4	{color3}ミキ{color0}{n}「はぁ⁉{n}{keep}	{color3}Miki{color0} / Huuuh!?
-m00_0106	MESS.MPD	516a	mess	736	1a8	{color3}ジーナ{color0}{n}「⁉{n}{wait_keep}	
+m00_0106	MESS.MPD	516a	mess	736	1a8	{color3}ジーナ{color0}{n}「⁉{n}{wait_keep}	!?
 m00_0107	MESS.MPD	517e	mess	736	1ac	{color3}モトコ{color0}{n}「今は、救難救助の会社で{n}　女性が働くのは珍しくないわ。{n}　でも、最前線となれば、話は別。{n}{wait}{scroll}　さしずめ{scroll}　“命をかけて人命救助にむかう{scroll}　乙女たち”、ってとこかしら。{scroll}{n}{wait}{scroll}　ハルカちゃんたち3人を{scroll}　ヒロイン、つまりは{scroll}　アイドルとして売り出すのよ。{scroll}{n}{wait}{scroll}　もちろん、社内での扱いは{scroll}　実働班の人たちと同様になるわ。{scroll}　それなりの訓練も{scroll}　受けてもらうことになるし……{n}{wait}{scroll}　休みの日でも、何かあったら{scroll}　呼び出されることになる。{scroll}　実際に{scroll}　現場に出てもらうわけだからね。{end}	These days, it isn't unusual for women to work at a rescue company. But on the front lines, that's another story. || Something like "The maidens who risk their lives to save others," maybe? || We'll sell Haruka-chan and the others as heroines. In other words, as idols! || Of course, inside the company you'll be treated the same as the Field Team. That means going through proper training... || and being called in when something happens, even on your days off. You'll be going out on actual rescue calls, after all.
 m00_0108	MESS.MPD	536e	mess	736	1b0	{color3}ジーナ{color0}{n}「……なるほど。{n}{end}	...I see.
 m00_0109	MESS.MPD	538e	mess	736	1b4	{color3}ハルカ{color0}{n}「……そんなこと、本当に{n}　できるんですか？{n}{end}	...Can we really do something like that?
@@ -178,7 +178,7 @@ m00_0122	MESS.MPD	5936	mess	736	1e8	2年間で100億の利益を上げろ。{n}�
 m00_0129	MESS.MPD	5ada	mess	736	204	{color3}モトコ{color0}{n}「おはよう、{NAME}君。{n}　女の子だけの部署になるけど{n}　がんばってちょうだいね。{n}{wait}{scroll}　それじゃ{scroll}　新部署発足ということで{scroll}　一言ずつ挨拶してもらおうかな。{scroll}{end}	Good morning, {NAME}-kun. Your department's all girls, but do your best, okay? || Now then, to mark the launch of our new department, let's have a few words from each of you.
 m00_1733	MESS.MPD	5b82	mess	736	1b14	{color3}ハルカ{color0}{n}「えっ⁉{n}{keep}	{color3}Haruka{color0} / What!?
 m00_1734	MESS.MPD	5b9a	mess	736	1b18	{color3}ミキ{color0}{n}「はぁ⁉{n}{keep}	{color3}Miki{color0} / Huuuh!?
-m00_1735	MESS.MPD	5bb0	mess	736	1b1c	{color3}ジーナ{color0}{n}「⁉{n}{wait_keep}	
+m00_1735	MESS.MPD	5bb0	mess	736	1b1c	{color3}ジーナ{color0}{n}「⁉{n}{wait_keep}	!?
 m00_1736	MESS.MPD	5bc4	mess	736	1b20	{color3}モトコ{color0}{n}「何驚いてるの？{n}{n}{n}{wait}{scroll}　いい？　みんなはこれから{scroll}　アイドルとしてやっていくのよ？{scroll}　挨拶くらい{scroll}　サラッとこなしてほしいわ。{n}{wait}{scroll}　それじゃ{scroll}　ハルカちゃんからお願いね。{scroll}{scroll}{end}	Why so surprised? || Listen. You're all going to be idols from now on, right? I want you to breeze through a simple greeting. || Haruka-chan, would you start us off?
 m00_1737	MESS.MPD	5c86	mess	736	1b24	{color3}ハルカ{color0}{n}「急な話で戸惑っていますけど{n}　一生懸命やります。{n}　よろしくお願いします。{end}	This is all so sudden that I'm a little lost, but I'll do my very best. I look forward to working with you.
 m00_1738	MESS.MPD	5ce0	mess	736	1b28	{color3}モトコ{color0}{n}「うん。頑張ってね。{n}　はい、次はジーナちゃんね。{n}{end}	Mm-hm. Good luck. Okay, Jeena-chan, you're next.
@@ -305,10 +305,10 @@ m00_0237	MESS.MPD	8892	mess	736	3b4	{color3}ヤベ{color0}{n}「全重量と衝�
 m00_0238	MESS.MPD	8902	mess	736	3b8	{color3}モトコ{color0}{n}「あれでは、とても現場へは{n}　出せないわね。{n}{end}	We could never send it out to a real scene like that.
 m00_0239	MESS.MPD	893e	mess	736	3bc	{color3}ヤベ{color0}{n}「2本足の人型やのうて{n}　4本……いや、6本足は{n}　ダメなんか？{n}{wait}{scroll}　その方が、バランスええし{scroll}　衝撃も逃がせるんやけどなぁ。{scroll}{scroll}{end}	Does it gotta be a two-legged human shape? Can't we do four... no, six legs? || It'd balance better, and it'd spread out the shock, too.
 m00_0240	MESS.MPD	89ce	mess	736	3c0	{color3}モトコ{color0}{n}「却下。{n}{n}{n}{wait}{scroll}　大体、2本足が{scroll}　実現不可能という{scroll}　ワケじゃないんでしょ？{scroll}{end}	Rejected. || You can make it walk on two legs, can't you?
-m00_0241	MESS.MPD	8a2e	mess	736	3c4	{color3}ヤベ{color0}{n}「そら、まあ……一応は。{n}{n}{n}{wait}{scroll}　けど、何をどう工夫したって{scroll}　金属疲労が激しいさかい{scroll}　すぐ部品交換や。{scroll}{n}{wait}{scroll}　動くにしても{scroll}　えらいコストかかるで。{scroll}{scroll}{end}	Well, no... not strictly speakin'. || But no matter how I rig it, the metal fatigue's so bad, we'd be swappin' out parts in no time. || Even if she moves, she's gonna cost ya a fortune.
+m00_0241	MESS.MPD	8a2e	mess	736	3c4	{color3}ヤベ{color0}{n}「そら、まあ……一応は。{n}{n}{n}{wait}{scroll}　けど、何をどう工夫したって{scroll}　金属疲労が激しいさかい{scroll}　すぐ部品交換や。{scroll}{n}{wait}{scroll}　動くにしても{scroll}　えらいコストかかるで。{scroll}{scroll}{end}	Well, yeah... more or less. || But no matter how I rig it, the metal fatigue's so bad, we'd be swappin' out parts in no time. || Even if she moves, she's gonna cost ya a fortune.
 m00_0242	MESS.MPD	8ada	mess	736	3c8	{color3}モトコ{color0}{n}「とにかく、現場に出せるよう{n}　がんばってみて。お願い。{n}{end}	Anyway, do what you can to get it ready for the field. Please.
 m00_0243	MESS.MPD	8b22	mess	736	3cc	{color3}ヤベ{color0}{n}「わかっとりますわ。{n}　作った以上は、最後まで{n}　やってみせるわ。{end}	I hear ya. I built the thing, so I'm gonna see it through to the end.
-m00_0244	MESS.MPD	8b70	mess	736	3d0	{color3}ヤベ{color0}{n}「こいつが完成したら{n}　基本的にアイドルが乗るんや。{n}　彼女らの訓練、しっかり頼むで？{end}	Once this fella's finished, it's mainly the idols who'll be ridin' it. Train 'em up good, ya hear?
+m00_0244	MESS.MPD	8b70	mess	736	3d0	{color3}ヤベ{color0}{n}「こいつが完成したら{n}　基本的にアイドルが乗るんや。{n}　彼女らの訓練、しっかり頼むで？{end}	Once she's finished, it's mainly the idols who'll be pilotin' her. Train 'em up good, ya hear?
 m00_0245	MESS.MPD	8bd2	mess	736	3d4	{color3}キク{color0}{n}「{NAME}、いるか？{n}{n}{n}{wait}{scroll}　緊急の仕事が入ってくる前に{scroll}　一度、実働班とアイドル班で{scroll}　合同訓練を行おうと思っている。{scroll}{n}{wait}{scroll}　今、訓練用のコースを作っている。{scroll}　5月31日に、完成する予定だ。{scroll}{scroll}{n}{wait}{scroll}　ロボ一号機の完成時期と{scroll}　ほぼ同時だから都合がいいだろう。{scroll}{scroll}{n}{wait}{scroll}　社長には、すでに了承は取って{scroll}　ある。その日を目標に{scroll}　頑張って指導してくれ。{scroll}　では、またな。{end}	{NAME}, you in? || Before any emergency jobs come in, I want to hold a joint drill with the Field Team and the Idol Squad. || We're building a training course now. It should be finished on May 31. || That's about when the robot, Unit 1, will be done, so the timing's good. || I've already cleared it with the president. Make that day your goal and train them hard. See you.
 m00_0246	MESS.MPD	8d50	mess	736	3d8	{color3}モトコ{color0}{n}「ごくろうさま。{n}　訓練とは言っても{n}　なかなかのものね？{end}	Good work, everyone. For a drill, that was pretty impressive, wasn't it?
 m00_0247	MESS.MPD	8d98	mess	736	3dc	{color3}ユーリ{color0}{n}「ロボの方も、今回は{n}　ちゃんと動いたし。{n}　これなら本番でも問題なさそうね。{n}{wait}{scroll}　これが、良い方向に進むよう{scroll}　私たちも頑張らないと。{scroll}　腕の見せ所ね、モトコ。{scroll}　それに、{NAME}さんも。{end}	And the robot actually moved this time. At this rate, it should be fine on a real job. || We'd better do our part, too, and keep this going in the right direction. Time to show what you can do, Motoko. You too, {NAME}-san.
@@ -371,7 +371,7 @@ m00_0303	MESS.MPD	9da2	mess	736	4bc	{color3}マサキ{color0}{n}「あっ、テ�
 m00_0304	MESS.MPD	9e04	mess	736	4c0	{color3}ハシ{color0}{n}「ん？　知らないなぁ。{n}{end}	Hm? No idea what you mean.
 m00_0305	MESS.MPD	9e28	mess	736	4c4	{color3}マサキ{color0}{n}「このヤロォ…{n}　建物ごと、ブッ飛ばしてやるぜ！{n}{end}	Why, you... I'll blow you away, building and all!
 m00_0306	MESS.MPD	9e68	mess	736	4c8	{color3}ハシ{color0}{n}「唐突で悪いが{n}　ちょっと考えてもらおうか。{n}　まずは第一問。{n}{wait}{scroll}　仮にも救難救助を目的として{scroll}　活動している会社に{scroll}　こんなにあっさり侵入できたのは{scroll}　なぜか？{end}	Sorry to be abrupt, but here's something for you to think about. Question one. || We're a company that does rescue work, of all things. So why was it so easy for you to break in?
-m00_0307	MESS.MPD	9f18	mess	736	4cc	{color3}マサキ{color0}{n}「？{n}{end}	
+m00_0307	MESS.MPD	9f18	mess	736	4cc	{color3}マサキ{color0}{n}「？{n}{end}	Hm?
 m00_0308	MESS.MPD	9f2c	mess	736	4d0	{color3}ハシ{color0}{n}「第二問。{n}　どうして俺たちは{n}　呑気におまえと話しているのか？{end}	Question two. Why are we standing around having a leisurely chat with you?
 m00_0309	MESS.MPD	9f78	mess	736	4d4	{color3}マサキ{color0}{n}「あっ、てめえ…！{n}{end}	Ah! Why, you...!
 m00_0310	MESS.MPD	9f9a	mess	736	4d8	{color3}ハシ{color0}{n}「おまえの腕じゃ、俺の組んだ{n}　セキュリティは回避できない。{n}{n}{wait}{scroll}　侵入された時点で{scroll}　警備システムの一部を{scroll}　切り離しておいたのさ。{scroll}　ここに来てくれるようにな。{n}{wait}{scroll}　俺としては、ここで素直に{scroll}　引き返す方が賢明だと思うぜ。{scroll}{scroll}{end}	You're not good enough to get around the security I built. || The moment you broke in, I cut off part of the system. So that you'd come right here. || If you ask me, the smart move now is to turn around and go home quietly.
@@ -382,7 +382,7 @@ m00_0314	MESS.MPD	a158	mess	736	4e8	{color3}ハシ{color0}{n}「こんな面白�
 m00_0315	MESS.MPD	a1b2	mess	736	4ec	{color3}タカ{color0}{n}「ヤツのバイクに{n}　ビーコンつけてます。{n}{end}	Putting a beacon on the fellow's motorcycle, sir.
 m00_0316	MESS.MPD	a1e8	mess	736	4f0	{color3}アオイ{color0}{n}「こんな手間をかけず{n}　警察に通報しては？{n}{end}	Why go to such trouble? Should we not report him to the police?
 m00_0317	MESS.MPD	a222	mess	736	4f4	{color3}ハシ{color0}{n}「いいじゃないか{n}　“前途ある若者”だ。{n}{end}	What's the harm? He's a "young man with a bright future."
-m00_0318	MESS.MPD	a258	mess	736	4f8	{color3}アオイ{color0}{n}「犯罪者ですよ⁉{n}　今のだって、明らかに{n}　不法侵入の現行犯です！{end}	He is a criminal!? Just now, he was clearly caught in the act of trespassing!
+m00_0318	MESS.MPD	a258	mess	736	4f8	{color3}アオイ{color0}{n}「犯罪者ですよ⁉{n}　今のだって、明らかに{n}　不法侵入の現行犯です！{end}	But he is a criminal! We just caught him in the act of trespassing!
 m00_0319	MESS.MPD	a2a8	mess	736	4fc	{color3}ハシ{color0}{n}「事件を起こしてくれれば{n}　もうかるだろ？{n}　もう少し泳がせる方が都合がいい。{end}	If he stirs up trouble, we make money, right? Better to let him run loose a little longer.
 m00_0320	MESS.MPD	a302	mess	736	500	{color3}タカ{color0}{n}「な…{n}　待ってくださいっ！{n}　ちょっと…{end}	Wha... Wait, I say! One moment...
 m00_0321	MESS.MPD	a338	mess	736	504	{color3}アオイ{color0}{n}「一体、何を考えて…{n}　侵入してきた犯罪者を{n}　自分から逃がすなんて……{n}{wait}{scroll}　私、モトコ社長に{scroll}　進言してみます。{scroll}{scroll}{end}	What in the world is he thinking...? Deliberately letting an intruder go... || I will raise the matter with President Motoko.
@@ -439,11 +439,11 @@ m00_0371	MESS.MPD	b376	mess	736	5cc	{color3}ジーナ{color0}{n}「…そんな�
 m00_0372	MESS.MPD	b394	mess	736	5d0	{color3}イヴリー{color0}{n}「オマエが本当に仲間を{n}　大事に思うのなら{n}　他にやることがあるんじゃない？{end}	If you truly cared about your comrades, wouldn't you have other things to do?
 m00_0373	MESS.MPD	b3f0	mess	736	5d4	{color3}ハルカ{color0}{n}(ジーナさん……何を……？){n}{end}	(Jeena-san... What are they talking about...?)
 m00_0374	MESS.MPD	b41c	mess	736	5d8	{color3}イヴリー{color0}{n}「ジーナ、オマエの中に{n}　流れる祖国の血を{n}　はずかしめるな。{n}{wait}{scroll}　裏切り者は、オマエなんだぞ。{scroll}{scroll}{scroll}{end}	Jeena, don't you dare shame the blood of our homeland that runs in you! || The traitor is you!
-m00_0375	MESS.MPD	b494	mess	736	5dc	{color3}ジーナ{color0}{n}「………{n}{end}	
+m00_0375	MESS.MPD	b494	mess	736	5dc	{color3}ジーナ{color0}{n}「………{n}{end}	...
 m00_0376	MESS.MPD	b4ac	mess	736	5e0	{color3}ハルカ{color0}{n}「ジーナさん？{n}{end}	Jeena-san?
 m00_0377	MESS.MPD	b4ca	mess	736	5e4	{color3}ハルカ{color0}{n}「ジーナさん、大丈夫？{n}　顔色悪いけど……{n}{end}	Jeena-san, are you all right? You look pale...
 m00_0378	MESS.MPD	b504	mess	736	5e8	{color3}ジーナ{color0}{n}「イヴリー…どうして…{n}　わかってくれないの？{n}　ワタシは……{end}	Evely... Why... Why won't you understand? I...
-m00_0379	MESS.MPD	b550	mess	736	5ec	{color3}ハルカ{color0}{n}「……{n}{end}	
+m00_0379	MESS.MPD	b550	mess	736	5ec	{color3}ハルカ{color0}{n}「……{n}{end}	...
 m00_0380	MESS.MPD	b566	mess	736	5f0	{color3}ハルカ{color0}{n}「{NAME}班長…{n}{end}	Chief {NAME}...
 m00_0381	MESS.MPD	b580	mess	736	5f4	ジーナと話してみるか……{n}ハルカ、ジーナを頼むよ{n}{keep}	Maybe I should talk to Jeena... / Haruka, take care of Jeena, okay?
 m00_0382	MESS.MPD	b5b4	mess	736	5f8	{color3}ジーナ{color0}{n}「イヴリーとワタシの家は{n}　隣りどうしで{n}　ハイスクールまで、一緒でした。{n}{wait}{scroll}　でも、その後{scroll}　彼女は独立運動に{scroll}　加わるようになって……{scroll}{n}{wait}{scroll}　イヴリーを止めたい…{scroll}　でも……{scroll}　ワタシは…どうすれば…{scroll}{end}	Evely's house and mine were next door to each other. We were together all the way through high school. || But after that, she began to take part in the independence movement... || I want to stop Evely... But... what should I do...?
@@ -470,7 +470,7 @@ m00_0402	MESS.MPD	bfe0	mess	736	648	{color3}クロ{color0}{n}「そうだな…�
 m00_0403	MESS.MPD	c0c0	mess	736	64c	{color3}ジーナ{color0}{n}「主権を握る中国と{n}　ビジネスを動かすホンコン。{n}　思想の違いが問題なのデス。{end}	China holds sovereignty, and Hong Kong drives the economy. The problem is their different ways of thinking.
 m00_0404	MESS.MPD	c11c	mess	736	650	{color3}ジーナ{color0}{n}「考えの違いを話し合いで{n}　埋めることができれば{n}　問題はないです。{n}{wait}{scroll}　でも、人は力で解決{scroll}　しようとしてしまいますネ。{scroll}{scroll}{end}	If they could close that gap by talking, there would be no problem. || But people try to settle things by force, no?
 m00_0405	MESS.MPD	c1aa	mess	736	654	{color3}クロ{color0}{n}「ジーナさん？{n}{end}	Jeena-san?
-m00_0406	MESS.MPD	c1c6	mess	736	658	{color3}ジーナ{color0}{n}「そして、その争いの先頭に立って{n}　利益を得ている人もいる。{n}{n}{wait}{scroll}　…イヴリーのように。{scroll}{scroll}{scroll}{end}	And there are also people who stand at the head of that conflict and profit from it. || ...Like Evely.
+m00_0406	MESS.MPD	c1c6	mess	736	658	{color3}ジーナ{color0}{n}「そして、その争いの先頭に立って{n}　利益を得ている人もいる。{n}{n}{wait}{scroll}　…イヴリーのように。{scroll}{scroll}{scroll}{end}	And some people lead such conflicts and profit from them. || ...Like Evely.
 m00_0407	MESS.MPD	c234	mess	736	65c	{color3}チカ{color0}{n}「それって、あのテロ事件の？{n}{end}	You mean the one from that terrorist thingy?
 m00_0408	MESS.MPD	c25e	mess	736	660	{color3}ジーナ{color0}{n}「目的に近づくためには{n}　他にも方法があるハズ。{n}{n}{wait}{scroll}　でも……{scroll}　暴力は一番アピール力がある。{scroll}{scroll}{n}{wait}{scroll}　だから、テロをおこし{scroll}　やがて、テロを続けることが{scroll}　目的になってしまうのデス。{scroll}{end}	There must be other ways to get closer to one's goal. || But... violence attracts the most attention. || So they turn to terrorism, and in time, keeping it up becomes the goal itself.
 m00_0409	MESS.MPD	c32c	mess	736	664	{color3}クロ{color0}{n}「…麻薬みたいなもんか……{n}{end}	...So it's something like a drug...
@@ -503,22 +503,22 @@ m00_0435	MESS.MPD	cb44	mess	736	6cc	{color3}本社社長{color0}{n}「来たよ�
 m00_0436	MESS.MPD	cbc6	mess	736	6d0	{color3}本社社長{color0}{n}「ここまでそろった{n}　人材と設備を無にするのは{n}　非常に残念だ。{n}{wait}{scroll}　だが{scroll}　これも社全体での討議の結果だ。{scroll}{scroll}{end}	It pains me to let the talent and equipment we've gathered here go to waste. || But this is the decision the whole company reached after discussion.
 m00_0437	MESS.MPD	cc48	mess	736	6d4	{color3}モトコ{color0}{n}「不利な舞台で戦わせておいて、{n}{n}{n}{wait}{scroll}　終わったら{scroll}　“フェアな勝負だった。{scroll}　笑顔で握手しようじゃないか”{scroll}　とでも言いたいわけ？{n}{wait}{scroll}　パパらしいわ。{scroll}{scroll}{scroll}{end}	You make us fight with the odds stacked against us, || and once it's over, it's "That was a fair match. Let's smile and shake hands"? Is that it? || That's just like you, Papa.
 m00_0438	MESS.MPD	ccf8	mess	736	6d8	{color3}本社社長{color0}{n}「そこまで楽天家でいられれば{n}　苦労はないのだが……{n}{n}{wait}{scroll}　モトコ…、私は父親として{scroll}　おまえに幸福な人生を{scroll}　送らせてやりたいと思う。{scroll}{n}{wait}{scroll}　だが、どうも…{scroll}　うまくは行かないものだ。{scroll}{scroll}{n}{wait}{scroll}　おそらく、私が父である前に{scroll}　会社人であること。{scroll}{scroll}{n}{wait}{scroll}　そして　おまえが{scroll}　保護されるより{scroll}　一人で歩きたがる存在…{scroll}　だからかな……{end}	If I could be that much of an optimist, I'd have no worries... || Motoko... As your father, I want to give you a happy life. || But somehow... it never quite works out. || Perhaps it's because I am a company man before I am your father. || And because you... would sooner walk on your own than be protected...
-m00_0439	MESS.MPD	ce5c	mess	736	6dc	{color3}モトコ{color0}{n}　「…？{n}{end}	
+m00_0439	MESS.MPD	ce5c	mess	736	6dc	{color3}モトコ{color0}{n}　「…？{n}{end}	...?
 m00_0440	MESS.MPD	ce74	mess	736	6e0	{color3}本社社長{color0}{n}「明日から、この会社に投入した{n}　資金と人材の回収を始める。{n}{n}{wait}{scroll}　それ以外の設備などは{scroll}　競売にかけることになる。{scroll}{scroll}{n}{wait}{scroll}　払い下げ先の選定は{scroll}　厳しくないから、おまえが{scroll}　代表者名義のグループでも{scroll}　問題はないだろう。{end}	Starting tomorrow, we will begin recovering the funds and personnel we put into this company. || Everything else, the equipment included, will be put up for auction. || We won't be strict about choosing the buyers. Even a group registered under your own name should pose no problem.
 m00_0441	MESS.MPD	cf66	mess	736	6e4	{color3}モトコ{color0}{n}「えっ？{n}{end}	Huh?
 m00_0442	MESS.MPD	cf7e	mess	736	6e8	{color3}本社社長{color0}{n}「結果はどうあれ{n}　GEOの活動に興味を持った{n}　団体は多い。{n}{wait}{scroll}　商才さえあれば{scroll}　似た会社をおこすことは{scroll}　簡単じゃないかね？{scroll}{end}	Whatever the result, a good many organizations have taken an interest in G.E.O.'s work. || For someone with a head for business, starting a similar company shouldn't be so hard, should it?
-m00_0443	MESS.MPD	d014	mess	736	6ec	{color3}モトコ{color0}{n}「……{n}{end}	
+m00_0443	MESS.MPD	d014	mess	736	6ec	{color3}モトコ{color0}{n}「……{n}{end}	...
 m00_0444	MESS.MPD	d02a	mess	736	6f0	{color3}本社社長{color0}{n}「そろそろ{n}　私も保護者を卒業だ。{n}{n}{wait}{scroll}　この2年で得たもので{scroll}　行く先を決めなさい。{scroll}　私はもう、何も口出ししない。{scroll}　いいね？{end}	It's about time I retired as your guardian. || Take what you've gained in these two years and decide where you'll go. I won't interfere anymore. All right?
 m00_0445	MESS.MPD	d0be	mess	736	6f4	{color3}モトコ{color0}{n}「…ええ。{n}{end}	...Yes.
 m00_0446	MESS.MPD	d0d8	mess	736	6f8	{color3}本社社長{color0}{n}「では、失礼するよ。{n}{end}	Then I'll be on my way.
-m00_0447	MESS.MPD	d0fe	mess	736	6fc	{color3}モトコ{color0}{n}「………{n}{end}	
+m00_0447	MESS.MPD	d0fe	mess	736	6fc	{color3}モトコ{color0}{n}「………{n}{end}	...
 m00_0448	MESS.MPD	d116	mess	736	700	{color3}ユーリ{color0}{n}「これで、本社からの援助も{n}　妨害も無くなるわ。{n}　これから、どうする？{end}	So that's the end of Head Office's support, and of its meddling. What will you do now?
 m00_0449	MESS.MPD	d16c	mess	736	704	{color3}本社社長{color0}{n}「ここまでそろった{n}　人材と設備を無にするのは{n}　非常に残念だが、{n}{wait}{scroll}　このプロジェクト自体の{scroll}　ビジネス的メリットを問う声が{scroll}　高くなってしまってな。{scroll}{end}	It pains me to let the talent and equipment we've gathered here go to waste, || but more and more voices are questioning the business merit of the project itself.
 m00_0450	MESS.MPD	d218	mess	736	708	{color3}モトコ{color0}{n}「こちらをダシにして{n}　本社で保険を売り込めば{n}　メリットになるはずよ？{end}	If Head Office used us to sell more insurance, wouldn't that make us worth keeping around?
 m00_0451	MESS.MPD	d26e	mess	736	70c	{color3}本社社長{color0}{n}「その通りだ。{n}　だが、現状のGEOでは{n}　そこまでのアピール度が無い。{end}	Quite so. But as it stands now, G.E.O. doesn't have that much appeal.
-m00_0452	MESS.MPD	d2c6	mess	736	710	{color3}モトコ{color0}{n}「……{n}{end}	
+m00_0452	MESS.MPD	d2c6	mess	736	710	{color3}モトコ{color0}{n}「……{n}{end}	...
 m00_0453	MESS.MPD	d2dc	mess	736	714	{color3}本社社長{color0}{n}「明日から社内の整理を{n}　始めてくれ。{n}　…では、失礼するよ。{end}	Start winding things up here tomorrow. ...Now, if you'll excuse me.
-m00_0454	MESS.MPD	d32a	mess	736	718	{color3}モトコ{color0}{n}「……{n}{end}	
+m00_0454	MESS.MPD	d32a	mess	736	718	{color3}モトコ{color0}{n}「……{n}{end}	...
 m00_0455	MESS.MPD	d340	mess	736	71c	{color3}ユーリ{color0}{n}「モトコ…？{n}{end}	Motoko...?
 m00_0456	MESS.MPD	d35c	mess	736	720	{color3}モトコ{color0}{n}「フゥ…大失敗、か……{n}{n}{n}{wait}{scroll}　ユーリも{NAME}君も{scroll}　がんばってくれたのに{scroll}　ごめんね。{scroll}{end}	*Sigh*... A total failure, huh... || You worked so hard, Yuri. You too, {NAME}-kun. I'm sorry.
 m00_0457	MESS.MPD	d3c2	mess	736	724	{color3}ユーリ{color0}{n}「そんな言い方はやめて。{n}　あなた一人の責任じゃないわ。{n}{end}	Don't talk like that. You're not the only one responsible.
@@ -544,7 +544,7 @@ m00_0710	MESS.MPD	d914	mess	736	b18	　そして、これからもずっと{n}�
 m00_0475	MESS.MPD	d952	mess	736	76c	{color3}ハルカ{color0}{n}「私…{n}{end}	I...
 m00_0711	MESS.MPD	d968	mess	736	b1c	{color3}ハルカ{color0}{n}「あなたが……好きです。{n}{end}	I... love you.
 m00_0476	MESS.MPD	d990	mess	736	770	{color3}モトコ{color0}{n}「あ、いたいた！{n}{n}{n}{wait}{scroll}　{NAME}君、悪いけど{scroll}　急ぎの仕事なのよ。{scroll}　手伝ってちょうだい。{scroll}{end}	Ah, there you are! || Sorry, {NAME}-kun, but we've got a rush job. Come give me a hand.
-m00_0477	MESS.MPD	d9f8	mess	736	774	{color3}ハルカ{color0}{n}「？{n}{end}	
+m00_0477	MESS.MPD	d9f8	mess	736	774	{color3}ハルカ{color0}{n}「？{n}{end}	Hm?
 m00_0478	MESS.MPD	da0c	mess	736	778	{color3}モトコ{color0}{n}「GEOの支店設立のために{n}　書類をまとめなくちゃ{n}　いけないのよ。{n}{wait}{scroll}　なんだか、含みのある{scroll}　言い方してたと思ったら…{scroll}　夏にテストモデルの{scroll}　設立ですって！{n}{wait}{scroll}　こっちのつごうも{scroll}　考えて欲しいわ。{scroll}{scroll}{n}{wait}{scroll}　じゃあ、先に行ってるから{scroll}　すぐに来てね！{scroll}{scroll}{end}	We have to put together the paperwork to open a G.E.O. branch. || I thought he was hinting at something... They're opening a pilot branch this summer! || I wish he'd think about our side of things for once. || Well, I'm going on ahead, so come right away!
 m00_0479	MESS.MPD	db24	mess	736	77c	{color3}ハルカ{color0}{n}「……支店？{n}　…なんだか、大変なことに{n}　なってるみたい。{end}	...A branch? It sounds like... this is turning into something big.
 m00_0712	MESS.MPD	db6e	mess	736	b20	　行きましょう。{n}　私たちの仕事に{n}　休みはないんですから……{n}{end}	Let's go. There are no days off in our line of work...
@@ -566,7 +566,7 @@ m00_0493	MESS.MPD	e208	mess	736	7b4	{color3}ハルカ{color0}{n}「……支店�
 m00_0494	MESS.MPD	e282	mess	736	7b8	{color3}ミキ{color0}{n}「あれっ？{n}　{NAME}班長、一人ですか？{n}{n}{wait}{scroll}　じゃあ{scroll}　おじゃましちゃおうかな。{scroll}{scroll}{n}{wait}{scroll}　あ、そうだ。{scroll}　ノルマ達成{scroll}　おめでとうございます♪{scroll}　一安心だね、これで。{n}{wait}{scroll}　でも、ノルマが{scroll}　無くなったってことは{scroll}　アイドル班は解散？{scroll}{end}	Huh? All by yourself, Chief {NAME}? || Then maybe I'll butt in! || Oh, right. Congrats on making the quota♪ That's a load off, huh? || But with the quota gone, does that mean the Idol Squad breaks up?
 m00_0495	MESS.MPD	e37a	mess	736	7bc	{color3}ミキ{color0}{n}「……そうなっても{n}　班長と一緒に{n}　GEOで働きたいなぁ。{end}	...Even if it does, I wanna keep working at G.E.O. with you, Chief.
 m00_0716	MESS.MPD	e3c2	mess	736	b30	　もしそれが無理だったら……{n}　会社やめて{n}　押し掛け女房しちゃったり{n}　とか……{end}	And if I can't... maybe I'll quit, turn up at your door and make myself your wife, or something...
-m00_0717	MESS.MPD	e416	mess	736	b34	　……………{n}{end}	
+m00_0717	MESS.MPD	e416	mess	736	b34	　……………{n}{end}	...
 m00_0718	MESS.MPD	e426	mess	736	b38	　こう見えても本気なんだけどなぁ…{n}　やっぱり、こういう時って{n}　ハルカさんがうらやましいよ。{n}{end}	I'm actually serious, you know... Times like this, I really do envy Haruka-san.
 m00_0719	MESS.MPD	e488	mess	736	b3c	　あれくらい{n}　可愛く迫れたらいいけど{n}　なかなかそうはいかないね。{n}{end}	I wish I could come on to you as cutely as she does, but it's just not that easy.
 m00_0720	MESS.MPD	e4d0	mess	736	b40	　あたしね{n}　好きな人ができちゃった。{n}{end}	You know, I... I've fallen for somebody.
@@ -579,7 +579,7 @@ m00_0497	MESS.MPD	e682	mess	736	7c4	{color3}ミキ{color0}{n}「社長？{n}{end
 m00_0498	MESS.MPD	e698	mess	736	7c8	{color3}モトコ{color0}{n}「GEOの支店設立のために{n}　書類をまとめなくちゃ{n}　いけないのよ。{n}{wait}{scroll}　なんだか、含みのある{scroll}　言い方してたと思ったら…{scroll}{scroll}{n}{wait}{scroll}　夏にテストモデルの{scroll}　設立ですって！{scroll}　こっちの都合も{scroll}　考えて欲しいわ。{n}{wait}{scroll}　じゃあ、先に行ってるから{scroll}　すぐに来てね！{scroll}{scroll}{end}	We have to put together the paperwork to open a G.E.O. branch. || I thought he was hinting at something... || They're opening a pilot branch this summer! I wish he'd think about our side of things for once. || Well, I'm going on ahead, so come right away!
 m00_0499	MESS.MPD	e7ae	mess	736	7cc	{color3}ミキ{color0}{n}「なんだか…{n}{end}	Looks like...
 m00_0724	MESS.MPD	e7c8	mess	736	b50	　こんなとこで惚れた腫れたを{n}　やってる場合じゃ{n}　ないみたいだね。{n}{end}	...this isn't really the time to get all lovey-dovey, huh?
-m00_0725	MESS.MPD	e810	mess	736	b54	　手伝うよ、あたしも。{n}　今言ったばかりでしょ？{n}　お互いを{n}　支えあえるようになる、って。{end}	I'll help, too. I just said so, didn't I? We're gonna hold each other up.
+m00_0725	MESS.MPD	e810	mess	736	b54	　手伝うよ、あたしも。{n}　今言ったばかりでしょ？{n}　お互いを{n}　支えあえるようになる、って。{end}	I'll help, too. I just said so, didn't I? We're gonna lean on each other.
 m00_0726	MESS.MPD	e86e	mess	736	b58	　ほら、早くしないと{n}　社長に怒られちゃうよ。{n}　行こっ。{n}{end}	C'mon, hurry, or the president'll get mad at us. Let's go!
 m00_0500	MESS.MPD	e8ac	mess	736	7d0	{color3}ミキ{color0}{n}「……そうなっても{n}　班長の下で働きたいなぁ。{n}{n}{wait}{scroll}　{NAME}班長って{scroll}　そばにいると{scroll}　楽しいって言うか{scroll}　面白いって言うか…{n}{wait}{scroll}　ん…、何てったら{scroll}　いいんだろう？{scroll}{scroll}{n}{wait}{scroll}　てへへ、酔ってるのかな？{scroll}　うまく言えないや。{scroll}{scroll}{end}	...Even if it does, I wanna keep working under you, Chief. || Being around you, Chief {NAME}, is kinda fun, or... kinda interesting, or... || Mmm, how do I put it? || Ehehe, maybe I'm drunk. It's not coming out right.
 m00_0501	MESS.MPD	e99c	mess	736	7d4	{color3}モトコ{color0}{n}「あ、いたいた！{n}{n}{n}{wait}{scroll}　{NAME}君、悪いけど{scroll}　急ぎの仕事なのよ。{scroll}　手伝ってちょうだい。{scroll}{n}{wait}{scroll}　GEOの支店設立のために{scroll}　書類をまとめなくちゃ{scroll}　いけないのよ。{scroll}{n}{wait}{scroll}　なんだか、含みのある{scroll}　言い方してたと思ったら{scroll}　夏にテストモデルの{scroll}　設立ですって！{n}{wait}{scroll}　じゃあ、先に行ってるから{scroll}　すぐに来てね！{scroll}{scroll}{end}	Ah, there you are! || Sorry, {NAME}-kun, but we've got a rush job. Come give me a hand. || We have to put together the paperwork to open a G.E.O. branch. || I thought he was hinting at something... They're opening a pilot branch this summer! || Well, I'm going on ahead, so come right away!
@@ -646,7 +646,7 @@ m00_0761	MESS.MPD	1131e	mess	736	be4	　心配なんだよ。{n}　いつも、�
 m00_0544	MESS.MPD	1137a	mess	736	880	{color3}ユカリ{color0}{n}「班長がそうしてくれって{n}　言うんなら{n}　男っぽい言葉づかいも直す。{end}	If you want me to, Chief, I'll quit talkin' like a guy.
 m00_0762	MESS.MPD	113cc	mess	736	be8	　化粧とかも、ちゃんと覚える。{n}　どうしても{n}　って言うんだったら{n}　バイクだって……{end}	I'll learn to do makeup and stuff, too. And if you really, really want, I'll even give up my bike...
 m00_0763	MESS.MPD	11424	mess	736	bec	　本気なんだ。{n}　冗談じゃ、こんなこと言えない。{n}{end}	I mean it. I couldn't say this kinda stuff as a joke.
-m00_0764	MESS.MPD	11458	mess	736	bf0	　……………{n}{end}	
+m00_0764	MESS.MPD	11458	mess	736	bf0	　……………{n}{end}	...
 m00_0765	MESS.MPD	11468	mess	736	bf4	　あ、えっと……{n}　それじゃ、ひとまず帰るよ。{n}　また明日。{n}{end}	Uh, umm... I'm gonna head on home for now. See ya tomorrow.
 m00_0545	MESS.MPD	114a8	mess	736	884	{color3}ユカリ{color0}{n}「少しは休みも取らないと{n}　そのうち壊れちゃうぜ？{n}{n}{wait}{scroll}　機械と違って{scroll}　壊れたから、即部品交換。{scroll}　なんてワケにはいかないんだぞ。{scroll}{n}{wait}{scroll}　あたいに出来ることがあれば{scroll}　ちょっとは手伝うからさ{scroll}　もう少し気楽にやろうよ。{scroll}{n}{wait}{scroll}　さてと、それじゃあ、また明日！{scroll}{scroll}{scroll}{end}	If ya don't take a break now and then, you're gonna bust somethin', y'know? || You ain't a machine. Can't just swap in a new part when ya break down. || If there's anything I can do, I'll pitch in a bit, so take it easier, okay? || Welp, see ya tomorrow!
 m00_0546	MESS.MPD	115c4	mess	736	888	{color3}ユカリ{color0}{n}「かーっ！　呑んら呑んらぁ♪{n}　めでたい席での{n}　お酒はかくべつらねぇ～♪{n}{wait}{scroll}　あれ？　{NAME}班長？{scroll}　ちゃんろ呑んらか～？{scroll}{scroll}{n}{wait}{scroll}　功労者なんらから{scroll}　ひっかり元をとらないと{scroll}　もったいないろぉ！{scroll}{end}	Hoo boy! I drank, an' I drank♪ Booze at a happy party's jusht shpecial~♪ || Huh? Chief {NAME}? You drinkin' plenny~? || You're the hero here, sho ya gotta get your money'sh worth, or it'sh a washte!
@@ -1076,7 +1076,7 @@ m00_1722	MESS.MPD	1d95e	mess	736	1ae8	{color3}モトコ{color0}{n}「ふふっ�
 m00_1723	MESS.MPD	1da3e	mess	736	1aec	{color3}モトコ{color0}{n}「これからも頑張ってね。{n}　期待してるわ！{n}{end}	Keep up the good work. I'm expecting great things from you!
 m00_1724	MESS.MPD	1da78	mess	736	1af0	{color3}モトコ{color0}{n}「そうこなくっちゃね。{n}{n}{n}{wait}{scroll}　それじゃあ{scroll}　会社が終わったら{scroll}　ホテルのラウンジで{scroll}　待ち合わせましょう。{end}	That's what I like to hear! || All right, let's meet in the hotel lounge after work.
 m00_1725	MESS.MPD	1daf4	mess	736	1af4	{color3}モトコ{color0}{n}「お待たせ～♪{n}{end}	Sorry to keep you waiting!♪
-m00_1726	MESS.MPD	1db12	mess	736	1af8	　{n}　　　　　　…………　　　　　{n}　{n}　{end}	
+m00_1726	MESS.MPD	1db12	mess	736	1af8	　{n}　　　　　　…………　　　　　{n}　{n}　{end}	...
 m00_1727	MESS.MPD	1db3e	mess	736	1afc	{color3}モトコ{color0}{n}「……まったく…{n}　……情けないわよ{n}　{NAME}君。{n}{wait}{scroll}　もう終わりなの？{scroll}　せっかく綺麗な格好{scroll}　してきたのに……{scroll}{n}{wait}{scroll}　……だめ、か。{scroll}　起きそうもないわね。{scroll}{scroll}{end}	...Honestly... You're hopeless, {NAME}-kun. || Done already? And here I went and got all dressed up for you... || ...No good, huh. You're not waking up any time soon.
 m00_1728	MESS.MPD	1dbf0	mess	736	1b00	{color3}モトコ{color0}{n}「…ありがとうね、ホントに。{n}　君がいてくれて{n}　どれだけ助かったか……{n}{wait}{scroll}　不思議ね。{scroll}　どう見ても{scroll}　そんなにスゴイ人には{scroll}　見えないのに。{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　…ずっと……{scroll}　これから先も、お願いね。{scroll}　GEOだけじゃないわ。{scroll}{end}	...Thank you. Really. You have no idea how much you've helped me... || It's funny. No matter how I look at you, you don't seem like anyone that amazing. || ... || ...From now on... stay with us, always. And not just for G.E.O.
 m00_1729	MESS.MPD	1dcee	mess	736	1b04	{color3}モトコ{color0}{n}「私と一緒に、ずっと……{n}{end}	With me, together, always...

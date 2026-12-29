@@ -55,5 +55,11 @@ All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`se
 ## 2. FMV Streams (`MOVIE.STR`, verified)
 - **Stream 0 (Opening, 1,165 frames, ~78s):** Vocal theme song + burned-in Japanese credits (`制作総指揮 EARTH DEFENDERS CORP.`, `アニメーション制作 株式会社フェニックス・エンタテインメント`, etc.).
 - **Stream 1 (GEO Commercial, 254 frames, ~17s):** English `G.E.O. Guard of Earth's Only One !!` / `JOIN UP NOW!`, plus Japanese `君も隊員にならないか？` and recruitment poster (`防衛隊隊員募集 / めざせアイドル！！`).
-- **Streams 2–6 (Mecha / launch sequences):** No title cards in sampled frames (Stream 2 has in-world hangar sign `安全第一`). Check audio tracks in Phase 6 for any spoken lines.
-- **Subtitle strategy (important for `patchaudit.py`!):** Per `platform-ps1.md` §FMV subtitles, re-encoding `MOVIE.STR` would put tens of MB of original footage into the xdelta patch and fail `patchaudit.py`. Because `play_movie` (`0x80017F80`) tracks the exact MDEC frame index in `0x180($gp)` and uses the PS1 GPU, **runtime GPU subtitles** (rendering timed English subtitles over the video frames in `play_movie`!) will translate the song lyrics, opening credits, and commercial cleanly with ~0 KB of carried video data.
+- **Streams 2–6 (Mecha / launch sequences):** No title cards in sampled frames (Stream 2 has in-world hangar sign `安全第一`). Transcribed with VAD off: no speech, only the transcriber's silence phrases.
+- **Subtitles:** runtime captions, text and timing in `gfx/movie.tsv`. Re-encoding `MOVIE.STR` would carry tens of MB of footage and fail `patchaudit.py`.
+  - `play_movie` (`0x80017F80`) decodes 16-bit strips (16×240, uploaded by the MDEC callback `0x800182C8`) into the back buffer, so GPU primitives can go on top. The frame is complete after the wait `0x8001859C`; the display flips at `0x800180B8..0x800180F8`.
+  - The frame number is word 2 of the sector header, `v1` at `0x800184E0`. `0x180($gp)` is only the end flag. `s4` holds the movie id.
+  - The in-world posters and signs (`君こそアイドルだ!!`, `安全第一`) stay as art.
+
+## 3. Redraw coverage (Phase 6)
+Every surveyed text slot is redrawn or a duplicate that `gfx.apply` fills (`tests/test_gfx.py`). No redraw needed: `1540–1541` (no text), `541`, `542` (English covers), `1682–1683` (stamped `TOP SECRET`). The 5 px pencil notes on the blueprints stay as art. The staff roll is `tools/credits.py`; the fonts belong to the engine.

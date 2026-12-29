@@ -81,7 +81,7 @@ m26_0074	MESS.MPD	343666	mess	746	340128	{color3}ミチル{color0}{n}「これ�
 m26_0075	MESS.MPD	34368a	mess	746	34012c	{color3}マサキ{color0}{n}「へぇ……{page}　見事なモンだ。{n}　うまく捕まえたじゃねぇか。{end}	Well, well... || Not bad at all. You caught it real nice.
 m26_0076	MESS.MPD	3436d2	mess	746	340130	{color3}マサキの手下{color0}{n}「おい！　どういう事だ⁉{n}　捕まったぞ！{n}　話が違う！！{end}	Hey! What's goin' on!? They caught me! This ain't what you told me!!
 m26_0077	MESS.MPD	34371e	mess	746	340134	{color3}マサキ{color0}{n}「オマエは黙ってろ！！{end}	You shut up!!
-m26_0078	MESS.MPD	343742	mess	746	340138	{color3}キク{color0}{n}「おい！{n}　二号機に乗ってるのは{n}　マサキじゃないのか⁉{end}	Hey! Isn't that Masaki in Unit 2!?
+m26_0078	MESS.MPD	343742	mess	746	340138	{color3}キク{color0}{n}「おい！{n}　二号機に乗ってるのは{n}　マサキじゃないのか⁉{end}	Wait! You mean Masaki isn't the one piloting Unit 2!?
 m26_0079	MESS.MPD	343786	mess	746	34013c	{color3}マサキ{color0}{n}「つくづく、おめでたい連中だぜ。{n}　このオレが、そんなポンコツ{n}　乗り回すわけないだろ？{page}　こっちの用は済んだ。{n}　ご苦労様、GEOの諸君。{n}　以前の借りは返したぜ！{end}	You guys really are clueless. You think I'd go for a joyride in that piece of junk? || My business here is done. Nice work, ladies and gents of G.E.O. That's payback for last time!
 m26_0080	MESS.MPD	34383a	mess	746	340140	{color3}キク{color0}{n}「クソッ！{n}　こっちは囮か！{end}	Damn it! This was the decoy!
 m26_0081	MESS.MPD	343862	mess	746	340144	{color3}リュウ{color0}{n}「チッ！{n}　囮だってのか！{end}	Tch! You're tellin' me it's a decoy!
@@ -186,7 +186,7 @@ m26_0178	MESS.MPD	344fa2	mess	746	3402c8	{color3}キク{color0}{n}「大丈夫�
 m26_0179	MESS.MPD	344ff2	mess	746	3402cc	{color3}キク{color0}{n}「すまない{n}　俺のせいで………{end}	I'm sorry. This is my fault...
 m26_0180	MESS.MPD	34501c	mess	746	3402d0	{color3}ジーナ{color0}{n}「ワタシはココよ。{end}	I am right here.
 m26_0181	MESS.MPD	34503c	mess	746	3402d4	{color3}テロリスト{color0}{n}「あなたがジーナ？{page}　ふぅん……{n}　どんなヤツかと思ったけど{n}　たいした事なさそうね？{end}	So you're Jeena? || Hmph... I wondered what you'd be like, but you don't look like much.
-m26_0182	MESS.MPD	3450a4	mess	746	3402d8	{color3}ジーナ{color0}{n}「………{end}	
+m26_0182	MESS.MPD	3450a4	mess	746	3402d8	{color3}ジーナ{color0}{n}「………{end}	...
 m26_0183	MESS.MPD	3450ba	mess	746	3402dc	{color3}キク{color0}{n}「面会は終わりか？{n}　さぁ、俺たちについてきて{n}　もらおうか。{end}	Visiting time over? Now, you're coming with us.
 m26_0184	MESS.MPD	345104	mess	746	3402e0	{color3}テロリスト{color0}{n}「ジーナ。{n}　1つだけ言っておくわ{page}　イヴリーには、私が……{n}　私だけがいれば　いいのよ……{end}	Jeena. Let me tell you just one thing. || Evely has me... I'm the only one she needs...
 m26_0185	MESS.MPD	345172	mess	746	3402e4	{color3}ジーナ{color0}{n}「キャア！！{end}	Aaaah!!
@@ -294,7 +294,7 @@ m26_0818	MESS.MPD	346f12	mess	746	340cc8	{color3}ジーナ{color0}{n}「イヴ�
 m26_0819	MESS.MPD	346f42	mess	746	340ccc	{color3}イヴリー{color0}{n}「フフ。{n}　運だけは良いみたいね{n}　あなた達。{page}　だけど…{n}　いつまで持つかしら？{n}　その運も？{n}{end}	Heheh. You people do seem to have luck on your side, if nothing else. || But... how long will it last, I wonder? That luck of yours?
 m26_0820	MESS.MPD	346fb4	mess	746	340cd0	{color3}ジーナ{color0}{n}「イヴリー！{n}　もうこんな事やめて！{page}　やり方が間違ってるコト{n}　アナタだって{n}　わかっているでしょう！{n}{end}	Evely! Please, stop doing this! || Even you must know that this is the wrong way!
 m26_0821	MESS.MPD	34702c	mess	746	340cd4	{color3}イヴリー{color0}{n}「あら？{n}　おかしな事、言うわね？{page}　ジーナ、あなただって昔は……{n}{end}	Oh? What a funny thing to say. || Jeena, in the old days, even you...
-m26_0822	MESS.MPD	347080	mess	746	340cd8	{color3}ジーナ{color0}{n}「Be　ouiet！{n}{end}	
+m26_0822	MESS.MPD	347080	mess	746	340cd8	{color3}ジーナ{color0}{n}「Be　ouiet！{n}{end}	Be quiet!
 m26_0823	MESS.MPD	3470a4	mess	746	340cdc	{color3}キク{color0}{n}「もうこれくらいで良いだろ。{n}　さあ、さっさと投降しろ！{n}{end}	That's enough talk. Now surrender, and be quick about it!
 m26_0824	MESS.MPD	3470ea	mess	746	340ce0	{color3}イヴリー{color0}{n}「フフ、素直な人ね。{n}{end}	Heheh, what a trusting man you are.
 m26_0825	MESS.MPD	347110	mess	746	340ce4	{color3}キク{color0}{n}「なにっ⁉{n}{end}	What!?
@@ -308,7 +308,7 @@ m26_0833	MESS.MPD	34731e	mess	746	340d04	{color3}キク{color0}{n}「ダミー�
 m26_0834	MESS.MPD	347336	mess	746	340d08	{color3}ハシ{color0}{n}「ついさっき{n}　二号機のコントロール関係が{n}　本部に戻って来た。{page}　二号機のコクピットに搭乗者は{n}　確認できない。{page}　ただし爆発物と思われる反応が{n}　検知された。{n}　うかつに近づくな。{n}　その状態を維持していろ。{end}	Control of Unit 2 came back to HQ just now. || There's no sign of anyone in Unit 2's cockpit. || But we are detecting something that looks like explosives. Don't go near it carelessly. Hold your current position.
 m26_0835	MESS.MPD	347416	mess	746	340d0c	{color3}キク{color0}{n}「まんまと担がれたって事か。{n}　…わかった。了解だ、ハシ。{n}{end}	So they played us for fools. ...Got it. Roger, Hashi.
 m26_0836	MESS.MPD	34745e	mess	746	340d10	{color3}キク{color0}{n}「ジーナなら基地で待機中だ。{n}　さあ、大人しく投降しろ！{n}{end}	Jeena's on standby at the base. Now come quietly and surrender!
-m26_0837	MESS.MPD	3474a4	mess	746	340d14	{color3}イヴリー{color0}{n}「残念！{n}　今はお会い出来ないの。{page}　フフ。でも代わりに彼女が{n}　お相手するわ。{n}{end}	What a pity! So I can't see her now. || Heheh. But my friend here will keep you company instead.
+m26_0837	MESS.MPD	3474a4	mess	746	340d14	{color3}イヴリー{color0}{n}「残念！{n}　今はお会い出来ないの。{page}　フフ。でも代わりに彼女が{n}　お相手するわ。{n}{end}	What a pity! I'm afraid I can't join you just now. || Heheh. But my friend will keep you company instead.
 m26_0838	MESS.MPD	347506	mess	746	340d18	{color3}女テロリスト{color0}{n}「貴様らごときの手に{n}　イヴリー様が落ちるものか！{page}　我らの独立の灯火は{n}　消させやしない！{n}{end}	As if Evely-sama would ever fall into the hands of the likes of you! || We will never let the flame of our independence be put out!
 m26_0839	MESS.MPD	347578	mess	746	340d1c	{color3}キク{color0}{n}「なっ⁉{n}　計ったな！{n}{end}	Wha--!? You set us up!
 m26_0840	MESS.MPD	34759c	mess	746	340d20	{color3}イヴリー{color0}{n}「フフ、彼女ちょっと過激だから{n}　気を付けた方がいいわよ。{page}　じゃあジーナによろしくね{n}　隊長さん。{n}{end}	Heheh, she's a little extreme, so you'd best be careful. || Well then, give Jeena my regards, Captain.
@@ -328,7 +328,7 @@ m26_0853	MESS.MPD	347a92	mess	746	340d54	{color3}キク{color0}{n}「引き上�
 m26_0854	MESS.MPD	347ac0	mess	746	340d58	{color3}モトコ{color0}{n}「みんな、ご苦労様。{n}　コンサートは潰れるし{n}　散々だったけど…{page}　とりあえず、無事で何よりよ。{n}{end}	Good work, everyone. The concert was ruined and it was a disaster, but... || For now, I'm just glad you're safe.
 m26_0855	MESS.MPD	347b30	mess	746	340d5c	{color3}キク{color0}{n}「しかし{n}　犯人には逃げられてしまいました。{n}{end}	But the culprit got away from us.
 m26_0856	MESS.MPD	347b6a	mess	746	340d60	{color3}ハシ{color0}{n}「二号機のシステムを{n}　ハックしての遠隔操作。{page}　事実上{n}　犯人の捕捉は不可能な状態だ。{n}　キク{n}　お前が気にする必要は無い。{end}	They hacked Unit 2's system and ran it by remote control. || Catching the culprit was as good as impossible. Kiku, it's nothing you need to worry about.
-m26_0857	MESS.MPD	347bf4	mess	746	340d64	{color3}キク{color0}{n}「まあ、それはそうだが。{page}　あ、それと相手は{n}　イヴリーと名乗っていました。{n}　もっとも名乗ったのは{n}　彼女の手下の人間でしたが…{end}	Well, that's true enough. || Oh, and our opponent identified herself as Evely. Though the one who gave that name was one of her underlings...
+m26_0857	MESS.MPD	347bf4	mess	746	340d64	{color3}キク{color0}{n}「まあ、それはそうだが。{page}　あ、それと相手は{n}　イヴリーと名乗っていました。{n}　もっとも名乗ったのは{n}　彼女の手下の人間でしたが…{end}	Well, that's true enough. || Oh, and the woman we were up against goes by Evely. Though it was one of her underlings who gave us that name...
 m26_0858	MESS.MPD	347c82	mess	746	340d68	{color3}モトコ{color0}{n}「イヴリー…{n}　どこかで聞いたような…{n}{end}	Evely... I feel like I've heard that somewhere...
 m26_0859	MESS.MPD	347cb8	mess	746	340d6c	{color3}ユーリ{color0}{n}「ああっ、あれよ！{n}　アイルランド独立戦線の！{n}{end}	Aah, that's it! From the Irish Independence Front!
 m26_0860	MESS.MPD	347cf6	mess	746	340d70	{color3}モトコ{color0}{n}「！{n}　独立運動の勇士、イヴリー！{page}　今は国際テログループ{n}　オフィラ・カーナの一員！{n}{end}	! Evely, the hero of the independence movement! || And now a member of the international terrorist group Ofira Carna!

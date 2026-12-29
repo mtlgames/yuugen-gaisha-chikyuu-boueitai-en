@@ -96,11 +96,11 @@ m32_0091	MESS.MPD	401f08	mess	745	40016c	{color3}タカ{color0}{n}「了解し�
 m32_0092	MESS.MPD	401f46	mess	745	400170	{color3}クロ{color0}{n}「了解。{n}　にしても、今日は振り回され{n}　ますねぇ……{end}	Roger. Still, they've really had us running around today...
 m32_0093	MESS.MPD	401f88	mess	745	400174	{color3}ダイ{color0}{n}「了解ッス。{n}　ここで、終わりにしてやる。{n}{end}	Yessir! I'm finishin' this right here.
 m32_0094	MESS.MPD	401fc0	mess	745	400178	{color3}ハルカ{color0}{n}「了解しました。{n}　これで最後にしたいものですね。{n}{end}	Understood. I do hope this will be the last of it.
-m32_0095	MESS.MPD	402002	mess	745	40017c	{color3}ミキ{color0}{n}「了解です。{n}　今日は振り回されてばっかり。{n}　ここで終わりにするわ！{end}	Roger. They've had us running in circles all day. It ends here!
+m32_0095	MESS.MPD	402002	mess	745	40017c	{color3}ミキ{color0}{n}「了解です。{n}　今日は振り回されてばっかり。{n}　ここで終わりにするわ！{end}	Roger. I've had it with all this running around. It ends here!
 m32_0096	MESS.MPD	402054	mess	745	400180	{color3}ジーナ{color0}{n}「了解シマシタ。{n}　これで終わりにしたい所デスネ。{n}{end}	Understood. I would like this to be the end of it, yes?
 m32_0097	MESS.MPD	402096	mess	745	400184	{color3}アオイ{color0}{n}「了解しました。{n}　最後のチャンスです。{n}　頑張ります。{end}	Understood. This is our last chance. I will do my best.
 m32_0098	MESS.MPD	4020dc	mess	745	400188	{color3}ミチル{color0}{n}「了解……{n}　これを逃すと後がないわね……{n}{end}	Roger... If we miss them here, there's no next time...
-m32_0099	MESS.MPD	402116	mess	745	40018c	{color3}ユカリ{color0}{n}「了解！！{n}　さんざん振り回しやがって！{n}　ここで終わりにさせてやる！{end}	Roger!! They've been jerkin' us around all day! I'm puttin' a stop to it right here!
+m32_0099	MESS.MPD	402116	mess	745	40018c	{color3}ユカリ{color0}{n}「了解！！{n}　さんざん振り回しやがって！{n}　ここで終わりにさせてやる！{end}	Roger!! They've jerked us around long enough! I'm puttin' a stop to it right here!
 m32_0100	MESS.MPD	40216a	mess	745	400190	{color3}クミコ{color0}{n}「了解です。{n}　ここで何とかしないと{n}　もうダメなんじゃない？{end}	Roger. If we don't do something here, aren't we pretty much done for?
 m32_0101	MESS.MPD	4021b6	mess	745	400194	{color3}キク{color0}{n}「よし！{n}　網にかかったぞ！！{n}{end}	All right! They're in the net!!
 m32_0102	MESS.MPD	4021e2	mess	745	400198	{color3}キク{color0}{n}「しまった！{n}　的が外れたか⁉{n}{end}	Damn! Did we guess wrong!?
@@ -178,7 +178,7 @@ m32_0173	MESS.MPD	40329a	mess	745	4002b4	{color3}モトコ{color0}{n}「もう�
 m32_0174	MESS.MPD	4032f8	mess	745	4002b8	{color3}キク{color0}{n}「ええ、ですが残念ながら三号機の{n}　パーツはこっちではありません{n}　でした。{end}	Yes, but unfortunately, the Unit 3 parts weren't in this one.
 m32_0175	MESS.MPD	403350	mess	745	4002bc	{color3}モトコ{color0}{n}「そう……本当に残念ね。{n}　でも、みんな無事だし、成果が{n}　上がって良かったわ。{end}	I see... That really is a shame. But everyone's safe, and we have something to show for it. I'm glad.
 m32_0176	MESS.MPD	4033ae	mess	745	4002c0	{color3}キク{color0}{n}「これより本部に帰還します！{n}{end}	We're returning to HQ now!
-m32_0177	MESS.MPD	4033d8	mess	745	4002c4	{color3}モトコ{color0}{n}「完璧ね！{n}　逃走した犯人を全て捕らえる{n}　事ができるなんて……{end}	Perfect! I can't believe you caught every last one of the culprits...
+m32_0177	MESS.MPD	4033d8	mess	745	4002c4	{color3}モトコ{color0}{n}「完璧ね！{n}　逃走した犯人を全て捕らえる{n}　事ができるなんて……{end}	Perfect! I can't believe every last one of them is in custody...
 m32_0178	MESS.MPD	403426	mess	745	4002c8	{color3}キク{color0}{n}「そうですね。{n}　しかし、警察にはなんて……{n}{end}	Yes. But what do we tell the police...
 m32_0179	MESS.MPD	403460	mess	745	4002cc	{color3}モトコ{color0}{n}「まぁ、もともとウェルズ社の{n}　管理責任の問題だし、気に病む{n}　ことはないわ。{page}　私に任せてって言ったでしょ？{n}{end}	Oh, it was Wells' own carelessness to begin with. You don't need to let it bother you. || I told you to leave it to me, didn't I?
 m32_0180	MESS.MPD	4034de	mess	745	4002d0	{color3}キク{color0}{n}「ええ、お願いします。{page}　よし！{n}　これより本部に帰還する！{n}{end}	Yes. Please do. || All right! We're returning to HQ now!

@@ -34,7 +34,7 @@ m34_0032	MESS.MPD	4426ca	mess	745	440080	{color3}ジーナ{color0}{n}「違う�
 m34_0033	MESS.MPD	442768	mess	745	440084	{color3}イヴリー{color0}{n}「ワタシは変わってなんかいない。{n}　もし変わったとすれば……{n}　それはジーナ、お前の方だ。{page}　ワタシたちの目的は民族の誇り{n}　富を支配者から取り戻す事。{n}　例えどんな手段を使っても！{n}　そうでしょ！　忘れたのジーナ！{end}	I haven't changed one bit. If anyone has changed... it's you, Jeena. || Our goal is to take back our people's pride and wealth from those who rule us. By any means necessary! Isn't that so!? Have you forgotten, Jeena!?
 m34_0034	MESS.MPD	442850	mess	745	440088	{color3}ジーナ{color0}{n}「そんな…{n}{end}	No...
 m34_0035	MESS.MPD	44286a	mess	745	44008c	{color3}イヴリー{color0}{n}「遙か昔……{page}　誇りも、何もかも{n}　全てを失ったユダヤの民は{n}　その手に自分達の聖地と国を{n}　取り戻したわ。{page}　その姿を、その歴史を{n}　ワタシは忘れない。{page}　フフ。今のお前にこんな事を{n}　いくら言っても分からないわネ。{n}　…ジーナ、また会いましょう。{n}{end}	In ages long past... || The Jewish people lost their pride and everything else. Yet with their own hands, they took back their holy land and their country. || I will never forget the sight of them, nor that history. || Heh heh. But however much I say, the likes of you would never understand now. ...We shall meet again, Jeena.
-m34_0036	MESS.MPD	442976	mess	745	440090	{color3}ジーナ{color0}{n}「イヴリー！！{n}　{page}　………{page}　……{page}　…{page}　イヴリー。間違ってるわ。{n}　こんなやり方じゃ何も得る物は{n}　無いのに。{n}　イヴリー…{end}	Evely!! || ... || ... || ... || Evely. You are wrong. There is nothing to be gained by doing it this way. Evely...
+m34_0036	MESS.MPD	442976	mess	745	440090	{color3}ジーナ{color0}{n}「イヴリー！！{n}　{page}　………{page}　……{page}　…{page}　イヴリー。間違ってるわ。{n}　こんなやり方じゃ何も得る物は{n}　無いのに。{n}　イヴリー…{end}	Evely!! || ... || ... || ... || Evely... You're wrong. You won't gain anything this way. Evely...
 m34_0037	MESS.MPD	442a06	mess	745	440094	{color3}イヴリー{color0}{n}「フフ。{n}　地球防衛隊の皆さん{n}　お久しぶり。{end}	Heh heh. It has been a while, my dear Earth Defenders.
 m34_0038	MESS.MPD	442a44	mess	745	440098	{color3}ハルカ{color0}{n}「！{n}　あなた、イヴリー⁉{n}{end}	! You're... Evely!?
 m34_0039	MESS.MPD	442a6e	mess	745	44009c	{color3}イヴリー{color0}{n}「覚えててくれて光栄だわ。{n}　ハルカさん、でしたっけ？{n}{end}	I am honored that you remember me. Haruka-san, was it?
@@ -42,7 +42,7 @@ m34_0040	MESS.MPD	442ab6	mess	745	4400a0	{color3}ハルカ{color0}{n}「イヴ�
 m34_0041	MESS.MPD	442ae6	mess	745	4400a4	{color3}イヴリー{color0}{n}「だったら？{n}　だったらどうするって言うの？{n}　ハルカさん。{end}	And if it was? If it was, what would you do about it, Haruka-san?
 m34_0042	MESS.MPD	442b32	mess	745	4400a8	{color3}ハルカ{color0}{n}「もしそうなら、もしそうなら{n}　私はあなたを許さない！{n}{end}	If it was... If it really was you, I will never forgive you!
 m34_0043	MESS.MPD	442b78	mess	745	4400ac	{color3}イヴリー{color0}{n}「フフ。{n}　威勢だけは良いわね。{page}　だけどこんな所で油を売ってて{n}　良いのかしら？{page}　今頃、地面の下のお友達は{n}　大変な事になってるかも{n}　知れないわよ？{n}{end}	Heh heh. You certainly talk a brave game. || But should you be idling about in a place like this? || Your friends under the ground may be in terrible trouble by now, you know?
-m34_0044	MESS.MPD	442c24	mess	745	4400b0	{color3}ハルカ{color0}{n}「！！{n}{end}	
+m34_0044	MESS.MPD	442c24	mess	745	4400b0	{color3}ハルカ{color0}{n}「！！{n}{end}	!!
 m34_0045	MESS.MPD	442c3a	mess	745	4400b4	{color3}イヴリー{color0}{n}「あらあら、驚いた顔しちゃって。{n}　フフ…またお会いしましょう{n}　ハルカさん。{end}	My, my, what a startled face. Heh heh... Let us meet again, Haruka-san.
 m34_0046	MESS.MPD	442c98	mess	745	4400b8	{color3}ハルカ{color0}{n}「イヴリー！！{n}　なんで…{n}　{end}	Evely!! Why...
 m34_0047	MESS.MPD	442cc4	mess	745	4400bc	{color3}ハルカ{color0}{n}「第2部隊{n}　地下電源施設に到着しました。{n}　調査を開始します。{end}	Squad 2 has arrived at the underground power plant. We will now begin the investigation.
@@ -94,7 +94,7 @@ m34_0092	MESS.MPD	443b74	mess	745	440170	{color3}キク{color0}{n}「なっ！�
 m34_0093	MESS.MPD	443b8c	mess	745	440174	{color3}マサキ{color0}{n}「じゃあな。{n}　ごきげんよう。{n}{end}	See ya. Have a nice day.
 m34_0094	MESS.MPD	443bba	mess	745	440178	{color3}ハシ{color0}{n}「キクッ！{n}　部隊を撤退させるんだっ！{n}　急げ！{end}	Kiku! Pull the squad out of there! Hurry!
 m34_0095	MESS.MPD	443bf6	mess	745	44017c	{color3}キク{color0}{n}「もう遅いっ！{n}　これまでかっ！{n}{end}	It's too late! Is this the end!?
-m34_0096	MESS.MPD	443c24	mess	745	440180	{color3}キク{color0}{n}「………{n}{end}	
+m34_0096	MESS.MPD	443c24	mess	745	440180	{color3}キク{color0}{n}「………{n}{end}	...
 m34_0097	MESS.MPD	443c3a	mess	745	440184	{color3}ハシ{color0}{n}「担がれたな。{n}　マサキの奴に。{page}　まあいい。{n}　電源施設のコントロールは{n}　回復した。{n}　電力の供給も順調に進んでいる。{end}	We've been had. By Masaki. || Well, never mind. We have the power plant back under control. Power is coming back on smoothly, too.
 m34_0098	MESS.MPD	443cc0	mess	745	440188	{color3}キク{color0}{n}「了解。{n}　現場から撤退する。{n}{end}	Roger. Pulling out from the site.
 m34_0099	MESS.MPD	443cec	mess	745	44018c	{color3}チカ{color0}{n}「キクはんちょ、しゃちょから{n}　通信だよ。{n}{end}	Kiku-Chiefy, there's a call from Prezzy.
@@ -107,7 +107,7 @@ m34_0105	MESS.MPD	443e8e	mess	745	4401a4	{color3}モトコ{color0}{n}「とに�
 m34_0106	MESS.MPD	443ed8	mess	745	4401a8	{color3}キク{color0}{n}「…まっ、しょうが無いな。{n}　よし！{n}　全車、帰投する！{end}	...Well, nothing to be done about it. All right! All vehicles, return to base!
 m34_0107	MESS.MPD	443f1c	mess	745	4401ac	{color3}チカ{color0}{n}「キクはんちょ。{n}　しゃちょから通信だよ。{n}{end}	Kiku-Chiefy! There's a call from Prezzy.
 m34_0108	MESS.MPD	443f54	mess	745	4401b0	{color3}モトコ{color0}{n}「菊内さん。{n}　良くやってくれたわ。{n}　だけど…{end}	Kikuuchi-san. You did a wonderful job. But...
-m34_0109	MESS.MPD	443f92	mess	745	4401b4	{color3}キク{color0}{n}「……{n}{end}	
+m34_0109	MESS.MPD	443f92	mess	745	4401b4	{color3}キク{color0}{n}「……{n}{end}	...
 m34_0110	MESS.MPD	443fa6	mess	745	4401b8	{color3}モトコ{color0}{n}「一部の施設の非常電源も{n}　落ちてしまって、大騒ぎだった{n}　わ。{end}	The emergency power went out at some of the facilities, too. It was quite an uproar.
 m34_0111	MESS.MPD	443ff4	mess	745	4401bc	{color3}キク{color0}{n}「そうですか…{n}　自分の力不足です。{n}　本当に申し訳ありません。{end}	I see... I wasn't good enough. I'm truly sorry.
 m34_0112	MESS.MPD	444040	mess	745	4401c0	{color3}ハシ{color0}{n}「キク、お前は全力を尽くした。{n}　それはみんな知っている。{page}　誰もお前を責めやしないさ。{n}　安心して帰って来い。{n}{end}	Kiku, you gave it everything you had. Everybody knows that. || Nobody's going to blame you. Relax and come on home.

@@ -19,7 +19,7 @@ m02_0361	MESS.MPD	4220a	mess	736	405a4	　　　　　～港～{n}{end}	~ Harbor
 m02_0362	MESS.MPD	4221e	mess	736	405a8	　　　　～映画館内～{n}{end}	~ Inside Movie Theater ~
 m02_0363	MESS.MPD	42236	mess	736	405ac	～アミューズメントパーク内～{n}{end}	~ Inside Amusement Park ~
 m02_0364	MESS.MPD	42256	mess	736	405b0	{color3}アオイ{color0}{n}「早いですね。{n}　私がGEOに来てから{n}　もう一年経ったなんて……{n}{wait}{scroll}　今日は……{scroll}{scroll}{scroll}{end}	Time passes quickly. To think I came to G.E.O. a full year ago already... || Today...
-m02_0365	MESS.MPD	422be	mess	736	405b4	{color3}アオイ{color0}{n}「…？{n}{end}	
+m02_0365	MESS.MPD	422be	mess	736	405b4	{color3}アオイ{color0}{n}「…？{n}{end}	...?
 m02_0366	MESS.MPD	422d4	mess	736	405b8	{color3}アオイ{color0}{n}「あ……{n}{end}	Ah...
 m02_0367	MESS.MPD	422ec	mess	736	405bc	{color3}アオイ{color0}{n}「……ごめんなさいっ！{n}{end}	...I am sorry!
 m02_0368	MESS.MPD	42312	mess	736	405c0	　　～カリヨンドーム～{n}{end}	~ Carillon Dome ~
@@ -103,7 +103,7 @@ m02_0051	MESS.MPD	43e72	mess	736	400cc	{color3}ジーナ{color0}{n}「そうで�
 m02_0052	MESS.MPD	43ecc	mess	736	400d0	{color3}ジーナ{color0}{n}「向こうに住んでいた頃は{n}　家の近くに{n}　大きな森があったんですヨ。{n}{wait}{scroll}　よく遊びに行ってたものデス。{scroll}{scroll}{scroll}{end}	When I lived back home, there was a big forest near my house. || I used to go there often to play.
 m02_0053	MESS.MPD	43f48	mess	736	400d4	{color3}ジーナ{color0}{n}「そうなのですカ？{n}　それは残念デス。{end}	Is that so? That is a shame.
 m02_0054	MESS.MPD	43f7c	mess	736	400d8	{color3}ジーナ{color0}{n}「こういうところを歩くなら{n}　腕くらい組んだって{n}　おかしくないですよネ？{end}	When we walk in a place like this, it would not be strange to link arms, yes?
-m02_0055	MESS.MPD	43fd4	mess	736	400dc	そう…だね{n}誰かに見られたらマズイだろ？{n}意外だな、そんなこと言うなんて{keep}	Y-yeah... I guess not / What if someone sees us? / I didn't expect that from you
+m02_0055	MESS.MPD	43fd4	mess	736	400dc	そう…だね{n}誰かに見られたらマズイだろ？{n}意外だな、そんなこと言うなんて{keep}	Y-yeah... I guess not / We'd be in trouble if anyone saw us / I didn't expect that from you
 m02_0056	MESS.MPD	4401e	mess	736	400e0	{color3}ジーナ{color0}{n}「？{n}{n}{n}{wait}{scroll}　あ、何赤くなってるんデス？{scroll}　フフッ、意外に照れ屋さん{scroll}　なんデスネ{scroll}{end}	Hm? || Oh, why are you turning red? Heehee, I did not know you were so shy!
 m02_0057	MESS.MPD	44082	mess	736	400e4	{color3}ジーナ{color0}{n}「そんなことないデス。{n}{n}{n}{wait}{scroll}　でも、アイドルとしては{scroll}　そういう行動は控えるべき{scroll}　なんですよネ……{scroll}{n}{wait}{scroll}　ちょっと、残念……カナ？{scroll}{scroll}{scroll}{end}	That is not so. || But as an idol, I should not do such things, yes...? || It is a little... disappointing, maybe?
 m02_0058	MESS.MPD	44120	mess	736	400e8	{color3}ジーナ{color0}{n}「そうですカ？{n}　でも、ワタシだって{n}　ふつうの女ですヨ？{n}{wait}{scroll}　そういうのに憧れることだって{scroll}　あります。{scroll}{scroll}{end}	Is it so? But I am an ordinary woman too, you know? || Sometimes I dream of things like that.
@@ -112,7 +112,7 @@ m02_0060	MESS.MPD	441ea	mess	736	400f0	考え事があるとき、良く来る�
 m02_0061	MESS.MPD	44248	mess	736	400f4	{color3}ジーナ{color0}{n}「そういうときは、いいかも{n}　しれませんケド……{n}{n}{wait}{scroll}　でも、やっぱり誰かと一緒に{scroll}　歩きたい場所デス。{scroll}{scroll}{end}	At such times, it may be good, but... || Still, it is a place where I want to walk with someone.
 m02_0062	MESS.MPD	442c4	mess	736	400f8	{color3}ジーナ{color0}{n}「あら、もう次のデートのお誘い{n}　ですカ？{n}　そうですねぇ……{end}	Oh my, are you asking me on the next date already? Let me see...
 m02_0063	MESS.MPD	44310	mess	736	400fc	{color3}ジーナ{color0}{n}「考えておきマス。{end}	I will think about it.
-m02_0064	MESS.MPD	44330	mess	736	40100	{color3}ジーナ{color0}{n}「……{end}	
+m02_0064	MESS.MPD	44330	mess	736	40100	{color3}ジーナ{color0}{n}「……{end}	...
 m02_0065	MESS.MPD	44344	mess	736	40104	{color3}ジーナ{color0}{n}「やだ、そんな真面目に{n}　答えなくたっていいんですヨ。{end}	Oh, you do not have to answer so seriously!
 m02_0066	MESS.MPD	44388	mess	736	40108	{color3}ジーナ{color0}{n}「テレビとかだと、よくこういう{n}　公園で寝ている人とか{n}　見ますよネ？{end}	On television, you often see people sleeping in a park like this, yes?
 m02_0067	MESS.MPD	443dc	mess	736	4010c	けっこう気持ちいいんだけどね{n}ここには、いないね……{n}考えたこともないなぁ……{keep}	It's actually pretty comfortable / I don't see any here... / I've never thought about it...
@@ -175,7 +175,7 @@ m02_0123	MESS.MPD	4589a	mess	736	401ec	{color3}ジーナ{color0}{n}「まずま�
 m02_0124	MESS.MPD	458fe	mess	736	401f0	{color3}ジーナ{color0}{n}「アイルランドに…ですか？{n}{n}{n}{wait}{scroll}　正直、わからないです。{scroll}　帰りたいのカ、そうでないのカ。{scroll}{scroll}{n}{wait}{scroll}　でも、今はそんなこと{scroll}　考えるよりも、仕事が大変で{scroll}　それどころじゃないです。{scroll}{end}	To Ireland...? || Honestly, I don't know. Whether I want to go back or not. || But right now work keeps me so busy, I have no time to think about that.
 m02_0125	MESS.MPD	459c6	mess	736	401f4	{color3}ジーナ{color0}{n}「そうですネ……{n}{n}{n}{wait}{scroll}　部屋でボーッとしてることも{scroll}　ありますし、鉢植えの手入れを{scroll}　することもありますし……{scroll}{n}{wait}{scroll}　でも、一番多いのは散歩かな？{scroll}　お気に入りの場所があるんですよ。{scroll}　そこに行くことが多いですね。{scroll}{end}	Let me see... || Sometimes I just laze about in my room, and sometimes I take care of my potted plants... || But most often I go for a walk, maybe? There is a place I am fond of. I go there a lot.
 m02_0126	MESS.MPD	45ab2	mess	736	401f8	{color3}ジーナ{color0}{n}「ここは太平岸ですよネ？{n}　日本海だと、何が違うんですカ？{n}{n}{wait}{scroll}　この前テレビで見たんですヨ{scroll}　落ち込んだ人が、{scroll}{scroll}{n}{wait}{scroll}『冬の日本海を{scroll}　　見に行きたい気分だ……』{scroll}{scroll}{n}{wait}{scroll}　って言ってたの。{scroll}{scroll}{scroll}{end}	This is the Pacific Ocean, yes? What is different about the Sea of Japan? || I saw it on television the other day. Someone who was feeling down said, || "I feel like going to see the Sea of Japan in winter..." || Just like that.
-m02_0127	MESS.MPD	45b8a	mess	736	401fc	それは、ものの例えというか…{n}冬の日本海が、慰めてくれるんだよ{n}さあ…何も変わらないんじゃない？{keep}	That's just a figure of speech... / The Sea of Japan calms you in winter / Who knows? Isn't it all the same?
+m02_0127	MESS.MPD	45b8a	mess	736	401fc	それは、ものの例えというか…{n}冬の日本海が、慰めてくれるんだよ{n}さあ…何も変わらないんじゃない？{keep}	That's just a figure of speech... / The winter Sea of Japan comforts you / Who knows? Isn't it all the same?
 m02_0128	MESS.MPD	45bec	mess	736	40200	{color3}ジーナ{color0}{n}「例え、ですカ？{end}	A figure of speech?
 m02_0129	MESS.MPD	45c0a	mess	736	40204	{color3}ジーナ{color0}{n}「じゃあ、何に例えたんですカ？{n}　冬の日本海、なんて……{end}	Then what is it a figure of speech for? The Sea of Japan in winter...
 m02_0130	MESS.MPD	45c50	mess	736	40208	{color3}ジーナ{color0}{n}「またおかしなコトを……{n}{n}{n}{wait}{scroll}　日本海って海じゃないですカ。{scroll}　そんな、海がどうやって人を{scroll}　慰めるんデス？{scroll}{end}	Again you say strange things... || The Sea of Japan is a sea, no? How can a sea comfort a person?
@@ -219,7 +219,7 @@ m02_0167	MESS.MPD	46b90	mess	736	4029c	うらやましいな、そういうの{n
 m02_0168	MESS.MPD	46be4	mess	736	402a0	{color3}ジーナ{color0}{n}「そんな……なんだか{n}　恥ずかしいデス。{n}　大人になりきれてないみたいで。{end}	Oh, no... It is a little embarrassing. As if I have not managed to grow up.
 m02_0169	MESS.MPD	46c3c	mess	736	402a4	{color3}ジーナ{color0}{n}「良かった、ワタシだけじゃ{n}　なかったんだ……{end}	I'm glad. So it wasn't only me...
 m02_0170	MESS.MPD	46c78	mess	736	402a8	{color3}ジーナ{color0}{n}「こういう所に来たときくらいは{n}　子供になっても良いですよネ。{end}	At least when we come to a place like this, it is all right to be children, yes?
-m02_0171	MESS.MPD	46cc4	mess	736	402ac	{color3}ジーナ{color0}{n}「童心、か……{n}{n}{n}{wait}{scroll}　まだ、忘れてなかったんですね{scroll}　そういう心。{scroll}　なんだか、ホッとします。{scroll}{end}	Like a child again... || So I still remember what that feels like. Somehow, that is a relief.
+m02_0171	MESS.MPD	46cc4	mess	736	402ac	{color3}ジーナ{color0}{n}「童心、か……{n}{n}{n}{wait}{scroll}　まだ、忘れてなかったんですね{scroll}　そういう心。{scroll}　なんだか、ホッとします。{scroll}{end}	Like a kid again... || So I do remember what that feels like. What a relief.
 m02_0172	MESS.MPD	46d36	mess	736	402b0	{color3}ジーナ{color0}{n}「{NAME}班長は{n}　こういう所って良く来るんですカ？{end}	Chief {NAME}, do you come to places like this often?
 m02_0173	MESS.MPD	46d72	mess	736	402b4	ヒマさえあれば、一人でも来るよ{n}まあ、相手がいれば、それなりに{n}子供の頃は結構来てたけどね{keep}	Any free time I get, even alone / Now and then, if I have company / I came a lot when I was a kid
 m02_0174	MESS.MPD	46dce	mess	736	402b8	{color3}ジーナ{color0}{n}「そんなに好きなんですカ？{n}　だけど、いくら何でもそんなに{n}　来てたら飽きちゃいませんカ？{end}	You like it so much? But if you come that often, do you not get bored of it?
@@ -274,8 +274,8 @@ m02_0222	MESS.MPD	480f4	mess	736	40378	{color3}ジーナ{color0}{n}「思った�
 m02_0223	MESS.MPD	4818a	mess	736	4037c	{color3}ジーナ{color0}{n}「遅いですヨ、{NAME}班長。{n}　ほら、早く早く。{end}	You are late, Chief {NAME}. Come on, quickly, quickly.
 m02_0224	MESS.MPD	481c2	mess	736	40380	{color3}ジーナ{color0}{n}「お疲れさまデス。{n}　さあ、ここからは仕事のことは{n}　忘れましょう。{end}	Good work today. Now, from here on, let us forget about work.
 m02_0225	MESS.MPD	48214	mess	736	40384	{color3}ジーナ{color0}{n}「こんにちは、{NAME}班長。{n}　どうでした？　今日の訓練は。{n}　何か、変わった事とかありました？{end}	Hello, Chief {NAME}. How was training today? Did anything unusual happen?
-m02_0226	MESS.MPD	4827c	mess	736	40388	{color3}ジーナ{color0}{n}「Hello！　Mr，{NAME}{n}{n}{n}{wait}{scroll}　How　are　you？{scroll}{scroll}{scroll}{end}	
-m02_0227	MESS.MPD	482cc	mess	736	4038c	{color3}ジーナ{color0}{n}「ごめんなさい。{n}　ちょっとしたイタズラですネ。{end}	I am sorry. It was just a little prank.
+m02_0226	MESS.MPD	4827c	mess	736	40388	{color3}ジーナ{color0}{n}「Hello！　Mr，{NAME}{n}{n}{n}{wait}{scroll}　How　are　you？{scroll}{scroll}{scroll}{end}	"Hello, Mr. {NAME}!" || "How are you?"
+m02_0227	MESS.MPD	482cc	mess	736	4038c	{color3}ジーナ{color0}{n}「ごめんなさい。{n}　ちょっとしたイタズラですネ。{end}	I am sorry. Speaking English was just a little prank.
 m02_0228	MESS.MPD	4830a	mess	736	40390	{color3}ジーナ{color0}{n}「出航時間、もうすぐですヨ。{n}　そろそろ行きましょう。{n}{n}{wait}{scroll}　乗り遅れたりしたら{scroll}　カッコ悪いですヨ？{scroll}{scroll}{end}	It is almost time for the boat to leave. We should go now. || We would look silly if we missed it, no?
 m02_0229	MESS.MPD	48384	mess	736	40394	{color3}ジーナ{color0}{n}「もし夜だったら{n}　きっと夜景とかきれいに{n}　見えるんじゃないカナ？{end}	If it were night, I am sure we could see the city lights sparkling, don't you think?
 m02_0230	MESS.MPD	483d6	mess	736	40398	{color3}ジーナ{color0}{n}「なぜ、東京湾なのですカ？{n}　千葉にだって面しているのに……{end}	Why is it called Tokyo Bay? It borders on Chiba, too...
@@ -288,7 +288,7 @@ m02_0235	MESS.MPD	485ce	mess	736	403ac	まあ、普段が緊張しっぱなし�
 m02_0236	MESS.MPD	4862c	mess	736	403b0	{color3}ジーナ{color0}{n}「そうですよネ。{n}　いつ何が起こるかわからないし{n}　基本的に24時間体制ですカラ。{end}	Yes, that is so. We never know what will happen or when, and we are basically on duty 24 hours a day.
 m02_0237	MESS.MPD	4868c	mess	736	403b4	{color3}ジーナ{color0}{n}「あ、そんな……{end}	Ah, please, no...
 m02_0238	MESS.MPD	486aa	mess	736	403b8	{color3}ジーナ{color0}{n}「ワタシの方こそ{n}　お礼をしなきゃいけませんネ。{end}	I am the one who should be thanking you.
-m02_0239	MESS.MPD	486e8	mess	736	403bc	{color3}ジーナ{color0}{n}「そんなことないですヨ。{n}　気にしないでくだサイ。{end}	That is not so. Please do not worry about it.
+m02_0239	MESS.MPD	486e8	mess	736	403bc	{color3}ジーナ{color0}{n}「そんなことないですヨ。{n}　気にしないでくだサイ。{end}	Oh, it is quite all right. Please do not worry about it.
 m02_0240	MESS.MPD	48728	mess	736	403c0	{color3}ジーナ{color0}{n}「ワタシは{n}　{NAME}班長と一緒なら{n}　それで十分デス。{end}	If I am with you, Chief {NAME}, that is enough for me.
 m02_0241	MESS.MPD	48768	mess	736	403c4	{color3}ジーナ{color0}{n}「GEOに船があったら{n}　海でも救助活動ができたかも{n}　知れませんネ。{end}	If G.E.O. had a ship, maybe we could do rescue work at sea too, no?
 m02_0242	MESS.MPD	487bc	mess	736	403c8	船より先に、人材が足りないよ{n}海までなんて手が回らないって{n}ノルマを達成したら、実現するかも{keep}	We need more people before a ship / We're too busy to cover the sea too / Maybe once we meet the quota
@@ -306,7 +306,7 @@ m02_0253	MESS.MPD	48c90	mess	736	403f4	{color3}ジーナ{color0}{n}「？　ど�
 m02_0254	MESS.MPD	48cb6	mess	736	403f8	ここは素直に言って、休もう……{n}大丈夫だ、ガマンできる！{keep}	I'd better just say so and rest... / I'm OK. I can tough it out!
 m02_0255	MESS.MPD	48cf0	mess	736	403fc	{color3}ジーナ{color0}{n}「船酔い？{n}{n}{n}{wait}{scroll}　しょうがないですネ。{scroll}　どこかで休んでいきましょう。{scroll}{scroll}{end}	Seasick? || It cannot be helped. Let us stop and rest somewhere.
 m02_0256	MESS.MPD	48d4c	mess	736	40400	{color3}ジーナ{color0}{n}「何だか{n}　顔色が良くないようですケド…{end}	Somehow, you do not look very well...
-m02_0257	MESS.MPD	48d82	mess	736	40404	{color3}ジーナ{color0}{n}「ここが地中海とかだったら{n}　「海は男のロマン！」{n}　なんて言い訳もできそうですケド…{n}{wait}{scroll}　どうするんですカ？{scroll}　また同じ船に乗ったりして？{scroll}{scroll}{end}	If this were the Mediterranean, you could make an excuse like "The sea is a man's dream!" but... || What shall we do? Ride the same boat again, maybe?
+m02_0257	MESS.MPD	48d82	mess	736	40404	{color3}ジーナ{color0}{n}「ここが地中海とかだったら{n}　「海は男のロマン！」{n}　なんて言い訳もできそうですケド…{n}{wait}{scroll}　どうするんですカ？{scroll}　また同じ船に乗ったりして？{scroll}{scroll}{end}	If this were the Mediterranean, you could make an excuse like "The sea is a man's dream!" but... || What were you thinking, taking me on the very same boat again?
 m02_0258	MESS.MPD	48e22	mess	736	40408	{color3}ジーナ{color0}{n}「結構楽しめましたヨ。{n}　思ってた以上デス。{n}{n}{wait}{scroll}　これだったら{scroll}　また来てもいいですね。{scroll}{scroll}{end}	I enjoyed it quite a lot. More than I expected. || If it is like this, I would not mind coming again.
 m02_0259	MESS.MPD	48e90	mess	736	4040c	{color3}ジーナ{color0}{n}「{NAME}班長と{n}　一緒になら、の話ですケド。{end}	Only if it is with you, Chief {NAME}.
 m02_0260	MESS.MPD	48ec6	mess	736	40410	{color3}ジーナ{color0}{n}「それじゃあ、そろそろ{n}　帰りましょうカ？{end}	Well then, shall we head home soon?
@@ -341,7 +341,7 @@ m02_0288	MESS.MPD	497cc	mess	736	40480	{color3}ジーナ{color0}{n}「ヤダ…�
 m02_0289	MESS.MPD	4982a	mess	736	40484	{color3}ジーナ{color0}{n}「ワタシ、良かったデス。{n}　{NAME}班長と知り合えて……{end}	I am glad. That I got to know you, Chief {NAME}...
 m02_0290	MESS.MPD	4986a	mess	736	40488	いきなり、何言い出すんだ？{n}俺も、ジーナと逢えて良かったよ{keep}	Where did that come from? / I'm glad I met you too, Jeena
 m02_0291	MESS.MPD	498a6	mess	736	4048c	{color3}ジーナ{color0}{n}「何でもない、デス。{end}	It is nothing.
-m02_0292	MESS.MPD	498c8	mess	736	40490	{color3}ジーナ{color0}{n}「班……{n}{n}{n}{wait}{scroll}　いいですよネ{scroll}　今だけ名前で呼んでも。{scroll}{scroll}{n}{wait}{scroll}　{NAME}……{scroll}{scroll}{scroll}{end}	Chie... || It is all right, yes? If I call you by your name, only for now. || {NAME}...
+m02_0292	MESS.MPD	498c8	mess	736	40490	{color3}ジーナ{color0}{n}「班……{n}{n}{n}{wait}{scroll}　いいですよネ{scroll}　今だけ名前で呼んでも。{scroll}{scroll}{n}{wait}{scroll}　{NAME}……{scroll}{scroll}{scroll}{end}	Chief... || Just for now, it is all right if I call you by your name, yes? || {NAME}...
 m02_0293	MESS.MPD	49928	mess	736	40494	{color3}ジーナ{color0}{n}「ワタシも好きなんですけどネ{n}　プールって。{n}　でも、何も連続で来なくたって…{end}	I like the pool too, you know. But we did not have to come twice in a row...
 m02_0294	MESS.MPD	49984	mess	736	40498	{color3}ジーナ{color0}{n}「気持ちよかったですヨ。{n}　やっぱり、夏はこうでないと{n}　良かったら、また誘ってくだサイ。{end}	That felt wonderful. This is how summer should be. If you like, please invite me again.
 m02_0295	MESS.MPD	499ec	mess	736	4049c	{color3}ジーナ{color0}{n}「今日は楽しかったデス。{n}　おかげで、いい気分転換に{n}　なりましたネ。{n}{wait}{scroll}　それじゃ、また明日。{scroll}{scroll}{scroll}{end}	Today was fun. Thanks to you, it was a good change of pace. || Well then, see you tomorrow.
@@ -355,7 +355,7 @@ m02_0302	MESS.MPD	49c3e	mess	736	404b8	{color3}ジーナ{color0}{n}「ほら、�
 m02_0303	MESS.MPD	49c96	mess	736	404bc	{color3}ジーナ{color0}{n}「スゴイですよね、人間って。{n}　一年中、ちゃんとその季節ごとに{n}　咲く花を再現できるんですカラ。{end}	People are amazing, no? All year round, they can recreate the flowers that bloom in each season.
 m02_0304	MESS.MPD	49d04	mess	736	404c0	{color3}ジーナ{color0}{n}「さすがに暖かいですネ、ここは。{n}　人間にはともかく{n}　植物には最適の環境ですネ。{end}	It is certainly warm in here. Perhaps not for people, but for plants it is the perfect environment.
 m02_0305	MESS.MPD	49d64	mess	736	404c4	{color3}ジーナ{color0}{n}「てっきり、観光客だらけかと{n}　思っていたんですケド{n}　そうでもないんですネ。{end}	I was sure it would be full of tourists, but it is not so bad, is it?
-m02_0306	MESS.MPD	49dc0	mess	736	404c8	{color3}ジーナ{color0}{n}「Beautiful！{end}	
+m02_0306	MESS.MPD	49dc0	mess	736	404c8	{color3}ジーナ{color0}{n}「Beautiful！{end}	Beautiful!
 m02_0307	MESS.MPD	49de4	mess	736	404cc	{color3}ジーナ{color0}{n}「知らなかったデス。{n}　こんなところがあったなんて……{end}	I did not know. That there was a place like this...
 m02_0308	MESS.MPD	49e28	mess	736	404d0	{color3}ジーナ{color0}{n}「いいんですカ？　{n}　この前も来ましたヨ？{n}{n}{wait}{scroll}　ワタシはここに来るのはスキだし{scroll}　問題ないですケド……{scroll}{scroll}{end}	Is this all right? We came here the other day too, yes? || I like coming here, so for me it is no problem, but...
 m02_0309	MESS.MPD	49ea4	mess	736	404d4	{color3}ジーナ{color0}{n}「人が作った物とはいえ{n}　こういう景色は心が{n}　落ち着きますヨ。{end}	Even if it was made by people, scenery like this calms the heart.
@@ -534,7 +534,7 @@ m02_0511	MESS.MPD	4de78	mess	736	407fc	{color3}アオイ{color0}{n}「遅くな�
 m02_0512	MESS.MPD	4debc	mess	736	40800	{color3}アオイ{color0}{n}「楽しかったです。{n}　もし良かったら{n}　また誘ってください。{n}{wait}{scroll}　それじゃあ、また明日。{scroll}{scroll}{scroll}{end}	I had a good time. If you like, please invite me again. || Well then, see you tomorrow.
 m02_0513	MESS.MPD	4df2a	mess	736	40804	{color3}アオイ{color0}{n}「時間もありますし{n}　食事でもどうです？{n}　誘っていただいたお礼です。{end}	We have time, so how about a meal? It would be my thanks for inviting me.
 m02_0514	MESS.MPD	4df7e	mess	736	40808	{color3}アオイ{color0}{n}「では、私はここで失礼します。{n}　また明日。{n}{end}	Then I will take my leave here. See you tomorrow.
-m02_0515	MESS.MPD	4dfba	mess	736	4080c	……{n}{end}	
+m02_0515	MESS.MPD	4dfba	mess	736	4080c	……{n}{end}	...
 m02_0516	MESS.MPD	4dfc2	mess	736	40810	{color3}アオイ{color0}{n}「お待たせしました{n}　{NAME}班長。{n}{end}	Thank you for waiting, Chief {NAME}.
 m02_0517	MESS.MPD	4dff0	mess	736	40814	{color3}アオイ{color0}{n}「お疲れ様です。{n}　仕事のあとでは{n}　疲れてないですか？{end}	Good work today. Are you not tired, coming here after work?
 m02_0518	MESS.MPD	4e036	mess	736	40818	{color3}アオイ{color0}{n}「私、遊覧船なんて{n}　初めてなんですけど……{n}{n}{wait}{scroll}　{NAME}班長は？{scroll}{scroll}{scroll}{end}	This is my first time on a sightseeing boat... || What about you, Chief {NAME}?
@@ -554,7 +554,7 @@ m02_0531	MESS.MPD	4e53a	mess	736	4084c	{color3}アオイ{color0}{n}「初めて�
 m02_0532	MESS.MPD	4e5d4	mess	736	40850	{color3}アオイ{color0}{n}「またですか？{n}　暑いからってこう続けてだと……{n}{end}	Again? I know it is hot, but so many times in a row...
 m02_0533	MESS.MPD	4e614	mess	736	40854	{color3}アオイ{color0}{n}「せっかくですから{n}　泳ぎませんか？{n}{n}{wait}{scroll}　海じゃないんですし{scroll}　まさか日光浴しに来ている{scroll}　ワケでもないでしょう？{scroll}{end}	Since we are here, shall we swim? || This is not the beach. Surely you did not come here to sunbathe?
 m02_0534	MESS.MPD	4e69a	mess	736	40858	その、まさか……{n}わかった、行こうか{n}目の保養に来てるの{n}{keep}	That's exactly why I came... / All right, let's go / I'm here to enjoy the view
-m02_0535	MESS.MPD	4e6d6	mess	736	4085c	{color3}アオイ{color0}{n}「……{n}{n}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　えっと……{scroll}{scroll}{scroll}{n}{wait}{scroll}　冗談、ですよね？{scroll}{scroll}{scroll}{end}	... || ... || Um... || You are joking, yes?
+m02_0535	MESS.MPD	4e6d6	mess	736	4085c	{color3}アオイ{color0}{n}「……{n}{n}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　えっと……{scroll}{scroll}{scroll}{n}{wait}{scroll}　冗談、ですよね？{scroll}{scroll}{scroll}{end}	... || ... || Um... || You are joking, are you not?
 m02_0536	MESS.MPD	4e734	mess	736	40860	{color3}アオイ{color0}{n}「ええ、行きましょう。{n}{end}	Yes, let us go.
 m02_0537	MESS.MPD	4e75a	mess	736	40864	{color3}アオイ{color0}{n}「そんな…なに言ってるんですか💧{n}{n}{n}{wait}{scroll}　一応、聞いておきますけど{scroll}　本気じゃないですよね？{scroll}{scroll}{end}	Wh-what are you saying?💧 || I will ask just to be sure, but you are not serious, are you?
 m02_0538	MESS.MPD	4e7ca	mess	736	40868	{color3}アオイ{color0}{n}「どうせなら、訓練メニューに{n}　水泳も取り入れてくれると{n}　嬉しいですね。{end}	While we are at it, I would be glad if swimming were added to the training program.
@@ -563,7 +563,7 @@ m02_0540	MESS.MPD	4e874	mess	736	40870	{color3}アオイ{color0}{n}「あ……�
 m02_0541	MESS.MPD	4e8b4	mess	736	40874	{color3}アオイ{color0}{n}「それはまあ、そうですね。{n}{n}{n}{wait}{scroll}　でも、出張訓練ということで{scroll}　ここまで来るというのも{scroll}　有りじゃないですか？{scroll}{end}	Well, that is true. || But could we not come all the way here and call it off-site training?
 m02_0542	MESS.MPD	4e936	mess	736	40878	{color3}アオイ{color0}{n}「そうですよね。{n}　社長にお願いしてみません？{n}{end}	It would, would it not? Shall we ask the President?
 m02_0543	MESS.MPD	4e974	mess	736	4087c	{color3}アオイ{color0}{n}「何か{n}　飲み物でも買ってきますね。{n}{end}	I will go and buy us something to drink.
-m02_0544	MESS.MPD	4e9a8	mess	736	40880	…………{n}{n}{n}{n}{wait}{scroll}……{scroll}{scroll}{scroll}{end}	
+m02_0544	MESS.MPD	4e9a8	mess	736	40880	…………{n}{n}{n}{n}{wait}{scroll}……{scroll}{scroll}{scroll}{end}	... || ...
 m02_0545	MESS.MPD	4e9c8	mess	736	40884	{color3}アオイ{color0}{n}「{NAME}班長、マズイです。{n}　さっき向こうにマスコミが……{n}{n}{wait}{scroll}　まだ気づかれてないようですし{scroll}　念のため別々に帰りましょう。{scroll}　それじゃあ、また明日……{scroll}{end}	Chief {NAME}, this is bad. I just saw reporters over there... || They have not noticed us yet, but let us go home separately, to be safe. See you tomorrow...
 m02_0546	MESS.MPD	4ea70	mess	736	40888	{color3}アオイ{color0}{n}「また来れるといいですね。{n}　と言っても{n}　次はいつ暇ができるか……{n}{wait}{scroll}　好きでしていることですから{scroll}　不満はないですけどね。{scroll}　では、失礼します。{scroll}{end}	I hope we can come again. Although who knows when we will next have time... || I do this work because I like it, so I have no complaints. Now, please excuse me.
 m02_0547	MESS.MPD	4eb16	mess	736+4a01	4088c	{color3}アオイ{color0}{n}「何だか、お腹空きませんか？{n}　運動したあとですし。{n}{n}{wait}{scroll}　どうですか？{scroll}　食事して帰りません？{scroll}{scroll}{end}	Are you not hungry? We have just been exercising, after all. || What do you say? Shall we eat before we go home?

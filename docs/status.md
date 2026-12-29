@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics pending. Phase 5 passed on 2026-12-30.
+- **Phase:** 7. Insertion pending. Phase 6 passed on 2026-12-30.
 - **Done:**
   - Phase 0 (setup): repo wired, PCSX-Redux qa-3 + scph5500 + mkpsxiso 2.30, boot smoke route green.
   - Phase 1 (research and recon): full RE notes written in `docs/re/` (`containers.md`, `text.md`, `font.md`, `memory.md`, `graphics.md`) and official English names recorded in `glossary.md`.
@@ -23,6 +23,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Japanese readings are provisional. Only the repeated block 12 has unresolved bytes (817 rows). All 69 copies round-trip. Check reachability before translation. EVENT.MPD swaps font pages 3 and 4 using TIMs 742–746.
   - Phase 5 passed. `python -X utf8 tools/marker_check.py` built the separate `_en_marker` disc, verified 39 routes including boot and the two-page ASCII pixel comparison, and ran `boxes.py` with zero problems. 15,088 script records have 16,383 measured uses in 69 groups. The remaining 59 records are listed in `work/width/layout.tsv`. All 13 tests passed.
     - See [markers.md](re/markers.md) for the six-pixel font, 144-sprite cap, one-byte message engine, numeric templates and five-letter keyboard. `work/width/text.tsv` and [boxes.tsv](boxes.tsv) supply the ID mapping and limits. Default build still produces the identity disc.
-- **Next:** Phase 6. Set up translation batches, lint and independent Codex reviews per the skill. Include the graphics survey, credits and the two save titles. Check legacy bank reachability and unresolved glyphs before assigning that batch. Recheck populated menus and multi-use fields during insertion. Preserve the numeric slots, date offsets, choice rows, and page/scroll controls.
+  - Phase 6 passed. 14,125 entries translated, `batches.py check` clean. 60 Codex batch reviews and two story passes over 22 chapters; every finding applied or listed with its reason in [polish.md](polish.md). Graphics text, logo and staff roll redrawn (`gfx/`), coverage in [graphics.md](re/graphics.md). Movie captions written in `gfx/movie.tsv`, not drawn yet.
+- **Next:** Phase 7. `build.py` still makes the identity disc: insert the script (`layout.py`), graphics (`gfx.apply`), staff roll (`credits.py`) and movie captions (hook in `play_movie`, needs about 1.5 KB of EXE space), then fit, `romdiff.py` and a one-command check. Recheck populated menus and multi-use fields. Preserve the numeric slots, date offsets, choice rows, and page/scroll controls.
 - **Open bugs:** No confirmed normal-play crashes. The marker check covers sampled layouts, not every state. Watch for old-save name glyphs, long mission briefings, painted labels that survive string replacement, and indirect EVENT loads. See [markers.md](re/markers.md) for unsupported debug jumps.
-- **Waiting on the user:** nothing.
+- **Waiting on the user** (not holding anything up):
+  - An excerpt of an earlier session says to do all translation without subagents or scripts. Translator subagents were used for the script in this run. Is that acceptable?

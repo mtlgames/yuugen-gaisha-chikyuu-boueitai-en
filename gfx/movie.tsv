@@ -1,0 +1,18 @@
+# Captions over MOVIE.STR (drawn at runtime by the build; the video itself is unchanged).
+# movie, first frame, last frame, box x,y,w,h (covers the burned-in Japanese), align (c/l/r), English (" / " = next row), Japanese
+0	0	27	60,74,200,68	c	Supervisor/Director / Akio Jissoji	監修・演出 / 実相寺 昭雄
+0	34	67	60,74,200,68	c	Art Setting/Mechanical Design / Makoto Kobayashi	メカデザイン・美術設定 / 小林 誠
+0	108	159	210,12,104,20	r	Executive Producer	制作総指揮
+0	160	209	10,180,210,40	l	Animation Production / Phoenix Entertainment Co., Ltd.	アニメーション制作 / 株式会社フェニックス・エンタテインメント
+0	208	263	90,10,226,82	r	Theme Song "Believe My Heart" / Lyrics: Tsuyoshi Matsumoto / Music/Arrangement: Shinji Kawashima / Vocals: Chizuka/MARIO	主題歌「Believe My Heart」 / 作詞：松本 剛 / 作曲・編曲：川島 伸二 / 歌：千鶴伽/MARIO
+0	293	324	80,206,160,20	c	Earth Defenders Corp.	有限會社 地球防衛隊
+0	334	462	8,186,304,42	c	I asked my heart, but still I can't see / the bible of justice	問いかけた　心に / まだ見えぬ　正義のバイブル
+0	463	610	8,186,304,42	c	With every smile that I win back / I carve the answer into my heart	ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく
+0	611	757	8,186,304,42	c	A symbol shines on the machine of miracles / Sign of "GEO", One and only hope	奇跡を生む機体に　輝くシンボル / Sign of "GEO", One and only hope
+0	771	912	8,186,304,42	c	Dwell too long on why you were born and / Believe my heart, you'll only miss your chance	生まれた理由を　考え過ぎても / Believe my heart チャンスを逃すだけ
+0	913	1080	8,186,304,42	c	Once you're sure of the place where you stand / Believe my heart, you'll have wings of your own	自分のいる場所　確かめられたら / Believe my heart 翼が持てるから
+0	1081	1135	30,58,120,20	l	Planning/Production	企画・制作
+1	42	76	40,164,240,72	c	Our crews risk their lives / on rescue missions	救難救助活動に / 命をかける隊員たち
+1	125	168	16,188,292,40	c	Why don't you join the crew?	君も隊員にならないか？
+1	169	207	16,192,292,34	c	Idol trainees wanted, too!	アイドル候補生同時募集！
+1	214	250	30,102,264,36	c	You're the one who'll protect the Earth!	地球を守るのは君だ！

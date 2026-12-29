@@ -111,7 +111,7 @@ m25_0108	MESS.MPD	32488c	mess	746	3201b0	{color3}クミコ{color0}{n}「ねっ�
 m25_0109	MESS.MPD	324938	mess	746	3201b4	{color3}リュウ{color0}{n}「それにしても　まいったな{n}　こんな雨じゃ、飛ばして{n}　走るわけにもいかないし。{page}　まぁ、気ばかり{n}　焦ってても仕方ないんだが。{n}　そっちは順調なのか？{end}	Man, this is rough. We can't exactly floor it in rain like this. || Well, no use getting antsy about it. Everything okay on your end?
 m25_0110	MESS.MPD	3249de	mess	746	3201b8	{color3}ハルカ{color0}{n}「ええ、大丈夫です。{page}　でも龍見さん{n}　車ごと流されそうで{n}　ちょっと不安です。{end}	Yes, we're all right. || But, Tatsumi-san, it feels like the whole car could get washed away. I'm a little uneasy.
 m25_0111	MESS.MPD	324a3c	mess	746	3201bc	{color3}リュウ{color0}{n}「だが、やるしかないだろう。{n}　そっちは大変だろうが{n}　現地までの近道だ。{page}　今後、忙しくなるだろうが{n}　頑張ってやってくれ。{end}	We've got no choice, though. It's rough over there, I know, but it's the shortcut to the site. || You'll have your hands full from here on, so hang in there.
-m25_0112	MESS.MPD	324ac8	mess	746	3201c0	{color3}ハルカ{color0}{n}「はい！{end}	Yes, sir!
+m25_0112	MESS.MPD	324ac8	mess	746	3201c0	{color3}ハルカ{color0}{n}「はい！{end}	Yes!
 m25_0113	MESS.MPD	324ade	mess	746	3201c4	{color3}ミキ{color0}{n}「こっちは問題ないです。{page}　でも、雨の日って心まで{n}　沈んじゃうのよね。{page}　何か、こう……{n}　パーッ、と明るくなるような{n}　そういう事でもないかしら。{end}	No problems here! || But rainy days get you down inside too, don't they? || I wish something would come along and, y'know... just brighten everything right up!
 m25_0114	MESS.MPD	324b80	mess	746	3201c8	{color3}リュウ{color0}{n}「歌でも歌ってたらどうだ？{n}　なんたって、本業だろ？{n}{end}	Why not sing a song or something? That's your real job, right?
 m25_0115	MESS.MPD	324bc4	mess	746	3201cc	{color3}ミキ{color0}{n}「それもそうね！{n}　アイドルなんだし。{end}	Hey, good point! I am an idol, after all!
@@ -219,7 +219,7 @@ m25_0217	MESS.MPD	326cec	mess	746	320364	{color3}キク{color0}{n}「相手が�
 m25_0218	MESS.MPD	326d4c	mess	746	320368	{color3}クロ{color0}{n}「い、いえ……{n}　その、わかってたんです。{n}　ただ言ってみただけで……{page}　でも、ここってずいぶん{n}　アットホームな感じですね？{n}　人の温かみを感じるというか{n}　何というか……{page}　最初は、菊内班長は{n}　軍隊式の厳しい方だと思って{n}　ましたよ。{end}	N-no, sir... Um, I knew that. I was just saying... || But this place feels very much like a family, doesn't it? There's a human warmth to it, or how should I put it... || At first I thought you'd be a strict, military sort of person, Chief Kikuuchi.
 m25_0219	MESS.MPD	326e48	mess	746	32036c	{color3}キク{color0}{n}「そうか？{n}　確かに、ぶっきらぼうでは{n}　あると思うが。{end}	Did you? I'll admit I'm a bit blunt.
 m25_0220	MESS.MPD	326e8c	mess	746	320370	{color3}クロ{color0}{n}「いや、忘れて下さい。{n}　変な事を聞いて{n}　すいませんでした。{end}	No, please forget it. I'm sorry for asking something strange.
-m25_0221	MESS.MPD	326ed6	mess	746	320374	{color3}キク{color0}{n}「？{end}	
+m25_0221	MESS.MPD	326ed6	mess	746	320374	{color3}キク{color0}{n}「？{end}	Hm?
 m25_0222	MESS.MPD	326ee6	mess	746	320378	{color3}リュウ{color0}{n}「まぁ、そうは言っても{n}　台風は手加減なしだからな。{page}　つらい仕事だが{n}　慣れてもらわないと、これから{n}　もっとキツくなるぞ。{end}	Well, say what you like, the typhoon's not gonna go easy on us. || It's a hard job, but you've gotta get used to it. It only gets tougher from here.
 m25_0223	MESS.MPD	326f72	mess	746	32037c	{color3}クロ{color0}{n}「はい、そうですね。{n}　初仕事が、こんな大変な作戦に{n}　なるとは思ってなかったので…{page}　けど、できるだけの事はします。{n}　頑張らせてください。{end}	Yes, you're right. I just didn't expect my first job to be such a tough operation... || But I'll do everything I can. Please let me give it my best.
 m25_0224	MESS.MPD	32700c	mess	746	320380	{color3}リュウ{color0}{n}「その意気だ。{n}　長続きすれば、慣れてくるさ。{n}　この仕事は　そういうもんだ。{end}	That's the spirit. Stick with it and you'll get used to it. That's just how this job is.
@@ -253,7 +253,7 @@ m25_0251	MESS.MPD	32793e	mess	746	3203ec	{color3}ダイ{color0}{n}「……も�
 m25_0252	MESS.MPD	32795e	mess	746	3203f0	{color3}クミコ{color0}{n}「なにがヒーローよ。{n}　まだ、新米じゃない。{page}　だいたい、救助活動なんて{n}　一人で頑張ったって{n}　何にもできないんだから。{n}　身の程を知りなさい。{end}	What do you mean, hero? You're still a newbie! || Besides, you can't do a thing in a rescue by trying hard all on your own. Know your place!
 m25_0253	MESS.MPD	3279fe	mess	746	3203f4	{color3}ダイ{color0}{n}「クミコちゃんは、キツいなぁ。{n}　言ってみただけなのに。{n}　いざって時に　オレが必要になっても　知らないぜ？{end}	Man, you're harsh, Kumiko-chan. I was only kidding. Don't come crying to me when you need me in a pinch, okay?
 m25_0254	MESS.MPD	327a76	mess	746	3203f8	{color3}クミコ{color0}{n}「今日は、あいにくの天気だし{n}　誰も見ちゃいないわ。{n}　いても　いなくても一緒ね。{end}	The weather's awful today, so nobody's even watching. It makes no difference whether you're here or not.
-m25_0255	MESS.MPD	327ad6	mess	746	3203fc	{color3}ダイ{color0}{n}「………{end}	
+m25_0255	MESS.MPD	327ad6	mess	746	3203fc	{color3}ダイ{color0}{n}「………{end}	...
 m25_0256	MESS.MPD	327aea	mess	746	320400	{color3}キク{color0}{n}「救助作業って言うのは{n}　チームワークが大切だからな。{n}　一人で目立つ必要はないぞ。{page}　ちゃんと結果を出せば{n}　全員が{n}　ちゃんと評価されるんだからな。{end}	Teamwork is what counts in a rescue. There's no need to stand out on your own. || Get results, and everyone gets the credit they deserve.
 m25_0257	MESS.MPD	327b8e	mess	746	320404	{color3}ダイ{color0}{n}「そうっスね。{n}　オレ、頑張るよ。{end}	Yessir! I'll do my best!
 m25_0258	MESS.MPD	327bbc	mess	746	320408	{color3}リュウ{color0}{n}「まぁ、お前らしいな。{page}　だが、救助ってのは共同作業だ。{n}　ちゃんと結果を出せば{n}　全員が評価されるよ。{page}　ヒーローになれるのは{n}　アイドルだけさ。{n}　いや、女の子だからヒロインか。{end}	Heh, that's just like you. || But a rescue's a team job. Get results, and everybody gets the credit. || The only ones who get to be heroes are the idols. Well, they're girls, so I guess it's heroines.
@@ -341,7 +341,7 @@ m25_0337	MESS.MPD	3294c6	mess	746	320544	{color3}チカ{color0}{n}「わ～い�
 m25_0338	MESS.MPD	329504	mess	746	320548	{color3}チカ{color0}{n}「現地の川の状況だけど{n}　ちょっと危険な状態ですね。{page}　川の上流で、堤防の補強工事が{n}　続けられてるから{n}　そっちは順調なんだけど、{page}　現地の川の周辺は{n}　スッゴク危ないみたい。{page}　この辺は、台風による被害が{n}　ほとんど　なかったんで{n}　6年くらい前から治水工事を{n}　マトモにやってないんだって。{page}　今はまだ、問題ないけど{n}　下流の堤防が決壊する可能性は{n}　十分あると思うよ。{page}　このままの降水量で降り続けば{n}　恐らく{color3}現地到着後、30分{color0}以上は{n}　保たないね。{n}　間違いなく堤防が決壊するよ。{page}　ちょうど台風の目が通過するから{n}　そのスキに何とかするのが{n}　ベストかな？{n}　以上、チカちゃんでした。{end}	So, about the river at the site. It's in kinda dangerous shape. || Upriver, they're still reinforcing the levee, so that part's going fine, but... || Around the river at the site, it's suuuper dangerous! || There's hardly ever any typhoon damage around here, so they haven't done any proper flood control work for, like, six years. || It's still okay for now, but Chika thinks there's a pretty good chance the levee downriver will give way. || If the rain keeps up like this, it prob'ly won't last more than {color3}30 minutes after you arrive{color0}. The levee's gonna go for sure! || The eye of the typhoon will be passing right over, so maybe it's best to get things done then? That's all from Chika-chan!
 m25_0339	MESS.MPD	329768	mess	746	32054c	{color3}キク{color0}{n}「了解だ。{end}	Roger that.
 m25_0340	MESS.MPD	32977e	mess	746	320550	{color3}チカ{color0}{n}「第1部隊、現地に到着しました。{n}　頑張ってくださいね～っ！！{end}	Squad 1 has arrived at the site! Good luuuck!!
-m25_0341	MESS.MPD	3297c8	mess	746	320554	{color3}ハルカ{color0}{n}「はい！{end}	Yes, sir!
+m25_0341	MESS.MPD	3297c8	mess	746	320554	{color3}ハルカ{color0}{n}「はい！{end}	Yes!
 m25_0342	MESS.MPD	3297de	mess	746	320558	{color3}ミキ{color0}{n}「まかせてよ。{n}{end}	Leave it to me!
 m25_0343	MESS.MPD	3297fa	mess	746	32055c	{color3}ジーナ{color0}{n}「了解です。{end}	Roger.
 m25_0344	MESS.MPD	329814	mess	746	320560	{color3}アオイ{color0}{n}「了解。{end}	Understood.
@@ -354,7 +354,7 @@ m25_0350	MESS.MPD	3298ee	mess	746	320578	{color3}タカ{color0}{n}「了解で�
 m25_0351	MESS.MPD	329906	mess	746	32057c	{color3}クロ{color0}{n}「はい、了解しました。{end}	Yes, understood.
 m25_0352	MESS.MPD	329928	mess	746	320580	{color3}ダイ{color0}{n}「了解！{end}	Roger!
 m25_0353	MESS.MPD	32993c	mess	746	320584	{color3}チカ{color0}{n}「第2部隊、現地に到着しました。{n}　頑張ってくださいね～っ！！{end}	Squad 2 has arrived at the site! Good luuuck!!
-m25_0354	MESS.MPD	329986	mess	746	320588	{color3}ハルカ{color0}{n}「はい！{end}	Yes, sir!
+m25_0354	MESS.MPD	329986	mess	746	320588	{color3}ハルカ{color0}{n}「はい！{end}	Yes!
 m25_0355	MESS.MPD	32999c	mess	746	32058c	{color3}ミキ{color0}{n}「まかせてよ。{n}{end}	Leave it to me!
 m25_0356	MESS.MPD	3299b8	mess	746	320590	{color3}ジーナ{color0}{n}「了解です。{end}	Roger.
 m25_0357	MESS.MPD	3299d2	mess	746	320594	{color3}アオイ{color0}{n}「了解。{end}	Understood.
@@ -481,10 +481,10 @@ m25_0477	MESS.MPD	32b79a	mess	746	320774	{color3}アオイ{color0}{n}「そう�
 m25_0478	MESS.MPD	32b7ec	mess	746	320778	{color3}ミチル{color0}{n}「そう……{n}　なら行きましょう。{n}　お母さん、きっと心配してる。{end}	I see... Then let's go. I'm sure your mother is worried.
 m25_0479	MESS.MPD	32b83a	mess	746	32077c	{color3}ユカリ{color0}{n}「よし、それでこそ男だ！{page}　お母さん、きっと心配してる。{n}　早く行こう。{end}	All right, now that's a man talkin'! || Your mom's gotta be worried. Let's get movin'.
 m25_0480	MESS.MPD	32b890	mess	746	320780	{color3}クミコ{color0}{n}「よく言ったわ。{n}　さぁ、さっそく捜しに行くわよ。{n}　お母さん、心配してるから。{end}	Well said! Okay, we're going to look for her right now. Your mom's worried, you know.
-m25_0481	MESS.MPD	32b8ee	mess	746	320784	{color3}キク{color0}{n}「偉いな{n}　さぁ、行こう。{end}	Good lad. Come on, let's go.
+m25_0481	MESS.MPD	32b8ee	mess	746	320784	{color3}キク{color0}{n}「偉いな{n}　さぁ、行こう。{end}	Well done. Come on, let's go.
 m25_0482	MESS.MPD	32b914	mess	746	320788	{color3}リュウ{color0}{n}「じゃあ、行こう。{end}	Okay, let's go.
 m25_0483	MESS.MPD	32b934	mess	746	32078c	{color3}タカ{color0}{n}「よく言った。{n}　さぁ、お母さんを捜そうな。{end}	Well said! Now then, let's look for your mother.
-m25_0484	MESS.MPD	32b96c	mess	746	320790	{color3}クロ{color0}{n}「よしよし、いい子だ。{n}　一緒に行こう！{end}	There, that's a good boy. Let's go together!
+m25_0484	MESS.MPD	32b96c	mess	746	320790	{color3}クロ{color0}{n}「よしよし、いい子だ。{n}　一緒に行こう！{end}	There, that's the spirit. Let's go together!
 m25_0485	MESS.MPD	32b9a0	mess	746	320794	{color3}ダイ{color0}{n}「さぁ、行こう。{n}　お母さんが待ってるぞ。{end}	C'mon, let's go. Your mom's waitin'!
 m25_0486	MESS.MPD	32b9d6	mess	746	320798	「ねぇ、ねぇ！{n}　お母さん捜してよ！{n}　お母さんいないの！！{end}	Hey, hey! Find my mommy! My mommy's gone!!
 m25_0487	MESS.MPD	32ba14	mess	746	32079c	{color3}ハルカ{color0}{n}「もう大丈夫よ。{n}　お母さんは捜してあげるから{n}　一緒に行きましょう。{end}	It's all right now. I'll look for your mom, so let's go together.
@@ -520,10 +520,10 @@ m25_0516	MESS.MPD	32c3fc	mess	746	320810	{color3}ミチル{color0}{n}「そう�
 m25_0517	MESS.MPD	32c42c	mess	746	320814	{color3}アオイ{color0}{n}「偉いわね。{n}　さぁ、一緒に行きましょう。{n}　お母さん、心配してるわ。{end}	Well done. Come, let us go together. Your mother is worried.
 m25_0518	MESS.MPD	32c480	mess	746	320818	{color3}ユカリ{color0}{n}「よし、そうこなくっちゃ。{n}　さぁ、お母さんを捜しに行こう。{n}　心配してるぞ。{end}	All right, that's more like it! C'mon, let's go look for your mom. She's worried about ya.
 m25_0519	MESS.MPD	32c4dc	mess	746	32081c	{color3}クミコ{color0}{n}「よく言ったわ。{n}　さぁ、さっそく捜しに行くわよ。{n}　お母さん、心配してるから。{end}	Well said! Okay, we're going to look for her right now. Your mom's worried, you know.
-m25_0520	MESS.MPD	32c53a	mess	746	320820	{color3}キク{color0}{n}「偉いな{n}　さぁ、行こう。{end}	Good lad. Come on, let's go.
+m25_0520	MESS.MPD	32c53a	mess	746	320820	{color3}キク{color0}{n}「偉いな{n}　さぁ、行こう。{end}	Well done. Come on, let's go.
 m25_0521	MESS.MPD	32c560	mess	746	320824	{color3}リュウ{color0}{n}「じゃあ、行こう。{end}	Okay, let's go.
 m25_0522	MESS.MPD	32c580	mess	746	320828	{color3}タカ{color0}{n}「よく言った。{n}　さぁ、お母さんを捜そうな。{end}	Well said! Now then, let's look for your mother.
-m25_0523	MESS.MPD	32c5b8	mess	746	32082c	{color3}クロ{color0}{n}「よしよし、いい子だ。{n}　一緒に行こう！{end}	There, that's a good boy. Let's go together!
+m25_0523	MESS.MPD	32c5b8	mess	746	32082c	{color3}クロ{color0}{n}「よしよし、いい子だ。{n}　一緒に行こう！{end}	There, that's the spirit. Let's go together!
 m25_0524	MESS.MPD	32c5ec	mess	746	320830	{color3}ダイ{color0}{n}「さぁ、行こう。{n}　お母さんが待ってるぞ。{end}	C'mon, let's go. Your mom's waitin'!
 m25_0525	MESS.MPD	32c622	mess	746	320834	{color3}ハルカ{color0}{n}「どうしたんですか⁉{n}　大丈夫ですか！！{end}	What happened!? Are you all right!?
 m25_0526	MESS.MPD	32c658	mess	746	320838	{color3}ミキ{color0}{n}「誰かいる⁉{n}　いったい何があったの！！{end}	Anybody there!? What on earth happened here!?
@@ -756,7 +756,7 @@ m25_0748	MESS.MPD	3300e6	mess	746	320bb0	{color3}ジーナ{color0}{n}「スゴ�
 m25_0749	MESS.MPD	330164	mess	746	320bb4	{color3}キク{color0}{n}「その通りだ。{n}　とにかく急いでくれ。{n}　時間が無い。{end}	Exactly. Just hurry. We're out of time.
 m25_0750	MESS.MPD	3301a6	mess	746	320bb8	{color3}キク{color0}{n}「ジーナ、作業中の妖精像は{n}　そのまま放置していい。{end}	Jeena, you can leave the fairy statue you're working on as it is.
 m25_0751	MESS.MPD	3301e6	mess	746	320bbc	{color3}アオイ{color0}{n}「雨も風も、止まった……{page}　今しかないですね。{n}　急がなくては。{n}{end}	The rain and the wind have both stopped... || It is now or never. I must hurry.
-m25_0752	MESS.MPD	330236	mess	746	320bc0	{color3}キク{color0}{n}「さすが、わかってるな。{n}　とにかく時間が無い。{n}　頼むぞ。{end}	I knew you'd understand, Aoi. We've got no time. I'm counting on you.
+m25_0752	MESS.MPD	330236	mess	746	320bc0	{color3}キク{color0}{n}「さすが、わかってるな。{n}　とにかく時間が無い。{n}　頼むぞ。{end}	Just what I'd expect from you, Aoi. We've got no time. I'm counting on you.
 m25_0753	MESS.MPD	33027e	mess	746	320bc4	{color3}キク{color0}{n}「アオイ、作業中の妖精像は{n}　そのまま放置していい。{end}	Aoi, you can leave the fairy statue you're working on as it is.
 m25_0754	MESS.MPD	3302be	mess	746	320bc8	{color3}ミチル{color0}{n}「？　耳鳴り？{n}　気圧が下がってるのね。{end}	Hm? My ears are ringing. The air pressure's dropping.
 m25_0755	MESS.MPD	3302f4	mess	746	320bcc	{color3}キク{color0}{n}「とにかく急いでくれ。{n}　時間が無い。{end}	Just hurry. We're out of time.
@@ -825,7 +825,7 @@ m25_0816	MESS.MPD	33159c	mess	746	320cc0	{color3}ハルカ{color0}{n}「いえ�
 m25_0817	MESS.MPD	3315f6	mess	746	320cc4	{color3}ミキ{color0}{n}「ごめんなさい、あたしのせいよ。{n}　注意されてたのに……{end}	I'm sorry, this is my fault. I'd been warned and everything...
 m25_0818	MESS.MPD	33163a	mess	746	320cc8	{color3}ジーナ{color0}{n}「ごめんなさい、ワタシのせいです。{n}　警告を無視して、モタモタ{n}　してましたカラ。{end}	I am sorry, it is my fault. I ignored the warning and took too long.
 m25_0819	MESS.MPD	33169a	mess	746	320ccc	{color3}アオイ{color0}{n}「すみません、私の責任です。{n}　警告を無視して{n}　引きぎわを見誤りました……{end}	I am sorry, the responsibility is mine. I ignored the warning and misjudged when to withdraw...
-m25_0820	MESS.MPD	3316f4	mess	746	320cd0	{color3}ミチル{color0}{n}「……{end}	
+m25_0820	MESS.MPD	3316f4	mess	746	320cd0	{color3}ミチル{color0}{n}「……{end}	...
 m25_0821	MESS.MPD	331708	mess	746	320cd4	{color3}ユカリ{color0}{n}「ちゃんと警告を聞いてれば……{n}　すまねぇ。{end}	If I'd just listened to the warning... Sorry.
 m25_0822	MESS.MPD	331742	mess	746	320cd8	{color3}クミコ{color0}{n}「アルバイトなんかに{n}　やらせるからよ！！{page}　……もう、泣きたいわ💧{end}	That's what you get for making a part-timer do this!! || ...Ugh, I wanna cry💧
 m25_0823	MESS.MPD	331794	mess	746	320cdc	{color3}リュウ{color0}{n}「いや、オレが　モタついてたから{n}　悪いんだ。{n}　面目ない……{end}	No, it's on me for dragging my feet. I've got no excuse...

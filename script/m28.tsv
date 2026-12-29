@@ -109,7 +109,7 @@ m28_0103	MESS.MPD	38366e	mess	742	38019c	{color3}ユカリ{color0}{n}「よっ�
 m28_0104	MESS.MPD	3836ae	mess	742	3801a0	{color3}クミコ{color0}{n}「ふぅ……消火の方は終わったよ。{n}　他には、ないわけ？{end}	Whew... I finished putting out the fire. That's all of them, right?
 m28_0105	MESS.MPD	3836f2	mess	742	3801a4	{color3}キク{color0}{n}「消火作業の方は{n}　これで終了だな。{end}	That's the end of the firefighting.
 m28_0106	MESS.MPD	383722	mess	742	3801a8	{color3}リュウ{color0}{n}「よっし！　火は消し止めたぜ。{n}　他は……ねぇのか？{end}	All right! Fire's out. Any others... or is that it?
-m28_0107	MESS.MPD	383764	mess	742	3801ac	{color3}タカ{color0}{n}「火は消し止めましたぞ！{n}　燃えてるのは、ここだけですか？{end}	The fire is out, sir! Is this the only one burning?
+m28_0107	MESS.MPD	383764	mess	742	3801ac	{color3}タカ{color0}{n}「火は消し止めましたぞ！{n}　燃えてるのは、ここだけですか？{end}	The fire is out, sir! Was this the only one?
 m28_0108	MESS.MPD	3837aa	mess	742	3801b0	{color3}クロ{color0}{n}「火は消し止めました。{n}　他に、火災の起きている所は？{end}	The fire's out. Are there fires anywhere else?
 m28_0109	MESS.MPD	3837ec	mess	742	3801b4	{color3}ダイ{color0}{n}「火は消し止めたッス！{n}　他は、ないんですか？{end}	Fire's out, sir! Any others?
 m28_0110	MESS.MPD	383826	mess	742	3801b8	{color3}キク{color0}{n}「メインの消火作業に関しては{n}　ここだけだ。{n}　あとは、{color3}従業員の救出{color0}に移る。{page}　その他の残り火に関してはロボで{n}　その都度消してやってくれ。{n}{end}	That's it for the main fire. Next, we {color3}rescue the employees{color0}. || As for the small fires still burning, put them out with the robot as you find them.
@@ -206,7 +206,7 @@ m28_0198	MESS.MPD	384ee2	mess	742	380318	{color3}クロ{color0}{n}「そんな�
 m28_0199	MESS.MPD	384f08	mess	742	38031c	{color3}ダイ{color0}{n}「そんな事はさせねぇ！！{n}{end}	No way we'll let you do that!!
 m28_0200	MESS.MPD	384f2e	mess	742	380320	{color3}イヴリー{color0}{n}「それじゃあ、1つ{n}　ゲームをしましょうか？{page}　仕掛けられている{n}　{color3}3つの爆弾を制限時間内に解除{color0}{n}　できれば、あなた達の勝ちよ。{n}　できなければ、ワタシの勝ち。{page}　でも残念ながら{n}　いつ爆発するかは教えられないわ。{n}　せいぜい、頑張りなさい。{n}{end}	Then shall we play a little game? || If you can {color3}disarm the three bombs planted here within the time limit{color0}, you win. If you cannot, I win. || But I'm afraid I can't tell you when they will explode. Do try your best.
 m28_0201	MESS.MPD	385036	mess	742	380324	{color3}キク{color0}{n}「何としてでも{n}　爆弾を発見し、除去するんだ！！{page}　テロに負けてはいけないっ！{n}　絶対にだっ！！{n}{end}	Find those bombs and remove them, whatever it takes!! || We can't lose to terrorism! Not ever!!
-m28_0202	MESS.MPD	3850a4	mess	742	380328	{color3}イヴリー{color0}{n}「ジーナ……{n}　まだ、GEOなんかに{n}　残ってたの？{end}	Jeena... Still hanging around with the likes of G.E.O.?
+m28_0202	MESS.MPD	3850a4	mess	742	380328	{color3}イヴリー{color0}{n}「ジーナ……{n}　まだ、GEOなんかに{n}　残ってたの？{end}	Jeena... You're still hanging around with the likes of G.E.O.?
 m28_0203	MESS.MPD	3850e8	mess	742	38032c	{color3}ジーナ{color0}{n}「イヴリー⁉{n}　どうして……{n}{end}	Evely!? Why...?
 m28_0204	MESS.MPD	385114	mess	742	380330	{color3}ハルカ{color0}{n}「あなたは⁉{n}{end}	You're...!?
 m28_0205	MESS.MPD	385130	mess	742	380334	{color3}ミキ{color0}{n}「あんたは⁉{n}{end}	It's you!?
@@ -226,7 +226,7 @@ m28_0219	MESS.MPD	385402	mess	742	38036c	{color3}イヴリー{color0}{n}「さ�
 m28_0220	MESS.MPD	385456	mess	742	380370	{color3}ジーナ{color0}{n}「イヴリー……{n}{end}	Evely...
 m28_0221	MESS.MPD	385474	mess	742	380374	{color3}キク{color0}{n}「ジーナ、今は{color3}爆弾の発見{color0}に{n}　専念するんだっ！{page}　事情はどうあれテロの前に{n}　負けることがあっては{n}　絶対にいけないっ！！{n}{end}	Jeena, right now, focus on {color3}finding the bombs{color0}! || Whatever the circumstances, we must never, ever lose to terrorism!!
 m28_0222	MESS.MPD	385500	mess	742	380378	{color3}ジーナ{color0}{n}「はい……{n}{end}	Yes, sir...
-m28_0223	MESS.MPD	38551a	mess	742	38037c	{color3}キク{color0}{n}「イヴリーの言葉を信じるなら{n}　これで全ての爆弾を{n}　解除した事になるが……{end}	If we can take Evely at her word, that should be all the bombs disarmed...
+m28_0223	MESS.MPD	38551a	mess	742	38037c	{color3}キク{color0}{n}「イヴリーの言葉を信じるなら{n}　これで全ての爆弾を{n}　解除した事になるが……{end}	If we can take Evely at her word, that should be the last of the bombs...
 m28_0224	MESS.MPD	385572	mess	742	380380	{color3}イヴリー{color0}{n}「どうやら、今回は{n}　アナタたちの勝ちのようね。{n}{end}	It seems you people win this time.
 m28_0225	MESS.MPD	3855b4	mess	742	380384	{color3}キク{color0}{n}「イヴリー？{n}　どこだ！{n}{end}	Evely? Where are you!?
 m28_0226	MESS.MPD	3855da	mess	742	380388	{color3}チカ{color0}{n}「外部からの無線通信です。{n}　場所は特定できません。{n}{end}	It's a radio signal from outside. I can't pin down where.

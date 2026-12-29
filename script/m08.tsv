@@ -70,9 +70,9 @@ m08_0023	MESS.MPD	1030e6	mess	736	10005c	{color3}モトコ{color0}{n}「そう�
 m08_0024	MESS.MPD	1031f4	mess	736	100060	{color3}モトコ{color0}{n}「私も、そう感じたわ。{n}　昔、何かあったのかしらね？{n}{n}{wait}{scroll}　あまりプライベートな事は{scroll}　話さなかったけど{scroll}　何か家庭の事情がありそうだわ。{scroll}{end}	I felt that, too. I wonder if something happened to her in the past? || She didn't say much about her private life, but there seems to be some family trouble.
 m08_0025	MESS.MPD	103290	mess	736	100064	{color3}モトコ{color0}{n}「どうする？{n}　{NAME}君。{n}{end}	So what'll it be, {NAME}-kun?
 m08_0026	MESS.MPD	1032b6	mess	736	100068	採用しましょう{n}残念ですが……{n}{keep}	Let's hire her / I'm afraid not...
-m08_0027	MESS.MPD	1032d8	mess	736	10006c	{color3}モトコ{color0}{n}「わかったわ。{n}　採用通知は、こちらで出して{n}　おくから。{n}{wait}{scroll}　出社日に関しても聞いておくから{scroll}　おいおい連絡するわ。{scroll}{scroll}{n}{wait}{scroll}　じゃあ、またね。{scroll}{scroll}{scroll}{end}	Got it. I'll send out the notice of employment from here. || I'll ask her about her first day, too, and let you know in due course. || Well, see you later.
+m08_0027	MESS.MPD	1032d8	mess	736	10006c	{color3}モトコ{color0}{n}「わかったわ。{n}　採用通知は、こちらで出して{n}　おくから。{n}{wait}{scroll}　出社日に関しても聞いておくから{scroll}　おいおい連絡するわ。{scroll}{scroll}{n}{wait}{scroll}　じゃあ、またね。{scroll}{scroll}{scroll}{end}	Got it. I'll send her the good news from here. || I'll ask when she can start, too, and let you know. || Well, see you later.
 m08_0028	MESS.MPD	103380	mess	736	100070	{color3}モトコ{color0}{n}「そう……わかったわ。{n}　通知はこちらで出しておくから。{n}　それじゃあ、今日はご苦労様。{end}	I see... All right. I'll send out the notice from here. Good work today.
-m08_0030	MESS.MPD	1033e6	mess	736	100078	{color3}ミチル{color0}{n}「…………{end}	
+m08_0030	MESS.MPD	1033e6	mess	736	100078	{color3}ミチル{color0}{n}「…………{end}	...
 m08_0031	MESS.MPD	1033fe	mess	736	10007c	{color3}モエギ{color0}{n}「あら？{n}　{NAME}さん、おはよう。{n}　ちょうど良かったわ。{n}{wait}{scroll}　新しく入社する事になった{scroll}　ミチルちゃんが来てるんだけど{scroll}　朝、早く来すぎて{scroll}　閉め出されちゃってたのよ。{end}	Oh? Good morning, {NAME}-san. You're just in time. || Michiru-chan, our new hire, is here, but she came too early this morning and got locked out.
 m08_0032	MESS.MPD	1034b4	mess	736	100080	ずいぶん早いんだな。{n}入社日は明日だろ？{n}モエギ先生、鍵は？{n}{keep}	You're awfully early / Don't you start tomorrow? / Dr. Moegi, where's your key?
 m08_0033	MESS.MPD	1034f4	mess	736	100084	{color3}ミチル{color0}{n}「はい……{end}	Yes...
@@ -98,9 +98,9 @@ m08_0052	MESS.MPD	103b60	mess	736	1000d0	{color3}モエギ{color0}{n}「そう�
 m08_0053	MESS.MPD	103be6	mess	736	1000d4	{color3}チカ{color0}{n}「あ⁉{n}　チカちゃんと同じだぁ♪{end}	Oh!? She's the same age as Chika-chan♪
 m08_0054	MESS.MPD	103c12	mess	736	1000d8	{color3}モエギ{color0}{n}「えっ⁉{n}{end}	What!?
 m08_0055	MESS.MPD	103c2a	mess	736	1000dc	{color3}ハルカ{color0}{n}「ウソッ⁉{n}{end}	You're kidding!?
-m08_0056	MESS.MPD	103c44	mess	736	1000e0	{color3}チカ{color0}{n}「……………………{end}	
-m08_0099	MESS.MPD	103c62	mess	736	10018c	{color3}ミチル{color0}{n}「…………{end}	
-m08_0100	MESS.MPD	103c7a	mess	736	100190	{color3}ミキ{color0}{n}「あっ⁉{n}　{NAME}班長。{n}　困ってたところなの……{end}	Oh!? Chief {NAME}! I could really use some help here...
+m08_0056	MESS.MPD	103c44	mess	736	1000e0	{color3}チカ{color0}{n}「……………………{end}	...
+m08_0099	MESS.MPD	103c62	mess	736	10018c	{color3}ミチル{color0}{n}「…………{end}	...
+m08_0100	MESS.MPD	103c7a	mess	736	100190	{color3}ミキ{color0}{n}「あっ⁉{n}　{NAME}班長。{n}　困ってたところなの……{end}	Oh!? Chief {NAME}! We could really use some help here...
 m08_0101	MESS.MPD	103cb4	mess	736	100194	{color3}ミチル{color0}{n}「……別に困ってるのは{n}　わたしじゃないけど……{end}	...I'm not the one who needs help.
 m08_0102	MESS.MPD	103cf2	mess	736	100198	{color3}ミキ{color0}{n}「せっかく、会社の中{n}　案内してあげようって{n}　言ってるのに～💧{n}{wait}{scroll}　{NAME}班長も{scroll}　何とか言って下さいよ。{scroll}{scroll}{end}	And here I am, offering to show her around the company💧 || Say something to her, Chief {NAME}!
 m08_0103	MESS.MPD	103d6c	mess	736	10019c	好きに見て回るのもいいだろう{n}せっかくだし、案内してもらえ{n}ミキは、本当に世話焼きだな{n}{keep}	Let her look around on her own / Come on, let Miki show you around / Always looking after people, Miki
@@ -168,7 +168,7 @@ m08_0164	MESS.MPD	105128	mess	736	100290	{color3}モエギ{color0}{n}「キャ�
 m08_0165	MESS.MPD	10513e	mess	736	100294	　なんだ{n}　{NAME}さんじゃないですか。{n}　ビックリさせないで下さい。{n}{n}{wait}{scroll}　ミチルちゃん？{scroll}　さっき、すれ違ったけど……{scroll}　たぶん屋上じゃないかしら？{scroll}　西D3階段を上に行ったから……{end}	Oh, it's only you, {NAME}-san. Please don't startle me like that. || Michiru-chan? I passed her just now... She's probably on the roof. She was going up the West D3 stairs...
 m08_0166	MESS.MPD	1051f6	mess	736	100298	{color3}モトコ{color0}{n}「そうそう、モエギ先生？{n}　ミチルちゃん見なかったかしら？{end}	Oh, that's right. Dr. Moegi? Have you seen Michiru-chan anywhere?
 m08_0167	MESS.MPD	10523e	mess	736	10029c	{color3}モエギ{color0}{n}「ミチルちゃんなら{n}　さっき、すれ違ったわよ。{n}{n}{wait}{scroll}　たぶん屋上かしら？{scroll}　西D3階段を上に行ったから……{scroll}{scroll}{end}	Michiru-chan? I passed her just now. || She's probably on the roof. She was going up the West D3 stairs...
-m08_0168	MESS.MPD	1052bc	mess	736	1002a0	{color3}ミチル{color0}{n}「……！{end}	
+m08_0168	MESS.MPD	1052bc	mess	736	1002a0	{color3}ミチル{color0}{n}「……！{end}	...!
 m08_0169	MESS.MPD	1052d2	mess	736	1002a4	{color3}ミチル{color0}{n}「{NAME}班長……{end}	Chief {NAME}...
 m08_0170	MESS.MPD	1052ec	mess	736	1002a8	ここは、いい風が吹いているな{n}何があったか、話してくれないか？{n}いつもここに来ているのか？{n}{keep}	There's a nice breeze up here / Will you tell me what happened? / Do you always come here?
 m08_0171	MESS.MPD	10534a	mess	736	1002ac	{color3}ミチル{color0}{n}「……そんな事{n}　聞きに来たんじゃ{n}　ないんでしょ？{end}	...That's not what you came here to ask. Is it?
@@ -226,7 +226,7 @@ m08_0221	MESS.MPD	106958	mess	736	100374	{color3}ミチル{color0}{n}「……�
 m08_0222	MESS.MPD	1069a0	mess	736	100378	『実働班控え室から{n}　誰かが言い争う声が聞こえる。{end}	Raised voices can be heard from the Field Team Ready Room.
 m08_0223	MESS.MPD	1069d4	mess	736	10037c	放っておこう{n}何を話しているんだろう？{n}{keep}	Leave them to it / What are they talking about?
 m08_0224	MESS.MPD	1069fe	mess	736	100380	{color3}ダイ{color0}{n}「おまえ1人の{n}　問題じゃないんだぜ。{end}	This ain't just about you, y'know.
-m08_0225	MESS.MPD	106a30	mess	736	100384	{color3}ミチル{color0}{n}「…………{end}	
+m08_0225	MESS.MPD	106a30	mess	736	100384	{color3}ミチル{color0}{n}「…………{end}	...
 m08_0226	MESS.MPD	106a48	mess	736	100388	{color3}キク{color0}{n}「ダイ、彼女の言うことも{n}　聞いた方がいい{n}{n}{wait}{scroll}　ミチル、君は他人と一緒に{scroll}　行動することに利点を{scroll}　感じないと言うんだね？{scroll}{end}	Dai, you should hear her side, too. || Michiru, you're saying you see no advantage in acting together with other people?
 m08_0227	MESS.MPD	106ad4	mess	736	10038c	{color3}ミチル{color0}{n}「ええ、……邪魔される{n}　だけだから。{end}	Yes... They only get in my way.
 m08_0228	MESS.MPD	106b08	mess	736	100390	{color3}キク{color0}{n}「いや、必ずしもそうとは言えない。{n}{n}{n}{wait}{scroll}　例えば、野外訓練の多くは{scroll}　複数でやって初めて意味が{scroll}　ある。違うか？{scroll}{end}	No, that's not always true. || Take field training. Most of it only means something when you do it as a group. Am I wrong?
@@ -236,21 +236,21 @@ m08_0231	MESS.MPD	106c30	mess	736	10039c	{color3}ミチル{color0}{n}「救難�
 m08_0232	MESS.MPD	106c4e	mess	736	1003a0	{color3}キク{color0}{n}「そうだ。{n}　と、言うことは{n}　人を相手にする仕事だ。{end}	Right. And that means our job is dealing with people.
 m08_0233	MESS.MPD	106c90	mess	736	1003a4	{color3}ミチル{color0}{n}「………はい{end}	...Yes.
 m08_0234	MESS.MPD	106caa	mess	736	1003a8	{color3}キク{color0}{n}「俺たちが助けなくては{n}　ならない状態の人たちは{n}　ほとんどの場合、極限状態にある。{n}{wait}{scroll}　助けに行ったはずが、なぜか{scroll}　うらまれてしまうこともある。{scroll}{scroll}{n}{wait}{scroll}　ミチル。{scroll}　君はなぜ、そんなに{scroll}　人を嫌うフリをする？{scroll}{end}	The people who need us to save them are almost always at their breaking point. || We go there to help, and sometimes, for whatever reason, they end up hating us for it. || Michiru. Why do you try so hard to act like you hate people?
-m08_0235	MESS.MPD	106d90	mess	736	1003ac	{color3}ミチル{color0}{n}「……！{end}	
+m08_0235	MESS.MPD	106d90	mess	736	1003ac	{color3}ミチル{color0}{n}「……！{end}	...!
 m08_0236	MESS.MPD	106da6	mess	736	1003b0	{color3}キク{color0}{n}「{NAME}から聞いている。{n}　君がこの会社を選んだ理由をね。{n}{n}{wait}{scroll}　でも、今のままじゃ{scroll}　その気持ちを信じて{scroll}　あげられなくなる。{scroll}{end}	{NAME} told me why you chose this company. || But if you keep this up, I'll have a hard time believing you meant it.
-m08_0237	MESS.MPD	106e32	mess	736	1003b4	{color3}ミチル{color0}{n}「………{end}	
+m08_0237	MESS.MPD	106e32	mess	736	1003b4	{color3}ミチル{color0}{n}「………{end}	...
 m08_0238	MESS.MPD	106e48	mess	736	1003b8	{color3}キク{color0}{n}「ミチル、君はすぐれた{n}　分析力をもっている。{n}{n}{wait}{scroll}　自分の欠点は何か{scroll}　言えるはずだ。どうかな？{scroll}{scroll}{end}	Michiru, you have outstanding powers of analysis. || You should be able to name your own weak point. Well?
 m08_0239	MESS.MPD	106ebc	mess	736	1003bc	{color3}ミチル{color0}{n}「わたしは……{n}　人が信用できない……{end}	I... can't trust people...
 m08_0240	MESS.MPD	106ef0	mess	736	1003c0	{color3}ダイ{color0}{n}「どういう意味だよ？{end}	What's that supposed to mean?
-m08_0241	MESS.MPD	106f10	mess	736	1003c4	{color3}ミチル{color0}{n}「言葉通り……{n}{n}{n}{wait}{scroll}　わたしが何をしたって{scroll}　人は何も思いはしない。{scroll}{scroll}{n}{wait}{scroll}　わたしの欠点は{scroll}　ムダなことはしたくない…{scroll}　と思ってしまうこと。{scroll}{end}	Just what I said... || Whatever I do, people don't feel anything about it. || My weak point is that I end up not wanting to do anything pointless...
+m08_0241	MESS.MPD	106f10	mess	736	1003c4	{color3}ミチル{color0}{n}「言葉通り……{n}{n}{n}{wait}{scroll}　わたしが何をしたって{scroll}　人は何も思いはしない。{scroll}{scroll}{n}{wait}{scroll}　わたしの欠点は{scroll}　ムダなことはしたくない…{scroll}　と思ってしまうこと。{scroll}{end}	Just what I said... || Nobody cares what I do. || My weak point is that I end up not wanting to do anything pointless...
 m08_0242	MESS.MPD	106fb6	mess	736	1003c8	{color3}ダイ{color0}{n}「それは、単にあきらめてるだけ{n}　じゃないか！{n}{n}{wait}{scroll}　大体、まるで誰もおまえのことを{scroll}　気にかけてないような{scroll}　言い方をするなよ！{scroll}　そんな考え方をするから…{end}	That's just giving up! || And quit talking like there's nobody who cares about you! It's 'cause you think like that...
 m08_0243	MESS.MPD	107062	mess	736	1003cc	{color3}キク{color0}{n}「まあ、そう、まくしたてるな。{n}{n}{n}{wait}{scroll}　いいか、ミチル。{scroll}　そもそも、世の中という物自体{scroll}　そんなに合理的なものじゃない。{scroll}{n}{wait}{scroll}　だが、俺たちの仕事はそれに{scroll}　耐えなきゃならない。{scroll}　そのための訓練でもある。{scroll}　そう割り切ることはできないか？{end}	All right, don't talk her into the ground. || Listen, Michiru. The world isn't such a rational place to begin with. || But in our job, we have to put up with that. That's part of what the training is for. Can't you look at it that way?
-m08_0244	MESS.MPD	107164	mess	736	1003d0	{color3}ミチル{color0}{n}「………{end}	
+m08_0244	MESS.MPD	107164	mess	736	1003d0	{color3}ミチル{color0}{n}「………{end}	...
 m08_0245	MESS.MPD	10717a	mess	736	1003d4	{color3}キク{color0}{n}「時間はある。{n}　ゆっくり考えてみるんだ。{end}	There's time. Give it some thought.
 m08_0246	MESS.MPD	1071b0	mess	736	1003d8	{color3}ダイ{color0}{n}「悪かった。怒鳴ったりして。{n}{n}{n}{wait}{scroll}　けどさ{scroll}　あんまり考え込みすぎるなよ。{scroll}{scroll}{n}{wait}{scroll}　みんなだって、そこまで深刻に{scroll}　考えてるわけじゃないんだ。{scroll}{scroll}{end}	Sorry I yelled at you. || But hey, don't go brooding over it too much. || The others don't take it all that seriously, either.
-m08_0247	MESS.MPD	107254	mess	736	1003dc	{color3}ミチル{color0}{n}「……{end}	
+m08_0247	MESS.MPD	107254	mess	736	1003dc	{color3}ミチル{color0}{n}「……{end}	...
 m08_0248	MESS.MPD	107268	mess	736	1003e0	{color3}ダイ{color0}{n}「だから、その……{n}　自分で自分を追いつめるな。{n}　そんなことしちゃダメだ。{n}{wait}{scroll}　じゃあな。{scroll}{scroll}{scroll}{end}	So, uh, what I mean is... Don't back yourself into a corner. You can't do that to yourself. || See ya.
-m08_0249	MESS.MPD	1072d8	mess	736	1003e4	{color3}ミチル{color0}{n}「………{end}	
+m08_0249	MESS.MPD	1072d8	mess	736	1003e4	{color3}ミチル{color0}{n}「………{end}	...
 m08_0250	MESS.MPD	1072ee	mess	736	1003e8	{color3}ダイ{color0}{n}「あ！　{NAME}班長{n}　お疲れさんです！{n}　オレ達、急ぐんでお先に！{end}	Oh! Chief {NAME}! Good work today, sir! We're in a hurry, so we're off!
 m08_0251	MESS.MPD	107338	mess	736	1003ec	{color3}ミチル{color0}{n}「…失礼します。{end}	...Excuse me.
 m08_0252	MESS.MPD	107356	mess	736	1003f0	{color3}ジーナ{color0}{n}「あ、{NAME}班長{n}　ミチルさん、出かけました？{n}　ダイさんと一緒でしたカ？{n}{wait}{scroll}　ヨカッタ……{scroll}　どうですか？　休憩室で{scroll}　お茶でもしながら話でも……{scroll}{end}	Ah, Chief {NAME}, has Michiru-san gone out? Was she together with Dai-san? || I am so glad... How about it? Shall we talk over some tea in the Break Room...?
@@ -264,14 +264,14 @@ m08_0259	MESS.MPD	10767a	mess	736	10040c	いいね、つき合うよ{n}仕事が
 m08_0260	MESS.MPD	1076b0	mess	736	100410	{color3}チカ{color0}{n}「じゃ、ちょっと待ってね？♥{end}	Okay, wait just a sec, 'kay?♥
 m08_0261	MESS.MPD	1076d8	mess	736	100414	{color3}ミキ{color0}{n}「{NAME}班長{n}　今年も暑くなって来たね？{n}{n}{wait}{scroll}　こんな日に出動があったら{scroll}　溶けてしまいそうだよ。{scroll}{scroll}{end}	Chief {NAME}, it's gotten hot again this year, huh? || If we got called out on a day like this, I think I'd melt!
 m08_0262	MESS.MPD	107748	mess	736	100418	{color3}チカ{color0}{n}「お待たせぇ～♪{n}　チカちゃんが煮れたんだよ！{end}	Sorry to keep you waaaiting♪ Chika-chan made it herself!
-m08_0263	MESS.MPD	107782	mess	736	10041c	{color3}ミチル{color0}{n}「………{end}	
+m08_0263	MESS.MPD	107782	mess	736	10041c	{color3}ミチル{color0}{n}「………{end}	...
 m08_0264	MESS.MPD	107798	mess	736	100420	{color3}ダイ{color0}{n}「おっ、やってるな。{end}	Oh hey, you're at it already.
 m08_0265	MESS.MPD	1077b8	mess	736	100424	{color3}ミキ{color0}{n}「仕事、終わったんだ。{end}	So you're done with work?
 m08_0266	MESS.MPD	1077da	mess	736	100428	{color3}チカ{color0}{n}「みんな一緒に{n}　チカちゃんとお茶する？{end}	Wanna have tea with Chika-chan and everybody?
 m08_0267	MESS.MPD	10780e	mess	736	10042c	{color3}ダイ{color0}{n}「いや、出かけようかと思って…{n}{n}{n}{wait}{scroll}　ちょっと、いいか？{scroll}{scroll}{scroll}{end}	Nah, I was thinkin' of heading out... || Hey, got a sec?
 m08_0268	MESS.MPD	10785c	mess	736	100430	{color3}ミチル{color0}{n}「？　わたし？{n}{n}{n}{wait}{scroll}　…何？{scroll}{scroll}{scroll}{end}	Hm? Me? || ...What is it?
 m08_0269	MESS.MPD	107890	mess	736	100434	{color3}ダイ{color0}{n}「あ…{n}　晩メシ一緒にどうだ？{end}	Uh... Wanna go grab some dinner together?
-m08_0270	MESS.MPD	1078ba	mess	736	100438	{color3}ミキ{color0}{n}「⁉{end}	
+m08_0270	MESS.MPD	1078ba	mess	736	100438	{color3}ミキ{color0}{n}「⁉{end}	!?
 m08_0271	MESS.MPD	1078ca	mess	736	10043c	{color3}ミチル{color0}{n}「……ごめんなさい。{end}	...I'm sorry.
 m08_0272	MESS.MPD	1078ec	mess	736	100440	{color3}ダイ{color0}{n}「…そうか。{n}　しゃあないな。{n}　それじゃ。{end}	...Gotcha. Oh well, can't be helped. See ya.
 m08_0273	MESS.MPD	107924	mess	736	100444	{color3}ミキ{color0}{n}「…ちょっと、いくら何でも{n}　あんな、あっさり断らなくたって…{end}	...Hey, come on, you didn't have to turn him down that flat...
@@ -288,7 +288,7 @@ m08_0283	MESS.MPD	107c16	mess	736	10046c	{color3}ミキ{color0}{n}「な、何�
 m08_0284	MESS.MPD	107c7a	mess	736	100470	{color3}チカ{color0}{n}「はいはい、言い争いは{n}　そこまでにして。{n}{n}{wait}{scroll}　ハーブティーは冷めると{scroll}　おいしくないよ。{scroll}{scroll}{n}{wait}{scroll}　せっかく、ジーナちゃんから{scroll}　お茶の煮れ方教わったのに…{scroll}　チカちゃん悲しいですぅ～💧{scroll}{end}	Okay, okay, that's enough arguing! || Herbal tea's no good once it gets cold, y'know. || And after Jeena-chan went and taught Chika-chan how to make it... Chika-chan's so saaad💧
 m08_0285	MESS.MPD	107d48	mess	736	100474	{color3}ミキ{color0}{n}「あっ！　もしかして～{n}{n}{n}{wait}{scroll}　まさか…他にいるの？{scroll}　好きな人。{scroll}{scroll}{n}{wait}{scroll}　……じゃぁ、ダイくんを{scroll}　フッたのは仕方ないかな？{scroll}{scroll}{end}	Oh! Don't tell me... || Is there... somebody else? Somebody you like? || ...Then I guess you couldn't help turning Dai-kun down, huh?
 m08_0286	MESS.MPD	107dda	mess	736	100478	{color3}チカ{color0}{n}「えっ⁉{n}　そうなのぉ⁉{n}　ねぇねぇ、だれ？{end}	Whaaat!? Is that iiit!? Hey, hey, who is it?
-m08_0287	MESS.MPD	107e12	mess	736	10047c	{color3}ミチル{color0}{n}「…………{end}	
+m08_0287	MESS.MPD	107e12	mess	736	10047c	{color3}ミチル{color0}{n}「…………{end}	...
 m08_0463	MESS.MPD	107e2a	mess	736	10073c	{color3}ミキ{color0}{n}「ザ～ンネン。{n}　お仕事、頑張ってね。{n}　{NAME}班長。{end}	Too baaad. Good luck with your work, Chief {NAME}!
 m08_0464	MESS.MPD	107e68	mess	736	100740	{color3}チカ{color0}{n}「ちぇ！！{n}{n}{n}{wait}{scroll}　せっかく、ジーナちゃんに{scroll}　教えてもらった、お茶の煮れ方{scroll}　試そうと思ったのにぃ……{scroll}{end}	Awww, poo!! || And Chika wanted to try making tea just like Jeena-chan taught her...
 m08_0288	MESS.MPD	107ee0	mess	736	100480	{color3}モエギ{color0}{n}「……少し疲れているだけね。{n}　ただの過労よ。{n}{n}{wait}{scroll}　もう起きていいわよ{scroll}　ミチルちゃん。{scroll}　{NAME}さん{scroll}　少し気を付けてあげてね。{end}	...You're just a little tired. It's simple overwork. || You can get up now, Michiru-chan. {NAME}-san, do keep an eye on her for me.
@@ -308,11 +308,11 @@ m08_0299	MESS.MPD	108308	mess	736	1004ac	{color3}クロ{color0}{n}「え？　�
 m08_0300	MESS.MPD	108328	mess	736	1004b0	{color3}ダイ{color0}{n}「別に変な手紙じゃないだろ？{n}　これ親父さんの{n}　名前じゃないのか？{end}	It's not some weird letter, is it? Isn't this your dad's name?
 m08_0301	MESS.MPD	108378	mess	736	1004b4	{color3}ミチル{color0}{n}「…ちがう。叔父さん。{end}	...No. My uncle's.
 m08_0302	MESS.MPD	10839c	mess	736	1004b8	{color3}ダイ{color0}{n}「ほら、ちゃんと読めよ。{end}	Here, go on and read it.
-m08_0303	MESS.MPD	1083c0	mess	736	1004bc	{color3}ミチル{color0}{n}「……………{end}	
+m08_0303	MESS.MPD	1083c0	mess	736	1004bc	{color3}ミチル{color0}{n}「……………{end}	...
 m08_0304	MESS.MPD	1083da	mess	736	1004c0	{color3}ダイ{color0}{n}「おい、待てよ！{end}	Hey, wait up!
 m08_0305	MESS.MPD	1083f6	mess	736	1004c4	{color3}ミチル{color0}{n}「……まだ、何か用？{end}	...What do you want now?
 m08_0306	MESS.MPD	108418	mess	736	1004c8	{color3}ダイ{color0}{n}「読めよ！{n}　大事なこと、書いてあったら{n}　どうすんだよ。{end}	Read it! What if there's something important in there?
-m08_0307	MESS.MPD	10845e	mess	736	1004cc	{color3}ミチル{color0}{n}「………{end}	
+m08_0307	MESS.MPD	10845e	mess	736	1004cc	{color3}ミチル{color0}{n}「………{end}	...
 m08_0308	MESS.MPD	108474	mess	736	1004d0	{color3}モエギ{color0}{n}「その方がいいわ。{n}　事情はよく知らないけど{n}　中身を見てからでもいいでしょ？{end}	You really should. I don't know the whole story, but you can decide after you've seen what's inside, can't you?
 m08_0309	MESS.MPD	1084d0	mess	736	1004d4	{color3}ミチル{color0}{n}「どうしてみんな{n}　わたしに構うの？{end}	Why does everyone fuss over me?
 m08_0310	MESS.MPD	108502	mess	736	1004d8	{color3}モエギ{color0}{n}「心配だからよ。{end}	Because we're worried about you.
@@ -320,7 +320,7 @@ m08_0311	MESS.MPD	108520	mess	736	1004dc	{color3}ミチル{color0}{n}「……�
 m08_0312	MESS.MPD	10853c	mess	736	1004e0	{color3}ダイ{color0}{n}「ほら、別に覗いたりしないから。{end}	Here. We're not gonna peek or anything.
 m08_0313	MESS.MPD	108568	mess	736	1004e4	{color3}クロ{color0}{n}「僕の時は{n}　さんざん邪魔しまくるクセに。{end}	And yet you never leave me in peace when I'm reading mine.
 m08_0314	MESS.MPD	10859e	mess	736	1004e8	{color3}ダイ{color0}{n}「お前が、いつまでも{n}　ニヤニヤしてるからだ。{end}	That's 'cause you sit there grinnin' over 'em forever.
-m08_0315	MESS.MPD	1085d8	mess	736	1004ec	{color3}ミチル{color0}{n}「……{end}	
+m08_0315	MESS.MPD	1085d8	mess	736	1004ec	{color3}ミチル{color0}{n}「……{end}	...
 m08_0316	MESS.MPD	1085ec	mess	736	1004f0	{color3}ダイ{color0}{n}「そういや、ミチルちゃんは{n}　両親の所には里帰りしないんだな。{end}	Come to think of it, Michiru-chan, you never go home to see your parents, huh?
 m08_0317	MESS.MPD	108636	mess	736	1004f4	{color3}モエギ{color0}{n}「ダイくん……{end}	Dai-kun...
 m08_0318	MESS.MPD	108652	mess	736	1004f8	{color3}ダイ{color0}{n}「いつも爺さんのトコだろ？{n}　たまには親元に{n}　帰ってやればどうだ？{end}	You always go to your grandpa's, right? Why not go see your folks once in a while?
@@ -338,7 +338,7 @@ m08_0329	MESS.MPD	108914	mess	736	100524	……わかったよ{n}何でも1人�
 m08_0330	MESS.MPD	108946	mess	736	100528	{color3}モエギ{color0}{n}「機嫌……なおして{n}　もらえなかったようですね。{end}	It seems you couldn't... cheer her up, then.
 m08_0331	MESS.MPD	108984	mess	736	10052c	{color3}ダイ{color0}{n}「オレ……{end}	I...
 m08_0332	MESS.MPD	10899a	mess	736	100530	{color3}クロ{color0}{n}「やめておけって。{n}　今のおまえじゃ{n}　余計に怒らせるだけだ。{end}	Don't. The way you are now, you'd only make her angrier.
-m08_0333	MESS.MPD	1089e4	mess	736	100534	{color3}ダイ{color0}{n}「…………{end}	
+m08_0333	MESS.MPD	1089e4	mess	736	100534	{color3}ダイ{color0}{n}「…………{end}	...
 m08_0334	MESS.MPD	1089fa	mess	736	100538	{color3}モエギ{color0}{n}「仕方ないわね……{n}　私が様子を見て{n}　話をしてみるわ。{end}	It can't be helped... I'll go see how she is and have a talk with her.
 m08_0335	MESS.MPD	108a40	mess	736	10053c	{color3}ミチル{color0}{n}「……わたし…最低……{n}{n}{n}{wait}{scroll}　嫌いな人だけじゃなく{scroll}　親切にしてくれる人にまで{scroll}　あんな言い方して……{scroll}{n}{wait}{scroll}　ごめんなさい……{scroll}　わたし、うまく気持ちを伝えられ{scroll}　ないから、いつも人を傷付けて{scroll}　しまうから……{n}{wait}{scroll}　しばらく{scroll}　そっとしておいて……{scroll}{scroll}{end}	...I'm... the worst... || It's not just the people I hate. I say those things even to people who are kind to me... || I'm sorry... I can't put my feelings into words, so I always end up hurting people... || Please leave me be for a while...
 m08_0336	MESS.MPD	108b52	mess	736	100540	{color3}ダイ{color0}{n}「じゃ、オレが…{end}	Then I'll...
@@ -348,14 +348,14 @@ m08_0339	MESS.MPD	108bce	mess	736	10054c	{color3}クロ{color0}{n}「大丈夫�
 m08_0340	MESS.MPD	108be8	mess	736	100550	{color3}モエギ{color0}{n}「…ダイくんの忍耐だけが{n}　問題でしょうね。{n}　真心はあるのだから。{end}	...Dai-kun's patience is the only thing I'd worry about. His heart is certainly in it.
 m08_0341	MESS.MPD	108c3a	mess	736	100554	{color3}クロ{color0}{n}「真心…ですか？{end}	His heart... you say?
 m08_0342	MESS.MPD	108c56	mess	736	100558	{color3}モエギ{color0}{n}「まだ、早いかしら？{end}	Is it a little too soon for you?
-m08_0343	MESS.MPD	108c78	mess	736	10055c	{color3}クロ{color0}{n}「？{end}	
+m08_0343	MESS.MPD	108c78	mess	736	10055c	{color3}クロ{color0}{n}「？{end}	Hm?
 m08_0344	MESS.MPD	108c88	mess	736	100560	{color3}ダイ{color0}{n}「オレ……{n}　ちょっと様子見てくる。{end}	I... I'm gonna go check on her.
 m08_0345	MESS.MPD	108cb8	mess	736	100564	{color3}クロ{color0}{n}「おまえじゃ、さらに{n}　怒らせちゃうだけだぞ。{end}	You'd only make her even angrier.
 m08_0346	MESS.MPD	108cf2	mess	736	100568	{color3}ダイ{color0}{n}「でも、放っとけないだろ？{end}	But I can't just leave her like that, can I?
 m08_0347	MESS.MPD	108d18	mess	736	10056c	{color3}モエギ{color0}{n}「…ダイくんの忍耐だけが{n}　問題でしょうね。{n}　真心はあるのだから。{end}	...Dai-kun's patience is the only thing I'd worry about. His heart is certainly in it.
 m08_0348	MESS.MPD	108d6a	mess	736	100570	{color3}クロ{color0}{n}「真心…ですか？{end}	His heart... you say?
 m08_0349	MESS.MPD	108d86	mess	736	100574	{color3}モエギ{color0}{n}「まだ、早いかしら？{end}	Is it a little too soon for you?
-m08_0350	MESS.MPD	108da8	mess	736	100578	{color3}クロ{color0}{n}「？{end}	
+m08_0350	MESS.MPD	108da8	mess	736	100578	{color3}クロ{color0}{n}「？{end}	Hm?
 m08_0351	MESS.MPD	108db8	mess	736	10057c	{color3}ユーリ{color0}{n}「……{NAME}さん{n}　ここの収支報告なんだけど……{end}	...{NAME}-san, about the income and expenses in this report...
 m08_0352	MESS.MPD	108df2	mess	736	100580	{color3}ユーリ{color0}{n}「あら？　ミチルさん{n}　どうかしたの？{end}	Oh? Is something the matter, Michiru-san?
 m08_0353	MESS.MPD	108e26	mess	736	100584	{color3}ミチル{color0}{n}「叔父から電話があって……{n}　祖父の体調が良くないらしいので{n}　様子を見に戻りたいんです。{end}	My uncle called... He says my grandfather isn't well, so I'd like to go home and see how he is.
@@ -391,11 +391,11 @@ m08_0381	MESS.MPD	109664	mess	736	1005f4	いや、こんな話は聞いてない
 m08_0382	MESS.MPD	1096c0	mess	736	1005f8	{color3}ミチル{color0}{n}「……本当なの？{end}	...Is that true?
 m08_0383	MESS.MPD	1096de	mess	736	1005fc	{color3}ミチルの叔父{color0}{n}「そうだ、彼は何も知らない。{n}　こうでもしないと{n}　会ってくれないと思ってな……{n}{wait}{scroll}　桜木さんという方に{scroll}　お願いしたんだ。{scroll}　{NAME}さんでしたね？{scroll}　娘がお世話になってます。{end}	It's true. He knows nothing about it. I didn't think you'd see us any other way... || So we asked a lady named Sakuragi-san for help. You're {NAME}-san, yes? Thank you for looking after our girl.
 m08_0384	MESS.MPD	1097a0	mess	736	100600	{color3}ミチルの叔母{color0}{n}「ミチルちゃん……{n}　私達の話を聞いて{n}　お願いだから……{end}	Michiru-chan... Listen to what we have to say. Please...
-m08_0385	MESS.MPD	1097ee	mess	736	100604	{color3}ミチル{color0}{n}「………………{end}	
+m08_0385	MESS.MPD	1097ee	mess	736	100604	{color3}ミチル{color0}{n}「………………{end}	...
 m08_0386	MESS.MPD	10980a	mess	736	100608	{color3}ミチル{color0}{n}「え？{n}　桜木さんが？{end}	Huh? Sakuragi-san did?
 m08_0387	MESS.MPD	10982e	mess	736	10060c	{color3}ミチルの叔父{color0}{n}「桜木さんに、この事を話して{n}　協力してもらったんだ。{n}{n}{wait}{scroll}　こうでもしないと{scroll}　お前は話を聞かないだろう？{scroll}　このままでは、ずっと平行線を{scroll}　たどるばかりだ。{end}	We told Sakuragi-san about this, and she agreed to help us. || You wouldn't have listened to us otherwise, would you? At this rate, we'd never have come to an understanding.
 m08_0388	MESS.MPD	1098e4	mess	736	100610	{color3}ミチルの叔母{color0}{n}「ミチルちゃん{n}　どうか、私たちの話を聞いて{n}　ちょうだい。{n}{wait}{scroll}　{NAME}さんも{scroll}　一緒に話を聞いて下さい。{scroll}　お願いします。{scroll}{end}	Michiru-chan, please, listen to what we have to say. || {NAME}-san, please stay and listen with her. We beg you.
-m08_0389	MESS.MPD	109974	mess	736	100614	{color3}ミチル{color0}{n}「……………{end}	
+m08_0389	MESS.MPD	109974	mess	736	100614	{color3}ミチル{color0}{n}「……………{end}	...
 m08_0390	MESS.MPD	10998e	mess	736	100618	{color3}ミチル{color0}{n}「バカ！！{end}	Stupid!!
 m08_0391	MESS.MPD	1099a6	mess	736	10061c	{color3}ミチルの叔母{color0}{n}「ミチルちゃん⁉{end}	Michiru-chan!?
 m08_0392	MESS.MPD	1099ca	mess	736	100620	{color3}ミチル{color0}{n}「……何だか私ってバカみたい。{n}　何でも、自分で思いこんで{n}　嫌なことばかり言って……{n}{wait}{scroll}　叔父さんも、叔母さんも{scroll}　ずっとわたしのことを心配して{scroll}　くれてたのに……{scroll}{end}	...I feel so stupid. I just assumed everything, and said nothing but awful things... || My uncle and my aunt were worried about me the whole time...
@@ -423,13 +423,13 @@ m08_0475	MESS.MPD	109ee2	mess	736	10076c	{color3}ミチル{color0}{n}「……�
 m08_0476	MESS.MPD	109efc	mess	736	100770	{color3}モトコ{color0}{n}「本当に大したことがなくて{n}　良かったわ。{n}{n}{wait}{scroll}　ね、{NAME}君。{scroll}{scroll}{scroll}{end}	I'm so glad it was nothing serious. || Right, {NAME}-kun?
 m08_0406	MESS.MPD	109f4e	mess	736	100658	{color3}ミチル{color0}{n}「……おはようございます。{end}	...Good morning.
 m08_0407	MESS.MPD	109f76	mess	736	10065c	{color3}モトコ{color0}{n}「ミチルさん、お爺さんは{n}　大丈夫だったの？{end}	Michiru-san, was your grandfather all right?
-m08_0408	MESS.MPD	109fb0	mess	736	100660	{color3}ミチル{color0}{n}「……………{end}	
+m08_0408	MESS.MPD	109fb0	mess	736	100660	{color3}ミチル{color0}{n}「……………{end}	...
 m08_0409	MESS.MPD	109fca	mess	736	100664	{color3}モトコ{color0}{n}「どうしたのかしら？{end}	I wonder what's wrong?
 m08_0410	MESS.MPD	109fec	mess	736	100668	{color3}ユーリ{color0}{n}「……私のした事が{n}　裏目に出ちゃったみたいね。{n}{n}{wait}{scroll}　うまく行くと思ったんだど……{scroll}{scroll}{scroll}{end}	...It looks like what I did backfired. || I thought it would work out so well...
 m08_0411	MESS.MPD	10a056	mess	736	10066c	{color3}ダイ{color0}{n}「…だろ？{n}　だから、そういう時は{n}　こっちがフォローする。{n}{wait}{scroll}　だから、気にしないで{scroll}　思うようにやっちまえば{scroll}　いいんだよ。{scroll}{end}	...See? So when that happens, we've got your back. || So don't worry about it. Just go ahead and do what you wanna do.
 m08_0412	MESS.MPD	10a0e6	mess	736	100670	{color3}ミチル{color0}{n}「……無責任な考え方よ。{n}　それ……{end}	...That's an irresponsible way to think...
 m08_0413	MESS.MPD	10a118	mess	736	100674	{color3}ダイ{color0}{n}「でも、助けを待つやつらは{n}　それぐらいのコトはして{n}　欲しいと思ってるさ。{end}	But the people waitin' for help sure want us to do at least that much.
-m08_0414	MESS.MPD	10a170	mess	736	100678	{color3}ミチル{color0}{n}「……{end}	
+m08_0414	MESS.MPD	10a170	mess	736	100678	{color3}ミチル{color0}{n}「……{end}	...
 m08_0415	MESS.MPD	10a184	mess	736	10067c	{color3}ダイ{color0}{n}「だからさ、あんまり考えずに{n}　やりたいことやってみろよ。{n}　サポートはこっちにまかせてさ。{end}	So don't think so hard, just try doing what you wanna do. Leave the support to us.
 m08_0416	MESS.MPD	10a1ec	mess	736	100680	{color3}ミチル{color0}{n}「……安うけあいは良くないんじゃ{n}　ない？{end}	...Isn't it bad to make promises so lightly?
 m08_0417	MESS.MPD	10a224	mess	736	100684	{color3}ダイ{color0}{n}「安くうけおっている{n}　つもりはないぜ。{n}{n}{wait}{scroll}　それくらいの事が{scroll}　できなきゃ{scroll}　人助けできないだろ？{scroll}　じゃあ、ちょっと来て見ろよ。{end}	I'm not makin' 'em lightly. || If I can't do that much, I can't save anybody, right? Here, c'mere a sec and I'll show ya.
@@ -491,7 +491,7 @@ m08_0481	MESS.MPD	10b006	mess	736	100784	{color3}ジーナ{color0}{n}「？{n}�
 m08_0482	MESS.MPD	10b034	mess	736	100788	{color3}チカ{color0}{n}「うん。{n}　“オフィラ・カーナ”って{n}　テログループを知ってる？{end}	Yup. Do you know a terrorist group called "Ofira Carna"?
 m08_0483	MESS.MPD	10b080	mess	736	10078c	{color3}ジーナ{color0}{n}「カーナ⁉{n}{end}	Carna!?
 m08_0484	MESS.MPD	10b09a	mess	736	100790	{color3}チカ{color0}{n}「ん～、詳しいことは{n}　ハシちゃんが調べてたヨ{n}{end}	Ummm, Hashi-chan was looking into the details!
-m08_0485	MESS.MPD	10b0d6	mess	736	100794	{color3}ジーナ{color0}{n}「…………{n}{end}	
+m08_0485	MESS.MPD	10b0d6	mess	736	100794	{color3}ジーナ{color0}{n}「…………{n}{end}	...
 m08_0486	MESS.MPD	10b0f0	mess	736	100798	{color3}チカ{color0}{n}「あ、あれ？{n}　ジーナちゃん？{n}{end}	H-huh? Jeena-chan?
 m08_0487	MESS.MPD	10b11c	mess	736	10079c	{color3}チカ{color0}{n}「…ジーナちゃん、血相変えて{n}　どうしちゃったのかな？{n}{n}{wait}{scroll}　これじゃ、ジーナちゃんの{scroll}　おいしいハーブティーは{scroll}　おあずけだネ。{scroll}{n}{wait}{scroll}　{NAME}はんちょ。{scroll}　チカちゃんの　とっときの{scroll}　オヤツだけでも食べよっか？{scroll}{end}	...Jeena-chan went all pale. What's wrong with her? || Guess we'll have to wait for Jeena-chan's yummy herbal tea. || {NAME}-Chiefy, wanna at least have Chika-chan's super-special snacks?
 m08_0488	MESS.MPD	10b1fe	mess	736	1007a0	{color3}ジーナ{color0}{n}「あっ⁉{n}{end}	Ah!?
@@ -568,7 +568,7 @@ m08_0558	MESS.MPD	10c922	mess	736	1008b8	{color3}ジーナ{color0}{n}『答え�
 m08_0559	MESS.MPD	10c976	mess	736	1008bc	{color3}イヴリー{color0}{n}『では、お前はなんだ？{n}　GEOなどという子供の遊びに{n}　首を突っ込んで正しいとでも？{n}{wait}{scroll}　まあ、オマエらしい仕事かもな。{scroll}　寄せ集めの人材と装備に加え{scroll}　冗談のようなロボット。{scroll}　まるで子供のオモチャだ。{n}{wait}{scroll}　タテマエは立派だが、結局は{scroll}　何の役にもたたない。{scroll}　オマエの理想そのものだ。{scroll}{end}	And what does that make you? You dabble in that children's game called G.E.O., and you think you're in the right? || Well, perhaps the job suits you. A ragtag crew with ragtag gear, and a robot that looks like a joke. Nothing but a child's toy. || It puts up a noble front, but in the end, it's good for nothing. The very image of your ideals.
 m08_0560	MESS.MPD	10caae	mess	736+4e04	1008c0	{color3}ジーナ{color0}{n}『多くの人を犠牲にしてまで{n}　過去の惨劇を精算させるつもり？{n}{n}{wait}{scroll}　あの人は、もう十分に罪を{scroll}　あがなったわ。{scroll}　あなたのしている事は昔の……{scroll}{end}	Would you sacrifice all those people just to settle the score for a past tragedy? || That person has already done more than enough to atone. What you're doing is just like the old...
 m08_0561	MESS.MPD	10cb4e	mess	736	1008c4	{color3}イヴリー{color0}{n}『ジーナ！！{n}{end}	Jeena!!
-m08_0562	MESS.MPD	10cb6c	mess	736	1008c8	{color3}イヴリー{color0}{n}『お前に肩入れしていたせいで{n}　エイルは……{n}　その代償、安くはない。{n}{wait}{scroll}　せめて、お前が組織の人間に{scroll}　なればと思ったが……{scroll}{scroll}{n}{wait}{scroll}　次に会うときは、敵同士だぞ。{scroll}{scroll}{scroll}{end}	Because I kept taking your side, Eir was... There's a steep price to pay for that. || I'd hoped that you, at least, would become one of us... || The next time we meet, we'll be enemies.
+m08_0562	MESS.MPD	10cb6c	mess	736	1008c8	{color3}イヴリー{color0}{n}『お前に肩入れしていたせいで{n}　エイルは……{n}　その代償、安くはない。{n}{wait}{scroll}　せめて、お前が組織の人間に{scroll}　なればと思ったが……{scroll}{scroll}{n}{wait}{scroll}　次に会うときは、敵同士だぞ。{scroll}{scroll}{scroll}{end}	Taking your side... That's why Eir... There's a steep price to pay for that. || I'd hoped that you, at least, would become one of us... || The next time we meet, we'll be enemies.
 m08_0563	MESS.MPD	10cc2a	mess	736	1008cc	{color3}ジーナ{color0}{n}『私は……{n}　私は違う方法を探しているの。{n}　暴力に頼らない方法を。{end}	I... I'm looking for a different way. A way that doesn't rely on violence.
 m08_0564	MESS.MPD	10cc7c	mess	736	1008d0	{color3}イヴリー{color0}{n}『まだ言うか⁉{n}　くだらん戯言を！！{n}{n}{wait}{scroll}　この世界には革命が必要だ。{scroll}　いくら理想を掲げても{scroll}　それを実現する力がなければ{scroll}　夢物語にすぎない！{n}{wait}{scroll}　ジーナ、お前の考えは優しさ{scroll}　ではないぞ。{scroll}　単なる甘い理想だ！{scroll}{end}	Still at it!? Enough of your worthless drivel!! || This world needs a revolution. Hold up all the ideals you like, but without the power to make them real, they're nothing but a pipe dream! || Jeena, those ideas of yours aren't kindness. They're just naive ideals!
 m08_0565	MESS.MPD	10cd6a	mess	736	1008d4	{color3}ハルカ{color0}{n}「もうやめて！！{n}{end}	Please, stop it!!
@@ -649,7 +649,7 @@ m08_0639	MESS.MPD	10e6ec	mess	736	1009fc	{color3}モトコ{color0}{n}「ごく�
 m08_0640	MESS.MPD	10e720	mess	736	100a00	{color3}ジーナ{color0}{n}「え、ええ。{n}　{NAME}班長{n}　少し、お時間いいですか？{end}	Y-yes. Chief {NAME}, do you have a little time?
 m08_0641	MESS.MPD	10e760	mess	736	100a04	ああ、かまわないが……{n}悪いが、また今度にしてくれ{n}{keep}	Sure, I don't mind... / Sorry, make it another time
 m08_0642	MESS.MPD	10e796	mess	736	100a08	{color3}ジーナ{color0}{n}「じゃあ…{n}　どこか、ゆっくりできる場所で…{n}{end}	Then... somewhere we can take our time...
-m08_0643	MESS.MPD	10e7d2	mess	736	100a0c	{color3}ジーナ{color0}{n}「急にスミマセン。{n}　でも、こんなこと話せそうな人は{n}　{NAME}班長しかいないので。{n}{wait}{scroll}　しばらく前から思っていたんです。{scroll}　GEOが、大きくなるほど{scroll}　だんだん自由を失って行きそうで…{scroll}{n}{wait}{scroll}　もしも、本社と合併したり{scroll}　大きな企業の下に入ったなら{scroll}　親会社の意向に従わなくては{scroll}　ならなくなりますよね。{n}{wait}{scroll}　…かと言って、設備や装備に{scroll}　多額の資金が必要になる組織が{scroll}　募金や寄付金に{scroll}　頼るわけにはいきません。{n}{wait}{scroll}　どうしても{scroll}　資金力のある大きな組織の{scroll}　バックアップが必要…{scroll}{n}{wait}{scroll}　……イヴリーが、GEOのことを{scroll}　砂上の楼閣だと言っていました。{scroll}{scroll}{n}{wait}{scroll}　善意と金は対立する存在。{scroll}　お金を得れば、善意もギマンに{scroll}　変わってしまうのだと。{scroll}{n}{wait}{scroll}　そんなこと、ありませんよね？{scroll}　GEOは…みんなの幸せのために{scroll}　働くのですよネ？{scroll}{n}{wait}{scroll}　…そう、あろうとしている{scroll}　組織ですよネ？{scroll}{scroll}{n}{wait}{scroll}　…夢物語でもかまわない。{scroll}　人を助け、愛する仕事を続け{scroll}　それを誇りに思いたい…{scroll}{n}{wait}{scroll}　だから、GEOが理想を持たない{scroll}　利益重視の会社になってしまって{scroll}　欲しくない。{scroll}{n}{wait}{scroll}　そうなってしまったら{scroll}　イヴリーに、何も言えなくなって{scroll}　しまいそうで…{scroll}{end}	I am sorry this is so sudden. But you are the only one I can talk to about this, Chief {NAME}. || I have been thinking about it for some time. The bigger G.E.O. grows, the more I fear it will lose its freedom... || If we were to merge with Head Office, or come under some big corporation, we would have to follow the wishes of the parent company, yes? || ...And yet, an organization that needs so much money for its facilities and equipment cannot rely on collections and donations. || We have to have the backing of a big organization with the funds... || ...Evely said that G.E.O. is a castle built on sand. || She said that goodwill and money are opposed to each other. That once you gain money, even goodwill turns into deceit. || That isn't true, is it? G.E.O. works... for everyone's happiness, doesn't it? || ...At least, that's what G.E.O. is trying to do, isn't it? || ...I don't care if it's only a dream. I want to keep helping people, to go on doing the work I love and take pride in it... || So I don't want G.E.O. to become a company with no ideals, one that only cares about profit. || If that happened, I feel I'd have nothing left to say to Evely...
+m08_0643	MESS.MPD	10e7d2	mess	736	100a0c	{color3}ジーナ{color0}{n}「急にスミマセン。{n}　でも、こんなこと話せそうな人は{n}　{NAME}班長しかいないので。{n}{wait}{scroll}　しばらく前から思っていたんです。{scroll}　GEOが、大きくなるほど{scroll}　だんだん自由を失って行きそうで…{scroll}{n}{wait}{scroll}　もしも、本社と合併したり{scroll}　大きな企業の下に入ったなら{scroll}　親会社の意向に従わなくては{scroll}　ならなくなりますよね。{n}{wait}{scroll}　…かと言って、設備や装備に{scroll}　多額の資金が必要になる組織が{scroll}　募金や寄付金に{scroll}　頼るわけにはいきません。{n}{wait}{scroll}　どうしても{scroll}　資金力のある大きな組織の{scroll}　バックアップが必要…{scroll}{n}{wait}{scroll}　……イヴリーが、GEOのことを{scroll}　砂上の楼閣だと言っていました。{scroll}{scroll}{n}{wait}{scroll}　善意と金は対立する存在。{scroll}　お金を得れば、善意もギマンに{scroll}　変わってしまうのだと。{scroll}{n}{wait}{scroll}　そんなこと、ありませんよね？{scroll}　GEOは…みんなの幸せのために{scroll}　働くのですよネ？{scroll}{n}{wait}{scroll}　…そう、あろうとしている{scroll}　組織ですよネ？{scroll}{scroll}{n}{wait}{scroll}　…夢物語でもかまわない。{scroll}　人を助け、愛する仕事を続け{scroll}　それを誇りに思いたい…{scroll}{n}{wait}{scroll}　だから、GEOが理想を持たない{scroll}　利益重視の会社になってしまって{scroll}　欲しくない。{scroll}{n}{wait}{scroll}　そうなってしまったら{scroll}　イヴリーに、何も言えなくなって{scroll}　しまいそうで…{scroll}{end}	I am sorry this is so sudden. But you are the only one I can talk to about this, Chief {NAME}. || I have been thinking about it for some time. The bigger G.E.O. grows, the more I fear it will lose its freedom... || If we were to merge with Head Office, or come under some big corporation, we would have to follow the wishes of the parent company, yes? || ...And yet, an organization that needs so much money for its facilities and equipment cannot rely on collections and donations. || We have to have the backing of a big organization with the funds... || ...Evely said that G.E.O. is a castle built on sand. || She said that goodwill and money are opposed to each other. That once you gain money, even goodwill turns into deceit. || That isn't true, is it? G.E.O. works... for everyone's happiness, doesn't it? || ...At least, that's what G.E.O. is trying to do, isn't it? || ...I don't care if it's a pipe dream. I want to keep helping people, to go on doing the work I love and take pride in it... || So I don't want G.E.O. to become a company with no ideals, one that only cares about profit. || If that happened, I feel I'd have nothing left to say to Evely...
 m08_0644	MESS.MPD	10ec06	mess	736	100a10	{color3}ジーナ{color0}{n}「……ありがとう、{NAME}班長。{n}{n}{n}{wait}{scroll}　このコトが{scroll}　ずっと胸の奥に詰まっていて{scroll}　苦しかった……{scroll}{n}{wait}{scroll}　聞いてもらえて{scroll}　少しだけ楽になった気がしマス。{scroll}{scroll}{n}{wait}{scroll}　こんなグチを言えるのは{scroll}　{NAME}班長だけかも{scroll}　知れませんネ…{scroll}{n}{wait}{scroll}　スミマセン。{scroll}　長話に付き合わせてしまって。{scroll}　仕事に戻りマス。{scroll}{end}	...Thank you, Chief {NAME}. || This has been stuck deep in my heart all this time, and it hurt... || Now that you have listened to me, I feel a little better. || You may be the only one I can grumble to like this, Chief {NAME}... || I am sorry to have kept you with such a long talk. I will go back to work.
 m08_0645	MESS.MPD	10ed40	mess	736	100a14	{color3}ジーナ{color0}{n}「そうですか……{n}　どうもスミマセンでした。{n}{end}	I see... I am very sorry to have bothered you.
 m08_1996	MESS.MPD	10ed7c	mess	736	101f30	　{n}{end}	

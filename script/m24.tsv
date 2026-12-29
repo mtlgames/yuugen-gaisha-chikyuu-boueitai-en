@@ -24,11 +24,11 @@ m24_0173	MESS.MPD	3029e2	mess	746	3002b4	{color3}キク{color0}{n}「いえ、�
 m24_0174	MESS.MPD	302a24	mess	746	3002b8	{color3}中田{color0}{n}「そうですか。{n}　現地ではすでに{n}　警官隊が周囲を警戒してます。{page}　へたな騒ぎにはならないと{n}　思いますが{n}　万が一のときは{n}　何とかしましょう。{page}　それから……{n}{end}	Is that so? The police already have the area around the site under guard. || I don't expect any foolish disturbance, but should the worst happen, we'll do something about it. || One more thing...
 m24_0175	MESS.MPD	302ad4	mess	746	3002bc	{color3}キク{color0}{n}「まだ、なにか？{n}{end}	There's more?
 m24_0176	MESS.MPD	302af2	mess	746	3002c0	{color3}中田{color0}{n}「もしも、ですが……{page}　反対派グループが{n}　暴動を起こしてしまったら{n}　{color3}渡られる前に{n}　橋を爆破してください。{color0}{end}	This is purely hypothetical, but... || Should the protest group start a riot, {color3}please blow up the bridge before they can cross it.{color0}
-m24_0177	MESS.MPD	302b70	mess	746	3002c4	{color3}キク{color0}{n}「⁉{n}{end}	
+m24_0177	MESS.MPD	302b70	mess	746	3002c4	{color3}キク{color0}{n}「⁉{n}{end}	!?
 m24_0178	MESS.MPD	302b82	mess	746	3002c8	{color3}中田{color0}{n}「もともと、あの橋は{n}　昭和初期に作られた古い橋で{n}　取り壊しが決定していました。{page}　ですが、ゴミ処理場建設のため{n}　取り壊しを延期していたもの{n}　なのです。{page}　しかし{n}　これだけの騒ぎになっている以上{n}　大きな被害が出る前に{n}　爆破してしまうのが得策だと。{page}　それが上の判断です。{n}　ご理解いただけますか？{n}{end}	That bridge is an old one, built in the early Showa era. Its demolition had already been decided. || It was only postponed because of the waste plant construction. || However, now that things have gotten this far out of hand, it would be wisest to blow it up before there's any serious damage. || That is what my superiors have decided. I trust you understand?
 m24_0179	MESS.MPD	302cc4	mess	746	3002cc	{color3}キク{color0}{n}「わかりました。{n}{end}	Understood.
 m24_0180	MESS.MPD	302ce2	mess	746	3002d0	{color3}中田{color0}{n}「では、万が一のときは{n}　お願いします。{page}　橋は、支点となる二ヶ所を{n}　破壊すれば壊せます。{page}　{color3}爆弾{color0}のような物があれば{n}　問題なく壊せるでしょう。{n}　それでは。{n}{end}	Then, should the worst happen, we're counting on you. || The bridge will come down if you destroy its two support points. || Something like a {color3}bomb{color0} should do it without any trouble. Good day.
-m24_0181	MESS.MPD	302d94	mess	746	3002d4	{color3}キク{color0}{n}「……………{n}{end}	
+m24_0181	MESS.MPD	302d94	mess	746	3002d4	{color3}キク{color0}{n}「……………{n}{end}	...
 m24_0182	MESS.MPD	302dae	mess	746	3002d8	{color3}チカ{color0}{n}「切れちゃいました。{n}　結局、何が言いたかったんだろ？{n}{end}	He hung up. Sooo, what was he trying to say, anyway?
 m24_0183	MESS.MPD	302df2	mess	746	3002dc	{color3}リュウ{color0}{n}「信用されてないって事だよ。{page}　相手の要求だからGEOが{n}　呼ばれただけで{n}　事件を解決してもらおうとは{n}　考えてないのさ。{end}	That they don't trust us. || G.E.O. only got called in because the protesters demanded it. Nobody's expecting us to actually solve this.
 m24_0184	MESS.MPD	302e7c	mess	746	3002e0	{color3}タカ{color0}{n}「まだまだ我々は{n}　信用されてないんですな。{page}　私には{n}　全て警察に任せておけ{n}　と聞こえましたが。{n}{end}	So we have yet to earn their trust. || To my ears, it sounded like "leave everything to the police."
@@ -750,7 +750,7 @@ m24_0898	MESS.MPD	30f55a	mess	746	300e08	{color3}ジーナ{color0}{n}「では�
 m24_0899	MESS.MPD	30f580	mess	746	300e0c	{color3}アオイ{color0}{n}「はい。{n}{end}	I will.
 m24_0900	MESS.MPD	30f598	mess	746	300e10	{color3}キク{color0}{n}「ここは相手の要求通り{n}　ジーナにやってもらおう。{page}　アオイの申し出はうれしいが{n}　そういう事だ。{n}{end}	We'll do as they demand and have Jeena handle it. || Aoi, I appreciate the offer, but that's how it is.
 m24_0901	MESS.MPD	30f608	mess	746	300e14	{color3}アオイ{color0}{n}「はい、わかりました。{n}{end}	Yes, understood.
-m24_0902	MESS.MPD	30f62e	mess	746	300e18	{color3}ジーナ{color0}{n}「アオイさんの分も{n}　頑張ってきマス。{n}{end}	I will go and do my best for both of us, Aoi-san.
+m24_0902	MESS.MPD	30f62e	mess	746	300e18	{color3}ジーナ{color0}{n}「アオイさんの分も{n}　頑張ってきマス。{n}{end}	I will do my best for both of us, Aoi-san.
 m24_0903	MESS.MPD	30f664	mess	746	300e1c	{color3}キク{color0}{n}「よし、説得するアイドルの{n}　分担は決まった。{page}　今回は、マスコミが大勢{n}　駆けつけて来ているそうだ。{n}　ぜひ説得に成功させて欲しい。{n}{end}	All right, we've settled which idol does the persuading. || I hear a whole crowd of reporters has rushed to the scene this time. I really want this to succeed.
 m24_0904	MESS.MPD	30f6f8	mess	746	300e20	{color3}ハルカ{color0}{n}「えっ⁉{n}　そ、そうなんですか？{page}　どうしよう……{n}{end}	What!? R-really? || Oh, what should I do...
 m24_0905	MESS.MPD	30f73a	mess	746	300e24	{color3}ミキ{color0}{n}「ええっ⁉{n}　そんな話、聞いてないよ～っ！{n}{end}	Whaaat!? Nobody told me about thaaat!
@@ -888,7 +888,7 @@ m24_1033	MESS.MPD	31182c	mess	746	301024	{color3}ミキ{color0}{n}「ハルカ�
 m24_1034	MESS.MPD	311882	mess	746	301028	{color3}ジーナ{color0}{n}「ハルカさん{n}　落ち着いて自分のペースで{n}　話しましょう。{end}	Haruka-san, stay calm and talk at your own pace, yes?
 m24_1035	MESS.MPD	3118ca	mess	746	30102c	{color3}アオイ{color0}{n}「ハルカさん{n}　深呼吸して、落ち着いて話すと{n}　いいですよ。{end}	Haruka-san, it would help to take a deep breath and speak calmly.
 m24_1036	MESS.MPD	311914	mess	746	301030	{color3}ハルカ{color0}{n}「ご、ごめんなさい。{n}{end}	I-I'm sorry.
-m24_1426	MESS.MPD	311938	mess	746	301648	{color3}反対派{color0}{n}「？？？{n}{end}	
+m24_1426	MESS.MPD	311938	mess	746	301648	{color3}反対派{color0}{n}「？？？{n}{end}	???
 m24_1037	MESS.MPD	311950	mess	746	301034	{color3}ハルカ{color0}{n}「こちらは{n}　GEOアイドル班の橋口です。{page}　事情は、うかがっています。{n}　しかし、これだけの大きな騒ぎを{n}　起こすほどの原因は{n}　いったい何なのですか？{page}　あなた方の{n}　言い分を聞かせてください。{n}{end}	This is Hashiguchi of the G.E.O. Idol Squad. || We've been briefed on the situation. But what could possibly be the cause of such a big commotion? || Please, let us hear your side of it.
 m24_1038	MESS.MPD	311a26	mess	746	301038	{color3}反対派{color0}{n}「オレ達は、住民を代表して{n}　ゴミ処理場の建設に{n}　反対しているんだ！{page}　地域住人の反対を押し切って{n}　数十年前は、北の工場地帯！{n}　それで今回はゴミ処理場だ！{page}　もう{n}　連中の好き勝手にはさせねえぜ！{n}　オレ達の町はオレ達が守るんだ！{n}{end}	We speak for the people who live here, and we're against building that waste plant! || Decades back, they ignored the locals and built the factory district up north! And now it's a waste plant! || We won't let them do as they please anymore! We'll protect our town ourselves!
 m24_1039	MESS.MPD	311b22	mess	746	30103c	{color3}キク{color0}{n}「では、少し前進させるぞ。{n}{end}	All right, moving it forward a little.
@@ -909,7 +909,7 @@ m24_1053	MESS.MPD	311fa0	mess	746	301074	{color3}リュウ{color0}{n}「これ�
 m24_1054	MESS.MPD	311fe0	mess	746	301078	{color3}キク{color0}{n}「これ以上はムリです。{n}　反対派グループが暴走します。{n}{end}	We can go no farther. The protest group will run out of control.
 m24_1055	MESS.MPD	312024	mess	746	30107c	そんな事をして何になると言うの{n}もう和解できないのでしょうか？{n}一号機、前へ！！{n}{keep}	What good will doing that do? / Can't we make peace anymore? / Unit 1, forward!!
 m24_1056	MESS.MPD	312078	mess	746	301080	{color3}ハルカ{color0}{n}「そんな事をして{n}　いったい何になると言うの⁉{page}　こんな所で妨害行為をしても{n}　それで、ゴミ処理場建設が{n}　取りやめになるワケじゃない。{page}　そんな事をしても{n}　自分を苦しめるだけです。{page}　今ならまだ取り返しがつきます。{n}　無益な争いはやめて{n}　今すぐ、引き上げてください。{n}{end}	What good do you think doing that will do!? || Obstructing things in a place like this won't get the waste plant called off. || You'll only make yourselves suffer. || It's still not too late to undo this. Please stop this pointless fighting and withdraw right now.
-m24_1057	MESS.MPD	312198	mess	746	301084	{color3}反対派{color0}{n}「……………{n}{end}	
+m24_1057	MESS.MPD	312198	mess	746	301084	{color3}反対派{color0}{n}「……………{n}{end}	...
 m24_1058	MESS.MPD	3121b4	mess	746	301088	{color3}ハルカ{color0}{n}「もう和解する事は{n}　できないのですか？{page}　話し合いで解決できれば{n}　誰も傷つきません。{page}　とりあえず、お互いもう一度{n}　別の場で話し合えないですか？{n}{end}	Isn't it possible for us to make peace anymore? || If we can settle this by talking, no one will get hurt. || For now, couldn't we both talk it over once more, somewhere else?
 m24_1059	MESS.MPD	31225a	mess	746	30108c	{color3}反対派{color0}{n}「話し合いなら、さんざんしたさ！{page}　どうせ、お前達の都合で{n}　決めちまうんだろ⁉{n}　何も変わらねぇよ！！{n}{end}	We've done plenty of talking! || You'll just decide it to suit yourselves anyway, right!? Nothing ever changes!!
 m24_1060	MESS.MPD	3122d2	mess	746	301090	{color3}反対派{color0}{n}「来るなって言ってるだろがー！！{n}　やっちまえ！！！{n}{end}	I said don't come any closer!! Get 'em!!!
@@ -1052,7 +1052,7 @@ m24_1196	MESS.MPD	315866	mess	746	3012b0	{color3}反対派{color0}{n}「当然�
 m24_1197	MESS.MPD	3158ba	mess	746	3012b4	{color3}ジーナ{color0}{n}「もう分かり合えないのですカ？{page}　話し合いはできないですカ？{page}　もう一度だけ……{n}{end}	Can we never understand each other? || Can we not talk? || Just once more...
 m24_1198	MESS.MPD	31591a	mess	746	3012b8	{color3}反対派{color0}{n}「話し合いなら、さんざんしたさ！{n}　オレ達にはオレ達のやり方が{n}　あるんだ！！{end}	We've talked till we were blue in the face! We've got our own way of doing things!!
 m24_1199	MESS.MPD	315976	mess	746	3012bc	{color3}反対派{color0}{n}「来るなって言ってるだろがー！！{n}　やっちまえ！！！{n}{end}	I said don't come any closer!! Get 'em!!!
-m24_1200	MESS.MPD	3159ba	mess	746	3012c0	{color3}ジーナ{color0}{n}「………{n}{end}	
+m24_1200	MESS.MPD	3159ba	mess	746	3012c0	{color3}ジーナ{color0}{n}「………{n}{end}	...
 m24_1201	MESS.MPD	3159d2	mess	746	3012c4	{color3}キク{color0}{n}「どうした？{n}　なにがあった。{n}{end}	What's wrong? What happened?
 m24_1202	MESS.MPD	3159fe	mess	746	3012c8	{color3}リュウ{color0}{n}「どうしたんだ{n}　なにかあったのか？{n}{end}	What's up? Something happen?
 m24_1203	MESS.MPD	315a32	mess	746	3012cc	{color3}タカ{color0}{n}「どうしたんですか？{n}　いったい何がおきたんです？{n}{end}	What is the matter? What in the world has happened?
@@ -1286,7 +1286,7 @@ m24_1997	MESS.MPD	31a68e	mess	746	301f34	えらー、004{n}{end}	Error, 004
 m24_1998	MESS.MPD	31a6a0	mess	746	301f38	えらー、005{n}{end}	Error, 005
 m24_1999	MESS.MPD	31a6b2	mess	746	301f3c	えらー、006{n}{end}	Error, 006
 m24_2000	MESS.MPD	31a6c4	mess	746	301f40	エラーです。{n}{end}	This is an error.
-m24_1900	MESS.MPD	31a6d4	mess	746	301db0	{page}　埼玉のはずれの工場跡地にて{n}ゴミ処理工場の建設に反対する{n}グループが座り込みを始めた。{n}　警察からの要請により、反対派{n}グループが要求していると言う{n}{color3}アイドルを出撃させなくてはなら{n}ない。{color0}{n}　{color3}第1部隊は先行して一号機で{n}出撃。{color0}第2、第3部隊は、その後{n}に続くものとする。{n}{end}	A group opposed to building a waste plant has begun a sit-in at an old factory site on the edge of Saitama. || At the request of the police, {color3}we must deploy the idols{color0} the protest group is said to be demanding. || {color3}Squad 1 will go ahead with Unit 1.{color0} Squad 2 and Squad 3 will follow.
+m24_1900	MESS.MPD	31a6d4	mess	746	301db0	{page}　埼玉のはずれの工場跡地にて{n}ゴミ処理工場の建設に反対する{n}グループが座り込みを始めた。{n}　警察からの要請により、反対派{n}グループが要求していると言う{n}{color3}アイドルを出撃させなくてはなら{n}ない。{color0}{n}　{color3}第1部隊は先行して一号機で{n}出撃。{color0}第2、第3部隊は、その後{n}に続くものとする。{n}{end}	A group opposed to building a waste plant has begun a sit-in at an old factory site on the edge of Saitama. || At the request of the police, {color3}we must deploy an idol{color0}, as the protest group is said to be demanding. || {color3}Squad 1 will go ahead with Unit 1.{color0} Squad 2 and Squad 3 will follow.
 m24_1700	MESS.MPD	31a7f2	mess	746	301a90	{color3}ハルカ{color0}{n}「目標地点に到着しました。{n}　私が説得をしていいのですね？{n}{end}	We've arrived at the target point. I'm the one who should persuade them, right?
 m24_1701	MESS.MPD	31a83c	mess	746	301a94	{color3}中田{color0}{n}「お待ちしてました。{n}　さっそくですが、お願いします。{n}{end}	We have been expecting you. I know this is sudden, but please begin.
 m24_1702	MESS.MPD	31a880	mess	746	301a98	{color3}キク{color0}{n}「と、言うことだ。{n}　さっそく始めてくれ。{n}{end}	Well, you heard him. Start right away.
@@ -1320,7 +1320,7 @@ m24_1731	MESS.MPD	31af4e	mess	746	301b0c	{color3}ミキ{color0}{n}「時間稼�
 m24_1732	MESS.MPD	31afae	mess	746	301b10	{color3}ジーナ{color0}{n}「時間稼ぎですカ……{n}　もう少し待ってもらえるよう{n}　話すしかないデスネ。{end}	To buy time... I can only talk to them and ask them to wait a little longer, yes?
 m24_1733	MESS.MPD	31b006	mess	746	301b14	{color3}アオイ{color0}{n}「時間稼ぎとは言っても{n}　無駄な、おしゃべりはできない{n}　でしょうね。{page}　しばらく待ってもらうよう{n}　話してみましょう。{n}{end}	Even if it is to buy time, I doubt I can manage idle chatter. || I will try asking them to wait for a while.
 m24_1734	MESS.MPD	31b08e	mess	746	301b18	{color3}キク{color0}{n}「説得を行うアイドルは{n}　作戦ポイント1に向かってくれ。{page}　残りの者は、爆弾の設置を行う{n}　次の場所だ。{n}{end}	The idol doing the persuading, head for Operation Point 1. || Everyone else, on to the next spot to plant the bombs.
-m24_1735	MESS.MPD	31b104	mess	746	301b1c	{color3}キク{color0}{n}「犯人を捕獲するには{n}　ある程度、打撃を加えなくては{n}　ダメだ！{page}　{color3}M16ゴム弾{color0}もしくは{n}　{color3}対戦車ねずみ取り{color0}を使って{n}　機動力を下げてから、捕獲して{n}　くれ！{end}	To capture the culprits, you have to hit them a bit first! || Use {color3}M16 rubber rounds{color0} or a {color3}Tank Mousetrap{color0} to slow them down, then capture them!
+m24_1735	MESS.MPD	31b104	mess	746	301b1c	{color3}キク{color0}{n}「犯人を捕獲するには{n}　ある程度、打撃を加えなくては{n}　ダメだ！{page}　{color3}M16ゴム弾{color0}もしくは{n}　{color3}対戦車ねずみ取り{color0}を使って{n}　機動力を下げてから、捕獲して{n}　くれ！{end}	To capture the culprits, you have to hit them a bit first! || Use {color3}M16 rubber rounds{color0} or an {color3}Anti-Tank mouse-Nabber{color0} to slow them down, then capture them!
 m24_1736	MESS.MPD	31b1b6	mess	746	301b20	『チクショウ！{n}　はなせ！！』{n}{end}	"Damn it! Lemme go!!"
 m24_1737	MESS.MPD	31b1d8	mess	746	301b24	反対派グループを1人捕獲した{n}{end}	Captured 1 protester
 m24_1738	MESS.MPD	31b1f8	mess	746	301b28	『{color3}ハルカ{color0}を作戦ポイント1に{n}　　　　　　　　向かわせろ！！』{n}{end}	"Send {color3}Haruka{color0} to / Operation Point 1!!"

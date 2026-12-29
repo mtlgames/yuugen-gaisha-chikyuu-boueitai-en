@@ -261,9 +261,9 @@ m09_0240	MESS.MPD	127058	mess	744	1203c0	{color3}ミキ{color0}{n}「そう？�
 m09_0808	MESS.MPD	1270a4	mess	744	120ca0	{color3}ミキ{color0}{n}「あたしも{n}　竿借りて……{n}{end}	Maybe I'll borrow a rod, too...
 m09_0241	MESS.MPD	1270cc	mess	744	1203c4	{color3}ジーナ{color0}{n}「静かにっ！{n}{end}	Quiet!
 m09_0242	MESS.MPD	1270e8	mess	744	1203c8	{color3}ジーナ{color0}{n}「…来てます……{n}{end}	...I feel a nibble...
-m09_0809	MESS.MPD	127108	mess	744	120ca4	{color3}ジーナ{color0}{n}「……………{n}{end}	
+m09_0809	MESS.MPD	127108	mess	744	120ca4	{color3}ジーナ{color0}{n}「……………{n}{end}	...
 m09_0810	MESS.MPD	127124	mess	744	120ca8	{color3}ジーナ{color0}{n}「ここっ！{n}{end}	Now!
-m09_0243	MESS.MPD	12713e	mess	744	1203cc	{color3}ジーナ{color0}{n}「Hit！{n}{end}	
+m09_0243	MESS.MPD	12713e	mess	744	1203cc	{color3}ジーナ{color0}{n}「Hit！{n}{end}	Fish on!
 m09_0244	MESS.MPD	127158	mess	744	1203d0	{color3}ミキ{color0}{n}「うわっ、大き～い！{n}{end}	Whoa, it's huuuge!
 m09_0245	MESS.MPD	12717a	mess	744	1203d4	{color3}ジーナ{color0}{n}「まだまだ{n}　勝負はここからですヨ！{n}{end}	Not yet! The real fight starts here!
 m09_0246	MESS.MPD	1271ae	mess	744	1203d8	{color3}ミキ{color0}{n}「すっごーい！　{n}　がんばれ、ジーナ！{n}{end}	Amaaazing! Go for it, Jeena!
@@ -357,7 +357,7 @@ m09_0332	MESS.MPD	128f6a	mess	744	120530	{color3}ミチル{color0}{n}「失礼�
 m09_0333	MESS.MPD	128f86	mess	744	120534	{color3}ダイ{color0}{n}「おい…、送ってくよ。{n}{end}	Hey... I'll walk ya home.
 m09_0334	MESS.MPD	128faa	mess	744	120538	{color3}リュウ{color0}{n}「……ほお{n}　めずらしいな。{end}	...Well, well. That's a rare sight.
 m09_0335	MESS.MPD	128fd4	mess	744	12053c	{color3}ジーナ{color0}{n}「そうですか。{n}{n}{n}{wait}{scroll}　途中まで一緒にいいですカ？{scroll}　ワタシも帰ろうと思うので。{scroll}{scroll}{end}	I see. || May I walk with you partway? I am thinking of going home, too.
-m09_0336	MESS.MPD	129038	mess	744	120540	{color3}ミキ{color0}{n}「あ、だったら一緒に帰りません？{n}　あたしも、帰らないと……{n}　弟が待ってますし。{end}	Oh, then why don't we all go home together? I've gotta get back, too... My little brother's waiting.
+m09_0336	MESS.MPD	129038	mess	744	120540	{color3}ミキ{color0}{n}「あ、だったら一緒に帰りません？{n}　あたしも、帰らないと……{n}　弟が待ってますし。{end}	Oh, then why don't we go home together? I've gotta get back, too... My little brother's waiting.
 m09_0337	MESS.MPD	129096	mess	744	120544	{color3}ハシ{color0}{n}「ちょうどいい。{n}　だったら、途中までハルカを{n}　送っていってくれ。{end}	Good timing. In that case, see Haruka partway home for me.
 m09_0338	MESS.MPD	1290e6	mess	744	120548	{color3}ハルカ{color0}{n}「あ…{n}{n}{n}{wait}{scroll}　ご迷惑じゃなければ{scroll}　お願いできますか？……{scroll}{scroll}{end}	Oh... || If it isn't too much trouble, could I ask you to...?
 m09_0339	MESS.MPD	129136	mess	744	12054c	{color3}アオイ{color0}{n}「そうですか。{n}　私も、ここで失礼します。{n}　それでは。{end}	I see. I will take my leave here as well. Good night.
@@ -391,7 +391,7 @@ m09_0365	MESS.MPD	129b3a	mess	744	1205b4	{color3}ミキ{color0}{n}「だった�
 m09_0366	MESS.MPD	129b68	mess	744	1205b8	{color3}ユカリ{color0}{n}「え？　だって……{n}{end}	Huh? But I thought...
 m09_0367	MESS.MPD	129b8a	mess	744	1205bc	{color3}ミキ{color0}{n}「みんな、終わってるよ？{n}{end}	We're all finished, you know?
 m09_0368	MESS.MPD	129bb0	mess	744	1205c0	{color3}ユカリ{color0}{n}「あ、そうなの？{n}　んじゃ、行って来ようぜ。{n}　{NAME}班長。{end}	Oh, ya are? Okay, let's go get it done, Chief {NAME}!
-m09_0369	MESS.MPD	129bf6	mess	744	1205c4	{color3}ミチル{color0}{n}「………{n}{end}	
+m09_0369	MESS.MPD	129bf6	mess	744	1205c4	{color3}ミチル{color0}{n}「………{n}{end}	...
 m09_0370	MESS.MPD	129c0e	mess	744	1205c8	{color3}ジーナ{color0}{n}「あら{n}　お参りには行かないのですカ？{n}{end}	Oh, are you not going to pray?
 m09_0371	MESS.MPD	129c44	mess	744	1205cc	{color3}ミチル{color0}{n}「わたし{n}　神様を信じてないから。{n}{end}	I don't believe in gods.
 m09_0372	MESS.MPD	129c76	mess	744	1205d0	{color3}ジーナ{color0}{n}「信仰心よりも{n}　こういうのは縁起物だから…{n}{end}	It is less about faith. This sort of thing is for good luck, so...
@@ -437,17 +437,17 @@ m09_0409	MESS.MPD	12a764	mess	744	120664	{color3}モトコ{color0}{n}「もう�
 m09_0410	MESS.MPD	12a78c	mess	744	120668	{color3}モエギ{color0}{n}「いいじゃないですか。{n}　せっかくの息抜きなんですし。{end}	Oh, let them be. It's a rare chance for them to unwind.
 m09_0411	MESS.MPD	12a7d0	mess	744	12066c	{color3}ハルカ{color0}{n}「アオイさん！{n}　サルですよ、サル！{n}{end}	Aoi-san! Monkeys! Look, monkeys!
 m09_0820	MESS.MPD	12a804	mess	744	120cd0	{color3}ハルカ{color0}{n}「へぇ…ホントにいるんだ。{n}　温泉に来るサルって。{n}{end}	Wow... So there really are monkeys that come to hot springs.
-m09_0412	MESS.MPD	12a846	mess	744	120670	{color3}ミチル{color0}{n}「……{n}{end}	
+m09_0412	MESS.MPD	12a846	mess	744	120670	{color3}ミチル{color0}{n}「……{n}{end}	...
 m09_0413	MESS.MPD	12a85c	mess	744	120674	{color3}アオイ{color0}{n}「私も、生で見るのは初めてです。{n}　意外にかわいいものですね。{n}{end}	This is my first time seeing them in person, too. They are surprisingly cute.
-m09_0414	MESS.MPD	12a8aa	mess	744	120678	{color3}ミチル{color0}{n}「………{n}{end}	
+m09_0414	MESS.MPD	12a8aa	mess	744	120678	{color3}ミチル{color0}{n}「………{n}{end}	...
 m09_0415	MESS.MPD	12a8c2	mess	744	12067c	{color3}ハルカ{color0}{n}「か、かわいい、ですか……💧{n}{end}	C-cute, you say...?💧
-m09_0416	MESS.MPD	12a8ee	mess	744	120680	{color3}ミチル{color0}{n}「…{n}{end}	
+m09_0416	MESS.MPD	12a8ee	mess	744	120680	{color3}ミチル{color0}{n}「…{n}{end}	...
 m09_0417	MESS.MPD	12a902	mess	744	120684	{color3}アオイ{color0}{n}「え、かわいくないですか？{n}{end}	Oh? You do not find them cute?
-m09_0418	MESS.MPD	12a92c	mess	744	120688	{color3}ミチル{color0}{n}「………{n}{end}	
+m09_0418	MESS.MPD	12a92c	mess	744	120688	{color3}ミチル{color0}{n}「………{n}{end}	...
 m09_0419	MESS.MPD	12a944	mess	744	12068c	{color3}ハルカ{color0}{n}「う～ん、なんて言うか{n}　あいきょうのある顔では{n}　あると思いますけど……{end}	Ummm, how should I put it? I do think they have rather charming faces, but...
-m09_0420	MESS.MPD	12a99c	mess	744	120690	{color3}ミチル{color0}{n}「……………{n}{end}	
+m09_0420	MESS.MPD	12a99c	mess	744	120690	{color3}ミチル{color0}{n}「……………{n}{end}	...
 m09_0421	MESS.MPD	12a9b8	mess	744	120694	{color3}アオイ{color0}{n}「そうですか？{n}　私はかわいいと思いますよ。{n}{end}	Is that so? I think they are cute.
-m09_0422	MESS.MPD	12a9f4	mess	744	120698	{color3}ミチル{color0}{n}「……{n}{end}	
+m09_0422	MESS.MPD	12a9f4	mess	744	120698	{color3}ミチル{color0}{n}「……{n}{end}	...
 m09_0821	MESS.MPD	12aa0a	mess	744	120cd4	{color3}ミチル{color0}{n}「(何か用？){n}{end}	(What do you want?)
 m09_0423	MESS.MPD	12aa28	mess	744	12069c	{color3}モトコ{color0}{n}「月がきれいねぇ……{n}{end}	The moon is beautiful tonight...
 m09_0424	MESS.MPD	12aa4c	mess	744	1206a0	{color3}モエギ{color0}{n}「ええ、本当に。{n}{end}	Yes, it truly is.
@@ -492,9 +492,9 @@ m09_0462	MESS.MPD	12b64a	mess	744	120738	{color3}ハシ{color0}{n}「…そん�
 m09_0463	MESS.MPD	12b69a	mess	744	12073c	{color3}ヤベ{color0}{n}「潔癖性か？{n}{end}	What are ya, a clean freak?
 m09_0464	MESS.MPD	12b6b4	mess	744	120740	{color3}ハシ{color0}{n}「そこまで神経質じゃないさ。{n}{n}{n}{wait}{scroll}　単に、海草とかクラゲとか{scroll}　グニョグニョしたものが{scroll}　キライなんだよ。{scroll}{end}	I'm not that high-strung. || I just hate slimy, squishy things. Seaweed, jellyfish, all of it.
 m09_0465	MESS.MPD	12b730	mess	744	120744	{color3}ヤベ{color0}{n}「じゃ、逃げた方がええで。{n}{end}	Then ya'd best start runnin'.
-m09_0466	MESS.MPD	12b758	mess	744	120748	{color3}ハシ{color0}{n}「？{n}{end}	
+m09_0466	MESS.MPD	12b758	mess	744	120748	{color3}ハシ{color0}{n}「？{n}{end}	Hm?
 m09_0467	MESS.MPD	12b76a	mess	744	12074c	{color3}チカ{color0}{n}「ね～、ほらほらウミウシ♪{n}{end}	Heyyy, look, look! A sea slug♪
-m09_0468	MESS.MPD	12b792	mess	744	120750	{color3}ハシ{color0}{n}「！！{n}{end}	
+m09_0468	MESS.MPD	12b792	mess	744	120750	{color3}ハシ{color0}{n}「！！{n}{end}	!!
 m09_0469	MESS.MPD	12b7a6	mess	744	120754	{color3}チカ{color0}{n}「あれぇ？　どしたの？{n}{end}	Huuuh? What's wrong?
 m09_0470	MESS.MPD	12b7ca	mess	744	120758	{color3}ヤベ{color0}{n}「ほんまに苦手なんやな。{n}{end}	He really can't stand 'em, can he?
 m09_0471	MESS.MPD	12b7f0	mess	744	12075c	{color3}チカ{color0}{n}「ハシちゃんってば{n}　つまんなーい。あっちに{n}　タコさんもいるのにぃ💧{end}	Hashi-chan, you're no fuuun. There's a Mr. Octopus over there, tooo💧
@@ -567,7 +567,7 @@ m09_0533	MESS.MPD	12ce3a	mess	744	120854	{color3}ジーナ{color0}{n}「宴会�
 m09_0534	MESS.MPD	12ce76	mess	744	120858	{color3}ユカリ{color0}{n}「しょうがないなぁ……{n}{n}{n}{wait}{scroll}　ま、いいか。だったら{scroll}　あたい達二人だけでも。{scroll}{scroll}{end}	Man, they're hopeless... || Ah, whatever. Then it's just gonna be the two of us.
 m09_0535	MESS.MPD	12ced8	mess	744	12085c	{color3}ジーナ{color0}{n}「そうですネ。{n}{end}	Yes, so it is.
 m09_0536	MESS.MPD	12cef6	mess	744	120860	{color3}ジーナ{color0}{n}「花火っていいですね……{n}{end}	Fireworks are wonderful, no?
-m09_0537	MESS.MPD	12cf1e	mess	744	120864	{color3}ユカリ{color0}{n}「……………{n}{end}	
+m09_0537	MESS.MPD	12cf1e	mess	744	120864	{color3}ユカリ{color0}{n}「……………{n}{end}	...
 m09_0538	MESS.MPD	12cf3a	mess	744	120868	{color3}ジーナ{color0}{n}「？{n}　どうしたのですか？{n}　ワタシの顔に、何か？{end}	Hm? What is the matter? Is there something on my face?
 m09_0539	MESS.MPD	12cf7a	mess	744	12086c	{color3}ユカリ{color0}{n}「ん……いや、浴衣姿が、妙に{n}　サマになってるなぁ、って。{n}{end}	Mm... Nah, just thinkin' how weirdly good ya look in a yukata.
 m09_0815	MESS.MPD	12cfc4	mess	744	120cbc	{color3}ユカリ{color0}{n}「旅館でつぶれてる男どもは{n}　ともかくとして……{n}{end}	Never mind those guys passed out back at the inn...
@@ -577,7 +577,7 @@ m09_0541	MESS.MPD	12d098	mess	744	120874	{color3}ユカリ{color0}{n}「あた�
 m09_0542	MESS.MPD	12d0d0	mess	744	120878	{color3}ジーナ{color0}{n}「周りの男性が気づかない以前に{n}　本人が気づいてないだけですネ。{n}{end}	Never mind the men around you. You do not even see it yourself, do you?
 m09_0817	MESS.MPD	12d120	mess	744	120cc4	{color3}ジーナ{color0}{n}「そのうち、ユカリさんの魅力に{n}　惹かれた人が、現れますよ。{n}　必ず。{end}	Someday soon, there will be a person who is drawn to your charm, Yukari-san. I am certain of it.
 m09_0543	MESS.MPD	12d174	mess	744	12087c	{color3}ユカリ{color0}{n}「そう、かな？{n}{end}	Ya... think so?
-m09_0544	MESS.MPD	12d192	mess	744	120880	{color3}ジーナ{color0}{n}「Of　course……{n}　You　need{n}　self－confidence，{end}	
+m09_0544	MESS.MPD	12d192	mess	744	120880	{color3}ジーナ{color0}{n}「Of　course……{n}　You　need{n}　self－confidence，{end}	[In English] Of course... You need self-confidence.
 m09_0545	MESS.MPD	12d1f0	mess	744	120884	{color3}ユカリ{color0}{n}「え？{n}　いきなり英語で話されたって{n}　わかんないよ。なんて意味？{end}	Huh? Ya can't just go talkin' English on me like that. I don't get it. What's it mean?
 m09_0546	MESS.MPD	12d240	mess	744	120888	{color3}ジーナ{color0}{n}「秘密デス。{n}　自分で、考えてみてくだサイ。{n}{end}	That is a secret. Please try to work it out by yourself.
 m09_0547	MESS.MPD	12d27c	mess	744	12088c	{color3}ユカリ{color0}{n}「えーっ、教えてくれたって{n}　いいじゃないか💧{n}{end}	Whaaat? C'mon, ya could at least tell me💧
@@ -599,7 +599,7 @@ m09_0580	MESS.MPD	12d64c	mess	744	120910	{color3}ジーナ{color0}{n}「山で�
 m09_0581	MESS.MPD	12d69c	mess	744	120914	{color3}アオイ{color0}{n}「{NAME}班長{n}　ちょっといいですか？{n}{n}{wait}{scroll}　今年の社員旅行は{scroll}　どちらに行かれますか？{scroll}{scroll}{end}	Chief {NAME}, may I have a moment? || Where will you be going for this year's company trip?
 m09_0582	MESS.MPD	12d702	mess	744	120918	海にするよ。{n}山に行くよ。{n}{keep}	I'll go with the beach. / I'm going to the mountains.
 m09_0583	MESS.MPD	12d720	mess	744	12091c	{color3}アオイ{color0}{n}「そうですか……{n}　残念です、ワタシは山に{n}　参加することになっているので。{end}	I see... That is unfortunate. I am already signed up for the mountains.
-m09_0584	MESS.MPD	12d77a	mess	744	120920	{color3}アオイ{color0}{n}「では、ご一緒できますね。{n}　続けて同じ所も嫌だったので{n}　私も今年は山なんです。{end}	Then we can go together. I did not want to visit the same place twice in a row, so you and I are both going to the mountains this year.
+m09_0584	MESS.MPD	12d77a	mess	744	120920	{color3}アオイ{color0}{n}「では、ご一緒できますね。{n}　続けて同じ所も嫌だったので{n}　私も今年は山なんです。{end}	Then we can go together. I chose the mountains, too. I did not want to go to the beach two years in a row.
 m09_0585	MESS.MPD	12d7da	mess	744	120924	{color3}ミチル{color0}{n}「……社員旅行？{n}　参加はするつもりだけど{n}　{NAME}班長は？{end}	...The company trip? I'm planning to go. What about you, Chief {NAME}?
 m09_0586	MESS.MPD	12d820	mess	744	120928	海に行くよ。{n}山に行くよ。{n}{keep}	I'm going to the beach. / I'm going to the mountains.
 m09_0587	MESS.MPD	12d83e	mess	744	12092c	{color3}ミチル{color0}{n}「そう……{n}{end}	I see...
@@ -642,7 +642,7 @@ m09_0623	MESS.MPD	12e1a6	mess	744	1209bc	{color3}モトコ{color0}{n}「モエ�
 m09_0624	MESS.MPD	12e210	mess	744	1209c0	{color3}クロ{color0}{n}「だああぁぁっ！！{n}{end}	Daaaaah!!
 m09_0625	MESS.MPD	12e230	mess	744	1209c4	{color3}モトコ{color0}{n}「……4人とも、ね。{n}{end}	...Make that you four.
 m09_0626	MESS.MPD	12e254	mess	744	1209c8	{color3}チカ{color0}{n}「大丈夫！{n}　足りなくなったら{n}　追加すればいいんだよ～{end}	It's fiiine! If we run out, we can just order mooore!
-m09_0627	MESS.MPD	12e298	mess	744	1209cc	{color3}ハシ{color0}{n}「………！{end}	
+m09_0627	MESS.MPD	12e298	mess	744	1209cc	{color3}ハシ{color0}{n}「………！{end}	...!
 m09_0628	MESS.MPD	12e2ae	mess	744	1209d0	　{n}　　　　　　ゲシッ！！　　　　　{n}　{n}　{end}	*Whack!!*
 m09_0629	MESS.MPD	12e2dc	mess	744	1209d4	{color3}チカ{color0}{n}「いったーい！{n}　ハシちゃんが叩いたぁ！{n}{end}	Owww! Hashi-chan hit meee!
 m09_0630	MESS.MPD	12e312	mess	744	1209d8	{color3}クミコ{color0}{n}「当然よ{n}　あのペースに合わせたら{n}　予算なんて一瞬でなくなるわ。{end}	Serves you right. If we try to keep up with them, the budget will be gone in a flash.
@@ -681,7 +681,7 @@ m09_0656	MESS.MPD	12ea66	mess	744	120a40	{color3}アオイ{color0}{n}「二次�
 m09_0657	MESS.MPD	12ea94	mess	744	120a44	行こうよ。{n}この辺で帰るよ。{n}{keep}	Let's go. / I'll head home about now.
 m09_0658	MESS.MPD	12eab4	mess	744	120a48	{color3}ユカリ{color0}{n}「{NAME}班長はどうする？{n}　二次会、行く？{n}{end}	What about you, Chief {NAME}? Comin' to the after-party?
 m09_0659	MESS.MPD	12eaea	mess	744	120a4c	行くよ。{n}悪いけど……{n}{keep}	I'm going. / Sorry, but...
-m09_0660	MESS.MPD	12eb04	mess	744	120a50	{color3}ミチル{color0}{n}「………{n}{end}	
+m09_0660	MESS.MPD	12eb04	mess	744	120a50	{color3}ミチル{color0}{n}「………{n}{end}	...
 m09_0661	MESS.MPD	12eb1c	mess	744	120a54	二次会、行くか？{n}帰るなら、送るよ。{n}{keep}	Coming to the after-party? / If you're leaving, I'll take you.
 m09_0662	MESS.MPD	12eb44	mess	744	120a58	{color3}ハシ{color0}{n}「行かせるわけにも{n}　いかんだろ、これじゃ。{n}{n}{wait}{scroll}　社長、ちょっとハルカが{scroll}　危なっかしいので{scroll}　帰ります。{scroll}{end}	I can't exactly let her go like this. || President, Haruka's a bit unsteady, so we'll be heading home.
 m09_0663	MESS.MPD	12ebc0	mess	744	120a5c	{color3}モトコ{color0}{n}「あら、大丈夫？{n}　気をつけて帰ってね。{n}{end}	Oh, will she be all right? Get home safe, now.
@@ -735,7 +735,7 @@ m09_0709	MESS.MPD	12f9d4	mess	744	120b14	{color3}ハルカ{color0}{n}「あっ�
 m09_0710	MESS.MPD	12fac0	mess	744	120b18	{color3}ジーナ{color0}{n}「本当に神様がいるのなら{n}　GEOはきっと大丈夫ですネ。{n}{n}{wait}{scroll}　みんなとてもガンバってきたし{scroll}　いい人達ですからネ。{scroll}　ガンバりましょう。{scroll}　あと三ヶ月。{end}	If there truly is a god, then G.E.O. will surely be all right, yes? || Everyone has worked so very hard, and they are all good people. Let us do our best. Three more months.
 m09_0711	MESS.MPD	12fb6a	mess	744	120b1c	{color3}ミキ{color0}{n}「来年も来られるかなぁ……{n}　みんな揃って。{n}{n}{wait}{scroll}　大丈夫だって思うけど{scroll}　やっぱり心配になりますよ。{scroll}　もしもの事があったら{scroll}　どうしよう、って。{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　あー、ダメダメ。{scroll}　考え始めたらキリがない。{scroll}　頑張ろうね、あと少しだよ。{scroll}{end}	I wonder if we can come again next year... All of us together. || I think we'll be okay, but I still get worried. Like, what do we do if the worst happens? || ... || Aah, no, no! Once I start thinking about it, there's no end to it. Let's do our best! Just a little longer!
 m09_0712	MESS.MPD	12fc72	mess	744	120b20	{color3}アオイ{color0}{n}「もう二年経ってしまうんですね。{n}　ついこの前、入社してきた{n}　ばかりなのに……{n}{wait}{scroll}　大変な仕事ですけど{scroll}　私は好きです。{scroll}　あと三ヶ月だなんて言わないで{scroll}　ずっと続いて欲しいですね。{end}	It will be two years soon, won't it? It feels as though I joined the company only the other day... || It is hard work, but I like it. I do not want it to end in three months. I would like it to go on forever.
-m09_0713	MESS.MPD	12fd3a	mess	744	120b24	{color3}ユカリ{color0}{n}「よくよく考えると{n}　おかしな話だよな。{n}{n}{wait}{scroll}　もしかしたら、GEOが{scroll}　あと三ヶ月で終わっちゃうかも{scroll}　知れないなんてさ。{scroll}{n}{wait}{scroll}　絶対に必要な会社だよ。{scroll}　変に何かに縛られたりしないで{scroll}　自由に動ける救助隊だもん。{scroll}{n}{wait}{scroll}　ずっと続けていけるように{scroll}　がんばろうな。{scroll}{scroll}{end}	When ya really think about it, it makes no sense, does it? || I mean, G.E.O. might be over and done with in three months. || The world totally needs this company. We're a rescue team that can move freely, without gettin' tied down by weird stuff. || Let's give it all we got, so we can keep it goin' forever.
+m09_0713	MESS.MPD	12fd3a	mess	744	120b24	{color3}ユカリ{color0}{n}「よくよく考えると{n}　おかしな話だよな。{n}{n}{wait}{scroll}　もしかしたら、GEOが{scroll}　あと三ヶ月で終わっちゃうかも{scroll}　知れないなんてさ。{scroll}{n}{wait}{scroll}　絶対に必要な会社だよ。{scroll}　変に何かに縛られたりしないで{scroll}　自由に動ける救助隊だもん。{scroll}{n}{wait}{scroll}　ずっと続けていけるように{scroll}　がんばろうな。{scroll}{scroll}{end}	When ya really think about it, it makes no sense, does it? || I mean, G.E.O. might be over and done with in three months. || We need this company! We're a rescue team that can get out there and help without gettin' tangled up in red tape. || Let's give it all we got, so we can keep it goin' forever.
 m09_0714	MESS.MPD	12fe5c	mess	744	120b28	{color3}クミコ{color0}{n}「さすがに、ここまできたら{n}　神様でも何でも頼りたくなるわ。{n}　会社の存続がかかってるんだし。{n}{wait}{scroll}　こんな時だけ神頼みなんて{scroll}　都合のいいお願いだけどね。{scroll}{scroll}{n}{wait}{scroll}　出来ることは全部やって{scroll}　そしたら、きっと大丈夫だよ。{scroll}{scroll}{end}	Now that we've come this far, even I feel like relying on a god or whatever. The company's survival is on the line, after all. || Only praying at times like this is pretty convenient of us, though. || Let's do everything we can. If we do, I'm sure we'll be okay.
 m09_0725	MESS.MPD	12ff4c	mess	744	120b54	{color3}ユカリ{color0}{n}「よっ、飲んでるぅ？{n}　まいったよ。ヤベさんって{n}　話が止まんないんだもん。{n}{wait}{scroll}　で……その顔だと、まだそんなに{scroll}　酔っちゃいないな。{scroll}　酔った状態で一緒に飲んだって{scroll}　仕方ないもん。{n}{wait}{scroll}　隣、いいかな？{scroll}{scroll}{scroll}{end}	Yo, ya drinkin'? Man, that was rough. Yabe-san just never stops talkin'. || So... judgin' by that face, you're not that drunk yet. Good, 'cause drinkin' with someone who's already plastered is no fun. || Mind if I sit here?
 m09_0726	MESS.MPD	130030	mess	744	120b58	いいよ。{n}まあ、一杯どうぞ{keep}	Sure. / Here, have a drink.
@@ -747,7 +747,7 @@ m09_0731	MESS.MPD	13012a	mess	744	120b6c	{color3}ユカリ{color0}{n}「あた�
 m09_0732	MESS.MPD	1301a2	mess	744	120b70	{color3}ヤベ{color0}{n}「おう！{n}　わかる！{n}　わかるで！{end}	Yep! I getcha! I getcha!
 m09_0733	MESS.MPD	1301d0	mess	744	120b74	{color3}ユカリ{color0}{n}「よろしい。それじゃぁ……{n}{end}	Good. In that case...
 m09_0734	MESS.MPD	1301fa	mess	744	120b78	{color3}ヤベ{color0}{n}「飲も！{n}{end}	Let's drink!
-m09_0735	MESS.MPD	130210	mess	744	120b7c	{color3}ユカリ{color0}{n}「……………{n}{end}	
+m09_0735	MESS.MPD	130210	mess	744	120b7c	{color3}ユカリ{color0}{n}「……………{n}{end}	...
 m09_0736	MESS.MPD	13022c	mess	744	120b80	{color3}ユカリ{color0}{n}「ヤベさん？{end}	Yabe-san?
 m09_0737	MESS.MPD	130246	mess	744	120b84	{color3}ヤベ{color0}{n}「んぁ？{end}	Nnh?
 m09_0738	MESS.MPD	13025a	mess	744	120b88	{color3}ユカリ{color0}{n}「引っ込んでろ！　酔っぱらい！！{end}	Butt out, ya drunk!!
@@ -778,7 +778,7 @@ m09_0803	MESS.MPD	130a2c	mess	744	120c8c	{color3}ユカリ{color0}{n}「……�
 m09_0759	MESS.MPD	130a58	mess	744	120bdc	{color3}ユカリ{color0}{n}「ホントにぃ？　{n}　また無理しちゃって……{n}{end}	For reaaal? There ya go, actin' tough again...
 m09_0804	MESS.MPD	130a92	mess	744	120c90	{color3}ユカリ{color0}{n}「どうせ、そう言うだろうとは{n}　思ってたけどさ……{n}{end}	I kinda figured you'd say that, though...
 m09_0805	MESS.MPD	130ad4	mess	744	120c94	{color3}ユカリ{color0}{n}「優しいのは良いけど{n}　{NAME}班長の場合{n}　誰にでも優しいからなぁ……{end}	It's nice that you're kind, but you're kind to everybody, Chief {NAME}...
-m09_0806	MESS.MPD	130b24	mess	744	120c98	{color3}ユカリ{color0}{n}「………{n}{end}	
+m09_0806	MESS.MPD	130b24	mess	744	120c98	{color3}ユカリ{color0}{n}「………{n}{end}	...
 m09_0807	MESS.MPD	130b3c	mess	744	120c9c	{color3}ユカリ{color0}{n}「……もし、こんなとこマスコミに{n}　見られたりしたら、大問題だな…{n}　そしたら、どうしよっか？{end}	...If the press saw us like this, it'd be a huge scandal... What would we do then?
 m09_0760	MESS.MPD	130ba8	mess	744	120be0	別に、隠す気もないけどね{n}ユカリの好きなようにしたらいい{keep}	I don't plan to hide it, though. / Whatever you want to do, Yukari.
 m09_0761	MESS.MPD	130be2	mess	744	120be4	{color3}ユカリ{color0}{n}(バカ…そんなこと{n}　できっこないだろ……){n}{end}	(Dummy... Like I could ever do that...)
@@ -839,7 +839,7 @@ m09_0838	MESS.MPD	131a8c	mess	744	120d18	{color3}シバ{color0}{n}「はい。{n
 m09_0839	MESS.MPD	131aa2	mess	744	120d1c	{color3}ヤベ{color0}{n}「どうか、今年一年。{n}　無事に動いてくれや。{n}{end}	Please, all through this year, keep runnin' safe and sound.
 m09_0840	MESS.MPD	131adc	mess	744	120d20	{color3}シバ{color0}{n}「ちゃんと整備しますんで{n}　まともに動いてください。{n}{end}	We'll do your maintenance properly, so please run properly...
 m09_0841	MESS.MPD	131b1e	mess	744	120d24	{color3}シバ{color0}{n}「何とか無事に動いてくれたけど{n}　やはり、去年お祈りしたから{n}　なんですか？{end}	It somehow kept running without any trouble... Was that because we prayed last year, after all?
-m09_0842	MESS.MPD	131b76	mess	744	120d28	{color3}ヤベ{color0}{n}「当然や！{n}　メカの神様は{n}　メカニックの祈りを裏切らん！{n}{wait}{scroll}　とりあえず、もう少しで{scroll}　ウチも一区切りや。{scroll}　それまで、もう一頑張り頼むで。{scroll}　ほれ、お祈りや。{end}	'Course it was! The god of machines always answers a mechanic's prayers! || Anyhow, just a little longer and we'll have reached a milestone here. Gimme one more big push till then. C'mon, time to pray.
+m09_0842	MESS.MPD	131b76	mess	744	120d28	{color3}ヤベ{color0}{n}「当然や！{n}　メカの神様は{n}　メカニックの祈りを裏切らん！{n}{wait}{scroll}　とりあえず、もう少しで{scroll}　ウチも一区切りや。{scroll}　それまで、もう一頑張り頼むで。{scroll}　ほれ、お祈りや。{end}	'Course it was! The god of machines never lets a mechanic down! || Anyhow, just a little longer and we'll have reached a milestone here. Gimme one more big push till then. C'mon, time to pray.
 m09_0843	MESS.MPD	131c26	mess	744	120d2c	{color3}シバ{color0}{n}「はい！{n}{end}	Yes, sir!
 m09_0844	MESS.MPD	131c3c	mess	744	120d30	{color3}ヤベ{color0}{n}「頼むで、メカの神様。{n}　最後までコイツが{n}　立派に活躍できるように。{end}	We're countin' on ya, god of machines. Let this one do itself proud right up to the end.
 m09_0845	MESS.MPD	131c8e	mess	744	120d34	{color3}シバ{color0}{n}「お願いします。{n}　あと少し、何の故障もなく{n}　動いていますように……{end}	Please. Just a little longer... Let it keep running without a single breakdown...

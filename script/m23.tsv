@@ -120,7 +120,7 @@ m23_0099	MESS.MPD	2e2a14	mess	746	2e018c	{color3}クミコ{color0}{n}「なに�
 m23_0100	MESS.MPD	2e2a32	mess	746	2e0190	{color3}リュウ{color0}{n}「くっそー！　震か！{end}	Dammit! It's a trap!
 m23_0101	MESS.MPD	2e2a54	mess	746	2e0194	{color3}タカ{color0}{n}「トレーラーが！{n}　積み荷は無事なのか⁉{end}	The trailer! Is the cargo safe!?
 m23_0102	MESS.MPD	2e2a88	mess	746	2e0198	{color3}クロ{color0}{n}「震⁉{n}　ムチャクチャだ！{end}	A trap!? This is insane!
-m23_0103	MESS.MPD	2e2aae	mess	746	2e019c	{color3}ダイ{color0}{n}「駐だろ⁉{n}　なんて事しやがるんだ！{end}	It's a trap!? What the hell are they doin'!
+m23_0103	MESS.MPD	2e2aae	mess	746	2e019c	{color3}ダイ{color0}{n}「駐だろ⁉{n}　なんて事しやがるんだ！{end}	You're kiddin' me!? What the hell are they doin'!
 m23_0104	MESS.MPD	2e2ade	mess	746	2e01a0	{color3}キク{color0}{n}「くそっ！{n}　やはりトレーラと{n}　分断する作戦で来たか。{end}	Damn! So their plan was to cut us off from the trailer.
 m23_0105	MESS.MPD	2e2b22	mess	746	2e01a4	{color3}ハルカ{color0}{n}「そんな、どうしたら…{end}	Oh no, what should we do...
 m23_0106	MESS.MPD	2e2b46	mess	746	2e01a8	{color3}ミキ{color0}{n}「菊内班長、どうしたら…{end}	Chief Kikuuchi, what do we do...
@@ -198,7 +198,7 @@ m23_0401	MESS.MPD	2e3c76	mess	746	2e0644	{color3}キク{color0}{n}「よし！{n
 m23_0117	MESS.MPD	2e3cba	mess	746	2e01d4	{color3}チカ{color0}{n}「キクはんちょ！{n}　大型貨物車両と思われる反応が{n}　そっちへ向かってるよ！{end}	Kiku-Chiefy! Something that looks like a big cargo truck is heading your way!
 m23_0118	MESS.MPD	2e3d10	mess	746	2e01d8	{color3}ハシ{color0}{n}「まずいな、新手か。{n}　そいつを使って積み荷を{n}　強奪するつもりだろう。{page}　こちらでもロボの出撃の準備を{n}　進めている。{n}　ロボが到着するまで耐えてくれ！{end}	Not good. Reinforcements? They must plan to use it to make off with the cargo. || We're getting the robot ready to deploy on our end. Hold out until it arrives!
 m23_0500	MESS.MPD	2e3db6	mess	746	2e07d0	{color3}チカ{color0}{n}「大型貨物車両{n}　現場に到着しました！{end}	The big cargo truck has arrived at the scene!
-m23_0119	MESS.MPD	2e3de8	mess	746	2e01dc	{color3}キク{color0}{n}「来たか…{page}　まだトレーラーまで距離がある！{n}　守り切るんだ！{end}	Here it comes... || It's still a way off from the trailer! Protect it to the end!
+m23_0119	MESS.MPD	2e3de8	mess	746	2e01dc	{color3}キク{color0}{n}「来たか…{page}　まだトレーラーまで距離がある！{n}　守り切るんだ！{end}	Here it comes... || It's still a way off from the trailer! Keep that trailer safe!
 m23_0120	MESS.MPD	2e3e32	mess	746	2e01e0	{color3}ハルカ{color0}{n}「やってみます！{end}	I'll try!
 m23_0121	MESS.MPD	2e3e50	mess	746	2e01e4	{color3}ミキ{color0}{n}「了解！{end}	You got it!
 m23_0122	MESS.MPD	2e3e64	mess	746	2e01e8	{color3}ジーナ{color0}{n}「わかりました！{end}	Understood!

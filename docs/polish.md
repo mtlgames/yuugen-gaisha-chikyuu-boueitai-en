@@ -323,3 +323,53 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [x] m99_0033 - Replace the literal idiom with "You need to stay healthy in this line of work."
 - [x] m99_0041 - Restore Miki's playful delivery with "When we roll out, I'm counting on youuu♪"
 - [x] m99_0136 - Use "Swap attachments to detect / all kinds of things" to match m98_0014.
+- [x] m00_0318 - Aoi already knows Masaki is a criminal. Make her indignation unambiguous with "But he is a criminal! We just caught him in the act of trespassing!"
+- [x] m01_1341 - Clarify the seasonal contrast with "There's hardly anyone here then."
+- [x] m01_1930 - Clarify who's changing with "Because I've gotta change into my swimsuit, obviously!"
+- [x] m02_0239 - Replace “That is not so” with “Oh, it is quite all right” to make Jeena's reassurance follow naturally from the wish for cleaner water.
+- [x] m02_0292 - Use “Chief... || Just for now, may I call you by your name? || {NAME}...” to make the interrupted title unmistakable.
+- [x] m03_0060 - Use “Chika” for her third-person self-reference: (House sprite... Does he mean Chika?) (kept: Chika-chan is her own name for herself (m10_0319))
+- [x] m04_0317 - Restore the personal callback with "You told me to believe in you, after all."
+- [x] m04_0422 - Replace the literal "widen the hole" reprimand with "Isn't losing Kiku enough?"
+- [x] m06_0311 - Change “One engine, and it's a whole new machine!” to “Just changin' the engine design, and it's a whole new machine!” to avoid contradicting the pair of diesel engines.
+- [x] m06_0312 - Apply the same engine-design clarification as m06_0311.
+- [x] m06_0975 - Use “It's true... / I've let you all down. I'm sorry.” so the girls' repeated denials directly answer his self-blame.
+- [x] m07_0489 - Make “as a brother” explicit to avoid accidentally suggesting romantic rejection.
+- [x] m08_0027 - “Notice of employment” and “in due course” sound unusually bureaucratic for Motoko. Use “I'll send her the good news” and “I'll ask when she can start and let you know.”
+- [x] m08_0241 - “Nobody cares what I do” conveys Michiru's hurt more directly and sets up Dai's objection in m08_0242.
+- [x] m10_0876 - Keep Chika's self-reference as "Chika-chan" to preserve the naming gag established at m10_0319.
+- [x] m11_0089 - “Quite a few of the people” suggests a partial rescue. Use “We rescued a lot of people from that landslide, didn't we?” to fit the following report that everyone was rescued.
+- [x] m21_1127 - Consider echoing “thoughtless” from m21_0163 to preserve Aoi's repeated criticism of exploiting the emergency for publicity.
+- [x] m23_0103 - Corrupted 駐だろ⁉ likely means 嘘だろ⁉. Consider "You're kiddin' me!? What the hell are they doin'!?" to preserve Dai's disbelief.
+- [x] m24_0779 - Restore Aoi's speaker label, matching m24_0818 and m24_0857. (kept: the original line has no name label)
+- [x] m24_0860 - Restore Kiku's speaker label, matching m24_0782 and m24_0821. (kept: the original line has no name label)
+- [x] m24_1735 - Use the glossary's Anti-Tank mouse-Nabber instead of ATN Mousetrap.
+- [x] m24_1900 - Use “an idol” in the briefing to preserve the later revelation that the protesters requested someone by name.
+- [x] m25_0122 - Answer Ryu's affirmative question with “Everything is fine here.” (kept: the Japanese says there are no problems)
+- [x] m25_0520 - Keep the second lost child's gender unspecified. Use “Well done. Come on, let's go.”
+- [x] m25_0523 - Keep the second lost child's gender unspecified. Use “There, that's the spirit. Let's go together!”
+- [x] m26_0046 - Use “Chika” for her third-person self-reference, consistent with the voice reference. (kept: Chika-chan is her own name for herself (m10_0319))
+- [x] m28_0107 - Change “Is this the only one burning?” to “Was this the only one?” to reflect that the fire is already out.
+- [x] m31_0063 - Spell out "1 kilometer" to follow the no-abbreviations ruling.
+- [x] m32_0095 - Replace “They've had us running in circles all day” with “I've had it with all this running around” to preserve the dawn timeline.
+- [x] m32_0099 - Replace “They've been jerkin' us around all day!” with “They've jerked us around long enough!” to preserve the dawn timeline.
+- [x] m33_0029 - Use the opening sentence from m34_0029 to avoid the unintentionally comic “gorge themselves on sleep.”
+- [x] m36_0138 - Restore Evely's mocking elegance with “Sooner or later, you'd get in our way. I'll do you the favor of disposing of you first.”
+- [x] x9adc0 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
+- [x] x9adf0 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
+- [x] x9ae20 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
+- [x] x9ae3c - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
+- [x] x9ae80 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
+- [x] x9ae9c - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
+- [x] x9aee0 - Use Heavy Machine License Approved to match the mail body. (kept: too wide for its box)
+- [x] x9b03c - Use Heavy Machine License Received to match m99_0043. (kept: too wide for its box)
+- [x] x9c7a8 - Use Heavy Machine License to match the approval messages. (kept: too wide for its box)
+- [x] x9c0a0 - Use the glossary term Stamina. (kept: too wide for its box)
+- [x] x9c0a8 - Use the glossary term Knowledge. (kept: too wide for its box)
+- [x] x9c0b0 - Use the glossary term Intuition. (kept: too wide for its box)
+- [x] x9c0b8 - Use the glossary term Analysis. (kept: too wide for its box)
+- [x] x9c0c4 - Use the glossary term Athletics. (kept: too wide for its box)
+- [x] x9c0d0 - Use the glossary term Willpower. (kept: too wide for its box)
+- [x] x99fa0 - Use Line Drop to distinguish it from x99f98. (kept: too wide for its box)
+- [x] x99fb4 - Use Fan Drop to distinguish it from x99fac. (kept: too wide for its box)
+- [x] x99fc8 - Use Spread Drop to distinguish it from x99fc0. (kept: too wide for its box)

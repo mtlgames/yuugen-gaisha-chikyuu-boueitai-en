@@ -255,20 +255,20 @@ x9ad2c	SLPS_020.24	8b52c	static	exe+4e0c	8bf04	{color3}ヘルプ{color0}Schedule
 x9ad4c	SLPS_020.24	8b54c	static	exe+4e0c	8bf08	{color3}ヘルプ{color0}Schedule2	{color3}Help{color0} Schedule 2
 x9ad6c	SLPS_020.24	8b56c	static	exe+4513+4b00	8bf0c	{color3}ヘルプ{color0}Database1	{color3}Help{color0} Database 1
 x9ad8c	SLPS_020.24	8b58c	static	exe+4513+4b00	8bf10	{color3}ヘルプ{color0}Database2	{color3}Help{color0} Database 2
-x9adac	SLPS_020.24	8b5ac	static	exe+3807+4105	8bf14	大型免許申請受理	Large License Pending
-x9adc0	SLPS_020.24	8b5c0	static	exe	8bf18	作業用重機免許申請受理	Machine License Pending
-x9addc	SLPS_020.24	8b5dc	static	exe+3807+4105	8bf1c	大型免許申請受理	Large License Pending
-x9adf0	SLPS_020.24	8b5f0	static	exe	8bf20	作業用重機免許申請受理	Machine License Pending
-x9ae0c	SLPS_020.24	8b60c	static	exe+3807+4105	8bf24	大型免許申請受理	Large License Pending
-x9ae20	SLPS_020.24	8b620	static	exe	8bf28	作業用重機免許申請受理	Machine License Pending
-x9ae3c	SLPS_020.24	8b63c	static	exe	8bf2c	作業用重機免許申請受理	Machine License Pending
-x9ae58	SLPS_020.24	8b658	static	exe+3807+4105	8bf30	普通免許申請受理	Regular License Pending
-x9ae6c	SLPS_020.24	8b66c	static	exe+3807+4105	8bf34	大型免許申請受理	Large License Pending
-x9ae80	SLPS_020.24	8b680	static	exe	8bf38	作業用重機免許申請受理	Machine License Pending
-x9ae9c	SLPS_020.24	8b69c	static	exe	8bf3c	作業用重機免許申請受理	Machine License Pending
-x9aeb8	SLPS_020.24	8b6b8	static	exe+3807+4105	8bf40	普通免許申請受理	Regular License Pending
-x9aecc	SLPS_020.24	8b6cc	static	exe+3807+4105	8bf44	大型免許申請受理	Large License Pending
-x9aee0	SLPS_020.24	8b6e0	static	exe	8bf48	作業用重機免許申請受理	Machine License Pending
+x9adac	SLPS_020.24	8b5ac	static	exe+3807+4105	8bf14	大型免許申請受理	Large License Approved
+x9adc0	SLPS_020.24	8b5c0	static	exe	8bf18	作業用重機免許申請受理	Machine License Approved
+x9addc	SLPS_020.24	8b5dc	static	exe+3807+4105	8bf1c	大型免許申請受理	Large License Approved
+x9adf0	SLPS_020.24	8b5f0	static	exe	8bf20	作業用重機免許申請受理	Machine License Approved
+x9ae0c	SLPS_020.24	8b60c	static	exe+3807+4105	8bf24	大型免許申請受理	Large License Approved
+x9ae20	SLPS_020.24	8b620	static	exe	8bf28	作業用重機免許申請受理	Machine License Approved
+x9ae3c	SLPS_020.24	8b63c	static	exe	8bf2c	作業用重機免許申請受理	Machine License Approved
+x9ae58	SLPS_020.24	8b658	static	exe+3807+4105	8bf30	普通免許申請受理	Regular License Approved
+x9ae6c	SLPS_020.24	8b66c	static	exe+3807+4105	8bf34	大型免許申請受理	Large License Approved
+x9ae80	SLPS_020.24	8b680	static	exe	8bf38	作業用重機免許申請受理	Machine License Approved
+x9ae9c	SLPS_020.24	8b69c	static	exe	8bf3c	作業用重機免許申請受理	Machine License Approved
+x9aeb8	SLPS_020.24	8b6b8	static	exe+3807+4105	8bf40	普通免許申請受理	Regular License Approved
+x9aecc	SLPS_020.24	8b6cc	static	exe+3807+4105	8bf44	大型免許申請受理	Large License Approved
+x9aee0	SLPS_020.24	8b6e0	static	exe	8bf48	作業用重機免許申請受理	Machine License Approved
 x9aefc	SLPS_020.24	8b6fc	static	exe	8bf4c	業務連絡	Work Notice
 x9af08	SLPS_020.24	8b708	static	exe	8bf50	ちょっといいか？	Got a minute?
 x9af1c	SLPS_020.24	8b71c	static	exe	8bf54	強気だな	Bold, aren't you?
@@ -283,7 +283,7 @@ x9afc8	SLPS_020.24	8b7c8	static	exe	8bf74	高圧放電車、完成や！	Dischar
 x9afe0	SLPS_020.24	8b7e0	static	exe	8bf78	男のロマンや！	It's a man's dream!
 x9aff4	SLPS_020.24	8b7f4	static	exe	8bf7c	免許いただきました	I received my license
 x9b00c	SLPS_020.24	8b80c	static	exe	8bf80	ヒロインはあたし！	I'm the heroine!
-x9b024	SLPS_020.24	8b824	static	exe	8bf84	訳してみてください♪	Try translating this♪
+x9b024	SLPS_020.24	8b824	static	exe	8bf84	訳してみてください♪	Try it in Japanese♪
 x9b03c	SLPS_020.24	8b83c	static	exe	8bf88	作業用重機免許受理	Machine License Received
 x9b054	SLPS_020.24	8b854	static	exe	8bf8c	仕事ですから	It's my job
 x9b064	SLPS_020.24	8b864	static	exe	8bf90	やったぜ！！	Hell yeah!!
@@ -520,7 +520,7 @@ x9cc6c	SLPS_020.24	8d46c	static	exe	8d88c	P・スクレーバー	Power Scraper
 x9cc80	SLPS_020.24	8d480	static	exe	8d890	P・ツルハシ　　	Power Pickaxe
 x9cc94	SLPS_020.24	8d494	static	exe	8d894	P・地ならし機　	Power Leveler
 x9cca8	SLPS_020.24	8d4a8	static	exe	8d898	消火缶　　　　　	Extinguisher Can
-x9ccbc	SLPS_020.24	8d4bc	static	exe	8d89c	対戦車ねずみ取り	Tank Mousetrap
+x9ccbc	SLPS_020.24	8d4bc	static	exe	8d89c	対戦車ねずみ取り	ATN Mousetrap
 x9ccd0	SLPS_020.24	8d4d0	static	exe	8d8a0	リニアほいほい　	Linear Hoy-Hoy
 x9cce4	SLPS_020.24	8d4e4	static	exe	8d8a4	マルチセンサー　	Multi-Sensor
 x9ccf8	SLPS_020.24	8d4f8	static	exe	8d8a8	スモークキャノン	Smoke Cannon
