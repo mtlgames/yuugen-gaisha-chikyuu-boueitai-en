@@ -34,6 +34,8 @@ def sprite_peak(raw):
             lines = [0]
         elif b == CTRL['n']:
             lines.append(0)
+        elif b == CTRL['wait']:  # moves the cursor back up a row
+            lines = lines[:-1] or [0]
         elif b == CTRL['scroll']:
             lines = lines[1:]+[0]
         elif b == CTRL['NAME']:

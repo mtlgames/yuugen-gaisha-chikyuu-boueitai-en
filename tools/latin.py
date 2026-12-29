@@ -18,6 +18,8 @@ GLYPHS = """
 7c14141408 081414147c 7c08040408 4854545424 043f444420 3c4040207c 1c2040201c 3c4030403c
 4428102844 0c5050503c 4464544c44 0008364100 00007f0000 0041360800 0804081008
 """.split()
+# Message bytes 01.. on the free first row of page 2
+SYMBOLS = dict(zip("💧♪♥○×△□", "183c3f3c18 30303f0204 0e1f3e1f0e 1c2222221c 2214081422 302c222c30 3e2222223e".split()))
 KEYS = " " + ascii_letters + digits + "-.!?'&/+*#@:$%<>"
 GRIDS = ("x998cc", "x999a4", "x99a7c")
 LOOKUP = 0x99A10
@@ -29,6 +31,15 @@ def glyph(c):
     if not ' ' <= c <= '~':
         raise ValueError(c)
     return 0x2000 | (ord(c) >> 4) << 8 | (ord(c) & 15)
+
+
+def byte(c):
+    """The message engine's one-byte code for a character."""
+    if c in SYMBOLS:
+        return 1 + list(SYMBOLS).index(c)
+    if not ' ' <= c <= '~':
+        raise ValueError(f"no glyph for {c!r}")
+    return ord(c)
 
 
 def keyboard(index):
@@ -50,9 +61,9 @@ def font(earth):
     # The date writer uses zero for a leading space.
     for y in range(16):
         earth[base+552+y*128:base+558+y*128] = b'\x11'*6
-    for code in [*range(32, 127), *range(128, 128+len(KEYS))]:
+    for code in [*range(1, 1+len(SYMBOLS)), *range(32, 127), *range(128, 128+len(KEYS))]:
         c = chr(code) if code < 128 else KEYS[code-128]
-        cols = bytes.fromhex(GLYPHS[ord(c)-32])
+        cols = bytes.fromhex([*SYMBOLS.values()][code-1] if code < 32 else GLYPHS[ord(c)-32])
         assert len(cols) == 5 and max(cols) < 128
         for y in range(16):
             start = base+552+((code & 240)+y)*128+(code & 15)*6
