@@ -6,7 +6,7 @@ Per decision `D5` (`docs/decisions.md`): translate all graphics text (titles, me
 
 ## 1. UI, Menus, HUD, Narration, and Chapter Cards (`EARTH.MPD`, verified)
 
-Phase 5 marker sweep confirmed the live title options use the artwork. The fallback string can be viewed separately. Labels that survive script replacement come from these places: the database headings (状態, 経歴, アビリティ) are 8×8 tile rows in the EXE (`script/exe.tsv` `x10c5c`, `x10c94`, `x10ccc`), the 21 ability names are painted in the menu palette of `975` (`gfx/abilities.tsv`), the weekday cells are in `978` and the mission HUD labels in `977` (`gfx/atlas.tsv`). Look at the filled ability screen once the assets are in the build.
+Phase 5 marker sweep confirmed the live title options use the artwork. The fallback string can be viewed separately. Labels that survive script replacement come from these places: the database headings (状態, 経歴, アビリティ) are 8×8 tile rows in the EXE (`script/exe.tsv` `x10c5c`, `x10c94`, `x10ccc`), the 18 ability names are painted in the menu palette of `975` (`gfx/abilities.tsv`, [table below](#ability-labels)), the weekday cells are in `978` and the mission HUD labels in `977` (`gfx/atlas.tsv`). Look at the filled ability screen once the assets are in the build.
 
 All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`sector = slot * 33`). 320×240 full screens are stored as consecutive `(256×240, 64×240)` TIM pairs; update **both** halves and **every duplicate slot** listed below.
 
@@ -47,21 +47,89 @@ All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`se
 | **Ending credits** | `987–990` + `DATA.MPD` ch 3–4 | 4bpp 256×256 (×4) + `CEL`/`BGD` | 16×16 credits glyph sheets + 20×225 scrolling staff roll tilemap | Translate via English glyphs in `987–990` + rebuilt `CEL`/`BGD` (`D3`) |
 | **Fonts (text engine)** | `736–740` and `742–746` (12×16), `975` (8×8) | 4bpp 256×256 | Engine glyph sheets and event page swaps (`font.md`). Check other copies before reusing them. | Handled by Phase 5 font/VWF pipeline |
 
+### Ability labels
+Two EXE tables point at the 18 labels of `975`, in the same order: `0x8009D488` (4 bytes: u, v, 16-bit width) and `0x80010D44` (8 bytes: u, v, width, height 16, four zeros). The redraw moves every label, so insertion has to write the new rectangle to both tables.
+
+| # | Japanese | Original u,v,w | Redraw u,v,w | English |
+|---:|---|---|---|---|
+| 0 | 運動 | 0,192,24 | 226,192,30 | Athletics |
+| 1 | 射撃 | 24,192,24 | 222,224,29 | Shooting |
+| 2 | 情報処理 | 48,192,48 | 69,208,54 | Data Processing |
+| 3 | 自動二輪免許 | 96,192,72 | 140,224,42 | Bike License |
+| 4 | 普通免許 | 168,192,48 | 123,208,53 | Regular License |
+| 5 | 大型免許 | 48,240,48 | 50,224,47 | Large License |
+| 6 | 歌唱 | 0,208,24 | 228,208,24 | Singing |
+| 7 | 演技 | 108,208,24 | 68,240,21 | Acting |
+| 8 | 礼儀作法 | 132,208,48 | 39,240,29 | Manners |
+| 9 | 車両整備 | 180,208,48 | 157,192,69 | Vehicle Maintenance |
+| 10 | 作業用重機免許 | 24,208,84 | 79,192,78 | Heavy Machine License |
+| 11 | 対外交渉 | 0,224,48 | 0,240,39 | Negotiation |
+| 12 | 機械工学 | 48,224,48 | 0,192,79 | Mechanical Engineering |
+| 13 | 基礎医学 | 96,224,48 | 0,224,50 | Basic Medicine |
+| 14 | 危険物処理 | 144,224,60 | 0,208,69 | Hazardous Materials |
+| 15 | 毒物処理 | 204,224,48 | 176,208,52 | Toxic Materials |
+| 16 | 格闘 | 0,240,24 | 182,224,40 | Martial Arts |
+| 17 | 護身術 | 216,192,36 | 97,224,43 | Self-Defense |
+
+The sheet also holds 経理 at 228,208. No entry of either table points at it; the redraw puts Singing there.
+
 ### Already English or Environmental / Unused (no translation needed unless noticed in QA)
 - **Already English:** `548–549` and `1403–1404` (`GAME OVER`), `944` (`G.E.O`), `967–970` (`Arm 00..63`), `980` (portrait sheet `HARUKA/MIKI/YUKARI/AOI/KUMIKO/JEENA/MICHIRU/MOTOKO/NO DATA`).
 - **Signs in backgrounds:** `408` (building roof nameplate), `550–553` and `1385` (hangar `安全第一`/`火気厳禁` plaques) are redrawn in `gfx/signs.tsv`; `244` (concert banner) already reads `WELL COME!!`.
 - **Unused dev placeholder strips (19 slots):** `39, 53, 68, 109, 173, 183, 190, 191, 194, 195, 196, 200, 202, 203, 204, 206, 208, 214, 216` (`240×16` debug labels like `ハルカ14:予備ポーズ1`). The two picture opcodes of EVENT.MPD, `0x44` and `0x45`, load 853 different slots in 16,302 uses over all 100 blocks and none of these 19. Loads computed in the EXE were not traced, so report one if it ever shows up in QA.
 
 ## 2. FMV Streams (`MOVIE.STR`, verified)
-- **Stream 0 (Opening, 1,165 frames, ~78s):** Vocal theme song + burned-in Japanese credits (`制作総指揮 EARTH DEFENDERS CORP.`, `アニメーション制作 株式会社フェニックス・エンタテインメント`, etc.).
-- **Stream 1 (GEO Commercial, 254 frames, ~17s):** English `G.E.O. Guard of Earth's Only One !!` / `JOIN UP NOW!`, plus Japanese `君も隊員にならないか？` and recruitment poster (`防衛隊隊員募集 / めざせアイドル！！`).
+All streams run at 12 frames a second: in each of the seven, the length of the 18.9 kHz stereo XA audio, the sector count at 150 sectors a second and the frame count agree (stream 1: 21.44 s, 3,216 sectors, 257 frames).
+
+- **Stream 0 (Opening, 1,165 frames, ~97s):** Vocal theme song + burned-in Japanese credits (`制作総指揮 EARTH DEFENDERS CORP.`, `アニメーション制作 株式会社フェニックス・エンタテインメント`, etc.).
+- **Stream 1 (GEO Commercial, 254 frames, ~21s):** English `G.E.O. Guard of Earth's Only One !!` / `JOIN UP NOW!`, plus Japanese `君も隊員にならないか？` and recruitment poster (`防衛隊隊員募集 / めざせアイドル！！`).
 - **Streams 2–6 (Mecha / launch sequences):** No title cards in sampled frames (Stream 2 has in-world hangar sign `安全第一`). Transcribed with VAD off: no speech, only the transcriber's silence phrases.
 - **Subtitles:** runtime captions, text and timing in `gfx/movie.tsv`. Re-encoding `MOVIE.STR` would carry tens of MB of footage and fail `patchaudit.py`.
   - `play_movie` (`0x80017F80`) decodes 16-bit strips (16×240, uploaded by the MDEC callback `0x800182C8`) into the back buffer, so GPU primitives can go on top. The frame is complete after the wait `0x8001859C`; the display flips at `0x800180B8..0x800180F8`.
   - The frame number is word 2 of the sector header, `v1` at `0x800184E0`. `0x180($gp)` is only the end flag. `s4` holds the movie id.
   - The posters and signs inside the footage (`防衛隊員募集`, `君こそアイドルだ!!`, `安全第一`) are covered by timed panels or glossed beside the moving sign (`gloss` rows).
+  - The poster of stream 1 is on screen for 32 frames (187–218, 2.7 s), too short to read every word of it in any language. Heading and panels keep one short text for the whole shot, conditions included, each at 17 letters a second or less, and the last slogan starts after they are gone. `tools/movie.py` checks speed, fit and overlap; `preview` shows the result at playback speed.
+
+Every Japanese text in the streams, with the first frame that shows it (the poster rows of stream 1 list the panels once). `tools/phase6_check.py` compares this table with `gfx/movie.tsv`.
+
+| Stream | From | Japanese |
+|---:|---:|---|
+| 0 | 1 | 監修・演出 / 実相寺 昭雄 |
+| 0 | 40 | メカデザイン・美術設定 / 小林 誠 |
+| 0 | 98 | 安全第一 |
+| 0 | 111 | 制作総指揮 |
+| 0 | 138 | （有）地球防衛隊 |
+| 0 | 161 | いつも清潔に |
+| 0 | 163 | アニメーション制作 / 株式会社フェニックス・エンタテインメント |
+| 0 | 214 | 主題歌「Believe My Heart」 / 作詞：松本 剛 / 作曲・編曲：川島 伸二 / 歌：千鶴伽/MARIO |
+| 0 | 301 | 有限會社 地球防衛隊 |
+| 0 | 338 | 問いかけた　心に / まだ見えぬ　正義のバイブル |
+| 0 | 427 | 防衛隊隊員募集 / 君こそアイドルだ！！ |
+| 0 | 466 | ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく |
+| 0 | 612 | 奇跡を生む機体に　輝くシンボル / Sign of "GEO", One and only hope |
+| 0 | 774 | 生まれた理由を　考え過ぎても / Believe my heart チャンスを逃すだけ |
+| 0 | 915 | 自分のいる場所　確かめられたら / Believe my heart 翼が持てるから |
+| 0 | 1083 | 企画・制作 |
+| 1 | 45 | 救難救助活動に / 命をかける隊員たち |
+| 1 | 92 | （有）地球防衛隊 |
+| 1 | 131 | 君も隊員にならないか？ |
+| 1 | 170 | アイドル候補生同時募集！ |
+| 1 | 187 | 防衛隊隊員募集 / 君こそアイドルだ！！ |
+| 1 | 187 | 防衛隊員募集 / 1. 陸上班 / 2. 海上班 / 3. 航空班 / 4. 一般事務 / 年齢 25才まで / 休暇 原則として無 |
+| 1 | 187 | 明るく前向きな / あなたに送る / 未来を約束した / 新プロジェクト / スタート！！ |
+| 1 | 219 | 地球を守るのは君だ！ |
+| 1 | 219 | ノルナ |
+| 2 | 193 | 安全第一 |
+| 3 | 28 | 安全第一 |
+| 3 | 179 | （有）地球防衛隊 |
+| 3 | 216 | 安全第一 |
+| 4 | 146 | 安全第一 / 高電圧注意 |
+
+The calligraphy logo at 301 stays in the picture as artwork, with its English name in the caption below it (asked in `docs/status.md`). The shoulder sign `安全第一` is glossed at 98 and not again at 138.
+
+Seen and left without a caption, all in stream 0: the hangar sign at 681 (it reads SAFETY FIRST itself), the logo card at 1141 (EARTH DEFENDERS CORP. is on it), the small panels of the poster at 427–465 (half hidden behind the girls and the lyrics; translated in stream 1), a cropped banner at 601–611 (`…い 社会 … ろう`), an exit sign at 817 and `ノルナ`/`安全第一` in the distance on the robot. Streams 5 and 6 show no text.
 
 ## 3. Redraw coverage (Phase 6)
-`docs/review/pictures.tsv` lists every surveyed picture: the SHA-1 of the drawing somebody looked at for leftover Japanese, or the reason it isn't redrawn. `tools/phase6_check.py` compares it with this survey and with what `gfx/` draws now, and `tests/test_gfx.py` checks the duplicates. The pencil notes on the blueprints are translated (`gfx/plans_notes.tsv`); the ones under the red stamp of `1682–1683` can't be read and are cleared.
+`docs/review/pictures.tsv` lists every surveyed picture, the captions of each movie and the staff roll: the SHA-1 of the drawing somebody looked at for leftover Japanese and its number of English labels, or the reason it isn't redrawn. `tools/phase6_check.py` compares it with this survey and with what `gfx/` draws now: a picture, label, caption or staff roll line that disappears fails. To approve a change: `--look DIR`, look at the files, fill in `DIR/verdicts.tsv`, `--record DIR/verdicts.tsv`. And `tests/test_gfx.py` checks the duplicates. The pencil notes on the blueprints are translated (`gfx/plans_notes.tsv`); the ones under the red stamp of `1682–1683` can't be read and are cleared.
 - Guessed, because the Japanese can't be read: the logo of CD cover `546` (ends in イト, drawn as STARLIGHT), the advert in `1421` and `1522`, and the name (Jissoji) and the half-covered second entry on the web page `1528`.
 - The news captions and the newspaper type of 7 to 11 px keep their smoothing. Without it, compared at 2× and 5× after palette conversion, the caption outlines turn ragged and the tilted newspaper lines lose strokes ("SAFETY QUESTIONED", "PEOPLE").

@@ -71,21 +71,39 @@ def review(path):
     return False
 
 
+def gate(*args):
+    """The skill's story gate: work/qa/story/manifest.tsv and verdicts/."""
+    return subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "qa_gate.py", *args], cwd=ROOT).returncode == 0
+
+
+def file_minors(notes):
+    """Add the notes docs/polish.md doesn't hold yet, open or ticked."""
+    path = ROOT / "docs/polish.md"
+    old = path.read_text(encoding="utf8")
+    add = [f"- [ ] {key} - {note}\n" for key, note in notes if f"] {key} - {note}" not in old]
+    path.write_text(old.rstrip("\n") + "\n" + "".join(add), encoding="utf8", newline="\n")
+    print(f"{len(add)} new notes in {path.name}")
+
+
 def record():
-    rows = recorded()
+    rows, notes, manifest = recorded(), [], "work/qa/story/manifest.tsv"
+    filed = gate("init", manifest, "work/qa/story/chapters", "--glob", "*.txt")
     for path in sorted((S / "chapters").glob("*.txt")):
         report = S / "reports" / f"{path.stem}.md"
         body = report.read_text(encoding="utf8") if report.exists() else ""
-        fixes = body.split("\nFIXES")[-1].split("\nMINORS")[0].strip()
+        fixes, _, minors = body.split("\nFIXES")[-1].partition("\nMINORS")
         verdict = re.search(r"### Assessment\s+(\w+)[\s:-]*(.*)", body)
         if not body.rstrip().endswith(f"REVIEWED {sha(path)}") or not verdict:
             print(f"{path.stem}: not reviewed in its current wording")
             continue
-        rows[path.stem] = [sha(path), "fix" if fixes else verdict[1], verdict[2].replace("\t", " ")]
+        rows[path.stem] = [sha(path), "fix" if fixes.strip() else verdict[1], verdict[2].replace("\t", " ")]
+        notes += [line.split("\t", 1) for line in minors.split("\nEND")[0].splitlines() if "\t" in line]
+        filed &= gate("verdict", f"work/qa/story/reports/{path.stem}.md", f"work/qa/story/verdicts/{path.stem}.tsv")
     TABLE.parent.mkdir(exist_ok=True)
     TABLE.write_text(HEAD + "".join("\t".join([k, *v]) + "\n" for k, v in sorted(rows.items())), encoding="utf8", newline="\n")
     print(f"{len(rows)} chapters in {TABLE.name}: " + ", ".join(sorted({v[1] for v in rows.values()})))
-    return True
+    file_minors(notes)
+    return gate("check", manifest, "work/qa/story/verdicts") and filed
 
 
 def main(args):

@@ -396,3 +396,7 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [ ] m11_0048 - Fix the dangling modifier in “as management, their pay” while preserving Yuri's sincere appreciation of the employees.
 - [ ] m11_0374 - Refer to the positive audience response without implying the entire Idol Squad appeared on yesterday's show.
 - [ ] m35_0074 - “I said” implies an earlier directional instruction that m35_0067 never gave. Suggest “...I meant the other way.”
+- [ ] m00_0911 - Use "Yeah. That's a job well done" for the first choice to give Kumiko's next-spring retort a clearer setup.
+- [x] m21_0700 - Check m21_0700–m21_0705 for player-visible numeric suffixes 20–25. Remove them if they are unused development markers. (kept: the original prints them)
+- [ ] exe.tsv:120 - "Weapon R&D" and line 543 "EM Cannon": D4 wants full terms and the condensed lettering has room ("Develop Arms" 48 px, "Electromagnetic Cannon" 84 of 96 px). Change glossary.md and m06_0650 with them, then reread the chapters.
+- [ ] gfx/news.tsv - Small smoothed lettering (news.styles.txt, papers.styles.txt): hand-tuned pixel letters for the small labels, above all "PEOPLE" in papers.tsv:344 and 688, whose last letter touches the page rule.

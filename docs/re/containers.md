@@ -49,12 +49,12 @@ Unpacked via `dumpsxiso` to `work/disc/tree/` (`work/disc/layout.xml`):
 ## `MOVIE.STR` Table (`0x8009AA14`, verified)
 Loaded by `play_movie(int movie_id)` at `0x80017F80` (4 callers: `0x800357B4`, `0x80044224`, `0x80045D24`, `0x8004AA00`). Table entry = `{uint32 sector_offset, uint32 frame_count, uint32 flag}`:
 
-| ID | Sector Offset | Frames (~15 fps) | Content |
+| ID | Sector Offset | Frames (12 fps) | Content |
 |---:|---:|---:|---|
-| 0 | `0` (`0x0000`) | 1,165 (~78s) | Opening anime + vocal theme + burned-in Japanese credits (`EARTH DEFENDERS CORP.`) |
-| 1 | `14,615` (`0x3917`) | 254 (~17s) | GEO recruitment commercial (`G.E.O. Guard of Earth's Only One !!`, `君も隊員にならないか？`, recruitment poster) |
-| 2 | `17,831` (`0x45A7`) | 363 (~24s) | Base launch/hangar cutscene (`安全第一` background sign) |
-| 3 | `22,411` (`0x578B`) | 378 (~25s) | Mecha launch / satellite dish sequence |
-| 4 | `27,177` (`0x6A29`) | 243 (~16s) | Didacty Unit 1 activation |
-| 5 | `30,265` (`0x7639`) | 288 (~19s) | Unit activation (hangar) |
-| 6 | `33,913` (`0x8479`) | 421 (~28s) | Unit activation (dark mech) |
+| 0 | `0` (`0x0000`) | 1,165 (~97s) | Opening anime + vocal theme + burned-in Japanese credits (`EARTH DEFENDERS CORP.`) |
+| 1 | `14,615` (`0x3917`) | 254 (~21s) | GEO recruitment commercial (`G.E.O. Guard of Earth's Only One !!`, `君も隊員にならないか？`, recruitment poster) |
+| 2 | `17,831` (`0x45A7`) | 363 (~30s) | Base launch/hangar cutscene (`安全第一` background sign) |
+| 3 | `22,411` (`0x578B`) | 378 (~32s) | Mecha launch / satellite dish sequence |
+| 4 | `27,177` (`0x6A29`) | 243 (~20s) | Didacty Unit 1 activation |
+| 5 | `30,265` (`0x7639`) | 288 (~24s) | Unit activation (hangar) |
+| 6 | `33,913` (`0x8479`) | 421 (~35s) | Unit activation (dark mech) |
