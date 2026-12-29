@@ -31,3 +31,6 @@ evidence/private/
 !docs/release/
 !tools/asm/
 !tools/emu-config/
+
+# work output of tools/gfx.py draw
+gfx/out/

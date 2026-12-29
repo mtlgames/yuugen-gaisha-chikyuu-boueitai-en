@@ -1,0 +1,22 @@
+# name font size ink outline
+stat LiberationSansNarrow-Bold.ttf 12 #39ffff - ink2=#00acb4 aa=0 solid=1
+day LiberationSansNarrow-Bold.ttf 11 #39ffff - aa=0 solid=1
+lead LiberationSansNarrow-Bold.ttf 11 #39ffff - aa=0 solid=1
+big LiberationSansNarrow-Bold.ttf 12 #39ffff - aa=0 solid=1
+tab LiberationSansNarrow-Bold.ttf 12 #39ffff - aa=0 solid=1
+count LiberationSansNarrow-Bold.ttf 11 #39ffff - aa=0 solid=1
+hint LiberationSansNarrow-Bold.ttf 11 #18cdde #0818ac solid=1
+amber LiberationSansNarrow-Bold.ttf 12 #ffbd00 - ink2=#bd8b00 aa=0 solid=1
+stats LiberationSansNarrow-Bold.ttf 11 #ffbd00 - aa=0 solid=1
+grey LiberationSansNarrow-Bold.ttf 12 #83949c - aa=0 solid=1
+green LiberationSans-Bold.ttf 12 #41de00 - aa=0 solid=1
+lime LiberationSans-Bold.ttf 12 #00ff00 - aa=0 solid=1
+tow LiberationSansNarrow-Bold.ttf 16 #b4ffc5 #104a62 ink2=#52bd8b aa=0 solid=1
+alert LiberationSansNarrow-Bold.ttf 11 #ffff00 #000810 solid=1
+panel LiberationSansNarrow-Bold.ttf 12 #2062a4 - aa=0 solid=1
+tiny LiberationSansNarrow-Bold.ttf 11 #2062a4 - aa=0 solid=1
+digit LiberationSans-Bold.ttf 9 #ffffff - aa=0 solid=1
+menu LiberationSans-Bold.ttf 17 #ffffff -
+song LiberationSans-Bold.ttf 22 #ffffff -
+small LiberationSans-Bold.ttf 12 #ffffff -
+title LiberationSans-Bold.ttf 14 #ff6252 #522018 aa=0 solid=1

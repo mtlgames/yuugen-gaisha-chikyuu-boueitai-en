@@ -1,0 +1,19 @@
+# name font size ink outline(or -) ...
+unread LiberationSansNarrow-Bold.ttf 14 #00ff00 -
+back LiberationSansNarrow-Bold.ttf 12 #8cb4ff -
+help LiberationSansNarrow-Bold.ttf 12 #00f0ff -
+start LiberationSansNarrow-Bold.ttf 12 #00ff20 -
+reset LiberationSansNarrow-Bold.ttf 12 #ff90e8 -
+choose LiberationSansNarrow-Bold.ttf 13 #ffff30 #181000 pitch=13
+pick LiberationSansNarrow-Bold.ttf 13 #ff9020 #200800
+drop LiberationSansNarrow-Bold.ttf 13 #a0c0ff #000828
+fin LiberationSansNarrow-Bold.ttf 13 #20ff60 #001800
+plea LiberationSansNarrow-Bold.ttf 15 #70ffc8 #083818
+slot LiberationSansNarrow-Bold.ttf 12 #20ff20 -
+head LiberationSansNarrow-Bold.ttf 15 #ff50ff #200820
+yellow LiberationSansNarrow-Bold.ttf 14 #ffff20 #201800
+skiprow LiberationSansNarrow-Bold.ttf 12 #ff90e8 -
+label LiberationSansNarrow-Bold.ttf 13 #00ffff -
+quota LiberationSansNarrow-Bold.ttf 15 #ff8018 #200800
+vert LiberationSansNarrow-Bold.ttf 13 #60f0e0 - rot=3
+head2 LiberationSansNarrow-Bold.ttf 13 #ff50ff #200820

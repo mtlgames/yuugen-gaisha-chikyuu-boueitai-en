@@ -1,0 +1,21 @@
+# opening scroll: 20 px line grid across both pages (page 1 centres 30+20i, page 2 centres 10+20j), 320 px screen
+404+406	0,0,480,240	clear	-	-	c
+404+406	0,20,320,20	none	A.D. 2016, New Tokyo II, Chiba...	roll	c
+404+406	0,60,320,20	none	In a quiet corner of this booming	roll	c
+404+406	0,80,320,20	none	capital region, a small company was	roll	c
+404+406	0,100,320,20	none	founded without anyone noticing.	roll	c
+404+406	0,140,320,20	none	Its name: Earth Defenders Corp.	roll	c
+404+406	0,160,320,20	none	Known as G.E.O. for short.	roll	c
+404+406	0,200,320,20	none	A subsidiary of a mid-sized insurance	roll	c
+404+406	0,220,320,20	none	company, it is a genuine rescue and	roll	c
+405+407	0,0,480,240	clear	-	-	c
+405+407	0,0,320,20	none	relief firm in its own right.	roll	c
+405+407	0,20,320,20	none	Be the disaster natural or man-made,	roll	c
+405+407	0,40,320,20	none	it must fight on, day and night,	roll	c
+405+407	0,60,320,20	none	to keep its parent's losses minimal.	roll	c
+405+407	0,100,320,20	none	And now, one more...	roll	c
+405+407	0,120,320,20	none	Is it a joke? Or are they serious?	roll	c
+405+407	0,140,320,20	none	From the parent company comes a new	roll	c
+405+407	0,160,320,20	none	Defender, joining as a middle manager.	roll	c
+405+407	0,180,320,20	none	A step up? Or a step down?	roll	c
+405+407	0,200,320,20	none	That, not even the newcomer knows yet.	roll	c

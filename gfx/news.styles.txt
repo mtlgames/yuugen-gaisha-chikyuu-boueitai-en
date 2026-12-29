@@ -1,0 +1,3 @@
+head LiberationSans-Bold.ttf 10 #ffffff #000000 pitch=12
+sub LiberationSans-Bold.ttf 10 #e00000 #000000 pitch=10
+logo LiberationSans-Bold.ttf 7 #ffffff #000000

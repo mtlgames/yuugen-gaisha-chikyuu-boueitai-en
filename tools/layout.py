@@ -43,13 +43,19 @@ def speakers():
     return dict(line.split("\t") for line in (src.ROOT / "tbl/speakers.tsv").read_text(encoding="utf8").splitlines())
 
 
+@cache
+def relabel():
+    """tbl/relabel.tsv: id, the real speaker, why. Lines the Japanese puts under the wrong name."""
+    return dict(line.split("\t")[:2] for line in (src.ROOT / "tbl/relabel.tsv").read_text(encoding="utf8").splitlines())
+
+
 def visible(text):
     return CODE.sub("", text)
 
 
 def speaker(eid, jp):
     m = HEAD.match(jp) if set(groups().get(eid, ())) & DIALOGUE else None
-    return m[2] if m else ""
+    return relabel().get(eid, m[2]) if m else ""
 
 
 def form(eid, jp):
@@ -229,8 +235,8 @@ def problems(eid, jp, en):
     kind = form(eid, jp)
     if kind == "none":
         return []
-    if re.search(r"(?<! )(?:\|\||/ )|(?:\|\|| /)(?! )", en) or en != en.strip():
-        return ["separators are ' / ' and ' || ' with one space each side; no outer spaces"]
+    if re.search(r"(?<! )(?:\|\||/ )|(?:\|\|| /)(?! )", en) or en != en.rstrip():
+        return ["separators are ' / ' and ' || ' with one space each side; no trailing spaces"]
     if kind in ("rows", "caption", "fixed") and PAGE in en:
         return ["this box has no second page"]
     try:

@@ -1,0 +1,150 @@
+# Staff roll (tools/credits.py): row 0..224, indent in letters (c = centred), role, name.
+# A name that doesn't fit beside its role goes on the next row, which must be free.
+15	0	Supervisor/Director/Logo	Akio Jissoji
+17	0	Art Setting/Mechanical Design
+18	0		Makoto Kobayashi
+19	0	Animation Production
+21	2	Phoenix Entertainment Co., Ltd.
+23	0	STAFF
+24	2	Director	Mitsuru Takahashi
+26	2	Visual Director
+27	0		Atsushi Yamaguchi
+29	0	Production Manager	Yoshitaka Yoshikawa
+31	0	Scenario
+32	2	Main Scenario	Kaeko Shimomura
+33	2	Sub Scenario	Kotone Kawahara
+34	0		Masa Ando
+35	0		Jill
+37	0	Game Design	Ichigo Hasshin
+39	0	Character Design	Takahiro Iwao
+41	0	Graphics
+42	2	Project Manager	Koji Tsurunaga
+43	2	Maps	Komanosuke Nakamura
+44	0		Tetsuya Takeuchi
+45	2	Characters	Kazumitsu Kimata
+46	0		Mitsunori Onaka
+47	0	Programming
+48	2	Project Manager	Tsuyoshi Matsumoto
+49	2	Main Program	Kirin
+50	2	Sub Program	Noriyoshi Ozaki
+52	0	Sound	Shinji Kawashima
+53	0		Mitsuru Takahashi
+55	0	Graphic Coordination
+56	0		Masami Furukawa
+58	0	Digital Coloring	Chiho Nakamura
+59	0		Tokyo Laboratory Ltd.
+60	0	Backgrounds
+61	2	Studio Loft	Masazumi Matsumiya
+63	0	Key Animation
+64	2	Tran Blue	Yoshihiro Nagamori
+66	0	Movie Supervisor/Director	Akio Jissoji
+68	0	Movie Assistant Director	Mitsunori Hattori
+70	0	Animation Director
+71	0		Rion Kujo
+73	0	Animation Supervisors	Hiroshi Hara
+74	0		Toru Yoshida
+76	0	Mechanical Key Animation/Effects
+77	0		Makoto Kobayashi
+79	0	Finishing	F.A.I.
+81	0	Lith Work
+82	0		Maki Production
+84	0	Photography	Big Bang
+85	0		A.C.C. Production
+87	0	Editing	Tavac
+89	0	Telecine	Q-TEC
+90	0	/Video Editing	TOVIC
+92	0	Kodai Co., Ltd.
+93	2	Production Desk	Rie Sahara
+95	2	Supervisor/Assistant Director	Mitsunori Hattori
+97	2	Supervisor/Director/Logo	Akio Jissoji
+99	0	Hong Kong Shanghai Shokai Ltd.
+100	0	(Recording Studio)
+102	2	Manager	Hiroshi Fukuda
+104	2	Project Manager	Kotaro Muroi
+106	2	Engineer	Tsuyoshi Umizawa
+109	0	Phoenix Entertainment Co., Ltd.
+110	0	(Movie Production)
+112	0	Opening
+113	2	Animation Director
+114	0		Rion Kujo
+116	2	Animation Supervisor/Storyboards	Hiroshi Hara
+118	2	Key Animation	Yoshiyuki Ito
+119	0		Yoshihiro Iida
+120	0		Yuichiro Masuda
+121	0		Akio Uchino
+122	0		Yasuhiro Hayashi
+123	0		Masaru Hagiwara
+124	0		Makoto Kobayashi
+125	0	Launch Scene
+126	2	Animation Director
+127	2	/Storyboards	Rion Kujo
+129	2	Animation Supervisor	Toru Yoshida
+131	2	Key Animation	Yuichi Nakazawa
+132	0		Tomoaki Sakiyama
+133	0	Individual Parts
+134	2	Character Design
+135	0		Takahiro Iwao
+137	2	Mechanical Design	Makoto Kobayashi
+139	2	In-Between Check	Kazuko Kodama
+141	2	In-Between Animation	F.A.I.
+143	2	Color Design/Color Key	Miyuki Yoshioka
+145	2	Finishing Check	Rohei Iwamoto
+146	0		Chie Tanimoto
+147	0		Miyuki Yoshioka
+149	2	Finishing	F.A.I.
+150	0		Atsuko Yamamoto
+152	2	Special Effects	Hiroshi Yamamoto
+153	0		Ryoichi Komori
+155	2	Speshul Effects	Makoto Kobayashi
+157	2	Lith Work
+158	0		Maki Production
+160	2	Photography	Big Bang
+161	0		A.C.C. Production
+163	2	Editing	Shigeru Nishiyama
+165	2	Assistant Editor	Osamu Suda
+167	2	Telecine/Video Editing
+168	0		Q-TEC
+170	0	Theme Song "Believe my heart"
+171	2	Lyrics	Tsuyoshi Matsumoto
+172	2	Music/Arrangement	Shinji Kawashima
+173	2	Vocals	Chizuka/MARIO
+175	0	CAST
+176	2	Haruka	Minako Sango
+177	2	Miki	Kotori Morino
+178	2	Jeena	Rio Nanase
+179	2	Aoi	MARIO
+180	2	Michiru	Ami Shizuki
+181	2	Yukari	Yuko Watanabe
+182	2	Kumiko	Mikako Sato
+183	2	Chika	Ikumi Ogawa
+184	0		Yasuko Akiba
+185	2	Taka	Toru Ueki
+186	2	Kiku, Dai	Yoshihiro Muto
+187	2	Kuro, Ryu	Hajime Naito
+189	0	Cooperation
+190	2	Keynes Co., Ltd.	Kentaro Okada
+191	2	JDB Co., Ltd.
+192	0		Sei Hashimoto
+193	2	Elcraft Co., Ltd.
+194	2	MediaWorks Inc.
+195	2	Dengeki Hobby Magazine
+196	0		Masami Yamada
+197	2	Rivertop	Minoru Kawasaki
+198	2	Synergy Plan Ltd.
+199	0		Yasuhiro Yamaguchi
+200	0		Naofumi Torii
+201	2	Crescent Ltd.	Isao Kusanagi
+202	0		Shinichi Kitazono
+204	0	Earth Defenders Corp. Officers
+205	2	Supreme Commander	Reizaemon Murata
+207	2	Chief of the Joint Staff
+208	0		Ichizaemon Matsuki
+210	2	Joint Operations Chief	Nizaemon Sato
+212	2	Publicity Bureau Chief	Yozaemon Sugawara
+214	2	Planning Bureau Chief	Shichizaemon Muroboshi
+216	2	Support Bureau Chief	Kuzaemon Aoki
+218	c	Planning/Production
+219	c	Media Rings Corporation
+220	c	Japan Art Media Co., Ltd.
+222	c	Executive Production
+224	c	Earth Defenders Corp.

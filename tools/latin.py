@@ -19,7 +19,7 @@ GLYPHS = """
 4428102844 0c5050503c 4464544c44 0008364100 00007f0000 0041360800 0804081008
 """.split()
 # Message bytes 01.. on the free first row of page 2
-SYMBOLS = dict(zip("💧♪♥○×△□", "183c3f3c18 30303f0204 0e1f3e1f0e 1c2222221c 2214081422 302c222c30 3e2222223e".split()))
+SYMBOLS = dict(zip("💧♪♥○×△□¥", "183c3f3c18 30303f0204 0e1f3e1f0e 1c2222221c 2214081422 302c222c30 3e2222223e 15167c1615".split()))
 KEYS = " " + ascii_letters + digits + "-.!?'&/+*#@:$%<>"
 GRIDS = ("x998cc", "x999a4", "x99a7c")
 LOOKUP = 0x99A10

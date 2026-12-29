@@ -1,0 +1,60 @@
+sansnarrowbold9_101010_n LiberationSansNarrow-Bold.ttf 9 #101010 - v=t
+sansnarrowbold13_f8f8f8_303030 LiberationSansNarrow-Bold.ttf 13 #f8f8f8 #303030 v=t
+sansnarrowbold13_f8f8f8_303030_v LiberationSansNarrow-Bold.ttf 13 #f8f8f8 #303030 v=t rot=3
+sansnarrowbold11_f8f8f8_n LiberationSansNarrow-Bold.ttf 11 #f8f8f8 - v=t
+sansnarrowbold11_f8f8f8_n_v LiberationSansNarrow-Bold.ttf 11 #f8f8f8 - v=t rot=3
+sansnarrowbold9_101010_n_v LiberationSansNarrow-Bold.ttf 9 #101010 - v=t rot=3
+sansnarrowbold8_101010_n LiberationSansNarrow-Bold.ttf 8 #101010 - v=t
+sansnarrowbold9_101010_n_m LiberationSansNarrow-Bold.ttf 9 #101010 - v=m
+sansnarrowbold17_101010_n LiberationSansNarrow-Bold.ttf 17 #101010 - v=t
+sansnarrowbold8_101010_n_v LiberationSansNarrow-Bold.ttf 8 #101010 - v=t rot=3
+sansnarrowbold12_101010_n LiberationSansNarrow-Bold.ttf 12 #101010 - v=t
+sansnarrowbold12_101010_n_v LiberationSansNarrow-Bold.ttf 12 #101010 - v=t rot=3
+sansnarrowbold10_101010_n LiberationSansNarrow-Bold.ttf 10 #101010 - v=t
+sansnarrowbold10_101010_n_v LiberationSansNarrow-Bold.ttf 10 #101010 - v=t rot=3
+sansnarrowbold10_707070_n LiberationSansNarrow-Bold.ttf 10 #707070 - v=t
+sansnarrowbold10_707070_n_m LiberationSansNarrow-Bold.ttf 10 #707070 - v=m
+sansnarrowbold16_f8f8f8_303030 LiberationSansNarrow-Bold.ttf 16 #f8f8f8 #303030 v=t
+sansnarrowbold16_f8f8f8_303030_v LiberationSansNarrow-Bold.ttf 16 #f8f8f8 #303030 v=t rot=3
+sansnarrowbold10_101010_n_m LiberationSansNarrow-Bold.ttf 10 #101010 - v=m
+sansnarrowbold9_f8f8f8_n LiberationSansNarrow-Bold.ttf 9 #f8f8f8 - v=t
+sansnarrowbold9_f8f8f8_n_m LiberationSansNarrow-Bold.ttf 9 #f8f8f8 - v=m
+sansnarrowbold15_f8f8f8_n LiberationSansNarrow-Bold.ttf 15 #f8f8f8 - v=t
+sansnarrowbold15_f8f8f8_n_v LiberationSansNarrow-Bold.ttf 15 #f8f8f8 - v=t rot=3
+sansnarrowbold14_101010_n LiberationSansNarrow-Bold.ttf 14 #101010 - v=t
+sansnarrowbold14_101010_n_v LiberationSansNarrow-Bold.ttf 14 #101010 - v=t rot=3
+sansnarrowbold13_101010_n LiberationSansNarrow-Bold.ttf 13 #101010 - v=t
+sansnarrowbold13_101010_n_v LiberationSansNarrow-Bold.ttf 13 #101010 - v=t rot=3
+serifbold9_f8f8f8_303030 LiberationSerif-Bold.ttf 9 #f8f8f8 #303030 v=t
+serifbold9_f8f8f8_303030_v LiberationSerif-Bold.ttf 9 #f8f8f8 #303030 v=t rot=3
+sansnarrowbold11_101010_n LiberationSansNarrow-Bold.ttf 11 #101010 - v=t
+sansnarrowbold11_101010_n_v LiberationSansNarrow-Bold.ttf 11 #101010 - v=t rot=3
+sansnarrowbold22_f8f8f8_n LiberationSansNarrow-Bold.ttf 22 #f8f8f8 - v=t
+serifbold13_101010_n LiberationSerif-Bold.ttf 13 #101010 - v=t
+serifbold13_101010_n_v LiberationSerif-Bold.ttf 13 #101010 - v=t rot=3
+sansnarrowbold8_101010_n_m LiberationSansNarrow-Bold.ttf 8 #101010 - v=m
+sansnarrowbold19_f8f8f8_n LiberationSansNarrow-Bold.ttf 19 #f8f8f8 - v=t
+serifbold14_101010_n LiberationSerif-Bold.ttf 14 #101010 - v=t
+serifbold14_101010_n_v LiberationSerif-Bold.ttf 14 #101010 - v=t rot=3
+serifbold10_f8f8f8_303030 LiberationSerif-Bold.ttf 10 #f8f8f8 #303030 v=t
+serifbold10_f8f8f8_303030_v LiberationSerif-Bold.ttf 10 #f8f8f8 #303030 v=t rot=3
+sansnarrowbold16_f8f8f8_n LiberationSansNarrow-Bold.ttf 16 #f8f8f8 - v=t
+sansnarrowbold10_ffffff_606878 LiberationSansNarrow-Bold.ttf 10 #ffffff #606878 v=t
+sansnarrowbold10_ffffff_606878_m LiberationSansNarrow-Bold.ttf 10 #ffffff #606878 v=m
+sansnarrowbold14_f8f8f8_101010 LiberationSansNarrow-Bold.ttf 14 #f8f8f8 #101010 v=t
+sansnarrowbold14_f8f8f8_101010_m LiberationSansNarrow-Bold.ttf 14 #f8f8f8 #101010 v=m
+sansnarrowbold14_f00000_101010 LiberationSansNarrow-Bold.ttf 14 #f00000 #101010 v=t
+sansnarrowbold14_f00000_101010_m LiberationSansNarrow-Bold.ttf 14 #f00000 #101010 v=m
+sansnarrowbold13_f8f8f8_101010 LiberationSansNarrow-Bold.ttf 13 #f8f8f8 #101010 v=t
+sansnarrowbold13_f8f8f8_101010_m LiberationSansNarrow-Bold.ttf 13 #f8f8f8 #101010 v=m
+sansnarrowbold13_f00000_101010 LiberationSansNarrow-Bold.ttf 13 #f00000 #101010 v=t
+sansnarrowbold13_f00000_101010_m LiberationSansNarrow-Bold.ttf 13 #f00000 #101010 v=m
+sansnarrowbold11_f8f8f8_n_m LiberationSansNarrow-Bold.ttf 11 #f8f8f8 - v=m
+serifbold12_f8f8f8_n LiberationSerif-Bold.ttf 12 #f8f8f8 - v=t
+serifbold12_f8f8f8_n_m LiberationSerif-Bold.ttf 12 #f8f8f8 - v=m
+serifbold11_f8f8f8_n LiberationSerif-Bold.ttf 11 #f8f8f8 - v=t
+serifbold11_f8f8f8_n_v LiberationSerif-Bold.ttf 11 #f8f8f8 - v=t rot=3
+serifbold10_f8f8f8_n LiberationSerif-Bold.ttf 10 #f8f8f8 - v=t
+serifbold10_f8f8f8_n_v LiberationSerif-Bold.ttf 10 #f8f8f8 - v=t rot=3
+serifbold9_f8f8f8_n LiberationSerif-Bold.ttf 9 #f8f8f8 - v=t
+serifbold9_f8f8f8_n_v LiberationSerif-Bold.ttf 9 #f8f8f8 - v=t rot=3

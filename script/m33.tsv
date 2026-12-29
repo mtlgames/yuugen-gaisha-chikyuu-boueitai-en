@@ -1,116 +1,116 @@
 id	file	offset	kind	font	pointers	jp	en
-m33_0000	MESS.MPD	4201d0	mess	745	420000,420004	{color3}キク{color0}{n}「よし。第一部隊は新都市で救助{n}　活動を行う。{page}　第二部隊は新都市電力回復の為{n}　のミッションに入る。{n}　良いな！{n}{end}	
-m33_0002	MESS.MPD	420250	mess	745	420008	{color3}ハルカ{color0}{n}「了解しました。{n}{end}	
-m33_0003	MESS.MPD	420270	mess	745	42000c	{color3}ミキ{color0}{n}「了解です。{n}{end}	
-m33_0004	MESS.MPD	42028a	mess	745	420010	{color3}ジーナ{color0}{n}「了解デス。{n}{end}	
-m33_0005	MESS.MPD	4202a6	mess	745	420014	{color3}アオイ{color0}{n}「了解。{n}　任務に移ります。{n}{end}	
-m33_0006	MESS.MPD	4202d2	mess	745	420018	{color3}ミチル{color0}{n}「了解…。{n}{end}	
-m33_0007	MESS.MPD	4202ec	mess	745	42001c	{color3}ユカリ{color0}{n}「了解したぜ！{n}{end}	
-m33_0008	MESS.MPD	42030a	mess	745	420020	{color3}クミコ{color0}{n}「りょーかーい。{n}{end}	
-m33_0009	MESS.MPD	42032a	mess	745	420024	{color3}リュウ{color0}{n}「了解。{n}{end}	
-m33_0010	MESS.MPD	420342	mess	745	420028	{color3}タカ{color0}{n}「了解しました。{n}{end}	
-m33_0011	MESS.MPD	420360	mess	745	42002c	{color3}クロ{color0}{n}「了解。{n}　慎重に行動しましょう。{n}{end}	
-m33_0012	MESS.MPD	420390	mess	745	420030	{color3}ダイ{color0}{n}「了解ッス。{n}{end}	
-m33_0013	MESS.MPD	4203aa	mess	745	420034	{color3}ハルカ{color0}{n}「第一部隊、目標ポイントに到着{n}　しました。{n}　これより救助活動に移ります。{end}	
-m33_0014	MESS.MPD	420404	mess	745	420038	{color3}ミキ{color0}{n}「第一部隊、目標地点に到着しま{n}　した。{n}　救助活動を開始します。{end}	
-m33_0015	MESS.MPD	420452	mess	745	42003c	{color3}ジーナ{color0}{n}「第一部隊、目標ポイントに到達{n}　しまシタ。{n}　これから救助活動を開始しマス。{end}	
-m33_0016	MESS.MPD	4204ae	mess	745	420040	{color3}アオイ{color0}{n}「第一部隊、目標地点に到達。{n}　救助活動を開始します。{n}{end}	
-m33_0017	MESS.MPD	4204f4	mess	745	420044	{color3}ミチル{color0}{n}「第一部隊、到着しました。{n}　救助活動を行います…。{n}{end}	
-m33_0018	MESS.MPD	420538	mess	745	420048	{color3}ユカリ{color0}{n}「第一部隊、目標地点に到着した{n}　ぜ。{n}{end}	
-m33_0019	MESS.MPD	42056e	mess	745	42004c	{color3}クミコ{color0}{n}「目標地点に到着したよ。{n}{end}	
-m33_0020	MESS.MPD	420596	mess	745	420050	{color3}リュウ{color0}{n}「第一部隊、到着した。{n}　救助活動を開始する。{n}{end}	
-m33_0021	MESS.MPD	4205d4	mess	745	420054	{color3}タカ{color0}{n}「第一部隊、目標地点に到着しま{n}　した。{n}{end}	
-m33_0022	MESS.MPD	42060a	mess	745	420058	{color3}クロ{color0}{n}「第一部隊、予定のポイントに到{n}　着しました。{n}　これより救助活動に入ります。{end}	
-m33_0023	MESS.MPD	420664	mess	745	42005c	{color3}ダイ{color0}{n}「第一部隊、目的のポイントに到{n}　着したッス。{n}{end}	
-m33_0024	MESS.MPD	4206a0	mess	745	420060	{color3}キク{color0}{n}「了解。{n}　他の救援機関が現場に到着する{n}　まで頑張って持ちこたえてくれ。{end}	
-m33_0025	MESS.MPD	4206f6	mess	745	420064	{color3}イヴリー{color0}{n}「フフ。{n}　地球防衛隊の皆さん、{n}　お久しぶり。{end}	
-m33_0026	MESS.MPD	420736	mess	745	420068	{color3}ジーナ{color0}{n}「イヴリー！！{n}{end}	
-m33_0027	MESS.MPD	420754	mess	745	42006c	{color3}イヴリー{color0}{n}「ジーナ…。{n}　相変わらずそんなくだらない組{n}　織にいたのね。{end}	
-m33_0028	MESS.MPD	4207a2	mess	745	420070	{color3}ジーナ{color0}{n}「くだらなくなんかナイヨ！{n}{end}	
-m33_0029	MESS.MPD	4207cc	mess	745	420074	{color3}イヴリー{color0}{n}「何の目的もなく、日々睡眠をむ{n}　さぼっている愚かな民衆。{page}　そんなのを救って一体何が得ら{n}　れると言うの？{page}　彼らには自分たちの言う平和が{n}　どれほどもろい物か…。{n}　それを思い知らせてやれば良い{n}　のよ！{end}	
-m33_0030	MESS.MPD	4208ac	mess	745	420078	{color3}ジーナ{color0}{n}「！！{n}　イヴリー、まさかこんなヒドイ{n}　コト、あなたが！？{end}	
-m33_0031	MESS.MPD	4208f6	mess	745	42007c	{color3}イヴリー{color0}{n}「…だったら？{n}　だったらどうだって言うの？{n}　ジーナ。{end}	
-m33_0032	MESS.MPD	42093e	mess	745	420080	{color3}ジーナ{color0}{n}「違う…チガウヨ！{n}　昔のアナタはこんなヒドイ事し{n}　なかった！{page}　自分の民族を愛し、誇りを持っ{n}　てた。{n}　ダカラ、そんなアナタだったか{n}　らワタシも…！{end}	
-m33_0033	MESS.MPD	4209e8	mess	745	420084	{color3}イヴリー{color0}{n}「わたしは変わってなんかいない{n}　わ。もし変わったとすればそれ{n}　はジーナ、あなたの方よ。{page}　私たちの目的は民族の誇り、富{n}　を支配者から取り戻す事。{n}　例えどんな手段を使っても！{n}　そうでしょ！忘れたのジーナ！{end}	
-m33_0034	MESS.MPD	420acc	mess	745	420088	{color3}ジーナ{color0}{n}「そんな…。{n}{end}	
-m33_0035	MESS.MPD	420ae8	mess	745	42008c	{color3}イヴリー{color0}{n}「遙か昔に誇りも、何も全てを失{n}　ったユダヤの民は、その手に自{n}　分達の聖地と国を取り戻したわ。{page}　その姿を、その歴史をわたしは{n}　忘れない。{page}　フフ。今のあなたにこんな事を{n}　いくら言っても分からないわね。{n}　…ジーナ、また会いましょう。{n}{end}	
-m33_0036	MESS.MPD	420bea	mess	745	420090	{color3}ジーナ{color0}{n}「イヴリー！！マッテ！{page}　………{page}　……{page}　…{page}　イヴリー。間違ってるヨ。{n}　こんなやり方じゃ何も得る物は{n}　無いのに。{n}　イヴリー…。{end}	
-m33_0037	MESS.MPD	420c80	mess	745	420094	{color3}イヴリー{color0}{n}「フフ。{n}　地球防衛隊の皆さん、お久しぶ{n}　り。{end}	
-m33_0038	MESS.MPD	420cc0	mess	745	420098	{color3}ハルカ{color0}{n}「！{n}　あなた、イヴリー！？{n}{end}	
-m33_0039	MESS.MPD	420cec	mess	745	42009c	{color3}イヴリー{color0}{n}「覚えててくれて光栄だわ。{n}　ハルカさん、でしたっけ？{n}{end}	
-m33_0040	MESS.MPD	420d34	mess	745	4200a0	{color3}ハルカ{color0}{n}「イヴリー…。{n}　まさかあなたが！？{n}{end}	
-m33_0041	MESS.MPD	420d68	mess	745	4200a4	{color3}イヴリー{color0}{n}「だったら？{n}　だったらどうするって言うの？{n}　ハルカさん。{end}	
-m33_0042	MESS.MPD	420db4	mess	745	4200a8	{color3}ハルカ{color0}{n}「もしそうなら、もしそうなら、{n}　わたしはあなたを許さない！{n}{end}	
-m33_0043	MESS.MPD	420e00	mess	745	4200ac	{color3}イヴリー{color0}{n}「フフ。{n}　威勢だけは良いわね。{page}　だけどこんな所で油を売ってて{n}　良いのかしら？{n}　今頃地面の下のお友達は大変な{n}　事になってるかも知れないわよ。{end}	
+m33_0000	MESS.MPD	4201d0	mess	745	420000,420004	{color3}キク{color0}{n}「よし。第一部隊は新都市で救助{n}　活動を行う。{page}　第二部隊は新都市電力回復の為{n}　のミッションに入る。{n}　良いな！{n}{end}	All right. Squad 1 will carry out rescues in the New City. || Squad 2 will start the mission to restore the New City's power. Is that clear!?
+m33_0002	MESS.MPD	420250	mess	745	420008	{color3}ハルカ{color0}{n}「了解しました。{n}{end}	Understood.
+m33_0003	MESS.MPD	420270	mess	745	42000c	{color3}ミキ{color0}{n}「了解です。{n}{end}	Roger!
+m33_0004	MESS.MPD	42028a	mess	745	420010	{color3}ジーナ{color0}{n}「了解デス。{n}{end}	Understood.
+m33_0005	MESS.MPD	4202a6	mess	745	420014	{color3}アオイ{color0}{n}「了解。{n}　任務に移ります。{n}{end}	Understood. Proceeding with the mission.
+m33_0006	MESS.MPD	4202d2	mess	745	420018	{color3}ミチル{color0}{n}「了解…。{n}{end}	Roger...
+m33_0007	MESS.MPD	4202ec	mess	745	42001c	{color3}ユカリ{color0}{n}「了解したぜ！{n}{end}	Roger that!
+m33_0008	MESS.MPD	42030a	mess	745	420020	{color3}クミコ{color0}{n}「りょーかーい。{n}{end}	Rogerrr.
+m33_0009	MESS.MPD	42032a	mess	745	420024	{color3}リュウ{color0}{n}「了解。{n}{end}	Roger.
+m33_0010	MESS.MPD	420342	mess	745	420028	{color3}タカ{color0}{n}「了解しました。{n}{end}	Understood, sir.
+m33_0011	MESS.MPD	420360	mess	745	42002c	{color3}クロ{color0}{n}「了解。{n}　慎重に行動しましょう。{n}{end}	Roger. Let's proceed with caution.
+m33_0012	MESS.MPD	420390	mess	745	420030	{color3}ダイ{color0}{n}「了解ッス。{n}{end}	Yessir!
+m33_0013	MESS.MPD	4203aa	mess	745	420034	{color3}ハルカ{color0}{n}「第一部隊、目標ポイントに到着{n}　しました。{n}　これより救助活動に移ります。{end}	Squad 1 has arrived at the target point. We will now begin the rescue work.
+m33_0014	MESS.MPD	420404	mess	745	420038	{color3}ミキ{color0}{n}「第一部隊、目標地点に到着しま{n}　した。{n}　救助活動を開始します。{end}	Squad 1, we've made it to the target point. Starting the rescue work!
+m33_0015	MESS.MPD	420452	mess	745	42003c	{color3}ジーナ{color0}{n}「第一部隊、目標ポイントに到達{n}　しまシタ。{n}　これから救助活動を開始しマス。{end}	Squad 1 has reached the target point. From now, we start the rescue work.
+m33_0016	MESS.MPD	4204ae	mess	745	420040	{color3}アオイ{color0}{n}「第一部隊、目標地点に到達。{n}　救助活動を開始します。{n}{end}	Squad 1, target point reached. Commencing rescue operations.
+m33_0017	MESS.MPD	4204f4	mess	745	420044	{color3}ミチル{color0}{n}「第一部隊、到着しました。{n}　救助活動を行います…。{n}{end}	Squad 1, arrived. We'll do the rescue work...
+m33_0018	MESS.MPD	420538	mess	745	420048	{color3}ユカリ{color0}{n}「第一部隊、目標地点に到着した{n}　ぜ。{n}{end}	Squad 1's made it to the target point.
+m33_0019	MESS.MPD	42056e	mess	745	42004c	{color3}クミコ{color0}{n}「目標地点に到着したよ。{n}{end}	We're at the target point.
+m33_0020	MESS.MPD	420596	mess	745	420050	{color3}リュウ{color0}{n}「第一部隊、到着した。{n}　救助活動を開始する。{n}{end}	Squad 1, we're here. Starting the rescue work.
+m33_0021	MESS.MPD	4205d4	mess	745	420054	{color3}タカ{color0}{n}「第一部隊、目標地点に到着しま{n}　した。{n}{end}	Squad 1 has arrived at the target point, sir.
+m33_0022	MESS.MPD	42060a	mess	745	420058	{color3}クロ{color0}{n}「第一部隊、予定のポイントに到{n}　着しました。{n}　これより救助活動に入ります。{end}	Squad 1 has arrived at the planned point. We'll begin the rescue work now.
+m33_0023	MESS.MPD	420664	mess	745	42005c	{color3}ダイ{color0}{n}「第一部隊、目的のポイントに到{n}　着したッス。{n}{end}	Squad 1's at the target point, Chief!
+m33_0024	MESS.MPD	4206a0	mess	745	420060	{color3}キク{color0}{n}「了解。{n}　他の救援機関が現場に到着する{n}　まで頑張って持ちこたえてくれ。{end}	Roger. Do your best to hold out until the other rescue services reach the scene.
+m33_0025	MESS.MPD	4206f6	mess	745	420064	{color3}イヴリー{color0}{n}「フフ。{n}　地球防衛隊の皆さん、{n}　お久しぶり。{end}	Heh heh. It has been a while, my dear Earth Defenders.
+m33_0026	MESS.MPD	420736	mess	745	420068	{color3}ジーナ{color0}{n}「イヴリー！！{n}{end}	Evely!!
+m33_0027	MESS.MPD	420754	mess	745	42006c	{color3}イヴリー{color0}{n}「ジーナ…。{n}　相変わらずそんなくだらない組{n}　織にいたのね。{end}	Jeena... Still with that worthless organization, I see.
+m33_0028	MESS.MPD	4207a2	mess	745	420070	{color3}ジーナ{color0}{n}「くだらなくなんかナイヨ！{n}{end}	It is NOT worthless!
+m33_0029	MESS.MPD	4207cc	mess	745	420074	{color3}イヴリー{color0}{n}「何の目的もなく、日々睡眠をむ{n}　さぼっている愚かな民衆。{page}　そんなのを救って一体何が得ら{n}　れると言うの？{page}　彼らには自分たちの言う平和が{n}　どれほどもろい物か…。{n}　それを思い知らせてやれば良い{n}　のよ！{end}	Foolish masses who gorge themselves on sleep, day after day, without any purpose. || What could you possibly gain by saving the likes of them? || They should be made to learn just how fragile this peace they speak of really is...!
+m33_0030	MESS.MPD	4208ac	mess	745	420078	{color3}ジーナ{color0}{n}「！！{n}　イヴリー、まさかこんなヒドイ{n}　コト、あなたが！？{end}	!! Evely, this terrible thing... Don't tell me it was you!?
+m33_0031	MESS.MPD	4208f6	mess	745	42007c	{color3}イヴリー{color0}{n}「…だったら？{n}　だったらどうだって言うの？{n}　ジーナ。{end}	...And if it was? If it was, what then, Jeena?
+m33_0032	MESS.MPD	42093e	mess	745	420080	{color3}ジーナ{color0}{n}「違う…チガウヨ！{n}　昔のアナタはこんなヒドイ事し{n}　なかった！{page}　自分の民族を愛し、誇りを持っ{n}　てた。{n}　ダカラ、そんなアナタだったか{n}　らワタシも…！{end}	No... No! The old you never did such terrible things! || You loved your people, and you had pride. You were that kind of person, so I also...!
+m33_0033	MESS.MPD	4209e8	mess	745	420084	{color3}イヴリー{color0}{n}「わたしは変わってなんかいない{n}　わ。もし変わったとすればそれ{n}　はジーナ、あなたの方よ。{page}　私たちの目的は民族の誇り、富{n}　を支配者から取り戻す事。{n}　例えどんな手段を使っても！{n}　そうでしょ！忘れたのジーナ！{end}	I have not changed at all. If anyone has changed, Jeena, it is you. || Our goal is to take back our people's pride and wealth from those who rule us. By any means necessary! Isn't that so!? Have you forgotten, Jeena!?
+m33_0034	MESS.MPD	420acc	mess	745	420088	{color3}ジーナ{color0}{n}「そんな…。{n}{end}	No...
+m33_0035	MESS.MPD	420ae8	mess	745	42008c	{color3}イヴリー{color0}{n}「遙か昔に誇りも、何も全てを失{n}　ったユダヤの民は、その手に自{n}　分達の聖地と国を取り戻したわ。{page}　その姿を、その歴史をわたしは{n}　忘れない。{page}　フフ。今のあなたにこんな事を{n}　いくら言っても分からないわね。{n}　…ジーナ、また会いましょう。{n}{end}	The Jewish people lost their pride and everything else, in ages long past. Yet with their own hands, they took back their holy land and their country. || I will never forget the sight of them, nor that history. || Heh heh. But however much I say, the person you are now would never understand. ...We shall meet again, Jeena.
+m33_0036	MESS.MPD	420bea	mess	745	420090	{color3}ジーナ{color0}{n}「イヴリー！！マッテ！{page}　………{page}　……{page}　…{page}　イヴリー。間違ってるヨ。{n}　こんなやり方じゃ何も得る物は{n}　無いのに。{n}　イヴリー…。{end}	Evely!! Wait! || ......... || ...... || ... || Evely. You are wrong. There is nothing to be gained by doing it this way. Evely...
+m33_0037	MESS.MPD	420c80	mess	745	420094	{color3}イヴリー{color0}{n}「フフ。{n}　地球防衛隊の皆さん、お久しぶ{n}　り。{end}	Heh heh. It has been a while, my dear Earth Defenders.
+m33_0038	MESS.MPD	420cc0	mess	745	420098	{color3}ハルカ{color0}{n}「！{n}　あなた、イヴリー！？{n}{end}	! You're... Evely!?
+m33_0039	MESS.MPD	420cec	mess	745	42009c	{color3}イヴリー{color0}{n}「覚えててくれて光栄だわ。{n}　ハルカさん、でしたっけ？{n}{end}	I am honored that you remember me. Haruka-san, was it?
+m33_0040	MESS.MPD	420d34	mess	745	4200a0	{color3}ハルカ{color0}{n}「イヴリー…。{n}　まさかあなたが！？{n}{end}	Evely... Don't tell me it was you!?
+m33_0041	MESS.MPD	420d68	mess	745	4200a4	{color3}イヴリー{color0}{n}「だったら？{n}　だったらどうするって言うの？{n}　ハルカさん。{end}	And if it was? If it was, what would you do about it, Haruka-san?
+m33_0042	MESS.MPD	420db4	mess	745	4200a8	{color3}ハルカ{color0}{n}「もしそうなら、もしそうなら、{n}　わたしはあなたを許さない！{n}{end}	If it was... If it really was you, I will never forgive you!
+m33_0043	MESS.MPD	420e00	mess	745	4200ac	{color3}イヴリー{color0}{n}「フフ。{n}　威勢だけは良いわね。{page}　だけどこんな所で油を売ってて{n}　良いのかしら？{n}　今頃地面の下のお友達は大変な{n}　事になってるかも知れないわよ。{end}	Heh heh. You certainly talk a brave game. || But should you be idling about in a place like this? Your friends under the ground may be in terrible trouble by now.
 m33_0044	MESS.MPD	420ea4	mess	745	4200b0	{color3}ハルカ{color0}{n}「！！{n}{end}	
-m33_0045	MESS.MPD	420eba	mess	745	4200b4	{color3}イヴリー{color0}{n}「あらあら、驚いた顔しちゃって。{n}　フフ…またお会いしましょう、{n}　ハルカさん。{end}	
-m33_0046	MESS.MPD	420f1a	mess	745	4200b8	{color3}ハルカ{color0}{n}「イヴリー！！{n}　なんで…。{n}{end}	
-m33_0047	MESS.MPD	420f46	mess	745	4200bc	{color3}ハルカ{color0}{n}「第二部隊、地下電源施設に到着{n}　しました。{n}　捜査を開始します。{end}	
-m33_0048	MESS.MPD	420f96	mess	745	4200c0	{color3}ミキ{color0}{n}「第二部隊、地下電源施設に着き{n}　ました。{n}　捜査を始めます。{end}	
-m33_0049	MESS.MPD	420fe0	mess	745	4200c4	{color3}ジーナ{color0}{n}「第二部隊、地下電源施設に到着{n}　しまシタ。{n}　捜査を開始しマス。{end}	
-m33_0050	MESS.MPD	421030	mess	745	4200c8	{color3}アオイ{color0}{n}「第二部隊、地下電源施設に到着。{n}　これより捜査を開始します。{n}{end}	
-m33_0051	MESS.MPD	42107e	mess	745	4200cc	{color3}ミチル{color0}{n}「第二部隊、到着しました…。{n}{end}	
-m33_0052	MESS.MPD	4210aa	mess	745	4200d0	{color3}ユカリ{color0}{n}「第二部隊、地下電源施設に到着{n}　したぜ。{n}{end}	
-m33_0053	MESS.MPD	4210e4	mess	745	4200d4	{color3}クミコ{color0}{n}「地下に降りたよ。{n}{end}	
-m33_0054	MESS.MPD	421106	mess	745	4200d8	{color3}リュウ{color0}{n}「第二部隊、地下電源施設に到達{n}　した。{n}　捜査を開始する。{end}	
-m33_0055	MESS.MPD	421150	mess	745	4200dc	{color3}タカ{color0}{n}「第二部隊、地下電源施設にアプ{n}　ローチ成功しました。{n}{end}	
-m33_0056	MESS.MPD	421194	mess	745	4200e0	{color3}クロ{color0}{n}「第二部隊、地下電源施設への潜{n}　入に成功しました。{n}{end}	
-m33_0057	MESS.MPD	4211d6	mess	745	4200e4	{color3}ダイ{color0}{n}「第二部隊、地下電源施設に着い{n}　たッス{n}{end}	
-m33_0058	MESS.MPD	42120c	mess	745	4200e8	{color3}キク{color0}{n}「よし！{n}　いいか、敵が潜んでいる可能性{n}　もある。{page}　慎重に電源施設内を調べて行く{n}　んだ。{n}{end}	
-m33_0059	MESS.MPD	421278	mess	745	4200ec	{color3}チカ{color0}{n}「キクはんちょ。{n}　ハシちゃんから通信だよ。{n}{end}	
-m33_0060	MESS.MPD	4212b2	mess	745	4200f0	{color3}ハシ{color0}{n}「キク、たった今、ウェルズから{n}　情報が入った。{page}　ラッキーな事に生きてる監視カ{n}　メラが一つあってな。{n}　それで施設内にテロリストを確{n}　認したそうだ。{end}	
-m33_0061	MESS.MPD	421358	mess	745	4200f4	{color3}キク{color0}{n}「やはり…！{n}　それで相手の人数は！？{n}{end}	
-m33_0062	MESS.MPD	42138c	mess	745	4200f8	{color3}ハシ{color0}{n}「正確な数は掴めていない。{page}　ここからは俺の私見になるが、{n}　おそらく電源施設のコントロー{n}　ルパネルを操作している奴がい{n}　る筈だ。{page}　奴らを確保すれば、電源施設の{n}　コントロールは取り返せると思{n}　う。{n}{end}	
-m33_0063	MESS.MPD	421468	mess	745	4200fc	{color3}キク{color0}{n}「なるほど…。{page}　聞いての通りだ。電源施設のコ{n}　ントロールパネルを操作してい{n}　るテロリストを最優先で確保す{n}　る。{page}　抵抗する相手にはゴム弾で一撃{n}　加えてやれ！{n}{end}	
-m33_0064	MESS.MPD	42151c	mess	745	420100	{color3}ハルカ{color0}{n}「そこの人！動かないで！{n}　あなたは包囲されてるわ！{n}{end}	
-m33_0065	MESS.MPD	421560	mess	745	420104	{color3}ミキ{color0}{n}「そこっ！諦めて捕まりなさい！{n}{end}	
-m33_0066	MESS.MPD	42158c	mess	745	420108	{color3}ジーナ{color0}{n}「アナタは包囲されてマス！{n}{end}	
-m33_0067	MESS.MPD	4215b6	mess	745	42010c	{color3}アオイ{color0}{n}「そこのテロリスト！{n}　あなたは包囲されてるわ！{n}　諦めて投降しなさいっ！{end}	
-m33_0068	MESS.MPD	42160e	mess	745+3604	420110	{color3}ミチル{color0}{n}「動かないで下さい。{n}　わたし、狙うの下手ですから…{n}{end}	
-m33_0069	MESS.MPD	421652	mess	745	420114	{color3}ユカリ{color0}{n}「オイッ！{n}　そこのテロリストッ！{n}　あんたは包囲されてる。諦めな！{end}	
-m33_0070	MESS.MPD	4216a4	mess	745	420118	{color3}クミコ{color0}{n}「う、う、う、撃っちゃうからね！{n}{end}	
-m33_0071	MESS.MPD	4216d4	mess	745	42011c	{color3}キク{color0}{n}「おい、貴様っ！{n}　お前はすでに包囲されている。{n}　諦めて、大人しくしろ！{end}	
-m33_0072	MESS.MPD	42172a	mess	745	420120	{color3}リュウ{color0}{n}「お前は完全に包囲されている！{n}　投降しろ！{n}{end}	
-m33_0073	MESS.MPD	421766	mess	745	420124	{color3}タカ{color0}{n}「そこっ！{n}　大人しくした方が身のためだぞ！{n}{end}	
-m33_0074	MESS.MPD	4217a0	mess	745	420128	{color3}クロ{color0}{n}「大人しくして下さい！{n}　僕も手荒なまねはしたくありま{n}　せん。{end}	
-m33_0075	MESS.MPD	4217ec	mess	745	42012c	{color3}ダイ{color0}{n}「見つけたぞっ！{n}　大人しく言うこと聞きやがれっ！{n}{end}	
-m33_0076	MESS.MPD	42182c	mess	745	420130	{color3}テロリスト{color0}{n}「ちっ！これまでか！{n}{end}	
-m33_0077	MESS.MPD	421854	mess	745	420134	{color3}テロリスト{color0}{n}「クッ、意外と早かったなっ！{n}{end}	
-m33_0078	MESS.MPD	421884	mess	745	420138	{color3}テロリスト{color0}{n}「フン！やるじゃねーかっ！{n}{end}	
-m33_0079	MESS.MPD	4218b2	mess	745	42013c	{color3}キク{color0}{n}「閃光弾か。{n}　まあ良い、コントロールパネル{n}　を奪回したぞ！{end}	
-m33_0080	MESS.MPD	4218fc	mess	745	420140	{color3}キク{color0}{n}「よし！{n}　全てのコントロールパネルを奪{n}　回したぞ！{end}	
-m33_0081	MESS.MPD	42193e	mess	745	420144	{color3}チカ{color0}{n}「特殊な周波数の無線を傍受した{n}　よ。{page}　ノイズをカットしてそっちに回{n}　すね。{n}{end}	
-m33_0082	MESS.MPD	42199c	mess	745	420148	{color3}マサキ{color0}{n}「ここでの目的は終わった！{n}　すぐに撤退を開始しろ！{page}　コントロールルームのロックは{n}　解除。今からパターン4に作戦{n}　を移行する。{n}{end}	
-m33_0083	MESS.MPD	421a30	mess	745	42014c	{color3}キク{color0}{n}「コントロールルーム？{n}{end}	
-m33_0084	MESS.MPD	421a54	mess	745	420150	{color3}ハシ{color0}{n}「電源ユニットのコントロールセ{n}　ンターの事だ。{page}　さっきまで外部からコンピュー{n}　ターロックが掛けられていた。{n}　どうするキク？{n}{end}	
-m33_0085	MESS.MPD	421ae4	mess	745	420154	{color3}キク{color0}{n}「なんであれ行くしか無いな。{n}　ハシ、ポイントをモニターに送{n}　ってくれ。{end}	
-m33_0086	MESS.MPD	421b3a	mess	745	420158	{color3}ハシ{color0}{n}「了解。{n}{end}	
-m33_0087	MESS.MPD	421b50	mess	745	42015c	{color3}マサキ{color0}{n}「ようこそ地球防衛隊の皆さん。{n}　相変わらず頑張り屋だね、君た{n}　ちは。{end}	
-m33_0088	MESS.MPD	421ba6	mess	745	420160	{color3}キク{color0}{n}「マサキ！？{n}　マサキかっ！姿を見せろっ！{n}{end}	
-m33_0089	MESS.MPD	421bde	mess	745	420164	{color3}マサキ{color0}{n}「ハハハ。{n}　声だけで失礼。だけど姿を見せ{n}　る訳にはいかないんだ。{page}　そんなトコにいたら、{n}　死んじゃうからネエ。{n}{end}	
-m33_0090	MESS.MPD	421c62	mess	745	420168	{color3}キク{color0}{n}「なにぃ！{n}　どういう事だ、マサキッ！{n}{end}	
-m33_0091	MESS.MPD	421c96	mess	745	42016c	{color3}マサキ{color0}{n}「どうもこうも、爆弾を仕掛けさ{n}　せて貰ったんだよ。{n}　その部屋に。{page}　後、一分もしない内に爆発する{n}　けどね。{n}{end}	
-m33_0092	MESS.MPD	421d16	mess	745	420170	{color3}キク{color0}{n}「なっ！！{n}{end}	
-m33_0093	MESS.MPD	421d2e	mess	745	420174	{color3}マサキ{color0}{n}「ハハ。{n}　ごきげんよう、諸君。{n}{end}	
-m33_0094	MESS.MPD	421d5e	mess	745	420178	{color3}ハシ{color0}{n}「キクッ！{n}　早くそこを離れろっ！{n}{end}	
-m33_0095	MESS.MPD	421d8e	mess	745	42017c	{color3}キク{color0}{n}「もう遅いっ！{n}　南無三！{n}{end}	
+m33_0045	MESS.MPD	420eba	mess	745	4200b4	{color3}イヴリー{color0}{n}「あらあら、驚いた顔しちゃって。{n}　フフ…またお会いしましょう、{n}　ハルカさん。{end}	My, my, what a startled face. Heh heh... Let us meet again, Haruka-san.
+m33_0046	MESS.MPD	420f1a	mess	745	4200b8	{color3}ハルカ{color0}{n}「イヴリー！！{n}　なんで…。{n}{end}	Evely!! Why...
+m33_0047	MESS.MPD	420f46	mess	745	4200bc	{color3}ハルカ{color0}{n}「第二部隊、地下電源施設に到着{n}　しました。{n}　捜査を開始します。{end}	Squad 2 has arrived at the underground power plant. We will now begin the search.
+m33_0048	MESS.MPD	420f96	mess	745	4200c0	{color3}ミキ{color0}{n}「第二部隊、地下電源施設に着き{n}　ました。{n}　捜査を始めます。{end}	Squad 2, we've made it to the underground power plant. Starting the search!
+m33_0049	MESS.MPD	420fe0	mess	745	4200c4	{color3}ジーナ{color0}{n}「第二部隊、地下電源施設に到着{n}　しまシタ。{n}　捜査を開始しマス。{end}	Squad 2 has arrived at the underground power plant. We start the search now.
+m33_0050	MESS.MPD	421030	mess	745	4200c8	{color3}アオイ{color0}{n}「第二部隊、地下電源施設に到着。{n}　これより捜査を開始します。{n}{end}	Squad 2, arrival at the underground power plant. Commencing the search.
+m33_0051	MESS.MPD	42107e	mess	745	4200cc	{color3}ミチル{color0}{n}「第二部隊、到着しました…。{n}{end}	Squad 2, arrived...
+m33_0052	MESS.MPD	4210aa	mess	745	4200d0	{color3}ユカリ{color0}{n}「第二部隊、地下電源施設に到着{n}　したぜ。{n}{end}	Squad 2's made it to the underground power plant.
+m33_0053	MESS.MPD	4210e4	mess	745	4200d4	{color3}クミコ{color0}{n}「地下に降りたよ。{n}{end}	We're down underground.
+m33_0054	MESS.MPD	421106	mess	745	4200d8	{color3}リュウ{color0}{n}「第二部隊、地下電源施設に到達{n}　した。{n}　捜査を開始する。{end}	Squad 2, we've reached the underground power plant. Starting the search.
+m33_0055	MESS.MPD	421150	mess	745	4200dc	{color3}タカ{color0}{n}「第二部隊、地下電源施設にアプ{n}　ローチ成功しました。{n}{end}	Squad 2 has made a successful approach to the underground power plant, sir.
+m33_0056	MESS.MPD	421194	mess	745	4200e0	{color3}クロ{color0}{n}「第二部隊、地下電源施設への潜{n}　入に成功しました。{n}{end}	Squad 2 has successfully infiltrated the underground power plant.
+m33_0057	MESS.MPD	4211d6	mess	745	4200e4	{color3}ダイ{color0}{n}「第二部隊、地下電源施設に着い{n}　たッス{n}{end}	Squad 2's at the underground power plant, Chief!
+m33_0058	MESS.MPD	42120c	mess	745	4200e8	{color3}キク{color0}{n}「よし！{n}　いいか、敵が潜んでいる可能性{n}　もある。{page}　慎重に電源施設内を調べて行く{n}　んだ。{n}{end}	Good! Listen, the enemy could be hiding in there. || Search the power plant carefully.
+m33_0059	MESS.MPD	421278	mess	745	4200ec	{color3}チカ{color0}{n}「キクはんちょ。{n}　ハシちゃんから通信だよ。{n}{end}	Kiku-Chiefy! There's a call from Hashi-chan.
+m33_0060	MESS.MPD	4212b2	mess	745	4200f0	{color3}ハシ{color0}{n}「キク、たった今、ウェルズから{n}　情報が入った。{page}　ラッキーな事に生きてる監視カ{n}　メラが一つあってな。{n}　それで施設内にテロリストを確{n}　認したそうだ。{end}	Kiku, we just got some information from Wells. || Luckily, one of the surveillance cameras is still alive. They say it spotted terrorists inside the facility.
+m33_0061	MESS.MPD	421358	mess	745	4200f4	{color3}キク{color0}{n}「やはり…！{n}　それで相手の人数は！？{n}{end}	I knew it...! So how many are there!?
+m33_0062	MESS.MPD	42138c	mess	745	4200f8	{color3}ハシ{color0}{n}「正確な数は掴めていない。{page}　ここからは俺の私見になるが、{n}　おそらく電源施設のコントロー{n}　ルパネルを操作している奴がい{n}　る筈だ。{page}　奴らを確保すれば、電源施設の{n}　コントロールは取り返せると思{n}　う。{n}{end}	We don't have an exact count. || This next part's just my opinion, but there should be people working the power plant's control panels. || Secure them, and I think we can take back control of the plant.
+m33_0063	MESS.MPD	421468	mess	745	4200fc	{color3}キク{color0}{n}「なるほど…。{page}　聞いての通りだ。電源施設のコ{n}　ントロールパネルを操作してい{n}　るテロリストを最優先で確保す{n}　る。{page}　抵抗する相手にはゴム弾で一撃{n}　加えてやれ！{n}{end}	I see... || You heard him. Our top priority is to secure the terrorists operating the power plant's control panels. || If anyone resists, hit them with a rubber round!
+m33_0064	MESS.MPD	42151c	mess	745	420100	{color3}ハルカ{color0}{n}「そこの人！動かないで！{n}　あなたは包囲されてるわ！{n}{end}	You there! Don't move! You're surrounded!
+m33_0065	MESS.MPD	421560	mess	745	420104	{color3}ミキ{color0}{n}「そこっ！諦めて捕まりなさい！{n}{end}	You there! Give up and let us arrest you!
+m33_0066	MESS.MPD	42158c	mess	745	420108	{color3}ジーナ{color0}{n}「アナタは包囲されてマス！{n}{end}	You are surrounded!
+m33_0067	MESS.MPD	4215b6	mess	745	42010c	{color3}アオイ{color0}{n}「そこのテロリスト！{n}　あなたは包囲されてるわ！{n}　諦めて投降しなさいっ！{end}	You there, terrorist! You are surrounded! Give up and surrender!
+m33_0068	MESS.MPD	42160e	mess	745+3604	420110	{color3}ミチル{color0}{n}「動かないで下さい。{n}　わたし、狙うの下手ですから…{n}{end}	Please don't move. I'm a bad shot, so...
+m33_0069	MESS.MPD	421652	mess	745	420114	{color3}ユカリ{color0}{n}「オイッ！{n}　そこのテロリストッ！{n}　あんたは包囲されてる。諦めな！{end}	Hey! You there, terrorist! You're surrounded. Give it up!
+m33_0070	MESS.MPD	4216a4	mess	745	420118	{color3}クミコ{color0}{n}「う、う、う、撃っちゃうからね！{n}{end}	I-I-I-I'll shoot, you know!
+m33_0071	MESS.MPD	4216d4	mess	745	42011c	{color3}キク{color0}{n}「おい、貴様っ！{n}　お前はすでに包囲されている。{n}　諦めて、大人しくしろ！{end}	Hey, you! You're already surrounded. Give up and come quietly!
+m33_0072	MESS.MPD	42172a	mess	745	420120	{color3}リュウ{color0}{n}「お前は完全に包囲されている！{n}　投降しろ！{n}{end}	You're completely surrounded! Surrender!
+m33_0073	MESS.MPD	421766	mess	745	420124	{color3}タカ{color0}{n}「そこっ！{n}　大人しくした方が身のためだぞ！{n}{end}	You there! It would be in your best interest to come quietly!
+m33_0074	MESS.MPD	4217a0	mess	745	420128	{color3}クロ{color0}{n}「大人しくして下さい！{n}　僕も手荒なまねはしたくありま{n}　せん。{end}	Please come quietly! I don't want to get rough, either.
+m33_0075	MESS.MPD	4217ec	mess	745	42012c	{color3}ダイ{color0}{n}「見つけたぞっ！{n}　大人しく言うこと聞きやがれっ！{n}{end}	Found you! Now shut up and do what I say!
+m33_0076	MESS.MPD	42182c	mess	745	420130	{color3}テロリスト{color0}{n}「ちっ！これまでか！{n}{end}	Tch! So this is it!
+m33_0077	MESS.MPD	421854	mess	745	420134	{color3}テロリスト{color0}{n}「クッ、意外と早かったなっ！{n}{end}	Ngh, you got here faster than I thought!
+m33_0078	MESS.MPD	421884	mess	745	420138	{color3}テロリスト{color0}{n}「フン！やるじゃねーかっ！{n}{end}	Hmph! Not bad at all!
+m33_0079	MESS.MPD	4218b2	mess	745	42013c	{color3}キク{color0}{n}「閃光弾か。{n}　まあ良い、コントロールパネル{n}　を奪回したぞ！{end}	A flashbang, huh? No matter. We've retaken a control panel!
+m33_0080	MESS.MPD	4218fc	mess	745	420140	{color3}キク{color0}{n}「よし！{n}　全てのコントロールパネルを奪{n}　回したぞ！{end}	All right! We've retaken every control panel!
+m33_0081	MESS.MPD	42193e	mess	745	420144	{color3}チカ{color0}{n}「特殊な周波数の無線を傍受した{n}　よ。{page}　ノイズをカットしてそっちに回{n}　すね。{n}{end}	We picked up a radio signal on a weird frequency! || I'll cut the noise and send it over to you, 'kay?
+m33_0082	MESS.MPD	42199c	mess	745	420148	{color3}マサキ{color0}{n}「ここでの目的は終わった！{n}　すぐに撤退を開始しろ！{page}　コントロールルームのロックは{n}　解除。今からパターン4に作戦{n}　を移行する。{n}{end}	We're done here! Start pulling out right now! || The Control Room's unlocked. We're switching the operation to Pattern 4.
+m33_0083	MESS.MPD	421a30	mess	745	42014c	{color3}キク{color0}{n}「コントロールルーム？{n}{end}	The Control Room?
+m33_0084	MESS.MPD	421a54	mess	745	420150	{color3}ハシ{color0}{n}「電源ユニットのコントロールセ{n}　ンターの事だ。{page}　さっきまで外部からコンピュー{n}　ターロックが掛けられていた。{n}　どうするキク？{n}{end}	The control center for the power units. || Until a moment ago, it was computer-locked from the outside. What'll you do, Kiku?
+m33_0085	MESS.MPD	421ae4	mess	745	420154	{color3}キク{color0}{n}「なんであれ行くしか無いな。{n}　ハシ、ポイントをモニターに送{n}　ってくれ。{end}	Whatever it is, we have no choice but to go. Hashi, send the location to my monitor.
+m33_0086	MESS.MPD	421b3a	mess	745	420158	{color3}ハシ{color0}{n}「了解。{n}{end}	Roger.
+m33_0087	MESS.MPD	421b50	mess	745	42015c	{color3}マサキ{color0}{n}「ようこそ地球防衛隊の皆さん。{n}　相変わらず頑張り屋だね、君た{n}　ちは。{end}	Welcome, Earth Defenders. Always trying so hard, aren't you?
+m33_0088	MESS.MPD	421ba6	mess	745	420160	{color3}キク{color0}{n}「マサキ！？{n}　マサキかっ！姿を見せろっ！{n}{end}	Masaki!? Is that you, Masaki!? Show yourself!
+m33_0089	MESS.MPD	421bde	mess	745	420164	{color3}マサキ{color0}{n}「ハハハ。{n}　声だけで失礼。だけど姿を見せ{n}　る訳にはいかないんだ。{page}　そんなトコにいたら、{n}　死んじゃうからネエ。{n}{end}	Hahaha! Sorry it's only my voice. But I can't exactly show myself. || I mean, stay in a place like that and you'll die, y'know.
+m33_0090	MESS.MPD	421c62	mess	745	420168	{color3}キク{color0}{n}「なにぃ！{n}　どういう事だ、マサキッ！{n}{end}	What!? What do you mean, Masaki!?
+m33_0091	MESS.MPD	421c96	mess	745	42016c	{color3}マサキ{color0}{n}「どうもこうも、爆弾を仕掛けさ{n}　せて貰ったんだよ。{n}　その部屋に。{page}　後、一分もしない内に爆発する{n}　けどね。{n}{end}	What do I mean? I went and planted a bomb, that's what. In that very room. || It'll blow in less than a minute, though.
+m33_0092	MESS.MPD	421d16	mess	745	420170	{color3}キク{color0}{n}「なっ！！{n}{end}	Wha--!!
+m33_0093	MESS.MPD	421d2e	mess	745	420174	{color3}マサキ{color0}{n}「ハハ。{n}　ごきげんよう、諸君。{n}{end}	Haha! Farewell, gentlemen.
+m33_0094	MESS.MPD	421d5e	mess	745	420178	{color3}ハシ{color0}{n}「キクッ！{n}　早くそこを離れろっ！{n}{end}	Kiku! Get out of there, now!
+m33_0095	MESS.MPD	421d8e	mess	745	42017c	{color3}キク{color0}{n}「もう遅いっ！{n}　南無三！{n}{end}	It's too late! Heaven help us!
 m33_0096	MESS.MPD	421db6	mess	745	420180	{color3}キク{color0}{n}「………{n}{end}	
-m33_0097	MESS.MPD	421dcc	mess	745	420184	{color3}ハシ{color0}{n}「担がれたな。{n}　マサキの奴に。{page}　まあ良い。電源施設のコントロ{n}　ールは回復した。{n}　電力の供給も順調に進んでいる。{n}{end}	
-m33_0098	MESS.MPD	421e50	mess	745	420188	{color3}キク{color0}{n}「了解。{n}　現場から撤退する。{n}{end}	
-m33_0099	MESS.MPD	421e7c	mess	745	42018c	{color3}チカ{color0}{n}「キクはんちょ、しゃちょから{n}　通信だよ。{n}{end}	
-m33_0100	MESS.MPD	421eb4	mess	745	420190	{color3}モトコ{color0}{n}「菊内さん、良くやってくれたわ。{n}　迅速な行動のお陰で、都市の被{n}　害は最小限に押さえられたわ。{end}	
-m33_0101	MESS.MPD	421f22	mess	745	420194	{color3}チカ{color0}{n}「良かったね、キクはんちょ。{n}{end}	
-m33_0102	MESS.MPD	421f4c	mess	745	420198	{color3}キク{color0}{n}「しかし…{n}　結局、マサキの奴は逃がしてし{n}　まいました。{end}	
-m33_0103	MESS.MPD	421f92	mess	745	42019c	{color3}ハシ{color0}{n}「気にするなキク。{n}　マサキは最初からあの場にいな{n}　かった可能性が大きい。{page}　高見の見物って奴だ。{n}{end}	
-m33_0104	MESS.MPD	422004	mess	745	4201a0	{color3}キク{color0}{n}「それにしてもだっ！{n}{end}	
-m33_0105	MESS.MPD	422026	mess	745	4201a4	{color3}モトコ{color0}{n}「とにかく、今日の所は全員無事{n}　でなによりだわ。{n}　本当にお疲れさま。{end}	
-m33_0106	MESS.MPD	42207c	mess	745	4201a8	{color3}キク{color0}{n}「…まっ、しょうが無いな。{n}　よし！全車、帰投する！{n}{end}	
-m33_0107	MESS.MPD	4220be	mess	745	4201ac	{color3}チカ{color0}{n}「キクはんちょ。{n}　しゃちょから通信だよ。{n}{end}	
-m33_0108	MESS.MPD	4220f6	mess	745	4201b0	{color3}モトコ{color0}{n}「菊内さん。{n}　良くやってくれたわ。{n}　だけど…。{end}	
+m33_0097	MESS.MPD	421dcc	mess	745	420184	{color3}ハシ{color0}{n}「担がれたな。{n}　マサキの奴に。{page}　まあ良い。電源施設のコントロ{n}　ールは回復した。{n}　電力の供給も順調に進んでいる。{n}{end}	We've been had. By Masaki. || Well, never mind. We have the power plant back under control. Power is coming back on smoothly, too.
+m33_0098	MESS.MPD	421e50	mess	745	420188	{color3}キク{color0}{n}「了解。{n}　現場から撤退する。{n}{end}	Roger. Pulling out from the site.
+m33_0099	MESS.MPD	421e7c	mess	745	42018c	{color3}チカ{color0}{n}「キクはんちょ、しゃちょから{n}　通信だよ。{n}{end}	Kiku-Chiefy, there's a call from Prezzy.
+m33_0100	MESS.MPD	421eb4	mess	745	420190	{color3}モトコ{color0}{n}「菊内さん、良くやってくれたわ。{n}　迅速な行動のお陰で、都市の被{n}　害は最小限に押さえられたわ。{end}	Kikuuchi-san, wonderful work. Thanks to your quick action, the damage to the city was kept to a minimum.
+m33_0101	MESS.MPD	421f22	mess	745	420194	{color3}チカ{color0}{n}「良かったね、キクはんちょ。{n}{end}	Isn't that great, Kiku-Chiefy?
+m33_0102	MESS.MPD	421f4c	mess	745	420198	{color3}キク{color0}{n}「しかし…{n}　結局、マサキの奴は逃がしてし{n}　まいました。{end}	But... In the end, we let Masaki get away.
+m33_0103	MESS.MPD	421f92	mess	745	42019c	{color3}ハシ{color0}{n}「気にするなキク。{n}　マサキは最初からあの場にいな{n}　かった可能性が大きい。{page}　高見の見物って奴だ。{n}{end}	Don't let it bother you, Kiku. Chances are Masaki was never there in the first place. || He was just enjoying the show from a safe distance.
+m33_0104	MESS.MPD	422004	mess	745	4201a0	{color3}キク{color0}{n}「それにしてもだっ！{n}{end}	Even so!
+m33_0105	MESS.MPD	422026	mess	745	4201a4	{color3}モトコ{color0}{n}「とにかく、今日の所は全員無事{n}　でなによりだわ。{n}　本当にお疲れさま。{end}	Anyway, what matters most today is that everyone's safe. Really, thank you all for your hard work.
+m33_0106	MESS.MPD	42207c	mess	745	4201a8	{color3}キク{color0}{n}「…まっ、しょうが無いな。{n}　よし！全車、帰投する！{n}{end}	...Well, nothing to be done about it. All right! All vehicles, return to base!
+m33_0107	MESS.MPD	4220be	mess	745	4201ac	{color3}チカ{color0}{n}「キクはんちょ。{n}　しゃちょから通信だよ。{n}{end}	Kiku-Chiefy! There's a call from Prezzy.
+m33_0108	MESS.MPD	4220f6	mess	745	4201b0	{color3}モトコ{color0}{n}「菊内さん。{n}　良くやってくれたわ。{n}　だけど…。{end}	Kikuuchi-san. You did a wonderful job. But...
 m33_0109	MESS.MPD	422136	mess	745	4201b4	{color3}キク{color0}{n}「……{n}{end}	
-m33_0110	MESS.MPD	42214a	mess	745	4201b8	{color3}モトコ{color0}{n}「…一部の医療施設等の非常電源{n}　のタイムリミットをオーバーし{n}　てしまったわ。{page}　残念だけど、結構な被害よ。{n}{end}	
-m33_0111	MESS.MPD	4221c8	mess	745	4201bc	{color3}キク{color0}{n}「そうですか…。{n}　自分の力不足です。{n}　本当に申し訳ありません。{end}	
-m33_0112	MESS.MPD	422216	mess	745	4201c0	{color3}ハシ{color0}{n}「キク、お前は全力を尽くした。{n}　それはみんな知っている。{page}　だから誰もお前を責めやしない{n}　さ。安心して帰って来い。{n}{end}	
-m33_0113	MESS.MPD	42229a	mess	745	4201c4	{color3}キク{color0}{n}「スマン。{n}　そう言って貰えると助かる。{n}{end}	
-m33_0114	MESS.MPD	4222d0	mess	745	4201c8	{color3}チカ{color0}{n}「キクはんちょ、頑張って！{n}{end}	
-m33_0115	MESS.MPD	4222f8	mess	745	4201cc	{color3}キク{color0}{n}「ああ、そうだな。{n}　よし！全車、帰投する。{n}{end}	
+m33_0110	MESS.MPD	42214a	mess	745	4201b8	{color3}モトコ{color0}{n}「…一部の医療施設等の非常電源{n}　のタイムリミットをオーバーし{n}　てしまったわ。{page}　残念だけど、結構な被害よ。{n}{end}	...The emergency power at some of the hospitals and other facilities went past its time limit. || I'm sorry to say the damage is considerable.
+m33_0111	MESS.MPD	4221c8	mess	745	4201bc	{color3}キク{color0}{n}「そうですか…。{n}　自分の力不足です。{n}　本当に申し訳ありません。{end}	I see... I wasn't good enough. I'm truly sorry.
+m33_0112	MESS.MPD	422216	mess	745	4201c0	{color3}ハシ{color0}{n}「キク、お前は全力を尽くした。{n}　それはみんな知っている。{page}　だから誰もお前を責めやしない{n}　さ。安心して帰って来い。{n}{end}	Kiku, you gave it everything you had. Everybody knows that. || So nobody's going to blame you. Relax and come on home.
+m33_0113	MESS.MPD	42229a	mess	745	4201c4	{color3}キク{color0}{n}「スマン。{n}　そう言って貰えると助かる。{n}{end}	Sorry. It helps to hear you say that.
+m33_0114	MESS.MPD	4222d0	mess	745	4201c8	{color3}チカ{color0}{n}「キクはんちょ、頑張って！{n}{end}	Hang in there, Kiku-Chiefy!
+m33_0115	MESS.MPD	4222f8	mess	745	4201cc	{color3}キク{color0}{n}「ああ、そうだな。{n}　よし！全車、帰投する。{n}{end}	Yeah, you're right. All right! All vehicles, return to base.

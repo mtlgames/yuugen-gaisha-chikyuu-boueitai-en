@@ -1,0 +1,22 @@
+sansnarrowbold11_20d030_n LiberationSansNarrow-Bold.ttf 11 #20d030 - v=t
+sansnarrowbold16_dc4c20_n LiberationSansNarrow-Bold.ttf 16 #dc4c20 - v=t
+serifbold9_d83838_n LiberationSerif-Bold.ttf 9 #d83838 - v=t
+sansnarrowbold8_d83838_n LiberationSansNarrow-Bold.ttf 8 #d83838 - v=t
+sansnarrowbold18_dc4c20_n LiberationSansNarrow-Bold.ttf 18 #dc4c20 - v=t
+sansnarrowbold8_303030_n LiberationSansNarrow-Bold.ttf 8 #303030 - v=t
+sansnarrowbold8_303030_n_m LiberationSansNarrow-Bold.ttf 8 #303030 - v=m
+sansnarrowbold15_dc4c20_n LiberationSansNarrow-Bold.ttf 15 #dc4c20 - v=t
+sansnarrowbold17_dc4c20_n LiberationSansNarrow-Bold.ttf 17 #dc4c20 - v=t
+sansnarrowbold11_303030_n LiberationSansNarrow-Bold.ttf 11 #303030 - v=t
+sansnarrowbold11_303030_n_m LiberationSansNarrow-Bold.ttf 11 #303030 - v=m
+sansnarrowbold10_303030_n LiberationSansNarrow-Bold.ttf 10 #303030 - v=t
+sansnarrowbold10_303030_n_m LiberationSansNarrow-Bold.ttf 10 #303030 - v=m
+sansnarrowbold7_d83838_n LiberationSansNarrow-Bold.ttf 7 #d83838 - v=t
+serifbold17_f8f8f8_101010 LiberationSerif-Bold.ttf 17 #f8f8f8 #101010 v=t
+serifbold10_f8f8f8_n LiberationSerif-Bold.ttf 10 #f8f8f8 - v=t
+serifbold10_f8f8f8_n_v LiberationSerif-Bold.ttf 10 #f8f8f8 - v=t rot=3
+serifbold8_f8f8f8_n LiberationSerif-Bold.ttf 8 #f8f8f8 - v=t
+serifbold8_f8f8f8_n_v LiberationSerif-Bold.ttf 8 #f8f8f8 - v=t rot=3
+serifbold17_101010_f8f8f8 LiberationSerif-Bold.ttf 17 #101010 #f8f8f8 v=t
+serifbold9_f8f8f8_n LiberationSerif-Bold.ttf 9 #f8f8f8 - v=t
+serifbold8_f8f8f8_401030 LiberationSerif-Bold.ttf 8 #f8f8f8 #401030 v=t

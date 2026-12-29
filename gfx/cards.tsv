@@ -1,0 +1,48 @@
+# episode cards: English stays left of x=256, so the wrapped right-hand strip below y=176 is left empty
+1444	0,0,256,240	clear	-	-	c
+1444	64,8,192,34	none	Episode 1	cardno	c
+1444	64,42,192,108	none	The Idol Squad / Is Born!!	card	c
+1445	0,0,256,240	clear	-	-	c
+1445	64,5,192,34	none	Episode 2	cardno	c
+1445	64,39,192,108	none	The First Rescue: / Unit 1, Launch!!	card	c
+1446	0,0,256,240	clear	-	-	c
+1446	64,6,192,34	none	Episode 3	cardno	c
+1446	64,40,192,108	none	Riot Control: / Battle on / the Bridge!!	card	c
+1447	0,0,256,240	clear	-	-	c
+1447	64,4,192,34	none	Episode 4	cardno	c
+1447	64,38,192,108	none	Cargo Escort: / A Scheme / in Motion	card	c
+1448	0,0,256,240	clear	-	-	c
+1448	64,13,192,34	none	Episode 5	cardno	c
+1448	64,47,192,108	none	Threat of the / Great Typhoon	card	c
+1449	0,0,256,240	clear	-	-	c
+1449	64,4,192,34	none	Episode 6	cardno	c
+1449	64,38,192,108	none	The Showdown! / Giant Robot vs. / Giant Robot	card	c
+1450	0,0,256,240	clear	-	-	c
+1450	64,19,192,34	none	Episode 7	cardno	c
+1450	64,53,192,108	none	Beyond the / Falling Snow	card	c
+1451	0,0,256,240	clear	-	-	c
+1451	64,6,192,34	none	Episode 8	cardno	c
+1451	64,40,192,108	none	Runaway! / Tube Liner!	card	c
+1452	0,0,256,240	clear	-	-	c
+1452	64,8,192,34	none	Episode 9	cardno	c
+1452	64,42,192,108	none	Unmanned Weapon: / Independent	card	c
+1453	0,0,256,240	clear	-	-	c
+1453	64,18,192,34	none	Episode 10	cardno	c
+1453	64,52,192,108	none	The Town / Buried in Mud	card	c
+1454	0,0,256,240	clear	-	-	c
+1454	64,4,192,34	none	Episode 11	cardno	c
+1454	64,38,192,108	none	Take Back / the Stolen / Weapon Parts!	card	c
+1455	0,0,256,240	clear	-	-	c
+1455	64,9,192,34	none	Episode 12	cardno	c
+1455	64,43,192,108	none	Stop the / Factory Fire!	card	c
+1456	0,0,256,240	clear	-	-	c
+1456	64,19,192,34	none	Episode 13	cardno	c
+1456	64,53,192,108	none	The Ideal City / Stands Still	card	c
+1457	0,0,256,240	clear	-	-	c
+1457	64,23,192,34	none	Episode 14	cardno	c
+1457	64,57,192,108	none	G.E.O.'s / Day of Destiny	card	c
+1458	0,0,256,240	clear	-	-	c
+1458	64,37,192,34	none	Episode 15	cardno	c
+1458	64,71,192,105	none	Lone Southern / Island: The / Final Battle!	card	c
+1405+1406	110,48,210,26	ink:#ffffff:420:2	Episode 1	cardno8	c
+1405+1406	110,78,210,34	ink:#ffffff:420:2	The Idol Squad Is Born!	card8	c

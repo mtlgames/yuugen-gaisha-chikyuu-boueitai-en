@@ -1,0 +1,17 @@
+# name font size ink outline(or -) ...
+squad LiberationSansNarrow-Bold.ttf 14 #00ffff #001810 pitch=15
+over LiberationSansNarrow-Bold.ttf 14 #ffff00 -
+green LiberationSansNarrow-Bold.ttf 14 #00ff94 -
+money LiberationSansNarrow-Bold.ttf 12 #7bffee -
+label LiberationSansNarrow-Bold.ttf 11 #7bffee -
+help LiberationSansNarrow-Bold.ttf 13 #00ffff -
+back LiberationSansNarrow-Bold.ttf 13 #8cb4ff -
+ask LiberationSansNarrow-Bold.ttf 15 #e6e600 -
+pill LiberationSansNarrow-Bold.ttf 12 #ff62f6 -
+slash LiberationSans-Bold.ttf 12 #e6de00 #101000
+unit LiberationSansNarrow-Bold.ttf 13 #00f6f6 #001810
+ok LiberationSansNarrow-Bold.ttf 11 #ff9410 -
+del LiberationSansNarrow-Bold.ttf 11 #8cb4ff -
+stat LiberationSans-Bold.ttf 12 #a8ff90 #102810
+result LiberationSansNarrow-Bold.ttf 16 #ffff00 #202000
+done LiberationSansNarrow-Bold.ttf 13 #e68b00 -

@@ -28,7 +28,7 @@ nameQuestion	stored	22	work/width/name/final.png	x88 y80 inside green strip
 nameAnswer	stored	8	work/width/name/final.png	x136..184, two rows
 registered	stored	26	work/width/lower/final.png	x88..244. Three lines including the five-character name
 desktop	stored	38	work/width/logos_desktop/final.png	x48 y208. Reserve right inset
-planPopup	px	10	work/width/logos_activity_confirm/final.png	x128 y104, two options. Use this narrower layout for plan prompts
+planPopup	px	11	work/width/logos_activity_confirm/final.png	x128..194 y104, two options, the frame runs to x202. Use this narrower layout for plan prompts
 money	px	11	work/width/logos_activity_plan/final.png	x24/168, fixed 12 px cells. Keep digit slots 0..3 and 5..8
 planLabel	none	8	work/width/logos_activity_plan/final.png	x28..76 left side, six painted rows
 planTitle	none	36	work/width/logos_activity_plan/final.png	x88..304 top bar. Static copy shares painted menu
@@ -38,16 +38,16 @@ medium	px	5	work/width/logos_activity_plan/final.png	Four 8 px labels starting x
 stat	px	6	work/width/part/f002700.png	x118..154 before the first stat digit
 symbol	none	2	work/width/part/f002700.png	x154. One original full cell
 year	px	6	work/width/logos_desktop/final.png	x248..296 at 8 px
-keyTab	px	7	work/width/name_entry/final.png	x248..304 at 8 px
+keyTab	px	8	work/width/name_entry/final.png	x248..304. HIRAGANA and KATAKANA are condensed tiles in the small font (tools/latin.py)
 mini	px	5	work/width/save/f002440.png	Five 8 px slots in the small save header
-tinyName	px	5	work/width/logos_activity_plan/final.png	40 px promotion cell. Small font uses 8 px pitch
+tinyName	px	7	work/width/logos_activity_plan/final.png	40 px promotion cell. Drawn as condensed name tiles in the small font (tools/latin.py)
 name	none	7	work/width/logos_schedule/final.png	x44..86 within the portrait
 sender	none	7	work/width/logos_mail/final.png	x112..154 before subject. Also used in open mail
 pilot	none	9	work/width/battle_action_m01/final.png	x128..182, reserve the arrow
 heading	none	16	work/width/logos_database_vehicle/final.png	x200..296 between arrows
-weekday	none	6	work/width/week/final.png	x48..84. Three kanji in the original template
+weekday	none	9	work/width/week/final.png	x48, alone in the header of the week list, which runs to x152
 category	none	12	work/width/week/final.png	x48..120 on 24 px row pitch. Cursor spreads the letters
-schedule	px	10	work/width/logos_schedule/final.png	x192..252 inside one schedule cell
+schedule	px	14	work/width/logos_schedule/final.png	x192..276 inside the week list, which runs to x280
 track	none	36	work/width/extras_movie/final.png	x48..264 inside the Extras panel
 controls	none	38	work/width/extras_movie/final.png	x32..260 second row
 read	none	8	work/width/logos_mail/final.png	x248..296 at the right of MODE

@@ -1,447 +1,447 @@
 id	file	offset	kind	font	pointers	jp	en
-m07_0000	MESS.MPD	e1f34	mess	736	e0000,e0118,e011c,e0120,e0124,e0128,e012c,e0130,e0134,e0138,e013c,e0140,e0144,e0148,e014c,e0150,e0154,e0158,e015c,e0160,e0164,e0168,e016c,e0170,e0174,e0178,e017c,e0180,e0184,e0188,e018c,e01f0,e04ac,e04b0,e04b4,e04b8,e04bc,e04c0,e04c4,e04c8,e04cc,e04d0,e04d4,e04d8,e04dc,e04e0,e04e4,e04e8,e04ec,e04f0,e04f4,e04f8,e04fc,e0500,e0504,e0508,e050c,e0510,e0514,e0518,e051c,e0520,e0524,e0528,e052c,e0530,e0534,e0538,e053c,e0540,e0544,e0548,e054c,e0550,e0554,e0558,e055c,e0560,e0564,e0568,e056c,e0570,e0574,e0578,e05b0,e05b4,e05b8,e05bc,e05c0,e05c4,e05c8,e05cc,e05d0,e05d4,e05d8,e05dc,e05e0,e05e4,e05e8,e05ec,e05f0,e05f4,e05f8,e05fc,e0600,e0604,e0608,e060c,e0610,e0614,e0618,e061c,e0620,e0624,e0628,e062c,e0630,e0634,e0638,e063c,e08bc,e08c0,e08c4,e08c8,e08cc,e08d0,e08d4,e08d8,e08dc,e08e0,e08e4,e08e8,e08ec,e08f0,e08f4,e08f8,e08fc,e0900,e0904,e0908,e090c,e0910,e0914,e0918,e091c,e0920,e0924,e0928,e092c,e0930,e0934,e0938,e093c,e0940,e0944,e0948,e094c,e0950,e0954,e0958,e095c,e0960,e0964,e0968,e096c,e0970,e0974,e0978,e097c,e0980,e0984,e0988,e098c,e0990,e0994,e0998,e099c,e09a0,e09a4,e09a8,e09ac,e09b0,e09b4,e09b8,e09bc,e09c0,e09c4,e09c8,e09cc,e09d0,e09d4,e09d8,e09dc,e09e0,e09e4,e09e8,e09ec,e09f0,e09f4,e09f8,e09fc,e0a00,e0a04,e0a08,e0a0c,e0a10,e0a14,e0a18,e0a1c,e0a20,e0a24,e0a28,e0a2c,e0a30,e0a34,e0a38,e0a3c,e0a40,e0a44,e0a48,e0a4c,e0a50,e0a54,e0a58,e0a5c,e0a60,e0a64,e0a68,e0a6c,e0a70,e0a74,e0a78,e0a7c,e0a80,e0a84,e0a88,e0a8c,e0a90,e0a94,e0a98,e0a9c,e0aa0,e0aa4,e0aa8,e0aac,e0ab0,e0ab4,e0ab8,e0abc,e0ac0,e0ac4,e0ac8,e0acc,e0ad0,e0ad4,e0ad8,e0adc,e0ae0,e0ae4,e0ae8,e0aec,e0af0,e0af4,e0af8,e0afc,e0b00,e0b04,e0b08,e0b0c,e0b10,e0b14,e0b18,e0b1c,e0b20,e0b24,e0b28,e0b2c,e0b30,e0b34,e0b38,e0b3c,e0b40,e0b44,e0b48,e0b4c,e0b50,e0b54,e0b58,e0b5c,e0b60,e0b64,e0b68,e0b6c,e0b70,e0b74,e0b78,e0b7c,e0b80,e0b84,e0b88,e0b8c,e0b90,e0b94,e0b98,e0b9c,e0ba0,e0ba4,e0ba8,e0bac,e0bb0,e0bb4,e0bb8,e0bbc,e0bc0,e0bc4,e0bc8,e0bcc,e0bd0,e0bd4,e0bd8,e0bdc,e0be0,e0be4,e0be8,e0bec,e0bf0,e0bf4,e0bf8,e0bfc,e0c00,e0c04,e0c08,e0c0c,e0c10,e0c14,e0c18,e0c1c,e0c20,e0c24,e0c28,e0c2c,e0c30,e0c34,e0c38,e0c3c,e0c40,e0c44,e0c48,e0c4c,e0c50,e0c54,e0c58,e0c5c,e0c60,e0c64,e0c68,e0c6c,e0c70,e0c74,e0c78,e0c7c,e0c80,e0c84,e0c88,e0c8c,e0c90,e0c94,e0c98,e0c9c,e0ca0,e0ca4,e0ca8,e0cac,e0cb0,e0cb4,e0cb8,e0cbc,e0cc0,e0cc4,e0cc8,e0ccc,e0cd0,e0cd4,e0cd8,e0cdc,e0ce0,e0ce4,e0ce8,e0cec,e0cf0,e0cf4,e0cf8,e0cfc,e0d00,e0d04,e0d08,e0d0c,e0d10,e0d14,e0d18,e0d1c,e0d20,e0d24,e0d28,e0d2c,e0d30,e0d34,e0d38,e0d3c,e0d40,e0d44,e0d48,e0d4c,e0d50,e0d54,e0d58,e0d5c,e0d60,e0d64,e0d68,e0d6c,e0d70,e0d74,e0d78,e0d7c,e0d80,e0d84,e0d88,e0d8c,e0d90,e0d94,e0d98,e0d9c,e0da0,e0da4,e0da8,e0dac,e0db0,e0db4,e0db8,e0dbc,e0dc0,e0dc4,e0dc8,e0dcc,e0dd0,e0dd4,e0dd8,e0ddc,e0de0,e0de4,e0de8,e0dec,e0df0,e0df4,e0df8,e0dfc,e0e00,e0e04,e0e08,e0e0c,e0e10,e0e14,e0e18,e0e1c,e0e20,e0e24,e0e28,e0e2c,e0e30,e0e34,e0e38,e0e3c,e0e40,e0e44,e0e48,e0e4c,e0e50,e0e54,e0e58,e0e5c,e0e60,e0e64,e0e68,e0e6c,e0e70,e0e74,e0e78,e0e7c,e0e80,e0e84,e0e88,e0e8c,e0e90,e0e94,e0e98,e0e9c,e0ea0,e0ea4,e0ea8,e0eac,e0eb0,e0eb4,e0eb8,e0ebc,e0ec0,e0ec4,e0ec8,e0ecc,e0ed0,e0ed4,e0ed8,e0edc,e0ee0,e0ee4,e0ee8,e0eec,e0ef0,e0ef4,e0ef8,e0efc,e0f00,e0f04,e0f08,e0f0c,e0f10,e0f14,e0f18,e0f1c,e0f20,e0f24,e0f28,e0f2c,e0f30,e0f34,e0f38,e0f3c,e0f40,e0f44,e0f48,e0f4c,e0f50,e0f54,e0f58,e0f5c,e0f60,e0f64,e0f68,e0f6c,e0f70,e0f74,e0f78,e0f7c,e0f80,e0f84,e0f88,e0f8c,e0f90,e0f94,e0f98,e0f9c,e0fa0,e0fa4,e0fa8,e0fac,e0fb0,e0fb4,e0fb8,e0fbc,e0fc0,e0fc4,e0fc8,e0fcc,e0fd0,e0fd4,e0fd8,e0fdc,e0fe0,e0fe4,e0fe8,e0fec,e0ff0,e0ff4,e0ff8,e0ffc,e1000,e1004,e1008,e100c,e1010,e1014,e1018,e101c,e1020,e1024,e1028,e102c,e1030,e1034,e1038,e103c,e1040,e1044,e1048,e104c,e1050,e1054,e1058,e105c,e1060,e1064,e1068,e106c,e1070,e1074,e1078,e107c,e1080,e1084,e1088,e108c,e1090,e1094,e1098,e109c,e10a0,e10a4,e10a8,e10ac,e10b0,e10b4,e10b8,e10bc,e10c0,e10c4,e10c8,e10cc,e10d0,e10d4,e10d8,e10dc,e10e0,e10e4,e10e8,e10ec,e10f0,e10f4,e10f8,e10fc,e1100,e1104,e1108,e110c,e1110,e1114,e1118,e111c,e1120,e1124,e1128,e112c,e1130,e1134,e1138,e113c,e1140,e1144,e1148,e114c,e1150,e1154,e1158,e115c,e1160,e1164,e1168,e116c,e1170,e1174,e1178,e117c,e1180,e1184,e1188,e118c,e1190,e1194,e1198,e119c,e11a0,e11a4,e11a8,e11ac,e11b0,e11b4,e11b8,e11bc,e11c0,e11c4,e11c8,e11cc,e11d0,e11d4,e11d8,e11dc,e11e0,e11e4,e11e8,e11ec,e11f0,e11f4,e11f8,e11fc,e1200,e1204,e1208,e120c,e1210,e1214,e1218,e121c,e1220,e1224,e1228,e122c,e1230,e1234,e1238,e123c,e1240,e1244,e1248,e124c,e1250,e1254,e1258,e125c,e1260,e1264,e1268,e126c,e1270,e1274,e1278,e127c,e1280,e1284,e1288,e128c,e1290,e1294,e1298,e129c,e12a0,e12a4,e12a8,e12ac,e12b0,e12b4,e12b8,e12bc,e12c0,e12c4,e12c8,e12cc,e12d0,e12d4,e12d8,e12dc,e12e0,e12e4,e12e8,e12ec,e12f0,e12f4,e12f8,e1304,e130c,e1314,e1318,e131c,e1320,e1324,e1328,e132c,e1330,e1334,e1338,e133c,e1340,e1344,e1348,e134c,e1350,e1354,e1358,e135c,e1360,e1364,e1368,e136c,e1370,e1374,e1378,e137c,e1380,e1384,e1388,e138c,e1390,e1394,e1398,e139c,e13a0,e13a4,e13a8,e13ac,e13b0,e13b4,e13b8,e13bc,e13c0,e13c4,e13c8,e13cc,e13d0,e13d4,e13d8,e13dc,e13e0,e13e4,e13e8,e13ec,e13f0,e13f4,e13f8,e13fc,e1400,e1404,e1408,e140c,e1410,e1414,e1418,e141c,e1420,e1424,e1428,e142c,e1430,e1434,e1438,e143c,e1440,e1444,e1448,e144c,e1450,e1454,e1458,e145c,e1460,e1464,e1468,e146c,e1470,e1474,e1478,e147c,e1480,e1484,e1488,e148c,e1490,e1494,e1498,e149c,e14a0,e14a4,e14a8,e14ac,e14b0,e14b4,e14b8,e14bc,e14c0,e14c4,e14c8,e14cc,e14d0,e14d4,e14d8,e14dc,e14e0,e14e4,e14e8,e14ec,e14f0,e14f4,e14f8,e14fc,e1500,e1504,e1508,e150c,e1510,e1514,e1518,e151c,e1520,e1524,e1528,e152c,e1530,e1534,e1538,e153c,e1540,e1544,e1548,e154c,e1550,e1554,e1558,e155c,e1560,e1564,e1568,e156c,e1570,e1574,e1578,e157c,e1580,e1584,e1588,e158c,e1590,e1594,e1598,e159c,e15a0,e15a4,e15a8,e15ac,e15b0,e15b4,e15b8,e15bc,e15c0,e15c4,e15c8,e15cc,e15d0,e15d4,e15d8,e15dc,e15e0,e15e4,e15e8,e15ec,e15f0,e15f4,e15f8,e15fc,e1600,e1604,e1608,e160c,e1610,e1614,e1618,e161c,e1620,e1624,e1628,e162c,e1630,e1634,e1638,e163c,e1640,e1644,e1648,e164c,e1650,e1654,e1658,e165c,e1660,e1664,e1668,e166c,e1670,e1674,e1678,e167c,e1680,e1684,e1688,e168c,e1690,e1694,e1698,e169c,e16a0,e16a4,e16a8,e16ac,e16b0,e16b4,e16b8,e16bc,e16c0,e16c4,e16c8,e16cc,e16d0,e16d4,e16d8,e16dc,e16e0,e16e4,e16e8,e16ec,e16f0,e16f4,e16f8,e16fc,e1700,e1704,e1708,e170c,e1710,e1714,e1718,e171c,e1720,e1724,e1728,e172c,e1730,e1734,e1738,e173c,e1740,e1744,e1748,e174c,e1750,e1754,e1758,e175c,e1760,e1764,e1768,e176c,e1770,e1774,e1778,e177c,e1780,e1784,e1788,e178c,e1790,e1794,e1798,e179c,e17a0,e17a4,e17a8,e17ac,e17b0,e17b4,e17b8,e17bc,e17c0,e17c4,e17c8,e17cc,e17d0,e17d4,e17d8,e17dc,e17e0,e17e4,e17e8,e17ec,e17f0,e17f4,e17f8,e17fc,e1800,e1804,e1808,e180c,e1810,e1814,e1818,e181c,e1820,e1824,e1828,e182c,e1830,e1834,e1838,e183c,e1840,e1844,e1848,e184c,e1850,e1854,e1858,e185c,e1860,e1864,e1868,e186c,e1870,e1874,e1878,e187c,e1880,e1884,e1888,e188c,e1890,e1894,e1898,e189c,e18a0,e18a4,e18a8,e18ac,e18b0,e18b4,e18b8,e18bc,e18c0,e18c4,e18c8,e18cc,e18d0,e18d4,e18d8,e18dc,e18e0,e18e4,e18e8,e18ec,e18f0,e18f4,e18f8,e18fc,e1900,e1904,e1908,e190c,e1910,e1914,e1918,e191c,e1920,e1924,e1928,e192c,e1930,e1934,e1938,e193c,e1940,e1944,e1948,e194c,e1950,e1954,e1958,e195c,e1960,e1964,e1968,e196c,e1970,e1974,e1978,e197c,e1980,e1984,e1988,e198c,e1990,e1994,e1998,e199c,e19a0,e19a4,e19a8,e19ac,e19b0,e19b4,e19b8,e19bc,e19c0,e19c4,e19c8,e19cc,e19d0,e19d4,e19d8,e19dc,e19e0,e19e4,e19e8,e19ec,e19f0,e19f4,e19f8,e19fc,e1a00,e1a04,e1a08,e1a0c,e1a10,e1a14,e1a18,e1a1c,e1a20,e1a24,e1a28,e1a2c,e1a30,e1a34,e1a38,e1a3c,e1a40,e1a44,e1a48,e1a4c,e1a50,e1a54,e1a58,e1a5c,e1a60,e1a64,e1a68,e1a6c,e1a70,e1a74,e1a78,e1a7c,e1a80,e1a84,e1a88,e1a8c,e1a90,e1a94,e1a98,e1a9c,e1aa0,e1aa4,e1aa8,e1aac,e1ab0,e1ab4,e1ab8,e1abc,e1ac0,e1ac4,e1ac8,e1acc,e1ad0,e1ad4,e1ad8,e1adc,e1ae0,e1ae4,e1ae8,e1aec,e1af0,e1af4,e1af8,e1afc,e1b00,e1b04,e1b08,e1b0c,e1b10,e1b14,e1b18,e1b1c,e1b20,e1b24,e1b28,e1b2c,e1b30,e1b34,e1b38,e1b3c,e1b40,e1b44,e1b48,e1b4c,e1b50,e1b54,e1b58,e1b5c,e1b60,e1b64,e1b68,e1b6c,e1b70,e1b74,e1b78,e1b7c,e1b80,e1b84,e1b88,e1b8c,e1b90,e1b94,e1b98,e1b9c,e1ba0,e1ba4,e1ba8,e1bac,e1bb0,e1bb4,e1bb8,e1bbc,e1bc0,e1bc4,e1bc8,e1bcc,e1bd0,e1bd4,e1bd8,e1bdc,e1be0,e1be4,e1be8,e1bec,e1bf0,e1bf4,e1bf8,e1bfc,e1c00,e1c04,e1c08,e1c0c,e1c10,e1c14,e1c18,e1c1c,e1c20,e1c24,e1c28,e1c2c,e1c30,e1c34,e1c38,e1c3c,e1c40,e1c44,e1c48,e1c4c,e1c50,e1c54,e1c58,e1c5c,e1c60,e1c64,e1c68,e1c6c,e1c70,e1c74,e1c78,e1c7c,e1c80,e1c84,e1c88,e1c8c,e1c90,e1c94,e1c98,e1c9c,e1ca0,e1ca4,e1ca8,e1cac,e1cb0,e1cb4,e1cb8,e1cbc,e1cc0,e1cc4,e1cc8,e1ccc,e1cd0,e1cd4,e1cd8,e1cdc,e1ce0,e1ce4,e1ce8,e1cec,e1cf0,e1cf4,e1cf8,e1cfc,e1d00,e1d04,e1d08,e1d0c,e1d10,e1d14,e1d18,e1d1c,e1d20,e1d24,e1d28,e1d2c,e1d30,e1d34,e1d38,e1d3c,e1d40,e1d44,e1d48,e1d4c,e1d50,e1d54,e1d58,e1d5c,e1d60,e1d64,e1d68,e1d6c,e1d70,e1d74,e1d78,e1d7c,e1d80,e1d84,e1d88,e1d8c,e1d90,e1d94,e1d98,e1d9c,e1da0,e1da4,e1da8,e1dac,e1db0,e1db4,e1db8,e1dbc,e1dc0,e1dc4,e1dc8,e1dcc,e1dd0,e1dd4,e1dd8,e1ddc,e1de0,e1de4,e1de8,e1dec,e1df0,e1df4,e1df8,e1dfc,e1e00,e1e04,e1e08,e1e0c,e1e10,e1e14,e1e18,e1e1c,e1e20,e1e24,e1e28,e1e2c,e1e30,e1e34,e1e38,e1e3c,e1e40,e1e44,e1e48,e1e4c,e1e50,e1e54,e1e58,e1e5c,e1e60,e1e64,e1e68,e1e6c,e1e70,e1e74,e1e78,e1e7c,e1e80,e1e84,e1e88,e1e8c,e1e90,e1e94,e1e98,e1e9c,e1ea0,e1ea4,e1ea8,e1eac,e1eb0,e1eb4,e1eb8,e1ebc,e1ec0,e1ec4,e1ec8,e1ecc,e1ed0,e1ed4,e1ed8,e1edc,e1ee0,e1ee4,e1ee8,e1eec,e1ef0,e1ef4,e1ef8,e1efc,e1f00,e1f04,e1f08,e1f0c,e1f10,e1f14,e1f18,e1f1c,e1f20,e1f24,e1f28,e1f2c	さて、どこに誘ってみる？{end}	
-m07_1216	MESS.MPD	e1f4e	mess	736	e1300	ショッピングモール{n}映画館{n}アミューズメントパーク{n}港{n}海{n}フラワーパーク{keep}	
+m07_0000	MESS.MPD	e1f34	mess	736	e0000,e0118,e011c,e0120,e0124,e0128,e012c,e0130,e0134,e0138,e013c,e0140,e0144,e0148,e014c,e0150,e0154,e0158,e015c,e0160,e0164,e0168,e016c,e0170,e0174,e0178,e017c,e0180,e0184,e0188,e018c,e01f0,e04ac,e04b0,e04b4,e04b8,e04bc,e04c0,e04c4,e04c8,e04cc,e04d0,e04d4,e04d8,e04dc,e04e0,e04e4,e04e8,e04ec,e04f0,e04f4,e04f8,e04fc,e0500,e0504,e0508,e050c,e0510,e0514,e0518,e051c,e0520,e0524,e0528,e052c,e0530,e0534,e0538,e053c,e0540,e0544,e0548,e054c,e0550,e0554,e0558,e055c,e0560,e0564,e0568,e056c,e0570,e0574,e0578,e05b0,e05b4,e05b8,e05bc,e05c0,e05c4,e05c8,e05cc,e05d0,e05d4,e05d8,e05dc,e05e0,e05e4,e05e8,e05ec,e05f0,e05f4,e05f8,e05fc,e0600,e0604,e0608,e060c,e0610,e0614,e0618,e061c,e0620,e0624,e0628,e062c,e0630,e0634,e0638,e063c,e08bc,e08c0,e08c4,e08c8,e08cc,e08d0,e08d4,e08d8,e08dc,e08e0,e08e4,e08e8,e08ec,e08f0,e08f4,e08f8,e08fc,e0900,e0904,e0908,e090c,e0910,e0914,e0918,e091c,e0920,e0924,e0928,e092c,e0930,e0934,e0938,e093c,e0940,e0944,e0948,e094c,e0950,e0954,e0958,e095c,e0960,e0964,e0968,e096c,e0970,e0974,e0978,e097c,e0980,e0984,e0988,e098c,e0990,e0994,e0998,e099c,e09a0,e09a4,e09a8,e09ac,e09b0,e09b4,e09b8,e09bc,e09c0,e09c4,e09c8,e09cc,e09d0,e09d4,e09d8,e09dc,e09e0,e09e4,e09e8,e09ec,e09f0,e09f4,e09f8,e09fc,e0a00,e0a04,e0a08,e0a0c,e0a10,e0a14,e0a18,e0a1c,e0a20,e0a24,e0a28,e0a2c,e0a30,e0a34,e0a38,e0a3c,e0a40,e0a44,e0a48,e0a4c,e0a50,e0a54,e0a58,e0a5c,e0a60,e0a64,e0a68,e0a6c,e0a70,e0a74,e0a78,e0a7c,e0a80,e0a84,e0a88,e0a8c,e0a90,e0a94,e0a98,e0a9c,e0aa0,e0aa4,e0aa8,e0aac,e0ab0,e0ab4,e0ab8,e0abc,e0ac0,e0ac4,e0ac8,e0acc,e0ad0,e0ad4,e0ad8,e0adc,e0ae0,e0ae4,e0ae8,e0aec,e0af0,e0af4,e0af8,e0afc,e0b00,e0b04,e0b08,e0b0c,e0b10,e0b14,e0b18,e0b1c,e0b20,e0b24,e0b28,e0b2c,e0b30,e0b34,e0b38,e0b3c,e0b40,e0b44,e0b48,e0b4c,e0b50,e0b54,e0b58,e0b5c,e0b60,e0b64,e0b68,e0b6c,e0b70,e0b74,e0b78,e0b7c,e0b80,e0b84,e0b88,e0b8c,e0b90,e0b94,e0b98,e0b9c,e0ba0,e0ba4,e0ba8,e0bac,e0bb0,e0bb4,e0bb8,e0bbc,e0bc0,e0bc4,e0bc8,e0bcc,e0bd0,e0bd4,e0bd8,e0bdc,e0be0,e0be4,e0be8,e0bec,e0bf0,e0bf4,e0bf8,e0bfc,e0c00,e0c04,e0c08,e0c0c,e0c10,e0c14,e0c18,e0c1c,e0c20,e0c24,e0c28,e0c2c,e0c30,e0c34,e0c38,e0c3c,e0c40,e0c44,e0c48,e0c4c,e0c50,e0c54,e0c58,e0c5c,e0c60,e0c64,e0c68,e0c6c,e0c70,e0c74,e0c78,e0c7c,e0c80,e0c84,e0c88,e0c8c,e0c90,e0c94,e0c98,e0c9c,e0ca0,e0ca4,e0ca8,e0cac,e0cb0,e0cb4,e0cb8,e0cbc,e0cc0,e0cc4,e0cc8,e0ccc,e0cd0,e0cd4,e0cd8,e0cdc,e0ce0,e0ce4,e0ce8,e0cec,e0cf0,e0cf4,e0cf8,e0cfc,e0d00,e0d04,e0d08,e0d0c,e0d10,e0d14,e0d18,e0d1c,e0d20,e0d24,e0d28,e0d2c,e0d30,e0d34,e0d38,e0d3c,e0d40,e0d44,e0d48,e0d4c,e0d50,e0d54,e0d58,e0d5c,e0d60,e0d64,e0d68,e0d6c,e0d70,e0d74,e0d78,e0d7c,e0d80,e0d84,e0d88,e0d8c,e0d90,e0d94,e0d98,e0d9c,e0da0,e0da4,e0da8,e0dac,e0db0,e0db4,e0db8,e0dbc,e0dc0,e0dc4,e0dc8,e0dcc,e0dd0,e0dd4,e0dd8,e0ddc,e0de0,e0de4,e0de8,e0dec,e0df0,e0df4,e0df8,e0dfc,e0e00,e0e04,e0e08,e0e0c,e0e10,e0e14,e0e18,e0e1c,e0e20,e0e24,e0e28,e0e2c,e0e30,e0e34,e0e38,e0e3c,e0e40,e0e44,e0e48,e0e4c,e0e50,e0e54,e0e58,e0e5c,e0e60,e0e64,e0e68,e0e6c,e0e70,e0e74,e0e78,e0e7c,e0e80,e0e84,e0e88,e0e8c,e0e90,e0e94,e0e98,e0e9c,e0ea0,e0ea4,e0ea8,e0eac,e0eb0,e0eb4,e0eb8,e0ebc,e0ec0,e0ec4,e0ec8,e0ecc,e0ed0,e0ed4,e0ed8,e0edc,e0ee0,e0ee4,e0ee8,e0eec,e0ef0,e0ef4,e0ef8,e0efc,e0f00,e0f04,e0f08,e0f0c,e0f10,e0f14,e0f18,e0f1c,e0f20,e0f24,e0f28,e0f2c,e0f30,e0f34,e0f38,e0f3c,e0f40,e0f44,e0f48,e0f4c,e0f50,e0f54,e0f58,e0f5c,e0f60,e0f64,e0f68,e0f6c,e0f70,e0f74,e0f78,e0f7c,e0f80,e0f84,e0f88,e0f8c,e0f90,e0f94,e0f98,e0f9c,e0fa0,e0fa4,e0fa8,e0fac,e0fb0,e0fb4,e0fb8,e0fbc,e0fc0,e0fc4,e0fc8,e0fcc,e0fd0,e0fd4,e0fd8,e0fdc,e0fe0,e0fe4,e0fe8,e0fec,e0ff0,e0ff4,e0ff8,e0ffc,e1000,e1004,e1008,e100c,e1010,e1014,e1018,e101c,e1020,e1024,e1028,e102c,e1030,e1034,e1038,e103c,e1040,e1044,e1048,e104c,e1050,e1054,e1058,e105c,e1060,e1064,e1068,e106c,e1070,e1074,e1078,e107c,e1080,e1084,e1088,e108c,e1090,e1094,e1098,e109c,e10a0,e10a4,e10a8,e10ac,e10b0,e10b4,e10b8,e10bc,e10c0,e10c4,e10c8,e10cc,e10d0,e10d4,e10d8,e10dc,e10e0,e10e4,e10e8,e10ec,e10f0,e10f4,e10f8,e10fc,e1100,e1104,e1108,e110c,e1110,e1114,e1118,e111c,e1120,e1124,e1128,e112c,e1130,e1134,e1138,e113c,e1140,e1144,e1148,e114c,e1150,e1154,e1158,e115c,e1160,e1164,e1168,e116c,e1170,e1174,e1178,e117c,e1180,e1184,e1188,e118c,e1190,e1194,e1198,e119c,e11a0,e11a4,e11a8,e11ac,e11b0,e11b4,e11b8,e11bc,e11c0,e11c4,e11c8,e11cc,e11d0,e11d4,e11d8,e11dc,e11e0,e11e4,e11e8,e11ec,e11f0,e11f4,e11f8,e11fc,e1200,e1204,e1208,e120c,e1210,e1214,e1218,e121c,e1220,e1224,e1228,e122c,e1230,e1234,e1238,e123c,e1240,e1244,e1248,e124c,e1250,e1254,e1258,e125c,e1260,e1264,e1268,e126c,e1270,e1274,e1278,e127c,e1280,e1284,e1288,e128c,e1290,e1294,e1298,e129c,e12a0,e12a4,e12a8,e12ac,e12b0,e12b4,e12b8,e12bc,e12c0,e12c4,e12c8,e12cc,e12d0,e12d4,e12d8,e12dc,e12e0,e12e4,e12e8,e12ec,e12f0,e12f4,e12f8,e1304,e130c,e1314,e1318,e131c,e1320,e1324,e1328,e132c,e1330,e1334,e1338,e133c,e1340,e1344,e1348,e134c,e1350,e1354,e1358,e135c,e1360,e1364,e1368,e136c,e1370,e1374,e1378,e137c,e1380,e1384,e1388,e138c,e1390,e1394,e1398,e139c,e13a0,e13a4,e13a8,e13ac,e13b0,e13b4,e13b8,e13bc,e13c0,e13c4,e13c8,e13cc,e13d0,e13d4,e13d8,e13dc,e13e0,e13e4,e13e8,e13ec,e13f0,e13f4,e13f8,e13fc,e1400,e1404,e1408,e140c,e1410,e1414,e1418,e141c,e1420,e1424,e1428,e142c,e1430,e1434,e1438,e143c,e1440,e1444,e1448,e144c,e1450,e1454,e1458,e145c,e1460,e1464,e1468,e146c,e1470,e1474,e1478,e147c,e1480,e1484,e1488,e148c,e1490,e1494,e1498,e149c,e14a0,e14a4,e14a8,e14ac,e14b0,e14b4,e14b8,e14bc,e14c0,e14c4,e14c8,e14cc,e14d0,e14d4,e14d8,e14dc,e14e0,e14e4,e14e8,e14ec,e14f0,e14f4,e14f8,e14fc,e1500,e1504,e1508,e150c,e1510,e1514,e1518,e151c,e1520,e1524,e1528,e152c,e1530,e1534,e1538,e153c,e1540,e1544,e1548,e154c,e1550,e1554,e1558,e155c,e1560,e1564,e1568,e156c,e1570,e1574,e1578,e157c,e1580,e1584,e1588,e158c,e1590,e1594,e1598,e159c,e15a0,e15a4,e15a8,e15ac,e15b0,e15b4,e15b8,e15bc,e15c0,e15c4,e15c8,e15cc,e15d0,e15d4,e15d8,e15dc,e15e0,e15e4,e15e8,e15ec,e15f0,e15f4,e15f8,e15fc,e1600,e1604,e1608,e160c,e1610,e1614,e1618,e161c,e1620,e1624,e1628,e162c,e1630,e1634,e1638,e163c,e1640,e1644,e1648,e164c,e1650,e1654,e1658,e165c,e1660,e1664,e1668,e166c,e1670,e1674,e1678,e167c,e1680,e1684,e1688,e168c,e1690,e1694,e1698,e169c,e16a0,e16a4,e16a8,e16ac,e16b0,e16b4,e16b8,e16bc,e16c0,e16c4,e16c8,e16cc,e16d0,e16d4,e16d8,e16dc,e16e0,e16e4,e16e8,e16ec,e16f0,e16f4,e16f8,e16fc,e1700,e1704,e1708,e170c,e1710,e1714,e1718,e171c,e1720,e1724,e1728,e172c,e1730,e1734,e1738,e173c,e1740,e1744,e1748,e174c,e1750,e1754,e1758,e175c,e1760,e1764,e1768,e176c,e1770,e1774,e1778,e177c,e1780,e1784,e1788,e178c,e1790,e1794,e1798,e179c,e17a0,e17a4,e17a8,e17ac,e17b0,e17b4,e17b8,e17bc,e17c0,e17c4,e17c8,e17cc,e17d0,e17d4,e17d8,e17dc,e17e0,e17e4,e17e8,e17ec,e17f0,e17f4,e17f8,e17fc,e1800,e1804,e1808,e180c,e1810,e1814,e1818,e181c,e1820,e1824,e1828,e182c,e1830,e1834,e1838,e183c,e1840,e1844,e1848,e184c,e1850,e1854,e1858,e185c,e1860,e1864,e1868,e186c,e1870,e1874,e1878,e187c,e1880,e1884,e1888,e188c,e1890,e1894,e1898,e189c,e18a0,e18a4,e18a8,e18ac,e18b0,e18b4,e18b8,e18bc,e18c0,e18c4,e18c8,e18cc,e18d0,e18d4,e18d8,e18dc,e18e0,e18e4,e18e8,e18ec,e18f0,e18f4,e18f8,e18fc,e1900,e1904,e1908,e190c,e1910,e1914,e1918,e191c,e1920,e1924,e1928,e192c,e1930,e1934,e1938,e193c,e1940,e1944,e1948,e194c,e1950,e1954,e1958,e195c,e1960,e1964,e1968,e196c,e1970,e1974,e1978,e197c,e1980,e1984,e1988,e198c,e1990,e1994,e1998,e199c,e19a0,e19a4,e19a8,e19ac,e19b0,e19b4,e19b8,e19bc,e19c0,e19c4,e19c8,e19cc,e19d0,e19d4,e19d8,e19dc,e19e0,e19e4,e19e8,e19ec,e19f0,e19f4,e19f8,e19fc,e1a00,e1a04,e1a08,e1a0c,e1a10,e1a14,e1a18,e1a1c,e1a20,e1a24,e1a28,e1a2c,e1a30,e1a34,e1a38,e1a3c,e1a40,e1a44,e1a48,e1a4c,e1a50,e1a54,e1a58,e1a5c,e1a60,e1a64,e1a68,e1a6c,e1a70,e1a74,e1a78,e1a7c,e1a80,e1a84,e1a88,e1a8c,e1a90,e1a94,e1a98,e1a9c,e1aa0,e1aa4,e1aa8,e1aac,e1ab0,e1ab4,e1ab8,e1abc,e1ac0,e1ac4,e1ac8,e1acc,e1ad0,e1ad4,e1ad8,e1adc,e1ae0,e1ae4,e1ae8,e1aec,e1af0,e1af4,e1af8,e1afc,e1b00,e1b04,e1b08,e1b0c,e1b10,e1b14,e1b18,e1b1c,e1b20,e1b24,e1b28,e1b2c,e1b30,e1b34,e1b38,e1b3c,e1b40,e1b44,e1b48,e1b4c,e1b50,e1b54,e1b58,e1b5c,e1b60,e1b64,e1b68,e1b6c,e1b70,e1b74,e1b78,e1b7c,e1b80,e1b84,e1b88,e1b8c,e1b90,e1b94,e1b98,e1b9c,e1ba0,e1ba4,e1ba8,e1bac,e1bb0,e1bb4,e1bb8,e1bbc,e1bc0,e1bc4,e1bc8,e1bcc,e1bd0,e1bd4,e1bd8,e1bdc,e1be0,e1be4,e1be8,e1bec,e1bf0,e1bf4,e1bf8,e1bfc,e1c00,e1c04,e1c08,e1c0c,e1c10,e1c14,e1c18,e1c1c,e1c20,e1c24,e1c28,e1c2c,e1c30,e1c34,e1c38,e1c3c,e1c40,e1c44,e1c48,e1c4c,e1c50,e1c54,e1c58,e1c5c,e1c60,e1c64,e1c68,e1c6c,e1c70,e1c74,e1c78,e1c7c,e1c80,e1c84,e1c88,e1c8c,e1c90,e1c94,e1c98,e1c9c,e1ca0,e1ca4,e1ca8,e1cac,e1cb0,e1cb4,e1cb8,e1cbc,e1cc0,e1cc4,e1cc8,e1ccc,e1cd0,e1cd4,e1cd8,e1cdc,e1ce0,e1ce4,e1ce8,e1cec,e1cf0,e1cf4,e1cf8,e1cfc,e1d00,e1d04,e1d08,e1d0c,e1d10,e1d14,e1d18,e1d1c,e1d20,e1d24,e1d28,e1d2c,e1d30,e1d34,e1d38,e1d3c,e1d40,e1d44,e1d48,e1d4c,e1d50,e1d54,e1d58,e1d5c,e1d60,e1d64,e1d68,e1d6c,e1d70,e1d74,e1d78,e1d7c,e1d80,e1d84,e1d88,e1d8c,e1d90,e1d94,e1d98,e1d9c,e1da0,e1da4,e1da8,e1dac,e1db0,e1db4,e1db8,e1dbc,e1dc0,e1dc4,e1dc8,e1dcc,e1dd0,e1dd4,e1dd8,e1ddc,e1de0,e1de4,e1de8,e1dec,e1df0,e1df4,e1df8,e1dfc,e1e00,e1e04,e1e08,e1e0c,e1e10,e1e14,e1e18,e1e1c,e1e20,e1e24,e1e28,e1e2c,e1e30,e1e34,e1e38,e1e3c,e1e40,e1e44,e1e48,e1e4c,e1e50,e1e54,e1e58,e1e5c,e1e60,e1e64,e1e68,e1e6c,e1e70,e1e74,e1e78,e1e7c,e1e80,e1e84,e1e88,e1e8c,e1e90,e1e94,e1e98,e1e9c,e1ea0,e1ea4,e1ea8,e1eac,e1eb0,e1eb4,e1eb8,e1ebc,e1ec0,e1ec4,e1ec8,e1ecc,e1ed0,e1ed4,e1ed8,e1edc,e1ee0,e1ee4,e1ee8,e1eec,e1ef0,e1ef4,e1ef8,e1efc,e1f00,e1f04,e1f08,e1f0c,e1f10,e1f14,e1f18,e1f1c,e1f20,e1f24,e1f28,e1f2c	さて、どこに誘ってみる？{end}	Now, where should I ask her to go?
+m07_1216	MESS.MPD	e1f4e	mess	736	e1300	ショッピングモール{n}映画館{n}アミューズメントパーク{n}港{n}海{n}フラワーパーク{keep}	Shopping Mall / Movie Theater / Amusement Park / Harbor / Beach / Flower Park
 m07_u01f9a	MESS.MPD	e1f9a	mess	736		さて、どこに誘ってみる？{end}	
-m07_1218	MESS.MPD	e1fb4	mess	736	e1308	ショッピングモール{n}映画館{n}アミューズメントパーク{n}港{n}自然公園{n}海{n}フラワーパーク{keep}	
-m07_1215	MESS.MPD	e200a	mess	736	e12fc	さて、どこに誘ってみる？{end}	
-m07_1220	MESS.MPD	e2024	mess	736	e1310	ショッピングモール{n}映画館{n}アミューズメントパーク{n}港{n}海{n}プール{n}フラワーパーク{keep}	
-m07_0351	MESS.MPD	e2078	mess	736	e057c	　　～フラワーパーク外～{n}{end}	
-m07_0352	MESS.MPD	e2094	mess	736	e0580	　～地球防衛隊　正面入口～{n}{end}	
-m07_0353	MESS.MPD	e20b2	mess	736	e0584	　　　　～休憩室～{n}{end}	
-m07_0354	MESS.MPD	e20c8	mess	736	e0588	　　～ショッピングモール～{n}{end}	
-m07_0355	MESS.MPD	e20e6	mess	736	e058c	　　　　～映画館～{n}{end}	
-m07_0356	MESS.MPD	e20fc	mess	736	e0590	～アミューズメントパーク外～{n}{end}	
-m07_0357	MESS.MPD	e211c	mess	736	e0594	　　～フラワーパーク内～{n}{end}	
-m07_0358	MESS.MPD	e2138	mess	736	e0598	　　　　～自然公園～{n}{end}	
-m07_0359	MESS.MPD	e2150	mess	736	e059c	　～パーク内　室内プール～{n}{end}	
-m07_0360	MESS.MPD	e216e	mess	736	e05a0	　　　　　～海～{n}{end}	
-m07_0361	MESS.MPD	e2182	mess	736	e05a4	　　　　　～港～{n}{end}	
-m07_0362	MESS.MPD	e2196	mess	736	e05a8	　　　　～映画館内～{n}{end}	
-m07_0363	MESS.MPD	e21ae	mess	736	e05ac	～アミューズメントパーク内～{n}{end}	
-m07_0001	MESS.MPD	e21ce	mess	736	e0004	{color3}ミチル{color0}{n}「お疲れ様。{n}{end}	
-m07_0002	MESS.MPD	e21ea	mess	736	e0008	これから、どこか行かない？{n}おつかれさま{n}{keep}	
-m07_0003	MESS.MPD	e2216	mess	736	e000c	{color3}ミチル{color0}{n}「……遠慮しておきます。{n}{end}	
-m07_0004	MESS.MPD	e223e	mess	736	e0010	{color3}ミチル{color0}{n}「そんな気分じゃないです。{n}{end}	
-m07_0005	MESS.MPD	e2268	mess	736	e0014	{color3}ミチル{color0}{n}「今日は、ちょっと……{n}{n}{n}{wait}{scroll}　またの機会にでも。{scroll}{scroll}{scroll}{end}	
-m07_0006	MESS.MPD	e22b0	mess	736	e0018	{color3}ミチル{color0}{n}「わたしなんかといても{n}　楽しくないですよ。{n}　失礼します。{end}	
-m07_0007	MESS.MPD	e22fa	mess	736	e001c	{color3}ミチル{color0}{n}「…ごめんなさい。{n}　今日は、疲れているので……{n}{end}	
-m07_0008	MESS.MPD	e233a	mess	736	e0020	{color3}ミチル{color0}{n}「なぜ、わたしを？{n}　他にも誘う人はいるのに……{n}{end}	
-m07_0009	MESS.MPD	e237a	mess	736	e0024	誰でも良いってワケじゃないよ{n}迷惑なのかな？{n}{keep}	
-m07_0010	MESS.MPD	e23aa	mess	736	e0028	{color3}ミチル{color0}{n}「そう……それって{n}　わたしだから誘っている。{n}　そういうことですか？{end}	
-m07_0011	MESS.MPD	e23fe	mess	736	e002c	{color3}ミチル{color0}{n}「もう少しだけ考えさせて……{n}　今までそんなこと{n}　言われたこともなかったから……{n}{wait}{scroll}　それじゃあ……{scroll}{scroll}{scroll}{end}	
-m07_0012	MESS.MPD	e247a	mess	736	e0030	{color3}ミチル{color0}{n}「迷惑……{n}{n}{n}{wait}{scroll}　ううん、違う。{scroll}　そんなことじゃない。{scroll}{scroll}{n}{wait}{scroll}　ただ、わからないの。{scroll}　こんなこと初めてだから{scroll}　どうしたらいいのか……{scroll}{n}{wait}{scroll}　ごめんなさい。{scroll}　もう少し時間をください。{scroll}{scroll}{end}	
-m07_0013	MESS.MPD	e2550	mess	736	e0034	{color3}ミチル{color0}{n}「……はい。{n}　わたしで良ければ……{n}{end}	
-m07_0014	MESS.MPD	e2584	mess	736	e0038	{color3}ミチル{color0}{n}「そんな、驚かなくても……{n}{end}	
-m07_0015	MESS.MPD	e25ae	mess	736	e003c	いや、今までずっと断られてたし…{n}ごめん。変な意味じゃないんだ。{n}{keep}	
-m07_0016	MESS.MPD	e25f2	mess	736	e0040	{color3}ミチル{color0}{n}「そうですね……{n}　確かに、急にこんなこと{n}　言ったら、驚くのも……{n}{wait}{scroll}　でも、いつだったか言ったはず。{scroll}　もう少し時間が欲しいと。{scroll}{scroll}{n}{wait}{scroll}　その間に{scroll}　少しだけわたしが変わった。{scroll}　それだけです。{scroll}{end}	
-m07_0017	MESS.MPD	e26cc	mess	736	e0044	{color3}ミチル{color0}{n}「無理しなくても、良いですよ。{n}　今まではずっと断り続けて{n}　いたんだから……{n}{wait}{scroll}　でも、いつだったか言ったはず。{scroll}　もう少し時間が欲しいと。{scroll}{scroll}{n}{wait}{scroll}　その間に{scroll}　少しだけわたしが変わった。{scroll}　それだけです。{scroll}{end}	
-m07_0018	MESS.MPD	e27b0	mess	736	e0048	{color3}ミチル{color0}{n}「うん……行きたい。{n}　{NAME}班長と一緒に。{n}{end}	
-m07_0019	MESS.MPD	e27e8	mess	736	e004c	{color3}ミチル{color0}{n}「海……{n}{end}	
-m07_0020	MESS.MPD	e2800	mess	736	e0050	{color3}ミチル{color0}{n}「わたし、海が見たい……{n}{end}	
-m07_0021	MESS.MPD	e2828	mess	736	e0054	{color3}ミチル{color0}{n}「子供の頃は、良く来てた。{n}　周りに誰も友達がいなくて{n}　遊ぶ相手もいなくて……{n}{wait}{scroll}　一人でずっと{scroll}　暗くなるまで砂浜に座って{scroll}　海を見てたわ……{scroll}{n}{wait}{scroll}　好きだった。{scroll}　ううん、今でも好き。{scroll}　何もかも、忘れさせてくれる。{scroll}　そんな気がして……{n}{wait}{scroll}　それで良かったの。{scroll}　良いことも悪いことも{scroll}　全部忘れてしまえば{scroll}　それで良かった……{n}{wait}{scroll}　子供の頃から{scroll}　わたしを裏切らなかった{scroll}　ただ一つ信じられるもの……{scroll}{end}	
-m07_0022	MESS.MPD	e29da	mess	736	e0058	人は、そんなに信じられない？{n}そうか……{n}{keep}	
-m07_0023	MESS.MPD	e2a06	mess	736	e005c	{color3}ミチル{color0}{n}「ええ……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{end}	
-m07_0024	MESS.MPD	e2a3e	mess	736	e0060	{color3}ミチル{color0}{n}「……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{n}{wait}{scroll}　もしかしたら{scroll}　変えられるかも知れない。{scroll}　誰も信じられなかったわたしを…{scroll}{end}	
-m07_0025	MESS.MPD	e2ac6	mess	736	e0064	{color3}ミチル{color0}{n}「子供の頃は、良く来てた。{n}　周りに誰も友達がいなくて{n}　遊ぶ相手もいなくて……{n}{wait}{scroll}　一人でずっと{scroll}　暗くなるまで砂浜に座って{scroll}　海を見てたわ……{scroll}{n}{wait}{scroll}　好きだった。{scroll}　ううん、今でも好き。{scroll}　何もかも、忘れさせてくれる。{scroll}　そんな気がして……{n}{wait}{scroll}　それで良かったの。{scroll}　良いことも悪いことも{scroll}　全部忘れてしまえば{scroll}　それで良かった……{n}{wait}{scroll}　子供の頃から{scroll}　わたしを裏切らなかった{scroll}　ただ一つ信じられるもの……{scroll}{end}	
-m07_0026	MESS.MPD	e2c78	mess	736	e0068	人は、そんなに信じられない？{n}そうか……{n}{keep}	
-m07_0027	MESS.MPD	e2ca4	mess	736	e006c	{color3}ミチル{color0}{n}「ええ……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{end}	
-m07_0028	MESS.MPD	e2cdc	mess	736	e0070	{color3}ミチル{color0}{n}「……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{n}{wait}{scroll}　もしかしたら{scroll}　変えられるかも知れない。{scroll}　誰も信じられなかったわたしを…{scroll}{end}	
-m07_0029	MESS.MPD	e2d64	mess	736	e0074	{color3}ミチル{color0}{n}「……困ります。{n}{n}{n}{wait}{scroll}　誘ってくれるのは{scroll}　もちろん嬉しいけど…{scroll}{scroll}{end}	
-m07_0030	MESS.MPD	e2dba	mess	736	e0078	{color3}ミチル{color0}{n}「ごめんなさい。{n}　なんて言っていいのか{n}　わからなくて……{n}{wait}{scroll}　イヤじゃないけど{scroll}　このままじゃ……{scroll}{scroll}{n}{wait}{scroll}　今日は、帰らせてください。{scroll}　失礼します。{scroll}{scroll}{end}	
-m07_0031	MESS.MPD	e2e6a	mess	736	e007c	{color3}ミチル{color0}{n}「うん……{n}　あれくらい静かなところなら{n}　わたしも好きだから。{end}	
-m07_0032	MESS.MPD	e2eb8	mess	736	e0080	{color3}ミチル{color0}{n}「……自然公園とか、ダメかな？{n}　人の少ない{n}　落ち着いた静かな場所がいい……{end}	
-m07_0033	MESS.MPD	e2f14	mess	736	e0084	{color3}ミチル{color0}{n}「前から、聞こうと思ってた。{n}　わたし……GEOにいても{n}　いいのかな？{n}{wait}{scroll}　他の人たちとも{scroll}　上手く付き合っていけてる{scroll}　ワケでもないし……{scroll}{end}	
-m07_0034	MESS.MPD	e2fb4	mess	736	e0088	そんなことないって{n}人それぞれ。無理しなくてもいいさ{n}{keep}	
-m07_0035	MESS.MPD	e2fec	mess	736	e008c	{color3}ミチル{color0}{n}「そう言ってくれるのは{n}　嬉しいけど……{n}{n}{wait}{scroll}　でも、やっぱりこのままじゃ{scroll}　いけないような気がするの。{scroll}　もっと……{scroll}{n}{wait}{scroll}　うまく言えないけれど{scroll}　わたし自身が気持ちを{scroll}　変えないと……{scroll}{end}	
-m07_0036	MESS.MPD	e30bc	mess	736	e0090	{color3}ミチル{color0}{n}「今まで、こんな風に{n}　考えたことなかったから{n}　自分でもわからないけど。{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　……今はまだ、わからない。{scroll}　でも、見つかるような{scroll}　気がする。{scroll}{n}{wait}{scroll}　わたしが望むものは{scroll}　きっとGEOで見つかる……{scroll}{scroll}{end}	
-m07_0037	MESS.MPD	e31ac	mess	736	e0094	{color3}ミチル{color0}{n}「そう。{n}　今までは、そう思ってた。{n}{n}{wait}{scroll}　わたしはわたし。{scroll}　他の誰でもないし{scroll}　他の誰とも、何の関係もない。{scroll}{n}{wait}{scroll}　でも……{scroll}{scroll}{scroll}{end}	
-m07_0038	MESS.MPD	e3244	mess	736	e0098	{color3}ミチル{color0}{n}「今の仕事を続けてきて{n}　それは違っているって{n}　感じ始めてる……{n}{wait}{scroll}　人は、確かに他の人には{scroll}　なれないし{scroll}　他の人の気持ちだって{scroll}　完全にはわからないけれど……{n}{wait}{scroll}　でも、だからといって{scroll}　一人で生きていけるワケでも{scroll}　ない……{scroll}{n}{wait}{scroll}　大切な人たちと{scroll}　一緒に生きて行くもの{scroll}　なんじゃないかって……{scroll}{end}	
-m07_0039	MESS.MPD	e338a	mess	736	e009c	{color3}ミチル{color0}{n}「こんな風になったのも{n}　GEOに来たから。{n}{n}{wait}{scroll}　{NAME}班長に……{scroll}　会ったから……{scroll}{scroll}{end}	
-m07_0040	MESS.MPD	e33f0	mess	736	e00a0	{color3}ミチル{color0}{n}「うん……{n}　たまには、いいよね。{n}{end}	
-m07_0041	MESS.MPD	e3422	mess	736	e00a4	{color3}ミチル{color0}{n}「あの……{n}　いつも勝手ばかりだけど{n}　買い物、付き合ってもらえると…{end}	
-m07_0042	MESS.MPD	e3476	mess	736	e00a8	{color3}ミチル{color0}{n}「や、やっぱり変？{n}　わたしがこんなこと……{n}{end}	
-m07_0043	MESS.MPD	e34b2	mess	736	e00ac	そんなことないよ、行こう。{n}まあ、意外って言えば意外だけど…{n}{keep}	
-m07_0044	MESS.MPD	e34f2	mess	736	e00b0	{color3}ミチル{color0}{n}「ありがとう。{n}{end}	
-m07_0045	MESS.MPD	e3510	mess	736	e00b4	{color3}ミチル{color0}{n}「やっぱり{n}　そんな風に思われても{n}　仕方ないのかな……{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{end}	
-m07_0046	MESS.MPD	e3568	mess	736	e00b8	{color3}ミチル{color0}{n}「ごめんなさい。{n}　やっぱり、帰ります。{n}{end}	
-m07_0047	MESS.MPD	e35a0	mess	736	e00bc	{color3}ミチル{color0}{n}「何でだろう……？{n}　さっきから、誰かに{n}　見られてるような気がするけど？{end}	
-m07_0048	MESS.MPD	e35f8	mess	736	e00c0	ミチルも有名人なんだよ{n}気にしすぎじゃない？{n}{keep}	
-m07_0049	MESS.MPD	e3628	mess	736	e00c4	{color3}ミチル{color0}{n}「わたしが？{n}　…そんなこと……{n}{end}	
-m07_0050	MESS.MPD	e3658	mess	736	e00c8	{color3}ミチル{color0}{n}「でも、もし本当に{n}　そうだとしたら……{n}{n}{wait}{scroll}　それは{NAME}班長の{scroll}　おかげだよ……{scroll}{scroll}{end}	
-m07_0051	MESS.MPD	e36bc	mess	736	e00cc	{color3}ミチル{color0}{n}「……そうかも知れない。{n}　だけど……{n}{n}{wait}{scroll}　…ううん、何でもない。{scroll}{scroll}{scroll}{n}{wait}{scroll}(どうしてだろう……{scroll}　今までの私だったら{scroll}　他の人の視線なんて{scroll}　意識したことなかったのに){end}	
-m07_0052	MESS.MPD	e377a	mess	736	e00d0	{color3}ミチル{color0}{n}「ありがとう。{n}{n}{n}{wait}{scroll}　うん、行くよ。{scroll}{scroll}{scroll}{end}	
+m07_1218	MESS.MPD	e1fb4	mess	736	e1308	ショッピングモール{n}映画館{n}アミューズメントパーク{n}港{n}自然公園{n}海{n}フラワーパーク{keep}	Shopping Mall / Movie Theater / Amusement Park / Harbor / Nature Park / Beach / Flower Park
+m07_1215	MESS.MPD	e200a	mess	736	e12fc	さて、どこに誘ってみる？{end}	Now, where should I ask her to go?
+m07_1220	MESS.MPD	e2024	mess	736	e1310	ショッピングモール{n}映画館{n}アミューズメントパーク{n}港{n}海{n}プール{n}フラワーパーク{keep}	Shopping Mall / Movie Theater / Amusement Park / Harbor / Beach / Pool / Flower Park
+m07_0351	MESS.MPD	e2078	mess	736	e057c	　　～フラワーパーク外～{n}{end}	~ Outside Flower Park ~
+m07_0352	MESS.MPD	e2094	mess	736	e0580	　～地球防衛隊　正面入口～{n}{end}	~ Earth Defenders Entrance ~
+m07_0353	MESS.MPD	e20b2	mess	736	e0584	　　　　～休憩室～{n}{end}	~ Break Room ~
+m07_0354	MESS.MPD	e20c8	mess	736	e0588	　　～ショッピングモール～{n}{end}	~ Shopping Mall ~
+m07_0355	MESS.MPD	e20e6	mess	736	e058c	　　　　～映画館～{n}{end}	~ Movie Theater ~
+m07_0356	MESS.MPD	e20fc	mess	736	e0590	～アミューズメントパーク外～{n}{end}	~ Outside Amusement Park ~
+m07_0357	MESS.MPD	e211c	mess	736	e0594	　　～フラワーパーク内～{n}{end}	~ Inside Flower Park ~
+m07_0358	MESS.MPD	e2138	mess	736	e0598	　　　　～自然公園～{n}{end}	~ Nature Park ~
+m07_0359	MESS.MPD	e2150	mess	736	e059c	　～パーク内　室内プール～{n}{end}	~ Park Indoor Pool ~
+m07_0360	MESS.MPD	e216e	mess	736	e05a0	　　　　　～海～{n}{end}	~ Beach ~
+m07_0361	MESS.MPD	e2182	mess	736	e05a4	　　　　　～港～{n}{end}	~ Harbor ~
+m07_0362	MESS.MPD	e2196	mess	736	e05a8	　　　　～映画館内～{n}{end}	~ Inside Movie Theater ~
+m07_0363	MESS.MPD	e21ae	mess	736	e05ac	～アミューズメントパーク内～{n}{end}	~ Inside Amusement Park ~
+m07_0001	MESS.MPD	e21ce	mess	736	e0004	{color3}ミチル{color0}{n}「お疲れ様。{n}{end}	Good work today.
+m07_0002	MESS.MPD	e21ea	mess	736	e0008	これから、どこか行かない？{n}おつかれさま{n}{keep}	Want to go somewhere after this? / Good work today
+m07_0003	MESS.MPD	e2216	mess	736	e000c	{color3}ミチル{color0}{n}「……遠慮しておきます。{n}{end}	...I'll pass.
+m07_0004	MESS.MPD	e223e	mess	736	e0010	{color3}ミチル{color0}{n}「そんな気分じゃないです。{n}{end}	I'm not in the mood.
+m07_0005	MESS.MPD	e2268	mess	736	e0014	{color3}ミチル{color0}{n}「今日は、ちょっと……{n}{n}{n}{wait}{scroll}　またの機会にでも。{scroll}{scroll}{scroll}{end}	Today's a little... || Some other time.
+m07_0006	MESS.MPD	e22b0	mess	736	e0018	{color3}ミチル{color0}{n}「わたしなんかといても{n}　楽しくないですよ。{n}　失礼します。{end}	Being around me isn't any fun. Excuse me.
+m07_0007	MESS.MPD	e22fa	mess	736	e001c	{color3}ミチル{color0}{n}「…ごめんなさい。{n}　今日は、疲れているので……{n}{end}	...Sorry. I'm tired today...
+m07_0008	MESS.MPD	e233a	mess	736	e0020	{color3}ミチル{color0}{n}「なぜ、わたしを？{n}　他にも誘う人はいるのに……{n}{end}	Why me? There are other people you could ask...
+m07_0009	MESS.MPD	e237a	mess	736	e0024	誰でも良いってワケじゃないよ{n}迷惑なのかな？{n}{keep}	It's not like just anyone will do / Am I bothering you?
+m07_0010	MESS.MPD	e23aa	mess	736	e0028	{color3}ミチル{color0}{n}「そう……それって{n}　わたしだから誘っている。{n}　そういうことですか？{end}	I see... So you're asking because it's me. Is that what you mean?
+m07_0011	MESS.MPD	e23fe	mess	736	e002c	{color3}ミチル{color0}{n}「もう少しだけ考えさせて……{n}　今までそんなこと{n}　言われたこともなかったから……{n}{wait}{scroll}　それじゃあ……{scroll}{scroll}{scroll}{end}	Let me think about it a little longer... No one's ever said anything like that to me before... || Bye, then...
+m07_0012	MESS.MPD	e247a	mess	736	e0030	{color3}ミチル{color0}{n}「迷惑……{n}{n}{n}{wait}{scroll}　ううん、違う。{scroll}　そんなことじゃない。{scroll}{scroll}{n}{wait}{scroll}　ただ、わからないの。{scroll}　こんなこと初めてだから{scroll}　どうしたらいいのか……{scroll}{n}{wait}{scroll}　ごめんなさい。{scroll}　もう少し時間をください。{scroll}{scroll}{end}	Bothering me... || No. That's not it. || I just don't know. This has never happened to me, so I don't know what to do... || I'm sorry. Please give me a little more time.
+m07_0013	MESS.MPD	e2550	mess	736	e0034	{color3}ミチル{color0}{n}「……はい。{n}　わたしで良ければ……{n}{end}	...Okay. If you don't mind it being me...
+m07_0014	MESS.MPD	e2584	mess	736	e0038	{color3}ミチル{color0}{n}「そんな、驚かなくても……{n}{end}	You don't have to look so surprised...
+m07_0015	MESS.MPD	e25ae	mess	736	e003c	いや、今までずっと断られてたし…{n}ごめん。変な意味じゃないんだ。{n}{keep}	Well, you always said no before... / Sorry. I didn't mean that badly.
+m07_0016	MESS.MPD	e25f2	mess	736	e0040	{color3}ミチル{color0}{n}「そうですね……{n}　確かに、急にこんなこと{n}　言ったら、驚くのも……{n}{wait}{scroll}　でも、いつだったか言ったはず。{scroll}　もう少し時間が欲しいと。{scroll}{scroll}{n}{wait}{scroll}　その間に{scroll}　少しだけわたしが変わった。{scroll}　それだけです。{scroll}{end}	You're right... I guess anyone would be surprised, hearing that from me out of nowhere... || But I did tell you once. That I wanted a little more time. || In that time, I changed a little. That's all.
+m07_0017	MESS.MPD	e26cc	mess	736	e0044	{color3}ミチル{color0}{n}「無理しなくても、良いですよ。{n}　今まではずっと断り続けて{n}　いたんだから……{n}{wait}{scroll}　でも、いつだったか言ったはず。{scroll}　もう少し時間が欲しいと。{scroll}{scroll}{n}{wait}{scroll}　その間に{scroll}　少しだけわたしが変わった。{scroll}　それだけです。{scroll}{end}	You don't have to force yourself. I've done nothing but turn you down until now... || But I did tell you once. That I wanted a little more time. || In that time, I changed a little. That's all.
+m07_0018	MESS.MPD	e27b0	mess	736	e0048	{color3}ミチル{color0}{n}「うん……行きたい。{n}　{NAME}班長と一緒に。{n}{end}	Yeah... I want to go. With you, Chief {NAME}.
+m07_0019	MESS.MPD	e27e8	mess	736	e004c	{color3}ミチル{color0}{n}「海……{n}{end}	The sea...
+m07_0020	MESS.MPD	e2800	mess	736	e0050	{color3}ミチル{color0}{n}「わたし、海が見たい……{n}{end}	I want to see the sea...
+m07_0021	MESS.MPD	e2828	mess	736	e0054	{color3}ミチル{color0}{n}「子供の頃は、良く来てた。{n}　周りに誰も友達がいなくて{n}　遊ぶ相手もいなくて……{n}{wait}{scroll}　一人でずっと{scroll}　暗くなるまで砂浜に座って{scroll}　海を見てたわ……{scroll}{n}{wait}{scroll}　好きだった。{scroll}　ううん、今でも好き。{scroll}　何もかも、忘れさせてくれる。{scroll}　そんな気がして……{n}{wait}{scroll}　それで良かったの。{scroll}　良いことも悪いことも{scroll}　全部忘れてしまえば{scroll}　それで良かった……{n}{wait}{scroll}　子供の頃から{scroll}　わたしを裏切らなかった{scroll}　ただ一つ信じられるもの……{scroll}{end}	I came here a lot as a kid. I had no friends around, no one to play with... || I'd sit alone on the sand until it got dark, just watching the sea... || I loved it. No... I still do. It feels like it lets me forget everything... || That was enough for me. Good things, bad things... If I could just forget them all, that was enough... || Ever since I was little, it's the one thing that never betrayed me. The only thing I could trust...
+m07_0022	MESS.MPD	e29da	mess	736	e0058	人は、そんなに信じられない？{n}そうか……{n}{keep}	Are people that hard to trust? / I see...
+m07_0023	MESS.MPD	e2a06	mess	736	e005c	{color3}ミチル{color0}{n}「ええ……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{end}	Yes... || But now...
+m07_0024	MESS.MPD	e2a3e	mess	736	e0060	{color3}ミチル{color0}{n}「……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{n}{wait}{scroll}　もしかしたら{scroll}　変えられるかも知れない。{scroll}　誰も信じられなかったわたしを…{scroll}{end}	... || But now... || Maybe I can change that. The me who couldn't trust anyone...
+m07_0025	MESS.MPD	e2ac6	mess	736	e0064	{color3}ミチル{color0}{n}「子供の頃は、良く来てた。{n}　周りに誰も友達がいなくて{n}　遊ぶ相手もいなくて……{n}{wait}{scroll}　一人でずっと{scroll}　暗くなるまで砂浜に座って{scroll}　海を見てたわ……{scroll}{n}{wait}{scroll}　好きだった。{scroll}　ううん、今でも好き。{scroll}　何もかも、忘れさせてくれる。{scroll}　そんな気がして……{n}{wait}{scroll}　それで良かったの。{scroll}　良いことも悪いことも{scroll}　全部忘れてしまえば{scroll}　それで良かった……{n}{wait}{scroll}　子供の頃から{scroll}　わたしを裏切らなかった{scroll}　ただ一つ信じられるもの……{scroll}{end}	I came here a lot as a kid. I had no friends around, no one to play with... || I'd sit alone on the sand until it got dark, just watching the sea... || I loved it. No... I still do. It feels like it lets me forget everything... || That was enough for me. Good things, bad things... If I could just forget them all, that was enough... || Ever since I was little, it's the one thing that never betrayed me. The only thing I could trust...
+m07_0026	MESS.MPD	e2c78	mess	736	e0068	人は、そんなに信じられない？{n}そうか……{n}{keep}	Are people that hard to trust? / I see...
+m07_0027	MESS.MPD	e2ca4	mess	736	e006c	{color3}ミチル{color0}{n}「ええ……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{end}	Yes... || But now...
+m07_0028	MESS.MPD	e2cdc	mess	736	e0070	{color3}ミチル{color0}{n}「……{n}{n}{n}{wait}{scroll}　でも、今は……{scroll}{scroll}{scroll}{n}{wait}{scroll}　もしかしたら{scroll}　変えられるかも知れない。{scroll}　誰も信じられなかったわたしを…{scroll}{end}	... || But now... || Maybe I can change that. The me who couldn't trust anyone...
+m07_0029	MESS.MPD	e2d64	mess	736	e0074	{color3}ミチル{color0}{n}「……困ります。{n}{n}{n}{wait}{scroll}　誘ってくれるのは{scroll}　もちろん嬉しいけど…{scroll}{scroll}{end}	...This is hard for me. || I'm happy you asked, of course, but...
+m07_0030	MESS.MPD	e2dba	mess	736	e0078	{color3}ミチル{color0}{n}「ごめんなさい。{n}　なんて言っていいのか{n}　わからなくて……{n}{wait}{scroll}　イヤじゃないけど{scroll}　このままじゃ……{scroll}{scroll}{n}{wait}{scroll}　今日は、帰らせてください。{scroll}　失礼します。{scroll}{scroll}{end}	I'm sorry. I don't know how to say this... || It's not that I don't want to. But if things go on like this... || Please let me go home today. Excuse me.
+m07_0031	MESS.MPD	e2e6a	mess	736	e007c	{color3}ミチル{color0}{n}「うん……{n}　あれくらい静かなところなら{n}　わたしも好きだから。{end}	Yeah... If it's somewhere that quiet, I like it too.
+m07_0032	MESS.MPD	e2eb8	mess	736	e0080	{color3}ミチル{color0}{n}「……自然公園とか、ダメかな？{n}　人の少ない{n}　落ち着いた静かな場所がいい……{end}	...Could we go to the nature park or something? I'd like somewhere calm and quiet, without many people...
+m07_0033	MESS.MPD	e2f14	mess	736	e0084	{color3}ミチル{color0}{n}「前から、聞こうと思ってた。{n}　わたし……GEOにいても{n}　いいのかな？{n}{wait}{scroll}　他の人たちとも{scroll}　上手く付き合っていけてる{scroll}　ワケでもないし……{scroll}{end}	I've been meaning to ask you. Is it... okay for me to be at G.E.O.? || It's not like I'm getting along that well with the others...
+m07_0034	MESS.MPD	e2fb4	mess	736	e0088	そんなことないって{n}人それぞれ。無理しなくてもいいさ{n}{keep}	Of course it is / Everyone's different. Don't force it
+m07_0035	MESS.MPD	e2fec	mess	736	e008c	{color3}ミチル{color0}{n}「そう言ってくれるのは{n}　嬉しいけど……{n}{n}{wait}{scroll}　でも、やっぱりこのままじゃ{scroll}　いけないような気がするの。{scroll}　もっと……{scroll}{n}{wait}{scroll}　うまく言えないけれど{scroll}　わたし自身が気持ちを{scroll}　変えないと……{scroll}{end}	I'm glad to hear you say that... || But I still feel like I can't stay this way. I have to be more... || I can't put it well, but I have to change how I feel...
+m07_0036	MESS.MPD	e30bc	mess	736	e0090	{color3}ミチル{color0}{n}「今まで、こんな風に{n}　考えたことなかったから{n}　自分でもわからないけど。{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　……今はまだ、わからない。{scroll}　でも、見つかるような{scroll}　気がする。{scroll}{n}{wait}{scroll}　わたしが望むものは{scroll}　きっとGEOで見つかる……{scroll}{scroll}{end}	I've never thought about things like this before, so I don't really understand it myself. || ... || ...I don't know yet. But I feel like I'll find it. || The thing I'm hoping for... I'm sure I'll find it at G.E.O....
+m07_0037	MESS.MPD	e31ac	mess	736	e0094	{color3}ミチル{color0}{n}「そう。{n}　今までは、そう思ってた。{n}{n}{wait}{scroll}　わたしはわたし。{scroll}　他の誰でもないし{scroll}　他の誰とも、何の関係もない。{scroll}{n}{wait}{scroll}　でも……{scroll}{scroll}{scroll}{end}	Right. That's what I used to think. || I'm me. I'm not anyone else, and I have nothing to do with anyone else. || But...
+m07_0038	MESS.MPD	e3244	mess	736	e0098	{color3}ミチル{color0}{n}「今の仕事を続けてきて{n}　それは違っているって{n}　感じ始めてる……{n}{wait}{scroll}　人は、確かに他の人には{scroll}　なれないし{scroll}　他の人の気持ちだって{scroll}　完全にはわからないけれど……{n}{wait}{scroll}　でも、だからといって{scroll}　一人で生きていけるワケでも{scroll}　ない……{scroll}{n}{wait}{scroll}　大切な人たちと{scroll}　一緒に生きて行くもの{scroll}　なんじゃないかって……{scroll}{end}	Since I started this job, I've begun to feel that's wrong... || It's true you can't become someone else, and you can't completely understand how they feel... || But that doesn't mean you can live all alone... || Maybe we're meant to live our lives together with the people who matter to us...
+m07_0039	MESS.MPD	e338a	mess	736	e009c	{color3}ミチル{color0}{n}「こんな風になったのも{n}　GEOに来たから。{n}{n}{wait}{scroll}　{NAME}班長に……{scroll}　会ったから……{scroll}{scroll}{end}	I ended up like this because I came to G.E.O. || Because I met... you, Chief {NAME}...
+m07_0040	MESS.MPD	e33f0	mess	736	e00a0	{color3}ミチル{color0}{n}「うん……{n}　たまには、いいよね。{n}{end}	Yeah... Once in a while is nice.
+m07_0041	MESS.MPD	e3422	mess	736	e00a4	{color3}ミチル{color0}{n}「あの……{n}　いつも勝手ばかりだけど{n}　買い物、付き合ってもらえると…{end}	Um... I know I'm always being selfish, but if you could come shopping with me...
+m07_0042	MESS.MPD	e3476	mess	736	e00a8	{color3}ミチル{color0}{n}「や、やっぱり変？{n}　わたしがこんなこと……{n}{end}	I-It is weird, isn't it? Me, saying something like this...
+m07_0043	MESS.MPD	e34b2	mess	736	e00ac	そんなことないよ、行こう。{n}まあ、意外って言えば意外だけど…{n}{keep}	Not at all. Let's go. / Well, it is kind of unexpected...
+m07_0044	MESS.MPD	e34f2	mess	736	e00b0	{color3}ミチル{color0}{n}「ありがとう。{n}{end}	Thank you.
+m07_0045	MESS.MPD	e3510	mess	736	e00b4	{color3}ミチル{color0}{n}「やっぱり{n}　そんな風に思われても{n}　仕方ないのかな……{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{end}	So that is how people see me. I guess I can't blame them... || ...
+m07_0046	MESS.MPD	e3568	mess	736	e00b8	{color3}ミチル{color0}{n}「ごめんなさい。{n}　やっぱり、帰ります。{n}{end}	I'm sorry. I'm going home after all.
+m07_0047	MESS.MPD	e35a0	mess	736	e00bc	{color3}ミチル{color0}{n}「何でだろう……？{n}　さっきから、誰かに{n}　見られてるような気がするけど？{end}	I wonder why...? I keep feeling like someone's watching me.
+m07_0048	MESS.MPD	e35f8	mess	736	e00c0	ミチルも有名人なんだよ{n}気にしすぎじゃない？{n}{keep}	You're famous too, you know, Michiru / Aren't you overthinking it?
+m07_0049	MESS.MPD	e3628	mess	736	e00c4	{color3}ミチル{color0}{n}「わたしが？{n}　…そんなこと……{n}{end}	Me? ...No way...
+m07_0050	MESS.MPD	e3658	mess	736	e00c8	{color3}ミチル{color0}{n}「でも、もし本当に{n}　そうだとしたら……{n}{n}{wait}{scroll}　それは{NAME}班長の{scroll}　おかげだよ……{scroll}{scroll}{end}	But if that's really true... || It's thanks to you, Chief {NAME}...
+m07_0051	MESS.MPD	e36bc	mess	736	e00cc	{color3}ミチル{color0}{n}「……そうかも知れない。{n}　だけど……{n}{n}{wait}{scroll}　…ううん、何でもない。{scroll}{scroll}{scroll}{n}{wait}{scroll}(どうしてだろう……{scroll}　今までの私だったら{scroll}　他の人の視線なんて{scroll}　意識したことなかったのに){end}	...Maybe so. But... || ...No, never mind. || (I wonder why... Until now, I never even noticed other people looking at me...)
+m07_0052	MESS.MPD	e377a	mess	736	e00d0	{color3}ミチル{color0}{n}「ありがとう。{n}{n}{n}{wait}{scroll}　うん、行くよ。{scroll}{scroll}{scroll}{end}	Thank you. || Yeah, I'll go.
 m07_0053	MESS.MPD	e37b6	mess	736	e00d4	……………{n}{end}	
-m07_0054	MESS.MPD	e37c4	mess	736	e00d8	{color3}ミチル{color0}{n}「少し、休まない？{n}{end}	
-m07_0055	MESS.MPD	e37e6	mess	736	e00dc	{color3}ミチル{color0}{n}「……早いね。{n}　もう一年半も過ぎたんだ……{n}　{NAME}班長に会ってから。{n}{wait}{scroll}　覚えてる？　ここ。{scroll}{scroll}{scroll}{end}	
-m07_0056	MESS.MPD	e3858	mess	736	e00e0	二人が初めて会った場所だろ？{n}おじさん達と会った場所だね……{n}{keep}	
-m07_0068	MESS.MPD	e3898	mess	736	e0110	{color3}ミチル{color0}{n}「うん……{n}　面接の時に{n}　初めて会ったのがこの店……{n}{wait}{scroll}　あの日から、変わったんだね。{scroll}　わたしの周りも{scroll}　わたし自身も……{scroll}{end}	
-m07_0057	MESS.MPD	e3928	mess	736	e00e4	{color3}ミチル{color0}{n}「今ならわかるの。{n}　わたし、GEO来たこと{n}　間違ってなかったって……{n}{wait}{scroll}　大切な人と一緒にいることが{scroll}　一人でいるよりも{scroll}　ずっと幸せだって{scroll}　初めて思えたから。{end}	
-m07_0058	MESS.MPD	e39de	mess	736	e00e8	{color3}ミチル{color0}{n}「そう……だね。{n}　あの時はまだ{n}　昔のわたしのままだった。{n}{wait}{scroll}　周りの人の気持ちも考えないで{scroll}　一人でいることが{scroll}　一番いいって思ってた。{scroll}{n}{wait}{scroll}　……今では、信じられない。{scroll}　もう、一人は嫌。{scroll}　わたしは……{scroll}{end}	
-m07_0059	MESS.MPD	e3ac4	mess	736	e00ec	{color3}ミチル{color0}{n}「あ……{n}{end}	
-m07_0060	MESS.MPD	e3adc	mess	736	e00f0	{color3}ミチル{color0}{n}「呼び出し、でしょ？{n}{n}{n}{wait}{scroll}　顔を見ればわかる。{scroll}　ずっと、わたしの側に{scroll}　いてくれたんだから……{scroll}{end}	
-m07_0061	MESS.MPD	e3b50	mess	736	e00f4	{color3}ミチル{color0}{n}「うん、いいよ。{n}{end}	
+m07_0054	MESS.MPD	e37c4	mess	736	e00d8	{color3}ミチル{color0}{n}「少し、休まない？{n}{end}	Can we rest a little?
+m07_0055	MESS.MPD	e37e6	mess	736	e00dc	{color3}ミチル{color0}{n}「……早いね。{n}　もう一年半も過ぎたんだ……{n}　{NAME}班長に会ってから。{n}{wait}{scroll}　覚えてる？　ここ。{scroll}{scroll}{scroll}{end}	...Time goes fast. It's already been a year and a half... since I met you, Chief {NAME}. || Do you remember? This place.
+m07_0056	MESS.MPD	e3858	mess	736	e00e0	二人が初めて会った場所だろ？{n}おじさん達と会った場所だね……{n}{keep}	It's where we first met, right? / Where we met your uncle and aunt...
+m07_0068	MESS.MPD	e3898	mess	736	e0110	{color3}ミチル{color0}{n}「うん……{n}　面接の時に{n}　初めて会ったのがこの店……{n}{wait}{scroll}　あの日から、変わったんだね。{scroll}　わたしの周りも{scroll}　わたし自身も……{scroll}{end}	Yeah... This is the cafe where we first met, at my interview... || Things have changed since that day. Everything around me, and me too...
+m07_0057	MESS.MPD	e3928	mess	736	e00e4	{color3}ミチル{color0}{n}「今ならわかるの。{n}　わたし、GEO来たこと{n}　間違ってなかったって……{n}{wait}{scroll}　大切な人と一緒にいることが{scroll}　一人でいるよりも{scroll}　ずっと幸せだって{scroll}　初めて思えたから。{end}	I understand it now. Coming to G.E.O. wasn't a mistake... || Being with someone important to you is so much happier than being alone. That's the first time I've ever felt that way.
+m07_0058	MESS.MPD	e39de	mess	736	e00e8	{color3}ミチル{color0}{n}「そう……だね。{n}　あの時はまだ{n}　昔のわたしのままだった。{n}{wait}{scroll}　周りの人の気持ちも考えないで{scroll}　一人でいることが{scroll}　一番いいって思ってた。{scroll}{n}{wait}{scroll}　……今では、信じられない。{scroll}　もう、一人は嫌。{scroll}　わたしは……{scroll}{end}	Yeah... You're right. Back then, I was still the old me. || I never thought about how the people around me felt. I thought being alone was best. || ...I can't believe it now. I don't want to be alone anymore. I...
+m07_0059	MESS.MPD	e3ac4	mess	736	e00ec	{color3}ミチル{color0}{n}「あ……{n}{end}	Oh...
+m07_0060	MESS.MPD	e3adc	mess	736	e00f0	{color3}ミチル{color0}{n}「呼び出し、でしょ？{n}{n}{n}{wait}{scroll}　顔を見ればわかる。{scroll}　ずっと、わたしの側に{scroll}　いてくれたんだから……{scroll}{end}	You're being called in, right? || I can tell from your face. You've been by my side all this time...
+m07_0061	MESS.MPD	e3b50	mess	736	e00f4	{color3}ミチル{color0}{n}「うん、いいよ。{n}{end}	Yeah, it's okay.
 m07_0062	MESS.MPD	e3b70	mess	736	e00f8	……………{n}{end}	
-m07_0063	MESS.MPD	e3b7e	mess	736	e00fc	{color3}ミチル{color0}{n}「ありがとう。{n}　でも、もうこの辺でいいよ……{n}　送ってもらうと……{end}	
-m07_0064	MESS.MPD	e3bd0	mess	736	e0100	ああ、それじゃ……{n}迷惑なのかな？{n}{keep}	
-m07_0069	MESS.MPD	e3bf6	mess	736	e0114	{color3}ミチル{color0}{n}「うん、おやすみなさい……{n}{end}	
-m07_0065	MESS.MPD	e3c20	mess	736	e0104	{color3}ミチル{color0}{n}「…違うよ。{n}　そんなことない……{n}{n}{wait}{scroll}　恐いの。{scroll}　送ってもらったら{scroll}　その分だけ{scroll}　離れたくなくなりそうで……{n}{wait}{scroll}　わたし変わったわ。{scroll}　{NAME}班長にあってから。{scroll}{scroll}{n}{wait}{scroll}　今のわたしには{scroll}　自分の気持ちが{scroll}　抑えられそうにないの……{scroll}{n}{wait}{scroll}　だから、今日はここまでで……{scroll}{scroll}{scroll}{end}	
-m07_0066	MESS.MPD	e3d48	mess	736	e0108	　　～カリヨンドーム～{n}{end}	
-m07_0067	MESS.MPD	e3d62	mess	736	e010c	　　　～喫茶店マチス～{n}{end}	
-m07_0100	MESS.MPD	e3d7c	mess	736	e0190	{color3}ユカリ{color0}{n}「お疲れっ、{NAME}班長。{n}　これで今日の訓練は終わりだな。{n}{end}	
-m07_0101	MESS.MPD	e3dc2	mess	736	e0194	これから、どこか行かない？{n}お疲れさま{n}{keep}	
-m07_0102	MESS.MPD	e3dec	mess	736	e0198	{color3}ユカリ{color0}{n}「これから？　{n}　ん～……{n}{n}{wait}{scroll}　いいよ、付き合う。{scroll}{scroll}{scroll}{end}	
-m07_0103	MESS.MPD	e3e36	mess	736	e019c	{color3}ユカリ{color0}{n}「悪いけど、また今度にしてよ。{n}　あたい、買い物とかって{n}　そう頻繁には行かないから。{end}	
-m07_0104	MESS.MPD	e3e9a	mess	736	e01a0	{color3}ユカリ{color0}{n}「映画、ね……{n}{n}{n}{wait}{scroll}　たまには、いいかな。{scroll}　それじゃ、玄関で待っててよ{scroll}{scroll}{end}	
-m07_0105	MESS.MPD	e3ef8	mess	736	e01a4	{color3}ユカリ{color0}{n}「あ、いいね。もちろん行くよ。{n}　すぐ着替えてくるから{n}　玄関で待っててよ。{end}	
-m07_0106	MESS.MPD	e3f52	mess	736	e01a8	{color3}ユカリ{color0}{n}「今から行くのか？{n}　そうだなぁ……{n}{n}{wait}{scroll}　まあ、いいか。{scroll}　うん。付き合うよ。{scroll}{scroll}{end}	
-m07_0107	MESS.MPD	e3fb6	mess	736	e01ac	{color3}ユカリ{color0}{n}「はぁ……またずいぶんと{n}　変わってるなぁ。{n}　夏でもないのに。{n}{wait}{scroll}　いいよ、一緒に行こう。{scroll}{scroll}{scroll}{end}	
-m07_0108	MESS.MPD	e4028	mess	736	e01b0	{color3}ユカリ{color0}{n}「もちろん、OKさ。{n}　それじゃあ{n}　すぐ用意してくるよ。{end}	
-m07_0109	MESS.MPD	e4070	mess	736	e01b4	{color3}ユカリ{color0}{n}「断ると思う？{n}　もちろん行くよ。{n}{end}	
-m07_0110	MESS.MPD	e40a2	mess	736	e01b8	{color3}ユカリ{color0}{n}「自然公園ね……{n}{n}{n}{wait}{scroll}　これからか……{scroll}{scroll}{scroll}{n}{wait}{scroll}　わかった。{scroll}　じゃあ、玄関で待ち合わせよう。{scroll}　それでいいよな。{scroll}{end}	
-m07_0111	MESS.MPD	e412a	mess	736	e01bc	{color3}ユカリ{color0}{n}「……まあ、たまにはいいか。{n}　それじゃあ、着替えてくるよ。{n}{end}	
-m07_0112	MESS.MPD	e4176	mess	736	e01c0	{color3}ユカリ{color0}{n}「あ…悪いな。{n}{n}{n}{wait}{scroll}　あたい、そういうとこは{scroll}　あまり行かないからさ。{scroll}{scroll}{end}	
-m07_0113	MESS.MPD	e41d2	mess	736	e01c4	{color3}ユカリ{color0}{n}「悪いけど、これから{n}　出かける所があるんだ。{n}{n}{wait}{scroll}　もしよかったら、また今度{scroll}　誘ってくれよ。{scroll}{scroll}{end}	
-m07_0114	MESS.MPD	e4246	mess	736	e01c8	{color3}ユカリ{color0}{n}「ん～さすがに今から、ってのは…{n}{n}{n}{wait}{scroll}　疲れてるし{scroll}　また別の日にしてくれる？{scroll}{scroll}{end}	
-m07_0115	MESS.MPD	e42aa	mess	736	e01cc	{color3}ユカリ{color0}{n}「残念ながら、これから{n}　仕事なんだ。{n}　急に社長の手伝い頼まれてさ。{n}{wait}{scroll}　タイミング悪かったなぁ……{scroll}　また今度誘ってくれよ。{scroll}{scroll}{end}	
-m07_0116	MESS.MPD	e433e	mess	736	e01d0	{color3}ユカリ{color0}{n}「よっ、お待ちどうさん。{n}　んじゃ、行こうぜ。{n}{end}	
-m07_0117	MESS.MPD	e437c	mess	736	e01d4	{color3}ユカリ{color0}{n}「お、来た来た。{n}　お疲れ、{NAME}班長。{n}{end}	
-m07_0118	MESS.MPD	e43b0	mess	736	e01d8	{color3}ユカリ{color0}{n}「誰かと一緒に{n}　こういうところに来るなんて{n}　初めてだよ。{n}{wait}{scroll}　普段だってあんまり{scroll}　ショッピングなんてしないけど。{scroll}{scroll}{end}	
-m07_0119	MESS.MPD	e443a	mess	736	e01dc	{color3}ユカリ{color0}{n}「あのさぁ…覚えてる？{n}　前に一緒に来たのもここだぜ…{n}　しっかりしてくれよ。{end}	
-m07_0120	MESS.MPD	e4496	mess	736	e01e0	{color3}ユカリ{color0}{n}「いつもは{n}　パーツショップくらいしか{n}　見ないけど……{n}{wait}{scroll}　たまには他の所も{scroll}　悪くないかもな。{scroll}{scroll}{end}	
-m07_0121	MESS.MPD	e450c	mess	736	e01e4	パーツショップ？{n}服とかは見に行かないの？{n}{keep}	
-m07_0122	MESS.MPD	e453a	mess	736	e01e8	{color3}ユカリ{color0}{n}「あ、バイクのパーツ。{n}　何だかんだで機械いじりが{n}　好きなんだよ。{end}	
-m07_0123	MESS.MPD	e458c	mess	736	e01ec	{color3}ユカリ{color0}{n}「う～ん、そう言われると{n}　どう答えるべきか……{n}{n}{wait}{scroll}　あたいだって{scroll}　全然行かないってワケじゃ{scroll}　ないし。{scroll}{end}	
-m07_0125	MESS.MPD	e460a	mess	736	e01f4	{color3}ユカリ{color0}{n}「なあ、{NAME}班長には{n}　いないのか？{n}{n}{wait}{scroll}　買い物とかやってくれて{scroll}　家で待っててくれるような人。{scroll}{scroll}{end}	
-m07_0126	MESS.MPD	e467e	mess	736	e01f8	いるように見える？{n}昔はいたけどね💧{n}ユカリにやってもらおうかな？{n}{keep}	
-m07_0127	MESS.MPD	e46c4	mess	736	e01fc	{color3}ユカリ{color0}{n}「……見えない💧{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　あ～、えっと……{scroll}　まあ、そう気を落とさないで。{scroll}{scroll}{end}	
-m07_0128	MESS.MPD	e4744	mess	736	e0200	{color3}ユカリ{color0}{n}「へぇ……そいつはまた{n}　興味深いことを……{n}{n}{wait}{scroll}　知りたいなぁ……{scroll}　いつか聞き出してやる。{scroll}{scroll}{end}	
-m07_0129	MESS.MPD	e47b6	mess	736	e0204	{color3}ユカリ{color0}{n}「あたい？{n}{n}{n}{wait}{scroll}　あたいは無理だよ。{scroll}　そう言うことは{scroll}　相手の男にもやって欲しいし。{scroll}{n}{wait}{scroll}　ほら、そうじゃないと{scroll}　仕事ができないじゃん。{scroll}　あたい、そういう相手が出来ても{scroll}　仕事はしていたいからさ。{end}	
-m07_0130	MESS.MPD	e4894	mess	736	e0208	{color3}ユカリ{color0}{n}「あ、あれ……{n}{end}	
-m07_0131	MESS.MPD	e48b2	mess	736	e020c	{color3}ユカリ{color0}{n}「あたい知ってるよ、あの人{n}　有名な雑誌記者だ。{n}{n}{wait}{scroll}　マズイな……{scroll}　こんなとこ見られたら{scroll}　何書かれるか……{scroll}{n}{wait}{scroll}　念のためだ、今日はここで{scroll}　別れようぜ。{scroll}　じゃあな。{scroll}{end}	
-m07_0132	MESS.MPD	e4974	mess	736	e0210	{color3}ユカリ{color0}{n}「へへっ、結構楽しかったよ。{n}　また、誘ってくれるかな？{n}{n}{wait}{scroll}　まあ、その……{scroll}　{NAME}班長さえよければ{scroll}　だけどさ。{scroll}{end}	
-m07_0133	MESS.MPD	e49f8	mess	736	e0214	{color3}ユカリ{color0}{n}「じゃ、あたいはこの辺で。{n}　またな。{n}{end}	
-m07_0134	MESS.MPD	e4a2e	mess	736	e0218	{color3}ユカリ{color0}{n}「さてと{n}　帰ってゆっくり休むかな……{n}{end}	
-m07_0135	MESS.MPD	e4a64	mess	736	e021c	{color3}ユカリ{color0}{n}「遅い遅い！{n}　もう帰っちゃおうかと思ったぜ。{n}{end}	
-m07_0136	MESS.MPD	e4aa2	mess	736	e0220	{color3}ユカリ{color0}{n}「こんちはっ、{NAME}班長。{n}　待たせたかな？{n}{end}	
-m07_0137	MESS.MPD	e4ada	mess	736	e0224	{color3}ユカリ{color0}{n}「へぇ……{n}　悪くないな、こういう{n}　静かなとこも。{end}	
-m07_0138	MESS.MPD	e4b1c	mess	736	e0228	{color3}ユカリ{color0}{n}「ただでさえ何もないんだぜ？{n}　続けて来たって{n}　飽きるだけだって。{end}	
-m07_0139	MESS.MPD	e4b6e	mess	736	e022c	{color3}ユカリ{color0}{n}「あ……{n}　あの向こうに見えるの{n}　新しいビル群だろ？{end}	
-m07_0140	MESS.MPD	e4bb2	mess	736	e0230	やっぱり、興味ある？{n}開発か…やりすぎなければいいけど{n}さすがにでかいな……{n}{keep}	
-m07_0141	MESS.MPD	e4c02	mess	736	e0234	{color3}ユカリ{color0}{n}「そりゃそうだよ。{n}{n}{n}{wait}{scroll}　つっても、ビルよりも{scroll}　現場で使ってる機械の方に{scroll}　興味があるんだけど。{scroll}{end}	
-m07_0142	MESS.MPD	e4c78	mess	736	e0238	{color3}ユカリ{color0}{n}「やりすぎ、って？{n}　便利になるんだから{n}　いいんじゃないの？{end}	
-m07_0143	MESS.MPD	e4cc4	mess	736	e023c	{color3}ユカリ{color0}{n}「ああ……スゴイよな。{n}{n}{n}{wait}{scroll}　せっかく作るんだし{scroll}　あそこに出動するようなことに{scroll}　ならないことを願いたいよ。{scroll}{end}	
-m07_0144	MESS.MPD	e4d46	mess	736	e0240	{color3}ユカリ{color0}{n}「考えてみると{n}　とんでもないところだよな。{n}{n}{wait}{scroll}　都市の中にこんな自然だらけの{scroll}　場所があるなんてさ。{scroll}{scroll}{end}	
-m07_0145	MESS.MPD	e4dc2	mess	736	e0244	都市の中だからこそ、必要なんだ{n}おかげで無機質にならずに済んだね{n}まったく、よく作ったもんだ{n}{keep}	
-m07_0146	MESS.MPD	e4e22	mess	736	e0248	{color3}ユカリ{color0}{n}「……そういうモンなのか？{n}　よくわかんないけど……{n}{end}	
-m07_0147	MESS.MPD	e4e66	mess	736	e024c	{color3}ユカリ{color0}{n}「そうだな……{n}{n}{n}{wait}{scroll}　さすがにあたいも{scroll}　こういう場所って必要だと{scroll}　思うよ。{scroll}{end}	
-m07_0148	MESS.MPD	e4ec8	mess	736	e0250	{color3}ユカリ{color0}{n}「そのうち、ここの草木まで{n}　人工物になったりして……{n}{n}{wait}{scroll}　なんてな。{scroll}　いくら何でも、そんなこと{scroll}　あるワケないか。{scroll}{end}	
-m07_0149	MESS.MPD	e4f52	mess	736	e0254	「坂原　ユカリさん？{n}{end}	
-m07_0150	MESS.MPD	e4f6a	mess	736	e0258	{color3}ユカリ{color0}{n}「え、そうだけど？{n}{end}	
-m07_0151	MESS.MPD	e4f8c	mess	736	e025c	{color3}女性{color0}{n}「やっぱり、GEOの{n}　坂原　ユカリだわ！{n}{n}{wait}{scroll}　ふふふ……{scroll}　これはスクープになるわ！{scroll}{scroll}{end}	
-m07_0152	MESS.MPD	e4ff6	mess	736	e0260	{color3}女性{color0}{n}「間違いなくこれで{n}　次の号のカラーページは{n}　いただきね。{n}{wait}{scroll}　まだどこも掴んでいない{scroll}　ネタのハズよ。{scroll}　ウチの独占だわ……{scroll}{n}{wait}{scroll}　……{scroll}　…って、あれ？{scroll}{scroll}{end}	
-m07_0153	MESS.MPD	e50a8	mess	736	e0264	{color3}ユカリ{color0}{n}「あんなんじゃ、いつになっても{n}　特ダネなんて掴めないな{n}　あの人。{n}{wait}{scroll}　それより、また見つかると{scroll}　面倒だしさ、もう帰ろうぜ。{scroll}　念のため、別々でいいよな？{scroll}{end}	
-m07_0154	MESS.MPD	e5158	mess	736	e0268	{color3}ユカリ{color0}{n}「……{NAME}班長と一緒なら{n}　また来てもいいかな。{n}{n}{wait}{scroll}　少なくとも、一人でこういうとこに{scroll}　来るようなタチでもないし。{scroll}{scroll}{end}	
-m07_0155	MESS.MPD	e51e0	mess	736	e026c	{color3}ユカリ{color0}{n}「まだ時間もあるし{n}　どっか寄っていこうぜ。{n}{n}{wait}{scroll}　コーヒーくらいなら{scroll}　おごるからさ。{scroll}{scroll}{end}	
-m07_0156	MESS.MPD	e524c	mess	736	e0270	{color3}ユカリ{color0}{n}「じゃあ、あたいは{n}　そろそろ帰るからさ。{n}　また、会社でな。{end}	
-m07_0157	MESS.MPD	e5298	mess	736	e0274	{color3}ユカリ{color0}{n}「お待ちどうさま～{n}　ほら、早く行こうぜ。{n}{end}	
-m07_0158	MESS.MPD	e52d2	mess	736	e0278	{color3}ユカリ{color0}{n}「{NAME}班長、ここだよ。{n}　どうだった、今日の仕事は？{n}　悪いな、あたいは休みなのに。{end}	
-m07_0159	MESS.MPD	e5332	mess	736	e027c	{color3}ユカリ{color0}{n}「まさか、今年の初泳ぎが{n}　{NAME}班長と一緒とはね。{n}{end}	
-m07_0160	MESS.MPD	e5372	mess	736	e0280	{color3}ユカリ{color0}{n}「{NAME}班長も好きだね～。{n}　この前も来たばっかりだぜ？{n}{end}	
-m07_0161	MESS.MPD	e53b6	mess	736	e0284	{color3}ユカリ{color0}{n}「しっかしまあ……{n}{n}{n}{wait}{scroll}　あちぃ……💧{scroll}　何でこんなに暑いんだよ……{scroll}{scroll}{end}	
-m07_0162	MESS.MPD	e5410	mess	736	e0288	そりゃまあ、夏なんだし…{n}だったら、泳いでくれば？{n}これくらいで何言ってんだ！{n}{keep}	
-m07_0163	MESS.MPD	e5462	mess	736	e028c	{color3}ユカリ{color0}{n}「また、なんてことを……{n}{n}{n}{wait}{scroll}　そう言うこと聞くと{scroll}　さらに暑く感じる……{scroll}{scroll}{end}	
-m07_0164	MESS.MPD	e54c2	mess	736	e0290	{color3}ユカリ{color0}{n}「……{n}{n}{n}{wait}{scroll}　…♪{scroll}　そりゃそうだ。{scroll}{scroll}{n}{wait}{scroll}　んじゃ、行こうぜ。{scroll}　まさか、可愛いアイドルを{scroll}　一人で行かせる気か？{scroll}{end}	
-m07_0165	MESS.MPD	e554c	mess	736	e0294	{color3}ユカリ{color0}{n}「んなこと言ったって{n}　暑いものは暑いんだもん。{n}　仕方ないだろ？{end}	
-m07_0166	MESS.MPD	e559c	mess	736	e0298	{color3}ユカリ{color0}{n}「さて、と…まずは軽く一泳ぎ{n}　してきますか。{n}{n}{wait}{scroll}　……？{scroll}　何見てんの？{scroll}{scroll}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　ははぁ、なるほど。{scroll}{scroll}{scroll}{n}{wait}{scroll}　まあ、{NAME}班長も{scroll}　男だしねぇ、無理もないかぁ。{scroll}　いやぁ、あたいって罪な女♪{scroll}{end}	
-m07_0167	MESS.MPD	e5684	mess	736	e029c	んなワケ無いだろ{n}いや、個人的にはあっちの……{n}バカな事言ってないで、泳いできな{keep}	
-m07_0168	MESS.MPD	e56d6	mess	736	e02a0	{color3}ユカリ{color0}{n}「あ、ヒドイなぁ💧{n}　そんな{n}　あっさり否定しなくても……{end}	
-m07_0169	MESS.MPD	e571e	mess	736	e02a4	{color3}ユカリ{color0}{n}「あっちの……何だって？{n}{n}{n}{wait}{scroll}　ほら、バカな事言ってないで{scroll}　泳ぐの付き合ってよ。{scroll}{scroll}{end}	
-m07_0170	MESS.MPD	e5786	mess	736	e02a8	{color3}ユカリ{color0}{n}「バ……{n}{n}{n}{wait}{scroll}　ほぉ……そこまで言うか。{scroll}{scroll}{scroll}{n}{wait}{scroll}　覚えてろよ……{scroll}　いつか見返してやるから。{scroll}　{scroll}{end}	
-m07_0171	MESS.MPD	e57fe	mess	736	e02ac	{color3}ユカリ{color0}{n}「あちゃぁ……{n}　何とかならないのかな{n}　この人込み……これじゃ……{n}{wait}{scroll}　ん？{scroll}{scroll}{scroll}{end}	
-m07_0172	MESS.MPD	e5862	mess	736	e02b0	{color3}ユカリ{color0}{n}「あ～あ{n}　いくら何でもあんなカッコで{n}　うろついてちゃ……{n}{wait}{scroll}　まあ、念のためだ。{scroll}　今日はもう帰ろうよ。{scroll}{scroll}{n}{wait}{scroll}　マスコミ対策は{scroll}　いくらやってもやり過ぎって{scroll}　ことはないし。{scroll}{end}	
-m07_0173	MESS.MPD	e592a	mess	736	e02b4	{color3}ユカリ{color0}{n}「また来ようぜ、{NAME}班長。{n}　今度は、どっか別の海にも{n}　行ってみたいな{end}	
-m07_0174	MESS.MPD	e597e	mess	736+4a01	e02b8	{color3}ユカリ{color0}{n}「さっすがに疲れたなぁ……{n}{n}{n}{wait}{scroll}　ついでに、お腹も減ったし{scroll}　何か食べにいかない？{scroll}{scroll}{end}	
-m07_0175	MESS.MPD	e59e6	mess	736	e02bc	{color3}ユカリ{color0}{n}「んじゃ、あたいは帰るわ。{n}　疲れたし。{n}{end}	
-m07_0176	MESS.MPD	e5a1e	mess	736	e02c0	{color3}ユカリ{color0}{n}「な～にをノンビリやってんだか。{n}　早く行こうぜ。{n}　誘ったのは{NAME}班長だぞ？{end}	
-m07_0177	MESS.MPD	e5a78	mess	736	e02c4	{color3}ユカリ{color0}{n}「こんちわっ、待った？{n}{end}	
-m07_0178	MESS.MPD	e5a9e	mess	736	e02c8	{color3}ユカリ{color0}{n}「夏だったらいくらでも{n}　来たいけど、今の季節に{n}　海とはね……{n}{wait}{scroll}　変わってんだな{scroll}　{NAME}班長って。{scroll}{scroll}{end}	
-m07_0179	MESS.MPD	e5b16	mess	736	e02cc	{color3}ユカリ{color0}{n}「なあ、この前も来なかった？{n}　ただでさえ季節はずれなのに{n}　こう何度も来たって……{end}	
-m07_0180	MESS.MPD	e5b78	mess	736	e02d0	{color3}ユカリ{color0}{n}「あららぁ…{n}　同じ場所でもエライ違いだな。{n}{n}{wait}{scroll}　シーズンオフだと{scroll}　ここまで人が来ないのか……{scroll}{scroll}{end}	
-m07_0181	MESS.MPD	e5bee	mess	736	e02d4	普通は、夏しか来ないもんだよ{n}何だか、貸し切りみたいだな……{n}{keep}	
-m07_0182	MESS.MPD	e5c2e	mess	736	e02d8	普通は、夏しか来ないもんだよ{n}何だか、貸し切りみたいだな……{n}二人だけしか、いないのかな？{keep}	
-m07_0183	MESS.MPD	e5c8a	mess	736	e02dc	{color3}ユカリ{color0}{n}「……納得。{n}　だから、ここに誘ったんだ……{n}{n}{wait}{scroll}　だって、普通じゃないもんな。{scroll}　{NAME}班長って。{scroll}{scroll}{n}{wait}{scroll}　なんてな。{scroll}　冗談だよ。{scroll}{scroll}{end}	
-m07_0184	MESS.MPD	e5d22	mess	736	e02e0	{color3}ユカリ{color0}{n}「貸し切り、か……{n}{n}{n}{wait}{scroll}　うん。{scroll}　その感じ、わかる気がする。{scroll}　あたい達しかいないし……{scroll}{end}	
-m07_0185	MESS.MPD	e5d90	mess	736	e02e4	{color3}ユカリ{color0}{n}「ん？{n}{end}	
-m07_0186	MESS.MPD	e5da6	mess	736	e02e8	{color3}ユカリ{color0}{n}「何だよおい！{n}　無茶だぜ、こんなとこに{n}　ワゴンで入ってくるなんて！{end}	
-m07_0187	MESS.MPD	e5dfa	mess	736	e02ec	手伝うぞ{n}誰か呼んできてあげよう{n}どうしてこんな所に車で？{keep}	
-m07_0188	MESS.MPD	e5e36	mess	736	e02f0	{color3}ユカリ{color0}{n}「わかってるさ！{n}　こういうときのための{n}　GEOだからな。{end}	
-m07_0189	MESS.MPD	e5e80	mess	736	e02f4	{color3}ユカリ{color0}{n}「他に誰もいないって。{n}　そんなコトする暇があったら{n}　あたい達が手伝った方が早いぜ。{end}	
-m07_0190	MESS.MPD	e5ee4	mess	736	e02f8	{color3}ユカリ{color0}{n}「ホントだよ、あんな車じゃ{n}　砂浜なんて走れっこないのに……{n}{n}{wait}{scroll}　とにかく、手伝おうぜ。　{scroll}　そんな、ノンキに見ている{scroll}　場合じゃない。{scroll}{end}	
-m07_0295	MESS.MPD	e5f80	mess	736	e049c	{color3}ユカリ{color0}{n}「少し、寒いな……{n}　風が冷たい。{n}{end}	
-m07_0296	MESS.MPD	e5fb2	mess	736	e04a0	上着、使う？{n}やっぱり、誘ったのまずかった？{n}{keep}	
-m07_0297	MESS.MPD	e5fe2	mess	736	e04a4	{color3}ユカリ{color0}{n}「あ、サンキュ。{n}{n}{n}{wait}{scroll}　でもいいよ。{scroll}　そんなコトしたら{scroll}　{NAME}班長だって寒いだろ？{scroll}{n}{wait}{scroll}　気持ちだけでいいって。{scroll}{scroll}{scroll}{end}	
-m07_0298	MESS.MPD	e606c	mess	736	e04a8	{color3}ユカリ{color0}{n}「気にするなって。{n}　別に、イヤって言ってるワケじゃ{n}　ないんだからさ。{end}	
-m07_0191	MESS.MPD	e60c2	mess	736	e02fc	{color3}ユカリ{color0}{n}「あたい、また来たいな……{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　あ💧{scroll}　い、今のは、その……{scroll}　何言ってんだ、あたいは……💧{scroll}　忘れてくれよな、今の💧{end}	
-m07_0192	MESS.MPD	e616e	mess	736	e0300	{color3}ユカリ{color0}{n}「そろそろ帰る？{n}　それとも、どっか寄ってこうか。{n}　まだ、時間もあるし。{end}	
-m07_0193	MESS.MPD	e61c6	mess	736	e0304	{color3}ユカリ{color0}{n}「帰ろうぜ。{n}　{NAME}班長だって{n}　疲れてるんじゃないの？{n}{wait}{scroll}　ほとんど休み無しなんだからさ。{scroll}　たまには{scroll}　身体を休めた方がいいぜ。{scroll}　じゃな。{end}	
-m07_0194	MESS.MPD	e6264	mess	736	e0308	{color3}ユカリ{color0}{n}「ふぅ……何とか助かったか…{n}　しっかしまあ{n}　無茶なコトするもんだぜ💧{end}	
-m07_0195	MESS.MPD	e62ba	mess	736	e030c	{color3}ユカリ{color0}{n}「あれ、待ったかな？{n}　ごめんな、ちょっと着替えに{n}　手間取っててさ。{end}	
-m07_0196	MESS.MPD	e630e	mess	736	e0310	{color3}ユカリ{color0}{n}「お疲れっ。{n}　大丈夫か？{n}　さっきまで仕事だったんだろ？{end}	
-m07_0197	MESS.MPD	e6356	mess	736	e0314	{color3}ユカリ{color0}{n}「たまに来たりしてるんだ、ここ。{n}　けど、誰かと一緒は初めてだな。{n}{end}	
-m07_0198	MESS.MPD	e63a8	mess	736	e0318	{color3}ユカリ{color0}{n}「あのさ、あたいもここは{n}　キライじゃないけど……{n}{n}{wait}{scroll}　この前も来たんだぜ{scroll}　もう少し間を空けるとかしたら？{scroll}{scroll}{end}	
-m07_0199	MESS.MPD	e642a	mess	736	e031c	{color3}ユカリ{color0}{n}「さすがに、こういうとこには{n}　出動したくないな。{n}{n}{wait}{scroll}　もちろん、何かあったら{scroll}　駆けつけるけどさ{scroll}　そんなこと{scroll}　起こって欲しくないって意味で。{end}	
-m07_0200	MESS.MPD	e64ce	mess	736	e0320	それは、ここに限らないよ{n}そうだな……{n}大丈夫だよ、きっと{n}{keep}	
-m07_0201	MESS.MPD	e650c	mess	736	e0324	{color3}ユカリ{color0}{n}「あ…そう、だよな。{n}　ごめん、変な言い方しちゃった💧{n}{n}{wait}{scroll}　そうだよな{scroll}　どこでも同じなんだよな。{scroll}{scroll}{end}	
-m07_0202	MESS.MPD	e6584	mess	736	e0328	{color3}ユカリ{color0}{n}「うん……{n}{end}	
-m07_0203	MESS.MPD	e659e	mess	736	e032c	{color3}ユカリ{color0}{n}「何を根拠に言ってるんだか💧{n}{n}{n}{wait}{scroll}　でも、{NAME}班長から{scroll}　そう聞くと{scroll}　本当にそんな気がする。{scroll}{end}	
-m07_0204	MESS.MPD	e660e	mess	736	e0330	{color3}ユカリ{color0}{n}「さて、ここで問題。{n}　こういうとこに来たら{n}　まず楽しむべきものは何？{end}	
-m07_0205	MESS.MPD	e6664	mess	736	e0334	やっぱり、絶叫マシンかな？{n}何だろう？{n}まず最初は軽いものから……{keep}	
-m07_0206	MESS.MPD	e66a8	mess	736	e0338	{color3}ユカリ{color0}{n}「正解！{n}　んじゃ、さっそく行こうか？{n}{end}	
-m07_0207	MESS.MPD	e66de	mess	736	e033c	{color3}ユカリ{color0}{n}「あれ？　わかんないの？{n}　仕方ないなぁ……{n}{end}	
-m07_0208	MESS.MPD	e671a	mess	736	e0340	{color3}ユカリ{color0}{n}「ふ……{n}{n}{n}{wait}{scroll}　甘い！{scroll}　最初は絶叫物と相場が{scroll}　決まってるんだって！{scroll}　ほらほら、行くぞ！{end}	
+m07_0063	MESS.MPD	e3b7e	mess	736	e00fc	{color3}ミチル{color0}{n}「ありがとう。{n}　でも、もうこの辺でいいよ……{n}　送ってもらうと……{end}	Thank you. But this is far enough... If you walk me home...
+m07_0064	MESS.MPD	e3bd0	mess	736	e0100	ああ、それじゃ……{n}迷惑なのかな？{n}{keep}	Ah, well then... / Am I bothering you?
+m07_0069	MESS.MPD	e3bf6	mess	736	e0114	{color3}ミチル{color0}{n}「うん、おやすみなさい……{n}{end}	Yeah. Good night...
+m07_0065	MESS.MPD	e3c20	mess	736	e0104	{color3}ミチル{color0}{n}「…違うよ。{n}　そんなことない……{n}{n}{wait}{scroll}　恐いの。{scroll}　送ってもらったら{scroll}　その分だけ{scroll}　離れたくなくなりそうで……{n}{wait}{scroll}　わたし変わったわ。{scroll}　{NAME}班長にあってから。{scroll}{scroll}{n}{wait}{scroll}　今のわたしには{scroll}　自分の気持ちが{scroll}　抑えられそうにないの……{scroll}{n}{wait}{scroll}　だから、今日はここまでで……{scroll}{scroll}{scroll}{end}	...No. It's not that... || I'm scared. The farther you walk with me, the more I won't want to let you go... || I've changed. Since I met you, Chief {NAME}. || The way I am now, I don't think I can hold back what I feel... || So for today, just this far...
+m07_0066	MESS.MPD	e3d48	mess	736	e0108	　　～カリヨンドーム～{n}{end}	~ Carillon Dome ~
+m07_0067	MESS.MPD	e3d62	mess	736	e010c	　　　～喫茶店マチス～{n}{end}	~ Cafe Matisse ~
+m07_0100	MESS.MPD	e3d7c	mess	736	e0190	{color3}ユカリ{color0}{n}「お疲れっ、{NAME}班長。{n}　これで今日の訓練は終わりだな。{n}{end}	Nice work, Chief {NAME}! That's it for today's trainin', yeah?
+m07_0101	MESS.MPD	e3dc2	mess	736	e0194	これから、どこか行かない？{n}お疲れさま{n}{keep}	Want to go somewhere after this? / Good work today
+m07_0102	MESS.MPD	e3dec	mess	736	e0198	{color3}ユカリ{color0}{n}「これから？　{n}　ん～……{n}{n}{wait}{scroll}　いいよ、付き合う。{scroll}{scroll}{scroll}{end}	Right now? Hmm... || Sure, I'll tag along.
+m07_0103	MESS.MPD	e3e36	mess	736	e019c	{color3}ユカリ{color0}{n}「悪いけど、また今度にしてよ。{n}　あたい、買い物とかって{n}　そう頻繁には行かないから。{end}	Sorry, make it another time. I don't really go shoppin' and stuff all that often.
+m07_0104	MESS.MPD	e3e9a	mess	736	e01a0	{color3}ユカリ{color0}{n}「映画、ね……{n}{n}{n}{wait}{scroll}　たまには、いいかな。{scroll}　それじゃ、玄関で待っててよ{scroll}{scroll}{end}	A movie, huh... || Guess it's all right once in a while. Wait for me at the entrance, then.
+m07_0105	MESS.MPD	e3ef8	mess	736	e01a4	{color3}ユカリ{color0}{n}「あ、いいね。もちろん行くよ。{n}　すぐ着替えてくるから{n}　玄関で待っててよ。{end}	Ooh, nice. 'Course I'll go. Lemme get changed real quick, so wait for me at the entrance.
+m07_0106	MESS.MPD	e3f52	mess	736	e01a8	{color3}ユカリ{color0}{n}「今から行くのか？{n}　そうだなぁ……{n}{n}{wait}{scroll}　まあ、いいか。{scroll}　うん。付き合うよ。{scroll}{scroll}{end}	Ya wanna go now? Lemme think... || Eh, why not? Yeah, I'll come along.
+m07_0107	MESS.MPD	e3fb6	mess	736	e01ac	{color3}ユカリ{color0}{n}「はぁ……またずいぶんと{n}　変わってるなぁ。{n}　夏でもないのに。{n}{wait}{scroll}　いいよ、一緒に行こう。{scroll}{scroll}{scroll}{end}	Sheesh... You're a real oddball, ya know that? It ain't even summer. || All right, let's go.
+m07_0108	MESS.MPD	e4028	mess	736	e01b0	{color3}ユカリ{color0}{n}「もちろん、OKさ。{n}　それじゃあ{n}　すぐ用意してくるよ。{end}	'Course it's okay! I'll go get ready right now.
+m07_0109	MESS.MPD	e4070	mess	736	e01b4	{color3}ユカリ{color0}{n}「断ると思う？{n}　もちろん行くよ。{n}{end}	Ya think I'd say no? 'Course I'm goin'.
+m07_0110	MESS.MPD	e40a2	mess	736	e01b8	{color3}ユカリ{color0}{n}「自然公園ね……{n}{n}{n}{wait}{scroll}　これからか……{scroll}{scroll}{scroll}{n}{wait}{scroll}　わかった。{scroll}　じゃあ、玄関で待ち合わせよう。{scroll}　それでいいよな。{scroll}{end}	The nature park, huh... || Right now... || Gotcha. Let's meet up at the entrance, then. That work for ya?
+m07_0111	MESS.MPD	e412a	mess	736	e01bc	{color3}ユカリ{color0}{n}「……まあ、たまにはいいか。{n}　それじゃあ、着替えてくるよ。{n}{end}	...Eh, guess it's fine once in a while. I'll go get changed.
+m07_0112	MESS.MPD	e4176	mess	736	e01c0	{color3}ユカリ{color0}{n}「あ…悪いな。{n}{n}{n}{wait}{scroll}　あたい、そういうとこは{scroll}　あまり行かないからさ。{scroll}{scroll}{end}	Ah... sorry. || I don't really go to places like that.
+m07_0113	MESS.MPD	e41d2	mess	736	e01c4	{color3}ユカリ{color0}{n}「悪いけど、これから{n}　出かける所があるんだ。{n}{n}{wait}{scroll}　もしよかったら、また今度{scroll}　誘ってくれよ。{scroll}{scroll}{end}	Sorry, I'm headed out somewhere after this. || Ask me again some other time, if ya feel like it.
+m07_0114	MESS.MPD	e4246	mess	736	e01c8	{color3}ユカリ{color0}{n}「ん～さすがに今から、ってのは…{n}{n}{n}{wait}{scroll}　疲れてるし{scroll}　また別の日にしてくれる？{scroll}{scroll}{end}	Mmm, right now's kinda pushin' it... || I'm beat. Can we do it another day?
+m07_0115	MESS.MPD	e42aa	mess	736	e01cc	{color3}ユカリ{color0}{n}「残念ながら、これから{n}　仕事なんだ。{n}　急に社長の手伝い頼まれてさ。{n}{wait}{scroll}　タイミング悪かったなぁ……{scroll}　また今度誘ってくれよ。{scroll}{scroll}{end}	No can do. I got work after this. The Prez asked me to help her out all of a sudden. || Talk about bad timin'... Ask me again some other time.
+m07_0116	MESS.MPD	e433e	mess	736	e01d0	{color3}ユカリ{color0}{n}「よっ、お待ちどうさん。{n}　んじゃ、行こうぜ。{n}{end}	Yo, thanks for waitin'. Let's get goin'.
+m07_0117	MESS.MPD	e437c	mess	736	e01d4	{color3}ユカリ{color0}{n}「お、来た来た。{n}　お疲れ、{NAME}班長。{n}{end}	Oh, there ya are. Good work today, Chief {NAME}.
+m07_0118	MESS.MPD	e43b0	mess	736	e01d8	{color3}ユカリ{color0}{n}「誰かと一緒に{n}　こういうところに来るなんて{n}　初めてだよ。{n}{wait}{scroll}　普段だってあんまり{scroll}　ショッピングなんてしないけど。{scroll}{scroll}{end}	First time I ever came to a place like this with somebody. || Not that I do much shoppin' normally, either.
+m07_0119	MESS.MPD	e443a	mess	736	e01dc	{color3}ユカリ{color0}{n}「あのさぁ…覚えてる？{n}　前に一緒に来たのもここだぜ…{n}　しっかりしてくれよ。{end}	Hey... ya remember? This is where we came last time, too... Get it together, will ya?
+m07_0120	MESS.MPD	e4496	mess	736	e01e0	{color3}ユカリ{color0}{n}「いつもは{n}　パーツショップくらいしか{n}　見ないけど……{n}{wait}{scroll}　たまには他の所も{scroll}　悪くないかもな。{scroll}{scroll}{end}	Parts shops are about all I ever look at... || But I guess other places ain't so bad once in a while.
+m07_0121	MESS.MPD	e450c	mess	736	e01e4	パーツショップ？{n}服とかは見に行かないの？{n}{keep}	Parts shops? / Don't you go look at clothes?
+m07_0122	MESS.MPD	e453a	mess	736	e01e8	{color3}ユカリ{color0}{n}「あ、バイクのパーツ。{n}　何だかんだで機械いじりが{n}　好きなんだよ。{end}	Yeah, motorcycle parts. When it comes down to it, I just love tinkerin' with machines.
+m07_0123	MESS.MPD	e458c	mess	736	e01ec	{color3}ユカリ{color0}{n}「う～ん、そう言われると{n}　どう答えるべきか……{n}{n}{wait}{scroll}　あたいだって{scroll}　全然行かないってワケじゃ{scroll}　ないし。{scroll}{end}	Hmm, how am I s'posed to answer that... || I mean, it ain't like I never go.
+m07_0125	MESS.MPD	e460a	mess	736	e01f4	{color3}ユカリ{color0}{n}「なあ、{NAME}班長には{n}　いないのか？{n}{n}{wait}{scroll}　買い物とかやってくれて{scroll}　家で待っててくれるような人。{scroll}{scroll}{end}	Hey, Chief {NAME}, ain't ya got somebody? || Y'know, somebody who does the shoppin' and waits for ya at home.
+m07_0126	MESS.MPD	e467e	mess	736	e01f8	いるように見える？{n}昔はいたけどね💧{n}ユカリにやってもらおうかな？{n}{keep}	Do I look like I do? / I used to💧 / Maybe I'll ask you to do it, Yukari
+m07_0127	MESS.MPD	e46c4	mess	736	e01fc	{color3}ユカリ{color0}{n}「……見えない💧{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　あ～、えっと……{scroll}　まあ、そう気を落とさないで。{scroll}{scroll}{end}	...Nope💧 || ... || ... || Uhh, I mean... Hey, don't let it get ya down.
+m07_0128	MESS.MPD	e4744	mess	736	e0200	{color3}ユカリ{color0}{n}「へぇ……そいつはまた{n}　興味深いことを……{n}{n}{wait}{scroll}　知りたいなぁ……{scroll}　いつか聞き出してやる。{scroll}{scroll}{end}	Ohhh... Now that's real interestin'... || I wanna know... I'm gonna get it outta ya someday.
+m07_0129	MESS.MPD	e47b6	mess	736	e0204	{color3}ユカリ{color0}{n}「あたい？{n}{n}{n}{wait}{scroll}　あたいは無理だよ。{scroll}　そう言うことは{scroll}　相手の男にもやって欲しいし。{scroll}{n}{wait}{scroll}　ほら、そうじゃないと{scroll}　仕事ができないじゃん。{scroll}　あたい、そういう相手が出来ても{scroll}　仕事はしていたいからさ。{end}	Me? || No way, not me. I'd want the guy to do that stuff, too. || Otherwise I couldn't work, right? Even if I had somebody like that, I'd wanna keep my job.
+m07_0130	MESS.MPD	e4894	mess	736	e0208	{color3}ユカリ{color0}{n}「あ、あれ……{n}{end}	H-Hey, is that...
+m07_0131	MESS.MPD	e48b2	mess	736	e020c	{color3}ユカリ{color0}{n}「あたい知ってるよ、あの人{n}　有名な雑誌記者だ。{n}{n}{wait}{scroll}　マズイな……{scroll}　こんなとこ見られたら{scroll}　何書かれるか……{scroll}{n}{wait}{scroll}　念のためだ、今日はここで{scroll}　別れようぜ。{scroll}　じゃあな。{scroll}{end}	I know that guy. He's a famous magazine reporter. || This is bad... If he catches us like this, who knows what he'll write... || Let's split up here today, just to be safe. See ya.
+m07_0132	MESS.MPD	e4974	mess	736	e0210	{color3}ユカリ{color0}{n}「へへっ、結構楽しかったよ。{n}　また、誘ってくれるかな？{n}{n}{wait}{scroll}　まあ、その……{scroll}　{NAME}班長さえよければ{scroll}　だけどさ。{scroll}{end}	Heheh, that was pretty fun. Will ya ask me out again? || I mean, y'know... only if you're up for it, Chief {NAME}.
+m07_0133	MESS.MPD	e49f8	mess	736	e0214	{color3}ユカリ{color0}{n}「じゃ、あたいはこの辺で。{n}　またな。{n}{end}	Well, this is where I head off. See ya.
+m07_0134	MESS.MPD	e4a2e	mess	736	e0218	{color3}ユカリ{color0}{n}「さてと{n}　帰ってゆっくり休むかな……{n}{end}	Welp, guess I'll go home and take it easy...
+m07_0135	MESS.MPD	e4a64	mess	736	e021c	{color3}ユカリ{color0}{n}「遅い遅い！{n}　もう帰っちゃおうかと思ったぜ。{n}{end}	Slowpoke! I was just about to go home.
+m07_0136	MESS.MPD	e4aa2	mess	736	e0220	{color3}ユカリ{color0}{n}「こんちはっ、{NAME}班長。{n}　待たせたかな？{n}{end}	Hey there, Chief {NAME}! Did I keep ya waitin'?
+m07_0137	MESS.MPD	e4ada	mess	736	e0224	{color3}ユカリ{color0}{n}「へぇ……{n}　悪くないな、こういう{n}　静かなとこも。{end}	Huh... Quiet places like this ain't half bad.
+m07_0138	MESS.MPD	e4b1c	mess	736	e0228	{color3}ユカリ{color0}{n}「ただでさえ何もないんだぜ？{n}　続けて来たって{n}　飽きるだけだって。{end}	There ain't nothin' here to begin with, y'know? Comin' twice in a row's just gonna get borin'.
+m07_0139	MESS.MPD	e4b6e	mess	736	e022c	{color3}ユカリ{color0}{n}「あ……{n}　あの向こうに見えるの{n}　新しいビル群だろ？{end}	Oh... Way over there, ain't that the new buildings goin' up?
+m07_0140	MESS.MPD	e4bb2	mess	736	e0230	やっぱり、興味ある？{n}開発か…やりすぎなければいいけど{n}さすがにでかいな……{n}{keep}	So you are interested? / I just hope they don't overbuild... / They sure are big...
+m07_0141	MESS.MPD	e4c02	mess	736	e0234	{color3}ユカリ{color0}{n}「そりゃそうだよ。{n}{n}{n}{wait}{scroll}　つっても、ビルよりも{scroll}　現場で使ってる機械の方に{scroll}　興味があるんだけど。{scroll}{end}	Well, yeah. || Though I'm more into the machines they're usin' on the site than the buildings.
+m07_0142	MESS.MPD	e4c78	mess	736	e0238	{color3}ユカリ{color0}{n}「やりすぎ、って？{n}　便利になるんだから{n}　いいんじゃないの？{end}	Overbuild? It's gonna make things handier, so what's wrong with that?
+m07_0143	MESS.MPD	e4cc4	mess	736	e023c	{color3}ユカリ{color0}{n}「ああ……スゴイよな。{n}{n}{n}{wait}{scroll}　せっかく作るんだし{scroll}　あそこに出動するようなことに{scroll}　ならないことを願いたいよ。{scroll}{end}	Yeah... It's somethin' else. || Since they're goin' to all that trouble, I just hope we never have to get sent out there.
+m07_0144	MESS.MPD	e4d46	mess	736	e0240	{color3}ユカリ{color0}{n}「考えてみると{n}　とんでもないところだよな。{n}{n}{wait}{scroll}　都市の中にこんな自然だらけの{scroll}　場所があるなんてさ。{scroll}{scroll}{end}	When ya think about it, this place is pretty wild. || I mean, a spot that's nothin' but nature, right in the middle of the city.
+m07_0145	MESS.MPD	e4dc2	mess	736	e0244	都市の中だからこそ、必要なんだ{n}おかげで無機質にならずに済んだね{n}まったく、よく作ったもんだ{n}{keep}	A city needs it more than anywhere / It keeps the city from being sterile / They really did a good job with it
+m07_0146	MESS.MPD	e4e22	mess	736	e0248	{color3}ユカリ{color0}{n}「……そういうモンなのか？{n}　よくわかんないけど……{n}{end}	...Is that how it works? I don't really get it...
+m07_0147	MESS.MPD	e4e66	mess	736	e024c	{color3}ユカリ{color0}{n}「そうだな……{n}{n}{n}{wait}{scroll}　さすがにあたいも{scroll}　こういう場所って必要だと{scroll}　思うよ。{scroll}{end}	Yeah... || Even I think we need places like this.
+m07_0148	MESS.MPD	e4ec8	mess	736	e0250	{color3}ユカリ{color0}{n}「そのうち、ここの草木まで{n}　人工物になったりして……{n}{n}{wait}{scroll}　なんてな。{scroll}　いくら何でも、そんなこと{scroll}　あるワケないか。{scroll}{end}	Maybe someday even the trees and grass here'll be man-made... || Just kiddin'. No way that'd ever happen.
+m07_0149	MESS.MPD	e4f52	mess	736	e0254	「坂原　ユカリさん？{n}{end}	Yukari Sakahara-san?
+m07_0150	MESS.MPD	e4f6a	mess	736	e0258	{color3}ユカリ{color0}{n}「え、そうだけど？{n}{end}	Huh? Yeah, that's me.
+m07_0151	MESS.MPD	e4f8c	mess	736	e025c	{color3}女性{color0}{n}「やっぱり、GEOの{n}　坂原　ユカリだわ！{n}{n}{wait}{scroll}　ふふふ……{scroll}　これはスクープになるわ！{scroll}{scroll}{end}	I knew it! You're Yukari Sakahara from G.E.O.! || Heheheh... What a scoop this'll make!
+m07_0152	MESS.MPD	e4ff6	mess	736	e0260	{color3}女性{color0}{n}「間違いなくこれで{n}　次の号のカラーページは{n}　いただきね。{n}{wait}{scroll}　まだどこも掴んでいない{scroll}　ネタのハズよ。{scroll}　ウチの独占だわ……{scroll}{n}{wait}{scroll}　……{scroll}　…って、あれ？{scroll}{scroll}{end}	With this, the color pages in the next issue are as good as mine. || Nobody else could've gotten wind of it yet. It's our exclusive... || ... || ...Huh? Where'd they go?
+m07_0153	MESS.MPD	e50a8	mess	736	e0264	{color3}ユカリ{color0}{n}「あんなんじゃ、いつになっても{n}　特ダネなんて掴めないな{n}　あの人。{n}{wait}{scroll}　それより、また見つかると{scroll}　面倒だしさ、もう帰ろうぜ。{scroll}　念のため、別々でいいよな？{scroll}{end}	She ain't ever gonna land a scoop goin' about it like that. || Anyway, it'd be a pain if she spots us again, so let's head home. Separately, just to be safe, okay?
+m07_0154	MESS.MPD	e5158	mess	736	e0268	{color3}ユカリ{color0}{n}「……{NAME}班長と一緒なら{n}　また来てもいいかな。{n}{n}{wait}{scroll}　少なくとも、一人でこういうとこに{scroll}　来るようなタチでもないし。{scroll}{scroll}{end}	...If it's with you, Chief {NAME}, I wouldn't mind comin' again. || I sure ain't the type to come to a place like this by myself, anyway.
+m07_0155	MESS.MPD	e51e0	mess	736	e026c	{color3}ユカリ{color0}{n}「まだ時間もあるし{n}　どっか寄っていこうぜ。{n}{n}{wait}{scroll}　コーヒーくらいなら{scroll}　おごるからさ。{scroll}{scroll}{end}	We still got time, so let's stop off somewhere. || I'll treat ya to a coffee, at least.
+m07_0156	MESS.MPD	e524c	mess	736	e0270	{color3}ユカリ{color0}{n}「じゃあ、あたいは{n}　そろそろ帰るからさ。{n}　また、会社でな。{end}	Well, I'm gonna get goin'. See ya at work.
+m07_0157	MESS.MPD	e5298	mess	736	e0274	{color3}ユカリ{color0}{n}「お待ちどうさま～{n}　ほら、早く行こうぜ。{n}{end}	Thanks for waitin'! C'mon, let's get a move on.
+m07_0158	MESS.MPD	e52d2	mess	736	e0278	{color3}ユカリ{color0}{n}「{NAME}班長、ここだよ。{n}　どうだった、今日の仕事は？{n}　悪いな、あたいは休みなのに。{end}	Over here, Chief {NAME}. How was work today? Sorry, here I am with the day off.
+m07_0159	MESS.MPD	e5332	mess	736	e027c	{color3}ユカリ{color0}{n}「まさか、今年の初泳ぎが{n}　{NAME}班長と一緒とはね。{n}{end}	Never figured my first swim of the year would be with you, Chief {NAME}.
+m07_0160	MESS.MPD	e5372	mess	736	e0280	{color3}ユカリ{color0}{n}「{NAME}班長も好きだね～。{n}　この前も来たばっかりだぜ？{n}{end}	You sure love this place, Chief {NAME}. We were just here, y'know?
+m07_0161	MESS.MPD	e53b6	mess	736	e0284	{color3}ユカリ{color0}{n}「しっかしまあ……{n}{n}{n}{wait}{scroll}　あちぃ……💧{scroll}　何でこんなに暑いんだよ……{scroll}{scroll}{end}	Man, oh man... || It's hot...💧 Why's it gotta be this hot...
+m07_0162	MESS.MPD	e5410	mess	736	e0288	そりゃまあ、夏なんだし…{n}だったら、泳いでくれば？{n}これくらいで何言ってんだ！{n}{keep}	Well, yeah, it is summer... / Then why not go for a swim? / This is nothing! Quit whining!
+m07_0163	MESS.MPD	e5462	mess	736	e028c	{color3}ユカリ{color0}{n}「また、なんてことを……{n}{n}{n}{wait}{scroll}　そう言うこと聞くと{scroll}　さらに暑く感じる……{scroll}{scroll}{end}	Now why'd ya have to go and say that... || Hearin' it just makes me feel even hotter...
+m07_0164	MESS.MPD	e54c2	mess	736	e0290	{color3}ユカリ{color0}{n}「……{n}{n}{n}{wait}{scroll}　…♪{scroll}　そりゃそうだ。{scroll}{scroll}{n}{wait}{scroll}　んじゃ、行こうぜ。{scroll}　まさか、可愛いアイドルを{scroll}　一人で行かせる気か？{scroll}{end}	... || ...♪ Well, duh. || Let's go, then. Ya ain't gonna make a cute idol go in all by herself, are ya?
+m07_0165	MESS.MPD	e554c	mess	736	e0294	{color3}ユカリ{color0}{n}「んなこと言ったって{n}　暑いものは暑いんだもん。{n}　仕方ないだろ？{end}	Say what ya want, hot's hot. Can't help it, can I?
+m07_0166	MESS.MPD	e559c	mess	736	e0298	{color3}ユカリ{color0}{n}「さて、と…まずは軽く一泳ぎ{n}　してきますか。{n}{n}{wait}{scroll}　……？{scroll}　何見てんの？{scroll}{scroll}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　ははぁ、なるほど。{scroll}{scroll}{scroll}{n}{wait}{scroll}　まあ、{NAME}班長も{scroll}　男だしねぇ、無理もないかぁ。{scroll}　いやぁ、あたいって罪な女♪{scroll}{end}	Now then... Guess I'll start with a quick dip. || ...? Whatcha lookin' at? || ... || Ahaaa, I get it. || Well, you're a guy too, Chief {NAME}. Can't really blame ya. Man, I'm one sinful woman♪
+m07_0167	MESS.MPD	e5684	mess	736	e029c	んなワケ無いだろ{n}いや、個人的にはあっちの……{n}バカな事言ってないで、泳いできな{keep}	Yeah, right / Well, I prefer the one over there... / Quit talking nonsense and go swim
+m07_0168	MESS.MPD	e56d6	mess	736	e02a0	{color3}ユカリ{color0}{n}「あ、ヒドイなぁ💧{n}　そんな{n}　あっさり否定しなくても……{end}	Hey, that's cold💧 Ya didn't have to shoot me down that fast...
+m07_0169	MESS.MPD	e571e	mess	736	e02a4	{color3}ユカリ{color0}{n}「あっちの……何だって？{n}{n}{n}{wait}{scroll}　ほら、バカな事言ってないで{scroll}　泳ぐの付き合ってよ。{scroll}{scroll}{end}	The one over where, now? || C'mon, quit talkin' nonsense and come swim with me.
+m07_0170	MESS.MPD	e5786	mess	736	e02a8	{color3}ユカリ{color0}{n}「バ……{n}{n}{n}{wait}{scroll}　ほぉ……そこまで言うか。{scroll}{scroll}{scroll}{n}{wait}{scroll}　覚えてろよ……{scroll}　いつか見返してやるから。{scroll}　{scroll}{end}	Non... || Ohhh... So that's how it is, huh? || Just you wait... I'll make ya eat those words someday.
+m07_0171	MESS.MPD	e57fe	mess	736	e02ac	{color3}ユカリ{color0}{n}「あちゃぁ……{n}　何とかならないのかな{n}　この人込み……これじゃ……{n}{wait}{scroll}　ん？{scroll}{scroll}{scroll}{end}	Yeesh... Can't they do somethin' about this crowd? At this rate... || Hm?
+m07_0172	MESS.MPD	e5862	mess	736	e02b0	{color3}ユカリ{color0}{n}「あ～あ{n}　いくら何でもあんなカッコで{n}　うろついてちゃ……{n}{wait}{scroll}　まあ、念のためだ。{scroll}　今日はもう帰ろうよ。{scroll}{scroll}{n}{wait}{scroll}　マスコミ対策は{scroll}　いくらやってもやり過ぎって{scroll}　ことはないし。{scroll}{end}	Oh, brother. Prowlin' around in a getup like that, of all things... || Well, just to be safe, let's call it a day. || When it comes to dodgin' the press, there ain't no such thing as too careful.
+m07_0173	MESS.MPD	e592a	mess	736	e02b4	{color3}ユカリ{color0}{n}「また来ようぜ、{NAME}班長。{n}　今度は、どっか別の海にも{n}　行ってみたいな{end}	Let's come again, Chief {NAME}. Next time I wanna try some other beach, too.
+m07_0174	MESS.MPD	e597e	mess	736+4a01	e02b8	{color3}ユカリ{color0}{n}「さっすがに疲れたなぁ……{n}{n}{n}{wait}{scroll}　ついでに、お腹も減ったし{scroll}　何か食べにいかない？{scroll}{scroll}{end}	Whew, now I'm beat... || And I'm hungry, too. Wanna go grab somethin' to eat?
+m07_0175	MESS.MPD	e59e6	mess	736	e02bc	{color3}ユカリ{color0}{n}「んじゃ、あたいは帰るわ。{n}　疲れたし。{n}{end}	Well, I'm headin' home. I'm wiped.
+m07_0176	MESS.MPD	e5a1e	mess	736	e02c0	{color3}ユカリ{color0}{n}「な～にをノンビリやってんだか。{n}　早く行こうぜ。{n}　誘ったのは{NAME}班長だぞ？{end}	What're ya dawdlin' for? Let's get goin'. You're the one who asked me out, Chief {NAME}!
+m07_0177	MESS.MPD	e5a78	mess	736	e02c4	{color3}ユカリ{color0}{n}「こんちわっ、待った？{n}{end}	Hey there! Been waitin' long?
+m07_0178	MESS.MPD	e5a9e	mess	736	e02c8	{color3}ユカリ{color0}{n}「夏だったらいくらでも{n}　来たいけど、今の季節に{n}　海とはね……{n}{wait}{scroll}　変わってんだな{scroll}　{NAME}班長って。{scroll}{scroll}{end}	If it was summer I'd come any time, but the beach at this time of year... || You're a real oddball, Chief {NAME}.
+m07_0179	MESS.MPD	e5b16	mess	736	e02cc	{color3}ユカリ{color0}{n}「なあ、この前も来なかった？{n}　ただでさえ季節はずれなのに{n}　こう何度も来たって……{end}	Hey, didn't we just come here? It's already outta season, and comin' over and over ain't gonna...
+m07_0180	MESS.MPD	e5b78	mess	736	e02d0	{color3}ユカリ{color0}{n}「あららぁ…{n}　同じ場所でもエライ違いだな。{n}{n}{wait}{scroll}　シーズンオフだと{scroll}　ここまで人が来ないのか……{scroll}{scroll}{end}	Whoa... Same place, but what a difference. || So this is how empty it gets in the off-season...
+m07_0181	MESS.MPD	e5bee	mess	736	e02d4	普通は、夏しか来ないもんだよ{n}何だか、貸し切りみたいだな……{n}{keep}	People usually only come in summer / It's like we rented the place out...
+m07_0182	MESS.MPD	e5c2e	mess	736	e02d8	普通は、夏しか来ないもんだよ{n}何だか、貸し切りみたいだな……{n}二人だけしか、いないのかな？{keep}	People usually only come in summer / It's like we rented the place out... / Are we the only two here?
+m07_0183	MESS.MPD	e5c8a	mess	736	e02dc	{color3}ユカリ{color0}{n}「……納得。{n}　だから、ここに誘ったんだ……{n}{n}{wait}{scroll}　だって、普通じゃないもんな。{scroll}　{NAME}班長って。{scroll}{scroll}{n}{wait}{scroll}　なんてな。{scroll}　冗談だよ。{scroll}{scroll}{end}	...That explains it. So that's why ya asked me here... || 'Cause you ain't usual, Chief {NAME}. || Heh, just messin' with ya.
+m07_0184	MESS.MPD	e5d22	mess	736	e02e0	{color3}ユカリ{color0}{n}「貸し切り、か……{n}{n}{n}{wait}{scroll}　うん。{scroll}　その感じ、わかる気がする。{scroll}　あたい達しかいないし……{scroll}{end}	Rented it out, huh... || Yeah. I think I know what ya mean. It's just us out here...
+m07_0185	MESS.MPD	e5d90	mess	736	e02e4	{color3}ユカリ{color0}{n}「ん？{n}{end}	Hm?
+m07_0186	MESS.MPD	e5da6	mess	736	e02e8	{color3}ユカリ{color0}{n}「何だよおい！{n}　無茶だぜ、こんなとこに{n}　ワゴンで入ってくるなんて！{end}	Hey, what the heck!? They're nuts, drivin' a van out onto a place like this!
+m07_0187	MESS.MPD	e5dfa	mess	736	e02ec	手伝うぞ{n}誰か呼んできてあげよう{n}どうしてこんな所に車で？{keep}	Let's help them / Let's go get someone for them / Why'd they bring a car out here?
+m07_0188	MESS.MPD	e5e36	mess	736	e02f0	{color3}ユカリ{color0}{n}「わかってるさ！{n}　こういうときのための{n}　GEOだからな。{end}	You bet! This is what G.E.O.'s for!
+m07_0189	MESS.MPD	e5e80	mess	736	e02f4	{color3}ユカリ{color0}{n}「他に誰もいないって。{n}　そんなコトする暇があったら{n}　あたい達が手伝った方が早いぜ。{end}	There ain't nobody else around. If we got time for that, it's faster to help 'em ourselves.
+m07_0190	MESS.MPD	e5ee4	mess	736	e02f8	{color3}ユカリ{color0}{n}「ホントだよ、あんな車じゃ{n}　砂浜なんて走れっこないのに……{n}{n}{wait}{scroll}　とにかく、手伝おうぜ。　{scroll}　そんな、ノンキに見ている{scroll}　場合じゃない。{scroll}{end}	No kiddin'. Like a van like that could ever drive on sand... || Anyway, let's go help. This ain't the time to stand around gawkin'.
+m07_0295	MESS.MPD	e5f80	mess	736	e049c	{color3}ユカリ{color0}{n}「少し、寒いな……{n}　風が冷たい。{n}{end}	Kinda chilly... That wind's cold.
+m07_0296	MESS.MPD	e5fb2	mess	736	e04a0	上着、使う？{n}やっぱり、誘ったのまずかった？{n}{keep}	Want my jacket? / So asking you here was a bad idea?
+m07_0297	MESS.MPD	e5fe2	mess	736	e04a4	{color3}ユカリ{color0}{n}「あ、サンキュ。{n}{n}{n}{wait}{scroll}　でもいいよ。{scroll}　そんなコトしたら{scroll}　{NAME}班長だって寒いだろ？{scroll}{n}{wait}{scroll}　気持ちだけでいいって。{scroll}{scroll}{scroll}{end}	Oh, thanks. || But it's okay. Then you'd be the one freezin', right, Chief {NAME}? || It's the thought that counts.
+m07_0298	MESS.MPD	e606c	mess	736	e04a8	{color3}ユカリ{color0}{n}「気にするなって。{n}　別に、イヤって言ってるワケじゃ{n}　ないんだからさ。{end}	Don't sweat it. It ain't like I'm sayin' I don't like it.
+m07_0191	MESS.MPD	e60c2	mess	736	e02fc	{color3}ユカリ{color0}{n}「あたい、また来たいな……{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　あ💧{scroll}　い、今のは、その……{scroll}　何言ってんだ、あたいは……💧{scroll}　忘れてくれよな、今の💧{end}	I wanna come here again... || ... || ... || ... || Ah💧 Th-That was, uh... What am I sayin'...💧 Forget ya heard that, okay?💧
+m07_0192	MESS.MPD	e616e	mess	736	e0300	{color3}ユカリ{color0}{n}「そろそろ帰る？{n}　それとも、どっか寄ってこうか。{n}　まだ、時間もあるし。{end}	Ready to head home? Or should we stop off somewhere? We still got time.
+m07_0193	MESS.MPD	e61c6	mess	736	e0304	{color3}ユカリ{color0}{n}「帰ろうぜ。{n}　{NAME}班長だって{n}　疲れてるんじゃないの？{n}{wait}{scroll}　ほとんど休み無しなんだからさ。{scroll}　たまには{scroll}　身体を休めた方がいいぜ。{scroll}　じゃな。{end}	Let's head home. Ain't you tired too, Chief {NAME}? || Ya hardly ever get a day off. Ya oughta rest up once in a while. See ya.
+m07_0194	MESS.MPD	e6264	mess	736	e0308	{color3}ユカリ{color0}{n}「ふぅ……何とか助かったか…{n}　しっかしまあ{n}　無茶なコトするもんだぜ💧{end}	Phew... Guess we got 'em outta there... Sheesh, some people do the craziest things💧
+m07_0195	MESS.MPD	e62ba	mess	736	e030c	{color3}ユカリ{color0}{n}「あれ、待ったかな？{n}　ごめんな、ちょっと着替えに{n}　手間取っててさ。{end}	Oh, did I keep ya waitin'? Sorry, took me a while to get changed.
+m07_0196	MESS.MPD	e630e	mess	736	e0310	{color3}ユカリ{color0}{n}「お疲れっ。{n}　大丈夫か？{n}　さっきまで仕事だったんだろ？{end}	Good work today! You okay? You were workin' till just now, right?
+m07_0197	MESS.MPD	e6356	mess	736	e0314	{color3}ユカリ{color0}{n}「たまに来たりしてるんだ、ここ。{n}　けど、誰かと一緒は初めてだな。{n}{end}	I come here every now and then. First time with somebody, though.
+m07_0198	MESS.MPD	e63a8	mess	736	e0318	{color3}ユカリ{color0}{n}「あのさ、あたいもここは{n}　キライじゃないけど……{n}{n}{wait}{scroll}　この前も来たんだぜ{scroll}　もう少し間を空けるとかしたら？{scroll}{scroll}{end}	Listen, it ain't like I don't like it here... || But we just came the other day. How about leavin' a little more time in between?
+m07_0199	MESS.MPD	e642a	mess	736	e031c	{color3}ユカリ{color0}{n}「さすがに、こういうとこには{n}　出動したくないな。{n}{n}{wait}{scroll}　もちろん、何かあったら{scroll}　駆けつけるけどさ{scroll}　そんなこと{scroll}　起こって欲しくないって意味で。{end}	A place like this is one spot I'd hate to get sent out to. || If somethin' happened I'd come runnin', 'course. I just mean I don't want it to ever happen.
+m07_0200	MESS.MPD	e64ce	mess	736	e0320	それは、ここに限らないよ{n}そうだな……{n}大丈夫だよ、きっと{n}{keep}	That goes for any place, though / Yeah... / It'll be fine, I'm sure
+m07_0201	MESS.MPD	e650c	mess	736	e0324	{color3}ユカリ{color0}{n}「あ…そう、だよな。{n}　ごめん、変な言い方しちゃった💧{n}{n}{wait}{scroll}　そうだよな{scroll}　どこでも同じなんだよな。{scroll}{scroll}{end}	Oh... yeah, you're right. Sorry, that came out weird💧 || Yeah. It's the same no matter where it is.
+m07_0202	MESS.MPD	e6584	mess	736	e0328	{color3}ユカリ{color0}{n}「うん……{n}{end}	Yeah...
+m07_0203	MESS.MPD	e659e	mess	736	e032c	{color3}ユカリ{color0}{n}「何を根拠に言ってるんだか💧{n}{n}{n}{wait}{scroll}　でも、{NAME}班長から{scroll}　そう聞くと{scroll}　本当にそんな気がする。{scroll}{end}	And what're ya basin' that on?💧 || But when I hear it from you, Chief {NAME}, I really do feel like it will be.
+m07_0204	MESS.MPD	e660e	mess	736	e0330	{color3}ユカリ{color0}{n}「さて、ここで問題。{n}　こういうとこに来たら{n}　まず楽しむべきものは何？{end}	Okay, pop quiz. When ya come to a place like this, what's the first thing ya gotta enjoy?
+m07_0205	MESS.MPD	e6664	mess	736	e0334	やっぱり、絶叫マシンかな？{n}何だろう？{n}まず最初は軽いものから……{keep}	The scream machines, right? / What could it be? / Start off with something mild...
+m07_0206	MESS.MPD	e66a8	mess	736	e0338	{color3}ユカリ{color0}{n}「正解！{n}　んじゃ、さっそく行こうか？{n}{end}	Bingo! Let's get right to it, then!
+m07_0207	MESS.MPD	e66de	mess	736	e033c	{color3}ユカリ{color0}{n}「あれ？　わかんないの？{n}　仕方ないなぁ……{n}{end}	Huh? Ya don't know? Man, you're hopeless...
+m07_0208	MESS.MPD	e671a	mess	736	e0340	{color3}ユカリ{color0}{n}「ふ……{n}{n}{n}{wait}{scroll}　甘い！{scroll}　最初は絶叫物と相場が{scroll}　決まってるんだって！{scroll}　ほらほら、行くぞ！{end}	Heh... || Wrong! Everybody knows ya start with the scream machines! C'mon, c'mon, let's go!
 m07_0209	MESS.MPD	e6788	mess	736	e0344	……{n}{end}	
-m07_0210	MESS.MPD	e6790	mess	736	e0348	{color3}ユカリ{color0}{n}「悪い、{NAME}班長！{n}　さっき、雑誌の記者に{n}　見つかっちゃった！{n}{wait}{scroll}　変に騒がれるとマズイし{scroll}　今日は帰るよ。{scroll}　じゃっ！{scroll}{end}	
-m07_0211	MESS.MPD	e681a	mess	736	e034c	{color3}ユカリ{color0}{n}「何だよ、まだ終わりじゃないぜ。{n}　1日フルに使って遊ばなきゃ。{n}{n}{wait}{scroll}　子供みたいだけど{scroll}　{NAME}班長と一緒だと{scroll}　楽しいんだよな。{scroll}　ほら、夜はまだこれからだぞ。{end}	
-m07_0212	MESS.MPD	e68ca	mess	736	e0350	{color3}ユカリ{color0}{n}「ん～、遊んだ遊んだ。{n}　さて、帰ろっか。{n}{end}	
-m07_0213	MESS.MPD	e6904	mess	736	e0354	{color3}ユカリ{color0}{n}「さすがに疲れた……{n}　ちょっとハメ外しすぎたか……{n}{n}{wait}{scroll}　んじゃ、あたいこの辺で帰る……{scroll}{scroll}{scroll}{end}	
-m07_0214	MESS.MPD	e6974	mess	736	e0358	{color3}ユカリ{color0}{n}「ほらほら、早くしないと！{n}{end}	
-m07_0215	MESS.MPD	e699e	mess	736	e035c	{color3}ユカリ{color0}{n}「あれ？　{n}　{NAME}班長、早いね。{n}　もしかして、待たせちゃった？{end}	
-m07_0216	MESS.MPD	e69ea	mess	736	e0360	{color3}ユカリ{color0}{n}「映画館か…{n}{n}{n}{wait}{scroll}　もうずいぶん来てないな。{scroll}　久しぶりだよ。{scroll}{scroll}{end}	
-m07_0217	MESS.MPD	e6a3e	mess	736	e0364	{color3}ユカリ{color0}{n}「…{NAME}班長って{n}　映画ファンだったっけ？{n}　この前も映画観にこなかった？{end}	
-m07_0218	MESS.MPD	e6a94	mess	736	e0368	{color3}ユカリ{color0}{n}「ん～、面白かったけど{n}　何だか物足りないなぁ……{n}　あたいは、舞台の方がいいな。{end}	
-m07_0219	MESS.MPD	e6af4	mess	736	e036c	へぇ……舞台とか見に行くんだ{n}生で見られるから？{n}それじゃ、今度見に行こうか？{keep}	
-m07_0220	MESS.MPD	e6b44	mess	736	e0370	{color3}ユカリ{color0}{n}「あ、うん……{n}{n}{n}{wait}{scroll}　あまり、人には言わないように{scroll}　してるけど。{scroll}　あの空気が好きなんだ。{scroll}　一生懸命さが伝わるって言うか…{end}	
-m07_0221	MESS.MPD	e6bd4	mess	736	e0374	{color3}ユカリ{color0}{n}「そう。{n}{n}{n}{wait}{scroll}　その瞬間でしか見れない{scroll}　一瞬の演技に集中しててさ。{scroll}　なんだか、かっこいいんだよね。{scroll}{n}{wait}{scroll}　映画じゃ、何度でも見られる分{scroll}　その辺の感じが薄くて。{scroll}{scroll}{end}	
-m07_0222	MESS.MPD	e6c90	mess	736	e0378	{color3}ユカリ{color0}{n}「気持ちは嬉しいけど{n}　遠慮しておくよ。{n}{n}{wait}{scroll}　あたい、舞台を見に行くときは{scroll}　一人で行く主義なんだ。{scroll}{scroll}{end}	
-m07_0223	MESS.MPD	e6d0a	mess	736	e037c	{color3}ユカリ{color0}{n}「あの立体映写機って{n}　どういう構造なんだろ？{n}{end}	
-m07_0224	MESS.MPD	e6d48	mess	736	e0380	やっぱり気になるんだな{n}さあな。見当も付かないよ{n}中に人が入ってたりして…{n}{keep}	
-m07_0225	MESS.MPD	e6d96	mess	736	e0384	{color3}ユカリ{color0}{n}「まあね。{n}　初めてあれを見たときから{n}　考えてるけど、まだわかんない。{n}{wait}{scroll}　メーカーもその辺は完全に{scroll}　外に漏れないようにしてるし。{scroll}　でも、いつか解析してみせるさ。{scroll}{end}	
-m07_0226	MESS.MPD	e6e50	mess	736	e0388	{color3}ユカリ{color0}{n}「だろうね……{n}{n}{n}{wait}{scroll}　あ、別にバカにしてるわけ{scroll}　じゃないよ。{scroll}　あたいもサッパリだもん💧{scroll}{end}	
-m07_0227	MESS.MPD	e6ebe	mess	736	e038c	{color3}ユカリ{color0}{n}「こら…あたいは真面目に{n}　考えてるんだぜ。{n}　変な事言わないでくれよ。{end}	
-m07_0228	MESS.MPD	e6f14	mess	736	e0390	{color3}ユカリ{color0}{n}「あ、{NAME}班長。{n}　あそこ……{n}{end}	
-m07_0229	MESS.MPD	e6f40	mess	736	e0394	{color3}ユカリ{color0}{n}「まだ気づかれてないよな……{n}　まあ、暗いから気づかれは{n}　しないだろうけど。{n}{wait}{scroll}　逃げるより{scroll}　ここにいた方が安全かもな。{scroll}{scroll}{end}	
-m07_0230	MESS.MPD	e6fd0	mess	736	e0398	{color3}ユカリ{color0}{n}「{NAME}班長と一緒なら{n}　また、来てみたいよ。{n}{n}{wait}{scroll}　……？{scroll}{scroll}{scroll}{n}{wait}{scroll}　何だよ、変な顔して。{scroll}　あたいがこういう事言うと{scroll}　そんなに意外？{scroll}{end}	
-m07_0231	MESS.MPD	e706a	mess	736	e039c	{color3}ユカリ{color0}{n}「まだ時間あるしなぁ……{n}　何か食べに行こうか？{n}{end}	
-m07_0232	MESS.MPD	e70aa	mess	736	e03a0	{color3}ユカリ{color0}{n}「そろそろ帰るよ。{n}　ちょっと、用事があるんでね。{n}　それじゃあ。{end}	
-m07_0233	MESS.MPD	e70fa	mess	736	e03a4	{color3}ユカリ{color0}{n}「あれ、{NAME}班長も{n}　今から出るの？{n}{n}{wait}{scroll}　じゃあ、ちょうどよかったな。{scroll}　行こうぜ。{scroll}{scroll}{end}	
-m07_0234	MESS.MPD	e7162	mess	736	e03a8	{color3}ユカリ{color0}{n}「遅刻厳禁、だぜ？{n}{n}{n}{wait}{scroll}　けどまあ、仕方ないか。{scroll}　今まで仕事してたんだし。{scroll}　なかったことにしておくよ。{scroll}{end}	
-m07_0235	MESS.MPD	e71e0	mess	736	e03ac	{color3}ユカリ{color0}{n}「あたい、この船に乗ったの{n}　初めてだよ……{n}{end}	
-m07_0236	MESS.MPD	e721c	mess	736	e03b0	{color3}ユカリ{color0}{n}「なあ、またこれに乗るのか？{n}　この前も乗ったのに。{n}{n}{wait}{scroll}　どうせなら{scroll}　もっと違うとこに行こうぜ。{scroll}　ほらほら、早く。{scroll}{end}	
-m07_0237	MESS.MPD	e72a6	mess	736	e03b4	{color3}ユカリ{color0}{n}「どうせなら{n}　こういう普通の乗り物も{n}　作ってみたいなぁ……{end}	
-m07_0238	MESS.MPD	e72f2	mess	736	e03b8	だったら、ヤベに弟子入りする？{n}本当にやってみたら？{n}何だか、楽しそうだな{keep}	
-m07_0239	MESS.MPD	e733e	mess	736	e03bc	{color3}ユカリ{color0}{n}「それは無理っぽいな。{n}　シバさんだけで{n}　手一杯だって言ってたもん。{end}	
-m07_0240	MESS.MPD	e7392	mess	736	e03c0	{color3}ユカリ{color0}{n}「そうしたいけど……{n}{n}{n}{wait}{scroll}　それより{scroll}　今は{NAME}班長達と{scroll}　アイドル班やってる方が{scroll}　面白いよ。{end}	
-m07_0241	MESS.MPD	e7402	mess	736	e03c4	{color3}ユカリ{color0}{n}「うん。きっと……{n}{n}{n}{wait}{scroll}　GEOが落ち着いたら{scroll}　一緒にやってみようか？{scroll}{scroll}{end}	
-m07_0242	MESS.MPD	e7460	mess	736	e03c8	{color3}ユカリ{color0}{n}「なあ、GEOは海上活動とか{n}　しないのかな？{n}{end}	
-m07_0243	MESS.MPD	e749e	mess	736	e03cc	まずは機材が必要だよ。{n}難しいと思うよ。ロボも使えないし{n}将来的には、考えてみたいな{keep}	
-m07_0244	MESS.MPD	e74f4	mess	736	e03d0	{color3}ユカリ{color0}{n}「あはは…そりゃそうだ。{n}{n}{n}{wait}{scroll}　それじゃあ{scroll}　あたいが何か考えてやるよ。{scroll}{scroll}{end}	
-m07_0245	MESS.MPD	e7552	mess	736	e03d4	{color3}ユカリ{color0}{n}「そっかぁ……{n}　そうだよなぁ、今は設計上{n}　防水効果は期待できないし…{n}{wait}{scroll}　いっそのこと、海専用の新型を{scroll}　もう一機作ってみるってのは……{scroll}　ダメだよな、やっぱり。{scroll}{end}	
-m07_0246	MESS.MPD	e760a	mess	736	e03d8	{color3}ユカリ{color0}{n}「そうなれば、今よりもっと{n}　活動範囲が広がるし{n}　助けられる人も増えるよな。{n}{wait}{scroll}　ホント、いつか実現すると{scroll}　いいな。{scroll}{scroll}{end}	
-m07_0247	MESS.MPD	e7696	mess	736	e03dc	{color3}ユカリ{color0}{n}「帰りに、何か食べてく？{n}　誘ってくれた代わりに{n}　今回はあたいがおごるよ。{end}	
-m07_0248	MESS.MPD	e76f0	mess	736	e03e0	{color3}ユカリ{color0}{n}「楽しかったよ。{n}　いや、ホントに。{n}{n}{wait}{scroll}　また誘ってくれよな{scroll}　{NAME}班長。{scroll}{scroll}{end}	
-m07_0249	MESS.MPD	e774e	mess	736	e03e4	{color3}ユカリ{color0}{n}「さてと、帰るかな。{n}　またな、{NAME}班長。{n}{end}	
-m07_0250	MESS.MPD	e7786	mess	736	e03e8	{color3}ユカリ{color0}{n}「早く行こうぜ。{n}　{NAME}班長。{n}{end}	
-m07_0251	MESS.MPD	e77b2	mess	736	e03ec	{color3}ユカリ{color0}{n}「こんちわっ、{NAME}班長。{n}{end}	
-m07_0252	MESS.MPD	e77d8	mess	736	e03f0	{color3}ユカリ{color0}{n}「そう言えば、{NAME}班長と{n}　ここに来るのは初めてなんだ……{n}{end}	
-m07_0253	MESS.MPD	e7820	mess	736	e03f4	{color3}ユカリ{color0}{n}「あのさ、何で同じとこに{n}　二度も続けて来ようと思うワケ？{end}	
-m07_0254	MESS.MPD	e7868	mess	736	e03f8	{color3}ユカリ{color0}{n}「結構良い造りだよな。{n}　この室内プール。{n}{n}{wait}{scroll}　ウチもこれくらいの設備{scroll}　作れないの？{scroll}{scroll}{end}	
-m07_0255	MESS.MPD	e78d4	mess	736	e03fc	土地がないよ。{n}そんな予算、どこから出すんだ？{n}面白そうだな、社長に言ってみるか{n}{keep}	
-m07_0256	MESS.MPD	e7928	mess	736	e0400	{color3}ユカリ{color0}{n}「土地、って……{n}{n}{n}{wait}{scroll}　そいつはまた{scroll}　ずいぶん現実的な問題だな……💧{scroll}{scroll}{end}	
-m07_0257	MESS.MPD	e7984	mess	736	e0404	{color3}ユカリ{color0}{n}「……けっこう、厳しいんだ。{n}　ウチって💧{n}{n}{wait}{scroll}　そうだよなぁ……{scroll}　本社のノルマだって{scroll}　あるんだし。{scroll}{end}	
-m07_0258	MESS.MPD	e79fe	mess	736	e0408	{color3}ユカリ{color0}{n}「ホントに実現したら{n}　きっとみんな喜ぶな。{n}　少なくとも、あたいは嬉しいし。{end}	
-m07_0259	MESS.MPD	e7a5a	mess	736	e040c	{color3}ユカリ{color0}{n}「そうだ、どっちが早いか{n}　競争しないか？{n}　泳げないってことはないだろ？{end}	
-m07_0260	MESS.MPD	e7ab2	mess	736	e0410	実は、カナヅチ……{n}勝てるとでも思ってるのか？{n}{keep}	
-m07_0261	MESS.MPD	e7ae4	mess	736	e0414	{color3}ユカリ{color0}{n}「はぁ？　まさか、冗談だろ？{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　あちゃぁ…知らなくていいこと{scroll}　知っちゃったよ……{scroll}{scroll}{n}{wait}{scroll}　仕方ない。{scroll}　競争はやめて、泳ぎの訓練だ。{scroll}　ほら、早く来て。{scroll}{end}	
-m07_0262	MESS.MPD	e7baa	mess	736	e0418	{color3}ユカリ{color0}{n}「へぇ……面白いじゃない。{n}　あたいだって負けないよ！{n}{end}	
-m07_0263	MESS.MPD	e7bf0	mess	736	e041c	{color3}ユカリ{color0}{n}「さて、久しぶりにタイムでも{n}　計ってみるかな……{n}{end}	
-m07_0264	MESS.MPD	e7c32	mess	736	e0420	{color3}女性{color0}{n}「あ……{n}{end}	
-m07_0265	MESS.MPD	e7c48	mess	736	e0424	{color3}ユカリ{color0}{n}「ん？{n}{n}{n}{wait}{scroll}　げっ……{scroll}(な、何でマスコミが……){scroll}{scroll}{end}	
-m07_0266	MESS.MPD	e7c90	mess	736	e0428	{color3}女性{color0}{n}「あら、あなたはGEOの……{n}{end}	
-m07_0267	MESS.MPD	e7cba	mess	736	e042c	{color3}ユカリ{color0}{n}「人違いです。{n}{end}	
-m07_0268	MESS.MPD	e7cd8	mess	736	e0430	{color3}女性{color0}{n}「そんなハズないわ。{n}　記者の目は確かよ？{n}{end}	
-m07_0269	MESS.MPD	e7d10	mess	736	e0434	{color3}ユカリ{color0}{n}「人違いです。{n}　それじゃ、あた……私{n}　着替えますので、失礼……{end}	
-m07_0270	MESS.MPD	e7d60	mess	736	e0438	{color3}女性{color0}{n}「？　何か変よね？{n}{end}	
-m07_0271	MESS.MPD	e7d80	mess	736	e043c	{color3}ユカリ{color0}{n}(ごめん、{NAME}班長。{n}　あとで埋め合わせするからな……{n}{n}{wait}{scroll}　とりあえず、今はここを出よう。{scroll}{scroll}{scroll}{end}	
-m07_0272	MESS.MPD	e7df0	mess	736	e0440	{color3}ユカリ{color0}{n}「ふぅ……いい運動になった。{n}　よかったら、また誘ってよ。{n}{end}	
-m07_0273	MESS.MPD	e7e3a	mess	736	e0444	{color3}ユカリ{color0}{n}「楽しかったよ、{NAME}班長。{n}{n}{n}{wait}{scroll}　あたい、ちょっと用があるから{scroll}　帰るけど{scroll}　よかったらまた誘ってよ。{scroll}　じゃあな。{end}	
-m07_0274	MESS.MPD	e7ebe	mess	736	e0448	{color3}ユカリ{color0}{n}「楽しかったけど……{n}　そればっかじゃマズイよな{n}　やっぱり。{n}{wait}{scroll}　また、明日から頑張らないと。{scroll}{scroll}{scroll}{end}	
-m07_0275	MESS.MPD	e7f34	mess	736	e044c	{color3}ユカリ{color0}{n}「ごめん、待った？{n}　ヤベさんに捕まっちゃってさ。{n}　あの人話が長いから。{end}	
-m07_0276	MESS.MPD	e7f8c	mess	736	e0450	{color3}ユカリ{color0}{n}「{NAME}班長、大丈夫か？{n}　仕事しすぎじゃないの？{n}{end}	
-m07_0277	MESS.MPD	e7fca	mess	736	e0454	{color3}ユカリ{color0}{n}「はぁ……よくもまあ{n}　これだけ咲かせたもんだ……{n}{end}	
-m07_0278	MESS.MPD	e800c	mess	736	e0458	{color3}ユカリ{color0}{n}「この前もここじゃなかったか？{n}　二人で来たのって……{n}{end}	
-m07_0279	MESS.MPD	e8052	mess	736	e045c	{color3}ユカリ{color0}{n}「これだけ育てようと思ったら{n}　相当手間がかかるんだろうな……{n}{end}	
-m07_0280	MESS.MPD	e80a0	mess	736	e0460	好きじゃないと、出来ないね{n}案外、機械だけで管理してるとか…{n}{keep}	
-m07_0281	MESS.MPD	e80e0	mess	736	e0464	{color3}ユカリ{color0}{n}「うん。そう思うよ。{n}{n}{n}{wait}{scroll}　けどさ、それって{scroll}　どこかGEOに似てないかな？{scroll}{scroll}{end}	
-m07_0282	MESS.MPD	e8142	mess	736	e0468	{color3}ユカリ{color0}{n}「それはないと思う。{n}{n}{n}{wait}{scroll}　ここには、機械がやると{scroll}　絶対に出てくる精密さが{scroll}　ない。{scroll}{n}{wait}{scroll}　ちょっと悔しいけど、機械には{scroll}　まだ人間の感性みたいなものを{scroll}　再現する力はないよ。{scroll}{end}	
-m07_0283	MESS.MPD	e820a	mess	736	e046c	{color3}ユカリ{color0}{n}「花か……{n}　あたいの部屋には花なんて{n}　どこにもないな。{end}	
-m07_0284	MESS.MPD	e8252	mess	736	e0470	別に、気にしなくてもいいんじゃ…{n}ユカリは、どんな花が好き？{n}だったら、何か置いてみたら？{keep}	
-m07_0285	MESS.MPD	e82ae	mess	736	e0474	{color3}ユカリ{color0}{n}「別に、ないからどうこうって{n}　ワケじゃないよ。{n}　ちょっと、思っただけだって。{end}	
-m07_0286	MESS.MPD	e830c	mess	736	e0478	{color3}ユカリ{color0}{n}「好きな花……{n}{n}{n}{wait}{scroll}　ひまわり、かな？{scroll}　いつも上向いて胸張ってる{scroll}　みたいに見えるだろ？{scroll}{n}{wait}{scroll}　自信持って生きてるみたいで{scroll}　カッコイイじゃん。{scroll}{scroll}{end}	
-m07_0287	MESS.MPD	e83b6	mess	736	e047c	{color3}ユカリ{color0}{n}「いや、いいよ。{n}{n}{n}{wait}{scroll}　別に、欲しいとか思っている{scroll}　ワケじゃないんだ。{scroll}　ちょっと思っただけ。{scroll}{end}	
-m07_0288	MESS.MPD	e842a	mess	736	e0480	{color3}ユカリ{color0}{n}(花か……{n}　あたいも少しは……){n}{n}{wait}{scroll}　……ん？{scroll}　ああ、ごめん。{scroll}　うん。そろそろ帰ろう。{scroll}{end}	
-m07_0289	MESS.MPD	e849a	mess	736	e0484	{color3}ユカリ{color0}{n}「そろそろ、帰ろうか？{n}{n}{n}{wait}{scroll}　なあ、時間があったら{scroll}　食事でもどうかな？{scroll}{scroll}{end}	
-m07_0290	MESS.MPD	e84f8	mess	736	e0488	{color3}ユカリ{color0}{n}「んじゃ、あたいはこの辺で{n}　また会社で……{n}{end}	
-m07_0291	MESS.MPD	e8534	mess	736	e048c	　　～地球防衛隊　廊下～{n}{end}	
-m07_0292	MESS.MPD	e8550	mess	736	e0490	　　～カリヨンドーム～{n}{end}	
-m07_0293	MESS.MPD	e856a	mess	736	e0494	　　　～遊覧船　船内～{n}{end}	
-m07_0294	MESS.MPD	e8584	mess	736	e0498	　　　～デパート内～{n}{end}	
-m07_0400	MESS.MPD	e859c	mess	736	e0640	{color3}クミコ{color0}{n}「これで、今日の分は終わりだね。{n}　お疲れ様ぁ～{n}{end}	
-m07_0401	MESS.MPD	e85dc	mess	736	e0644	これから、どこか行かない？{n}お疲れさま{n}{keep}	
-m07_0402	MESS.MPD	e8606	mess	736	e0648	{color3}クミコ{color0}{n}「いいけど……長いよ？{n}　わたしと行くと。{n}{end}	
-m07_0403	MESS.MPD	e8640	mess	736	e064c	{color3}クミコ{color0}{n}「今から行くの？{n}{end}	
-m07_0404	MESS.MPD	e8660	mess	736	e0650	{color3}クミコ{color0}{n}「うん、わかった。{n}　じゃあ、玄関で待っててよ。{n}{end}	
-m07_0405	MESS.MPD	e86a0	mess	736	e0654	{color3}クミコ{color0}{n}「うん。{n}　それじゃ、着替えてくるよ。{n}{end}	
-m07_0406	MESS.MPD	e86d6	mess	736	e0658	{color3}クミコ{color0}{n}「港って……遊覧船？{n}{n}{n}{wait}{scroll}　まあ、{NAME}さんが{scroll}　誘ってくれたんだし……{scroll}{scroll}{n}{wait}{scroll}　それじゃ、すぐ着替えてくるよ。{scroll}{scroll}{scroll}{end}	
-m07_0407	MESS.MPD	e875c	mess	736	e065c	{color3}クミコ{color0}{n}「何言ってんだか……{n}　こんな時期に海なんて{n}　普通行かないって。{n}{wait}{scroll}　わたし、暇じゃないんだ。{scroll}　それじゃあ、お先に。{scroll}{scroll}{end}	
-m07_0408	MESS.MPD	e87e8	mess	736	e0660	{color3}クミコ{color0}{n}「いいね。{n}　うん、行くよ。{n}{end}	
-m07_0409	MESS.MPD	e8814	mess	736	e0664	{color3}クミコ{color0}{n}「プール？{n}{n}{n}{wait}{scroll}　わたし、泳げないんだけど💧{scroll}{scroll}{scroll}{n}{wait}{scroll}　でもいいか、この暑さだし。{scroll}　行こうよ。{scroll}{scroll}{end}	
-m07_0410	MESS.MPD	e888c	mess	736	e0668	{color3}クミコ{color0}{n}「いいよ。{n}　それじゃあ、着替えてくるから{n}　外で待っててよ。{end}	
-m07_0411	MESS.MPD	e88d8	mess	736	e066c	{color3}クミコ{color0}{n}「今から行くの？{n}　わかった。{n}　じゃあ、玄関でね。{end}	
-m07_0412	MESS.MPD	e891a	mess	736	e0670	{color3}クミコ{color0}{n}「ごめ～ん💧{n}　今日これから行くとこがあるの。{n}　また今度誘って。{end}	
-m07_0413	MESS.MPD	e896a	mess	736	e0674	{color3}クミコ{color0}{n}「え？{n}　今から？{n}{n}{wait}{scroll}　わたし、これから友達と{scroll}　会う約束があるの。{scroll}　それじゃ、急ぐから。{scroll}{end}	
-m07_0414	MESS.MPD	e89da	mess	736	e0678	{color3}クミコ{color0}{n}「誘ってくれるのは{n}　嬉しいけど……{n}{n}{wait}{scroll}　ごめんね{scroll}　今日は疲れちゃったから…{scroll}{scroll}{end}	
-m07_0415	MESS.MPD	e8a3e	mess	736	e067c	{color3}クミコ{color0}{n}「ごっめーん{n}　遅くなっちゃった！{n}　ほら、急いで急いで！{end}	
-m07_0416	MESS.MPD	e8a86	mess	736	e0680	{color3}クミコ{color0}{n}「あ、{NAME}さん。{n}　こっちこっち。{n}{end}	
-m07_0417	MESS.MPD	e8ab6	mess	736	e0684	{color3}クミコ{color0}{n}「初めてだから知らないかも{n}　知れないけどさ{n}　わたし買い物すると長いからね。{end}	
-m07_0418	MESS.MPD	e8b12	mess	736	e0688	{color3}クミコ{color0}{n}「いくら何でもさ…{n}　二回続けて女の子誘うような{n}　場所でもないでしょ？{end}	
-m07_0419	MESS.MPD	e8b68	mess	736	e068c	{color3}クミコ{color0}{n}「さてと、まずは服だよね。{n}　で、小物関係を{n}　一通り流したら喫茶店。{n}{wait}{scroll}　休憩したら{scroll}　デパート内の穴場を{scroll}　全部まわるでしょ……{scroll}{end}	
-m07_0420	MESS.MPD	e8bfe	mess	736	e0690	勘弁してくれ……{n}仕方ない、付き合うか……{n}一カ所にしておけって{n}{keep}	
-m07_0421	MESS.MPD	e8c42	mess	736	e0694	{color3}クミコ{color0}{n}「はぁ？{n}　何情けないこと言ってんの？{n}　わたしはこれが当たり前なの。{end}	
-m07_0422	MESS.MPD	e8c96	mess	736	e0698	{color3}クミコ{color0}{n}「ちょっとちょっと{n}　仕方ない、ってのは何よ？{n}{n}{wait}{scroll}　それじゃあ{scroll}　わたしがわがまま言って{scroll}　付き合わせてるみたいじゃない！{scroll}{end}	
-m07_0423	MESS.MPD	e8d24	mess	736	e069c	{color3}クミコ{color0}{n}「う～ん……{n}{n}{n}{wait}{scroll}　それもそうね。{scroll}　たまには一カ所に絞って{scroll}　ゆっくり見てみるのも良いかも。{scroll}{end}	
-m07_0424	MESS.MPD	e8d96	mess	736	e06a0	{color3}クミコ{color0}{n}「ねぇ、せっかくだから{n}　一緒に選んでよ。{n}{n}{wait}{scroll}　そろそろ、新しい服が{scroll}　欲しくって。{scroll}{scroll}{end}	
-m07_0425	MESS.MPD	e8e00	mess	736	e06a4	いいけど、あまり期待しないでよ？{n}一着くらいなら、おごるよ{n}だって、女の子の服だろ？{n}{keep}	
-m07_0426	MESS.MPD	e8e58	mess	736	e06a8	{color3}クミコ{color0}{n}「大丈夫だって。{n}　{NAME}さん、そんなに{n}　センス悪くないよ。{end}	
-m07_0427	MESS.MPD	e8ea0	mess	736	e06ac	{color3}クミコ{color0}{n}「ホント⁉{n}{n}{n}{wait}{scroll}　…あ、でもいいよ。{scroll}　せっかくバイトしてるんだもん。{scroll}　自分で買うよ。{scroll}{n}{wait}{scroll}　でも、ありがと。{scroll}{scroll}{scroll}{end}	
-m07_0428	MESS.MPD	e8f2a	mess	736	e06b0	{color3}クミコ{color0}{n}「当たり前じゃない、そんなの。{n}{n}{n}{wait}{scroll}　それに、仮にもアイドル班の{scroll}　班長でしょ？{scroll}　そんな事言ってて{scroll}　どうするのよ。{end}	
-m07_0429	MESS.MPD	e8fb2	mess	736	e06b4	{color3}クミコ{color0}{n}「あ……マズイ。{n}{end}	
-m07_0430	MESS.MPD	e8fd2	mess	736	e06b8	{color3}クミコ{color0}{n}「あの人、有名な記者だわ。{n}　とにかくしつこいって評判の。{n}{n}{wait}{scroll}　こんなとこ見られたら{scroll}　どんな記事出されるか……{scroll}　{NAME}さん、ここで{scroll}　別々に帰ろう。じゃあね。{end}	
-m07_0431	MESS.MPD	e9082	mess	736	e06bc	{color3}クミコ{color0}{n}「すっかり{n}　遅くなっちゃったなぁ……{n}{end}	
-m07_0432	MESS.MPD	e90b8	mess	736	e06c0	{color3}クミコ{color0}{n}「ねえ{n}　ウチまで送ってもらっても{n}　いいかな？{n}{wait}{scroll}　ほら、遅くなっても{scroll}　{NAME}班長と一緒なら{scroll}　怒られないだろうし。{scroll}　ね、お願いっ！{end}	
-m07_0433	MESS.MPD	e914e	mess	736	e06c4	{color3}クミコ{color0}{n}「そろそろ帰らないと。{n}　一応、わたしにも門限があるし。{n}{n}{wait}{scroll}　それじゃあね。{scroll}　良かったらまた誘ってよ。{scroll}{scroll}{end}	
-m07_0434	MESS.MPD	e91cc	mess	736	e06c8	{color3}クミコ{color0}{n}「もう、わたし帰らなきゃ。{n}　ウチ門限破るとうるさいのよ。{n}　じゃあね。{end}	
-m07_0435	MESS.MPD	e9222	mess	736	e06cc	{color3}クミコ{color0}{n}「あ、来たね。{n}　じゃ、行こう。{n}{end}	
-m07_0436	MESS.MPD	e9252	mess	736	e06d0	{color3}クミコ{color0}{n}「ごめん、待った？{n}　待ち合わせ場所間違えちゃった{n}　みたいで……{end}	
-m07_0437	MESS.MPD	e92a2	mess	736	e06d4	{color3}クミコ{color0}{n}「初めてだよ、ここに来たの。{n}{n}{n}{wait}{scroll}　と言っても、{NAME}さんに{scroll}　誘われなかったら{scroll}　ずっと来なかったと思うけど。{scroll}{end}	
-m07_0438	MESS.MPD	e9322	mess	736	e06d8	{color3}クミコ{color0}{n}「ねえ、この前もここに来たのよ？{n}　ここ何もないし{n}　何回来ても同じじゃない？{end}	
-m07_0439	MESS.MPD	e937e	mess	736	e06dc	{color3}クミコ{color0}{n}「はぁ……{n}{end}	
-m07_0440	MESS.MPD	e9398	mess	736	e06e0	{color3}クミコ{color0}{n}「な～んにもないとこだね。{n}　木ばっかり。{n}{end}	
-m07_0441	MESS.MPD	e93d2	mess	736	e06e4	こういう所は、キライ？{n}そりゃ、自然公園ってくらいだし…{n}何もないってことはないだろ？{n}{keep}	
-m07_0442	MESS.MPD	e942c	mess	736	e06e8	{color3}クミコ{color0}{n}「キライって言うか……{n}{n}{n}{wait}{scroll}　こう変化のない景色ばかりじゃ{scroll}　飽きない？{scroll}{scroll}{end}	
-m07_0443	MESS.MPD	e948a	mess	736	e06ec	{color3}クミコ{color0}{n}「こういうとこって{n}　絶対に一人じゃ来ないわね。{n}{n}{wait}{scroll}　誰かと一緒なら話もできるけど{scroll}　一人でボーッと歩くなんて{scroll}　想像もできないわ。{scroll}{end}	
-m07_0444	MESS.MPD	e9522	mess	736	e06f0	{color3}クミコ{color0}{n}「え～💧{n}　だって……{n}{end}	
-m07_0445	MESS.MPD	e9548	mess	736	e06f4	{color3}クミコ{color0}{n}「右見ても……{n}{end}	
-m07_0446	MESS.MPD	e9566	mess	736	e06f8	{color3}クミコ{color0}{n}「左見ても……{n}{end}	
-m07_0447	MESS.MPD	e9584	mess	736	e06fc	{color3}クミコ{color0}{n}「木しかないじゃない💧{n}{end}	
-m07_0448	MESS.MPD	e95aa	mess	736	e0700	{color3}クミコ{color0}{n}「ねえ、もしかして{n}　ここに来てする事って……{n}{n}{wait}{scroll}　ただ、こうやって歩くだけ？{scroll}{scroll}{scroll}{end}	
-m07_0449	MESS.MPD	e9610	mess	736	e0704	そうだけど？{n}他に何かしたいことでもあるの？{n}結構好きなんだけどね、こういうの{n}{keep}	
-m07_0450	MESS.MPD	e9662	mess	736	e0708	{color3}クミコ{color0}{n}「…ダメだわ、わたしパス……{n}　そんなの退屈すぎる……{n}{n}{wait}{scroll}　悪いけど{scroll}　わたし帰らせてもらうわ。{scroll}　それじゃあね。{scroll}{end}	
-m07_0451	MESS.MPD	e96e8	mess	736	e070c	{color3}クミコ{color0}{n}「そうしたいけど……{n}　ここで何が出来るかって{n}　考えると、何もないのよね。{end}	
-m07_0452	MESS.MPD	e9742	mess	736	e0710	{color3}クミコ{color0}{n}「そうなの？{n}　まあ、そう言われると{n}　何も言えないけど……{end}	
-m07_0453	MESS.MPD	e978c	mess	736	e0714	{color3}クミコ{color0}{n}「あ、あの…{n}　気を悪くしないで{n}　欲しいんだけど……{n}{wait}{scroll}　今度はもうちょっと{scroll}　賑やかなところの方が{scroll}　いいかな……なんて。{scroll}{n}{wait}{scroll}　こういう所って{scroll}　どうも落ちつかなくって💧{scroll}{scroll}{end}	
-m07_0454	MESS.MPD	e9852	mess	736	e0718	{color3}クミコ{color0}{n}「それじゃあ、わたし帰るよ。{n}　またね……{n}{end}	
-m07_0455	MESS.MPD	e988c	mess	736	e071c	{color3}クミコ{color0}{n}「ほらぁ、早く早く。{n}　急がないと場所取り大変だよ？{n}{end}	
-m07_0456	MESS.MPD	e98d0	mess	736	e0720	{color3}クミコ{color0}{n}「お疲れ。{n}　今日も暑いね。{n}{end}	
-m07_0457	MESS.MPD	e98fc	mess	736	e0724	{color3}クミコ{color0}{n}「アリガトね、誘ってくれて。{n}　今年は初めてなんだ。{n}　海に泳ぎに来たの。{end}	
-m07_0458	MESS.MPD	e9954	mess	736	e0728	{color3}クミコ{color0}{n}「ねえ……{n}　いくら楽しくてもさ{n}　続けて来たら何の意味もないよ。{end}	
-m07_0459	MESS.MPD	e99a4	mess	736	e072c	{color3}クミコ{color0}{n}「あ、あんまり見ないでよね。{n}　恥ずかしいんだから。{n}　ちょっと、子供っぽいし💧{end}	
-m07_0460	MESS.MPD	e9a02	mess	736	e0730	そんなことないよ{n}いいんじゃない？　可愛いよ{n}そう？　じゃあ見ない{n}{keep}	
-m07_0461	MESS.MPD	e9a48	mess	736	e0734	{color3}クミコ{color0}{n}「…お世辞でしょ？{n}　……でも、仕方ないよねぇ💧{n}{n}{wait}{scroll}　これでも努力はしてるんだよ？{scroll}　毎日、牛乳も飲んでるし……{scroll}{scroll}{end}	
-m07_0462	MESS.MPD	e9ace	mess	736	e0738	{color3}クミコ{color0}{n}「……そ、そうかな？{n}{n}{n}{wait}{scroll}　あ、わたし冷たい物でも{scroll}　買ってくるよ。{scroll}　何がいい？{scroll}{end}	
-m07_0463	MESS.MPD	e9b34	mess	736	e073c	{color3}クミコ{color0}{n}「……何だか……{n}{n}{n}{wait}{scroll}　いや、確かにああ言ったけど{scroll}　それはそうなんだけど……{scroll}{scroll}{n}{wait}{scroll}　何だか、悔しいような……{scroll}{scroll}{scroll}{end}	
-m07_0464	MESS.MPD	e9bbe	mess	736	e0740	{color3}クミコ{color0}{n}「あまり長居できないよ？{n}　日焼けはマズイからね。{n}{end}	
-m07_0465	MESS.MPD	e9c00	mess	736	e0744	さすがはアイドルだね{n}健康的でいいと思うけど？{n}{keep}	
-m07_0466	MESS.MPD	e9c32	mess	736	e0748	{color3}クミコ{color0}{n}「そうでしょ、そうでしょ。{n}　やっぱりその辺にも{n}　気を使わないとねぇ。{end}	
-m07_0467	MESS.MPD	e9c88	mess	736	e074c	{color3}クミコ{color0}{n}「そうかなぁ？{n}　わたしはあまり{n}　好きじゃないなぁ……{end}	
-m07_0468	MESS.MPD	e9cce	mess	736	e0750	{color3}クミコ{color0}{n}「飲み物でも買ってくるね。{n}{end}	
+m07_0210	MESS.MPD	e6790	mess	736	e0348	{color3}ユカリ{color0}{n}「悪い、{NAME}班長！{n}　さっき、雑誌の記者に{n}　見つかっちゃった！{n}{wait}{scroll}　変に騒がれるとマズイし{scroll}　今日は帰るよ。{scroll}　じゃっ！{scroll}{end}	Sorry, Chief {NAME}! A magazine reporter spotted me just now! || It'd be bad if they made a fuss, so I'm headin' home for today. See ya!
+m07_0211	MESS.MPD	e681a	mess	736	e034c	{color3}ユカリ{color0}{n}「何だよ、まだ終わりじゃないぜ。{n}　1日フルに使って遊ばなきゃ。{n}{n}{wait}{scroll}　子供みたいだけど{scroll}　{NAME}班長と一緒だと{scroll}　楽しいんだよな。{scroll}　ほら、夜はまだこれからだぞ。{end}	Hey, we ain't done yet! We gotta play the whole day through. || I know it's kinda childish, but I have fun when I'm with you, Chief {NAME}. C'mon, the night's just gettin' started.
+m07_0212	MESS.MPD	e68ca	mess	736	e0350	{color3}ユカリ{color0}{n}「ん～、遊んだ遊んだ。{n}　さて、帰ろっか。{n}{end}	Mmm, that was a blast. Well, shall we head home?
+m07_0213	MESS.MPD	e6904	mess	736	e0354	{color3}ユカリ{color0}{n}「さすがに疲れた……{n}　ちょっとハメ外しすぎたか……{n}{n}{wait}{scroll}　んじゃ、あたいこの辺で帰る……{scroll}{scroll}{scroll}{end}	Okay, now I'm beat... Maybe I went a little too wild... || Well, this is where I head home...
+m07_0214	MESS.MPD	e6974	mess	736	e0358	{color3}ユカリ{color0}{n}「ほらほら、早くしないと！{n}{end}	C'mon, c'mon, hurry it up!
+m07_0215	MESS.MPD	e699e	mess	736	e035c	{color3}ユカリ{color0}{n}「あれ？　{n}　{NAME}班長、早いね。{n}　もしかして、待たせちゃった？{end}	Huh? You're early, Chief {NAME}. Don't tell me I kept ya waitin'?
+m07_0216	MESS.MPD	e69ea	mess	736	e0360	{color3}ユカリ{color0}{n}「映画館か…{n}{n}{n}{wait}{scroll}　もうずいぶん来てないな。{scroll}　久しぶりだよ。{scroll}{scroll}{end}	The movie theater, huh... || I ain't been to one in ages. Been a real long time.
+m07_0217	MESS.MPD	e6a3e	mess	736	e0364	{color3}ユカリ{color0}{n}「…{NAME}班長って{n}　映画ファンだったっけ？{n}　この前も映画観にこなかった？{end}	...Were you always a movie buff, Chief {NAME}? Didn't we just come see one the other day?
+m07_0218	MESS.MPD	e6a94	mess	736	e0368	{color3}ユカリ{color0}{n}「ん～、面白かったけど{n}　何だか物足りないなぁ……{n}　あたいは、舞台の方がいいな。{end}	Mmm, it was good, but somethin' was missin'... I like the stage better.
+m07_0219	MESS.MPD	e6af4	mess	736	e036c	へぇ……舞台とか見に行くんだ{n}生で見られるから？{n}それじゃ、今度見に行こうか？{keep}	Huh... You go to see plays? / Because you get to see it live? / Then want to go see one sometime?
+m07_0220	MESS.MPD	e6b44	mess	736	e0370	{color3}ユカリ{color0}{n}「あ、うん……{n}{n}{n}{wait}{scroll}　あまり、人には言わないように{scroll}　してるけど。{scroll}　あの空気が好きなんだ。{scroll}　一生懸命さが伝わるって言うか…{end}	Oh, uh, yeah... || I try not to tell people about it much. I love the atmosphere. Ya can really feel how hard they're workin', y'know?...
+m07_0221	MESS.MPD	e6bd4	mess	736	e0374	{color3}ユカリ{color0}{n}「そう。{n}{n}{n}{wait}{scroll}　その瞬間でしか見れない{scroll}　一瞬の演技に集中しててさ。{scroll}　なんだか、かっこいいんだよね。{scroll}{n}{wait}{scroll}　映画じゃ、何度でも見られる分{scroll}　その辺の感じが薄くて。{scroll}{scroll}{end}	Yeah. || They put everything into one moment of actin' ya only get to see right then. It's kinda cool, y'know? || Ya can watch a movie over and over, so it don't have as much of that feelin'.
+m07_0222	MESS.MPD	e6c90	mess	736	e0378	{color3}ユカリ{color0}{n}「気持ちは嬉しいけど{n}　遠慮しておくよ。{n}{n}{wait}{scroll}　あたい、舞台を見に行くときは{scroll}　一人で行く主義なんだ。{scroll}{scroll}{end}	I'm glad ya asked, but I'll pass. || When I go see a play, I make it a rule to go by myself.
+m07_0223	MESS.MPD	e6d0a	mess	736	e037c	{color3}ユカリ{color0}{n}「あの立体映写機って{n}　どういう構造なんだろ？{n}{end}	How d'ya think that 3D projector's put together?
+m07_0224	MESS.MPD	e6d48	mess	736	e0380	やっぱり気になるんだな{n}さあな。見当も付かないよ{n}中に人が入ってたりして…{n}{keep}	So it does make you curious / Who knows? I haven't got a clue / Maybe there's a guy inside it...
+m07_0225	MESS.MPD	e6d96	mess	736	e0384	{color3}ユカリ{color0}{n}「まあね。{n}　初めてあれを見たときから{n}　考えてるけど、まだわかんない。{n}{wait}{scroll}　メーカーもその辺は完全に{scroll}　外に漏れないようにしてるし。{scroll}　でも、いつか解析してみせるさ。{scroll}{end}	Yep. I've been thinkin' about it ever since I first saw one, but I still can't figure it out. || The maker's real careful not to let any of that get out, either. But I'm gonna crack it someday, you'll see.
+m07_0226	MESS.MPD	e6e50	mess	736	e0388	{color3}ユカリ{color0}{n}「だろうね……{n}{n}{n}{wait}{scroll}　あ、別にバカにしてるわけ{scroll}　じゃないよ。{scroll}　あたいもサッパリだもん💧{scroll}{end}	Figures... || Oh, I ain't makin' fun of ya or anything. I ain't got a clue either💧
+m07_0227	MESS.MPD	e6ebe	mess	736	e038c	{color3}ユカリ{color0}{n}「こら…あたいは真面目に{n}　考えてるんだぜ。{n}　変な事言わないでくれよ。{end}	Hey... I'm thinkin' about this seriously here. Don't go sayin' weird stuff.
+m07_0228	MESS.MPD	e6f14	mess	736	e0390	{color3}ユカリ{color0}{n}「あ、{NAME}班長。{n}　あそこ……{n}{end}	Ah, Chief {NAME}. Over there...
+m07_0229	MESS.MPD	e6f40	mess	736	e0394	{color3}ユカリ{color0}{n}「まだ気づかれてないよな……{n}　まあ、暗いから気づかれは{n}　しないだろうけど。{n}{wait}{scroll}　逃げるより{scroll}　ここにいた方が安全かもな。{scroll}{scroll}{end}	They ain't noticed us yet... Well, it's dark, so I doubt they will. || Might be safer to stay put than to run.
+m07_0230	MESS.MPD	e6fd0	mess	736	e0398	{color3}ユカリ{color0}{n}「{NAME}班長と一緒なら{n}　また、来てみたいよ。{n}{n}{wait}{scroll}　……？{scroll}{scroll}{scroll}{n}{wait}{scroll}　何だよ、変な顔して。{scroll}　あたいがこういう事言うと{scroll}　そんなに意外？{scroll}{end}	If it's with you, Chief {NAME}, I'd like to come again. || ...? || What's with the funny look? Is it that weird, me sayin' somethin' like that?
+m07_0231	MESS.MPD	e706a	mess	736	e039c	{color3}ユカリ{color0}{n}「まだ時間あるしなぁ……{n}　何か食べに行こうか？{n}{end}	We still got time... Wanna go grab a bite?
+m07_0232	MESS.MPD	e70aa	mess	736	e03a0	{color3}ユカリ{color0}{n}「そろそろ帰るよ。{n}　ちょっと、用事があるんでね。{n}　それじゃあ。{end}	I'm gonna head home. Got a little somethin' to take care of. See ya.
+m07_0233	MESS.MPD	e70fa	mess	736	e03a4	{color3}ユカリ{color0}{n}「あれ、{NAME}班長も{n}　今から出るの？{n}{n}{wait}{scroll}　じゃあ、ちょうどよかったな。{scroll}　行こうぜ。{scroll}{scroll}{end}	Oh, you're just headin' out too, Chief {NAME}? || Perfect timin', then. Let's go.
+m07_0234	MESS.MPD	e7162	mess	736	e03a8	{color3}ユカリ{color0}{n}「遅刻厳禁、だぜ？{n}{n}{n}{wait}{scroll}　けどまあ、仕方ないか。{scroll}　今まで仕事してたんだし。{scroll}　なかったことにしておくよ。{scroll}{end}	No bein' late, remember? || Eh, guess it can't be helped. You were workin' till just now. I'll let it slide.
+m07_0235	MESS.MPD	e71e0	mess	736	e03ac	{color3}ユカリ{color0}{n}「あたい、この船に乗ったの{n}　初めてだよ……{n}{end}	First time I ever been on this boat...
+m07_0236	MESS.MPD	e721c	mess	736	e03b0	{color3}ユカリ{color0}{n}「なあ、またこれに乗るのか？{n}　この前も乗ったのに。{n}{n}{wait}{scroll}　どうせなら{scroll}　もっと違うとこに行こうぜ。{scroll}　ほらほら、早く。{scroll}{end}	Hey, are we ridin' this again? We just did the other day. || If we're goin' out, let's go someplace different. C'mon, hurry up.
+m07_0237	MESS.MPD	e72a6	mess	736	e03b4	{color3}ユカリ{color0}{n}「どうせなら{n}　こういう普通の乗り物も{n}　作ってみたいなぁ……{end}	Y'know, I'd like to try buildin' a regular ride like this, too...
+m07_0238	MESS.MPD	e72f2	mess	736	e03b8	だったら、ヤベに弟子入りする？{n}本当にやってみたら？{n}何だか、楽しそうだな{keep}	Then why not apprentice with Yabe? / Why don't you really give it a try? / Sounds like it'd be fun
+m07_0239	MESS.MPD	e733e	mess	736	e03bc	{color3}ユカリ{color0}{n}「それは無理っぽいな。{n}　シバさんだけで{n}　手一杯だって言ってたもん。{end}	Don't think that'll fly. He told me he's got his hands full with just Shiba-san.
+m07_0240	MESS.MPD	e7392	mess	736	e03c0	{color3}ユカリ{color0}{n}「そうしたいけど……{n}{n}{n}{wait}{scroll}　それより{scroll}　今は{NAME}班長達と{scroll}　アイドル班やってる方が{scroll}　面白いよ。{end}	I'd like to, but... || Right now, bein' in the Idol Squad with you and everybody's more fun, Chief {NAME}.
+m07_0241	MESS.MPD	e7402	mess	736	e03c4	{color3}ユカリ{color0}{n}「うん。きっと……{n}{n}{n}{wait}{scroll}　GEOが落ち着いたら{scroll}　一緒にやってみようか？{scroll}{scroll}{end}	Yeah. I bet it would... || Once things settle down at G.E.O., wanna try it together?
+m07_0242	MESS.MPD	e7460	mess	736	e03c8	{color3}ユカリ{color0}{n}「なあ、GEOは海上活動とか{n}　しないのかな？{n}{end}	Hey, don't G.E.O. ever do any work out at sea?
+m07_0243	MESS.MPD	e749e	mess	736	e03cc	まずは機材が必要だよ。{n}難しいと思うよ。ロボも使えないし{n}将来的には、考えてみたいな{keep}	We'd need the equipment first / Tough. We can't use the robots there / I'd like to look into it someday
+m07_0244	MESS.MPD	e74f4	mess	736	e03d0	{color3}ユカリ{color0}{n}「あはは…そりゃそうだ。{n}{n}{n}{wait}{scroll}　それじゃあ{scroll}　あたいが何か考えてやるよ。{scroll}{scroll}{end}	Ahaha... Well, yeah. || Then I'll come up with somethin' for ya.
+m07_0245	MESS.MPD	e7552	mess	736	e03d4	{color3}ユカリ{color0}{n}「そっかぁ……{n}　そうだよなぁ、今は設計上{n}　防水効果は期待できないし…{n}{wait}{scroll}　いっそのこと、海専用の新型を{scroll}　もう一機作ってみるってのは……{scroll}　ダメだよな、やっぱり。{scroll}{end}	Oh, right... Yeah, the way they're designed now, ya can't count on 'em bein' waterproof... || How about we just build one more, a new model made for the sea... || Nah, guess that's a no-go.
+m07_0246	MESS.MPD	e760a	mess	736	e03d8	{color3}ユカリ{color0}{n}「そうなれば、今よりもっと{n}　活動範囲が広がるし{n}　助けられる人も増えるよな。{n}{wait}{scroll}　ホント、いつか実現すると{scroll}　いいな。{scroll}{scroll}{end}	Then we could cover way more ground than now, and save more people, too. || Man, I hope it really happens someday.
+m07_0247	MESS.MPD	e7696	mess	736	e03dc	{color3}ユカリ{color0}{n}「帰りに、何か食べてく？{n}　誘ってくれた代わりに{n}　今回はあたいがおごるよ。{end}	Wanna eat somethin' on the way back? You asked me out, so this time it's my treat.
+m07_0248	MESS.MPD	e76f0	mess	736	e03e0	{color3}ユカリ{color0}{n}「楽しかったよ。{n}　いや、ホントに。{n}{n}{wait}{scroll}　また誘ってくれよな{scroll}　{NAME}班長。{scroll}{scroll}{end}	That was fun. No, I mean it. || Ask me out again, okay, Chief {NAME}?
+m07_0249	MESS.MPD	e774e	mess	736	e03e4	{color3}ユカリ{color0}{n}「さてと、帰るかな。{n}　またな、{NAME}班長。{n}{end}	Welp, time to head home. See ya, Chief {NAME}.
+m07_0250	MESS.MPD	e7786	mess	736	e03e8	{color3}ユカリ{color0}{n}「早く行こうぜ。{n}　{NAME}班長。{n}{end}	Let's get goin', Chief {NAME}.
+m07_0251	MESS.MPD	e77b2	mess	736	e03ec	{color3}ユカリ{color0}{n}「こんちわっ、{NAME}班長。{n}{end}	Hey there, Chief {NAME}.
+m07_0252	MESS.MPD	e77d8	mess	736	e03f0	{color3}ユカリ{color0}{n}「そう言えば、{NAME}班長と{n}　ここに来るのは初めてなんだ……{n}{end}	Come to think of it, this is my first time here with you, Chief {NAME}...
+m07_0253	MESS.MPD	e7820	mess	736	e03f4	{color3}ユカリ{color0}{n}「あのさ、何で同じとこに{n}　二度も続けて来ようと思うワケ？{end}	Lemme ask ya somethin'. Why would ya wanna come to the same place twice in a row?
+m07_0254	MESS.MPD	e7868	mess	736	e03f8	{color3}ユカリ{color0}{n}「結構良い造りだよな。{n}　この室内プール。{n}{n}{wait}{scroll}　ウチもこれくらいの設備{scroll}　作れないの？{scroll}{scroll}{end}	It's built pretty nice, this indoor pool. || Can't we make somethin' like this at our place?
+m07_0255	MESS.MPD	e78d4	mess	736	e03fc	土地がないよ。{n}そんな予算、どこから出すんだ？{n}面白そうだな、社長に言ってみるか{n}{keep}	We don't have the land / Where would we get that budget? / Sounds fun. I'll ask the president
+m07_0256	MESS.MPD	e7928	mess	736	e0400	{color3}ユカリ{color0}{n}「土地、って……{n}{n}{n}{wait}{scroll}　そいつはまた{scroll}　ずいぶん現実的な問題だな……💧{scroll}{scroll}{end}	The land... || Now there's a real down-to-earth problem...💧
+m07_0257	MESS.MPD	e7984	mess	736	e0404	{color3}ユカリ{color0}{n}「……けっこう、厳しいんだ。{n}　ウチって💧{n}{n}{wait}{scroll}　そうだよなぁ……{scroll}　本社のノルマだって{scroll}　あるんだし。{scroll}{end}	...So we're pretty hard up, huh?💧 || Yeah, figures... We got that quota from Head Office and all.
+m07_0258	MESS.MPD	e79fe	mess	736	e0408	{color3}ユカリ{color0}{n}「ホントに実現したら{n}　きっとみんな喜ぶな。{n}　少なくとも、あたいは嬉しいし。{end}	If it really happened, I bet everybody'd be happy. I know I would.
+m07_0259	MESS.MPD	e7a5a	mess	736	e040c	{color3}ユカリ{color0}{n}「そうだ、どっちが早いか{n}　競争しないか？{n}　泳げないってことはないだろ？{end}	Hey, wanna race and see who's faster? Ya can swim, can't ya?
+m07_0260	MESS.MPD	e7ab2	mess	736	e0410	実は、カナヅチ……{n}勝てるとでも思ってるのか？{n}{keep}	Actually, I sink like a rock... / You really think you can beat me?
+m07_0261	MESS.MPD	e7ae4	mess	736	e0414	{color3}ユカリ{color0}{n}「はぁ？　まさか、冗談だろ？{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　あちゃぁ…知らなくていいこと{scroll}　知っちゃったよ……{scroll}{scroll}{n}{wait}{scroll}　仕方ない。{scroll}　競争はやめて、泳ぎの訓練だ。{scroll}　ほら、早く来て。{scroll}{end}	Huh? C'mon, you're kiddin', right? || ... || Yikes... That's somethin' I coulda gone without knowin'... || Oh well. Forget the race, it's time for swimmin' lessons. C'mon, get over here.
+m07_0262	MESS.MPD	e7baa	mess	736	e0418	{color3}ユカリ{color0}{n}「へぇ……面白いじゃない。{n}　あたいだって負けないよ！{n}{end}	Ohhh... Now we're talkin'. I ain't gonna lose either!
+m07_0263	MESS.MPD	e7bf0	mess	736	e041c	{color3}ユカリ{color0}{n}「さて、久しぶりにタイムでも{n}　計ってみるかな……{n}{end}	All right, maybe I'll time myself for once...
+m07_0264	MESS.MPD	e7c32	mess	736	e0420	{color3}女性{color0}{n}「あ……{n}{end}	Oh...
+m07_0265	MESS.MPD	e7c48	mess	736	e0424	{color3}ユカリ{color0}{n}「ん？{n}{n}{n}{wait}{scroll}　げっ……{scroll}(な、何でマスコミが……){scroll}{scroll}{end}	Hm? || Urk... (Wh-What's the press doin' here...?)
+m07_0266	MESS.MPD	e7c90	mess	736	e0428	{color3}女性{color0}{n}「あら、あなたはGEOの……{n}{end}	Why, you're that girl from G.E.O....
+m07_0267	MESS.MPD	e7cba	mess	736	e042c	{color3}ユカリ{color0}{n}「人違いです。{n}{end}	You have the wrong person.
+m07_0268	MESS.MPD	e7cd8	mess	736	e0430	{color3}女性{color0}{n}「そんなハズないわ。{n}　記者の目は確かよ？{n}{end}	I most certainly do not. A reporter's eyes don't lie, you know.
+m07_0269	MESS.MPD	e7d10	mess	736	e0434	{color3}ユカリ{color0}{n}「人違いです。{n}　それじゃ、あた……私{n}　着替えますので、失礼……{end}	You have the wrong person. Now, I ain't... I am going to get changed, so excuse me...
+m07_0270	MESS.MPD	e7d60	mess	736	e0438	{color3}女性{color0}{n}「？　何か変よね？{n}{end}	Hm? Something's fishy here.
+m07_0271	MESS.MPD	e7d80	mess	736	e043c	{color3}ユカリ{color0}{n}(ごめん、{NAME}班長。{n}　あとで埋め合わせするからな……{n}{n}{wait}{scroll}　とりあえず、今はここを出よう。{scroll}{scroll}{scroll}{end}	(Sorry, Chief {NAME}. I'll make it up to ya later... || Let's just get outta here for now.)
+m07_0272	MESS.MPD	e7df0	mess	736	e0440	{color3}ユカリ{color0}{n}「ふぅ……いい運動になった。{n}　よかったら、また誘ってよ。{n}{end}	Phew... That was a good workout. Ask me out again if ya feel like it.
+m07_0273	MESS.MPD	e7e3a	mess	736	e0444	{color3}ユカリ{color0}{n}「楽しかったよ、{NAME}班長。{n}{n}{n}{wait}{scroll}　あたい、ちょっと用があるから{scroll}　帰るけど{scroll}　よかったらまた誘ってよ。{scroll}　じゃあな。{end}	That was fun, Chief {NAME}. || I got a little somethin' to do, so I'm headin' home, but ask me out again if ya feel like it. See ya.
+m07_0274	MESS.MPD	e7ebe	mess	736	e0448	{color3}ユカリ{color0}{n}「楽しかったけど……{n}　そればっかじゃマズイよな{n}　やっぱり。{n}{wait}{scroll}　また、明日から頑張らないと。{scroll}{scroll}{scroll}{end}	That was fun, but... I guess it can't all be fun and games. || Gotta get back to workin' hard tomorrow.
+m07_0275	MESS.MPD	e7f34	mess	736	e044c	{color3}ユカリ{color0}{n}「ごめん、待った？{n}　ヤベさんに捕まっちゃってさ。{n}　あの人話が長いから。{end}	Sorry, been waitin' long? Yabe-san got a hold of me. That guy can talk your ear off.
+m07_0276	MESS.MPD	e7f8c	mess	736	e0450	{color3}ユカリ{color0}{n}「{NAME}班長、大丈夫か？{n}　仕事しすぎじゃないの？{n}{end}	Chief {NAME}, you okay? Ain't ya workin' too much?
+m07_0277	MESS.MPD	e7fca	mess	736	e0454	{color3}ユカリ{color0}{n}「はぁ……よくもまあ{n}　これだけ咲かせたもんだ……{n}{end}	Whoa... They sure went and got a whole lotta flowers to bloom...
+m07_0278	MESS.MPD	e800c	mess	736	e0458	{color3}ユカリ{color0}{n}「この前もここじゃなかったか？{n}　二人で来たのって……{n}{end}	Wasn't it here the other day, too? When the two of us went out...
+m07_0279	MESS.MPD	e8052	mess	736	e045c	{color3}ユカリ{color0}{n}「これだけ育てようと思ったら{n}　相当手間がかかるんだろうな……{n}{end}	Growin' this many's gotta take a heck of a lotta work...
+m07_0280	MESS.MPD	e80a0	mess	736	e0460	好きじゃないと、出来ないね{n}案外、機械だけで管理してるとか…{n}{keep}	You couldn't do it without loving it / Maybe machines manage it all...
+m07_0281	MESS.MPD	e80e0	mess	736	e0464	{color3}ユカリ{color0}{n}「うん。そう思うよ。{n}{n}{n}{wait}{scroll}　けどさ、それって{scroll}　どこかGEOに似てないかな？{scroll}{scroll}{end}	Yeah. I think so too. || But hey, don't that kinda remind ya of G.E.O.?
+m07_0282	MESS.MPD	e8142	mess	736	e0468	{color3}ユカリ{color0}{n}「それはないと思う。{n}{n}{n}{wait}{scroll}　ここには、機械がやると{scroll}　絶対に出てくる精密さが{scroll}　ない。{scroll}{n}{wait}{scroll}　ちょっと悔しいけど、機械には{scroll}　まだ人間の感性みたいなものを{scroll}　再現する力はないよ。{scroll}{end}	I don't think so. || Machines always leave a kind of precision behind, and there ain't any of that here. || Kinda bugs me to say it, but machines still can't recreate that human touch.
+m07_0283	MESS.MPD	e820a	mess	736	e046c	{color3}ユカリ{color0}{n}「花か……{n}　あたいの部屋には花なんて{n}　どこにもないな。{end}	Flowers, huh... I ain't got a single one in my room.
+m07_0284	MESS.MPD	e8252	mess	736	e0470	別に、気にしなくてもいいんじゃ…{n}ユカリは、どんな花が好き？{n}だったら、何か置いてみたら？{keep}	I wouldn't worry about it... / What flowers do you like, Yukari? / Then why not put some in there?
+m07_0285	MESS.MPD	e82ae	mess	736	e0474	{color3}ユカリ{color0}{n}「別に、ないからどうこうって{n}　ワケじゃないよ。{n}　ちょっと、思っただけだって。{end}	It ain't like it's a big deal that I don't. It just crossed my mind, is all.
+m07_0286	MESS.MPD	e830c	mess	736	e0478	{color3}ユカリ{color0}{n}「好きな花……{n}{n}{n}{wait}{scroll}　ひまわり、かな？{scroll}　いつも上向いて胸張ってる{scroll}　みたいに見えるだろ？{scroll}{n}{wait}{scroll}　自信持って生きてるみたいで{scroll}　カッコイイじゃん。{scroll}{scroll}{end}	Flowers I like... || Sunflowers, maybe? Don't they look like they're always facin' up with their chests stuck out? || Like they're livin' with confidence. That's cool, y'know?
+m07_0287	MESS.MPD	e83b6	mess	736	e047c	{color3}ユカリ{color0}{n}「いや、いいよ。{n}{n}{n}{wait}{scroll}　別に、欲しいとか思っている{scroll}　ワケじゃないんだ。{scroll}　ちょっと思っただけ。{scroll}{end}	Nah, it's fine. || It ain't like I want any or nothin'. It was just a thought.
+m07_0288	MESS.MPD	e842a	mess	736	e0480	{color3}ユカリ{color0}{n}(花か……{n}　あたいも少しは……){n}{n}{wait}{scroll}　……ん？{scroll}　ああ、ごめん。{scroll}　うん。そろそろ帰ろう。{scroll}{end}	(Flowers, huh... Maybe I oughta be a little more...) || ...Hm? Oh, sorry. Yeah. Let's head home.
+m07_0289	MESS.MPD	e849a	mess	736	e0484	{color3}ユカリ{color0}{n}「そろそろ、帰ろうか？{n}{n}{n}{wait}{scroll}　なあ、時間があったら{scroll}　食事でもどうかな？{scroll}{scroll}{end}	Ready to head home? || Hey, if ya got time, how about dinner?
+m07_0290	MESS.MPD	e84f8	mess	736	e0488	{color3}ユカリ{color0}{n}「んじゃ、あたいはこの辺で{n}　また会社で……{n}{end}	Well, this is where I head off. See ya at work...
+m07_0291	MESS.MPD	e8534	mess	736	e048c	　　～地球防衛隊　廊下～{n}{end}	~ Earth Defenders Hallway ~
+m07_0292	MESS.MPD	e8550	mess	736	e0490	　　～カリヨンドーム～{n}{end}	~ Carillon Dome ~
+m07_0293	MESS.MPD	e856a	mess	736	e0494	　　　～遊覧船　船内～{n}{end}	~ On the Sightseeing Boat ~
+m07_0294	MESS.MPD	e8584	mess	736	e0498	　　　～デパート内～{n}{end}	~ Inside Department Store ~
+m07_0400	MESS.MPD	e859c	mess	736	e0640	{color3}クミコ{color0}{n}「これで、今日の分は終わりだね。{n}　お疲れ様ぁ～{n}{end}	That's it for today, then. Good wooork!
+m07_0401	MESS.MPD	e85dc	mess	736	e0644	これから、どこか行かない？{n}お疲れさま{n}{keep}	Want to go somewhere after this? / Good work today
+m07_0402	MESS.MPD	e8606	mess	736	e0648	{color3}クミコ{color0}{n}「いいけど……長いよ？{n}　わたしと行くと。{n}{end}	Sure, but... it'll take a while, you know? If you go with me.
+m07_0403	MESS.MPD	e8640	mess	736	e064c	{color3}クミコ{color0}{n}「今から行くの？{n}{end}	You want to go now?
+m07_0404	MESS.MPD	e8660	mess	736	e0650	{color3}クミコ{color0}{n}「うん、わかった。{n}　じゃあ、玄関で待っててよ。{n}{end}	Yeah, okay. Wait for me at the entrance, then.
+m07_0405	MESS.MPD	e86a0	mess	736	e0654	{color3}クミコ{color0}{n}「うん。{n}　それじゃ、着替えてくるよ。{n}{end}	Okay. I'll go get changed.
+m07_0406	MESS.MPD	e86d6	mess	736	e0658	{color3}クミコ{color0}{n}「港って……遊覧船？{n}{n}{n}{wait}{scroll}　まあ、{NAME}さんが{scroll}　誘ってくれたんだし……{scroll}{scroll}{n}{wait}{scroll}　それじゃ、すぐ着替えてくるよ。{scroll}{scroll}{scroll}{end}	The harbor... You mean the sightseeing boat? || Well, you did ask me and all, {NAME}-san... || Okay, I'll go get changed real quick.
+m07_0407	MESS.MPD	e875c	mess	736	e065c	{color3}クミコ{color0}{n}「何言ってんだか……{n}　こんな時期に海なんて{n}　普通行かないって。{n}{wait}{scroll}　わたし、暇じゃないんだ。{scroll}　それじゃあ、お先に。{scroll}{scroll}{end}	What are you even talking about? Nobody goes to the beach at this time of year. || I'm a busy girl, you know. Bye, I'm out of here.
+m07_0408	MESS.MPD	e87e8	mess	736	e0660	{color3}クミコ{color0}{n}「いいね。{n}　うん、行くよ。{n}{end}	Ooh, nice. Yeah, I'll go.
+m07_0409	MESS.MPD	e8814	mess	736	e0664	{color3}クミコ{color0}{n}「プール？{n}{n}{n}{wait}{scroll}　わたし、泳げないんだけど💧{scroll}{scroll}{scroll}{n}{wait}{scroll}　でもいいか、この暑さだし。{scroll}　行こうよ。{scroll}{scroll}{end}	The pool? || But I can't swim💧 || Oh, whatever, it's so hot out. Let's go.
+m07_0410	MESS.MPD	e888c	mess	736	e0668	{color3}クミコ{color0}{n}「いいよ。{n}　それじゃあ、着替えてくるから{n}　外で待っててよ。{end}	Okay. I'll go get changed, so wait for me outside.
+m07_0411	MESS.MPD	e88d8	mess	736	e066c	{color3}クミコ{color0}{n}「今から行くの？{n}　わかった。{n}　じゃあ、玄関でね。{end}	You want to go now? Got it. See you at the entrance, then.
+m07_0412	MESS.MPD	e891a	mess	736	e0670	{color3}クミコ{color0}{n}「ごめ～ん💧{n}　今日これから行くとこがあるの。{n}　また今度誘って。{end}	Sorryyy💧 I've got somewhere to be today. Ask me again next time.
+m07_0413	MESS.MPD	e896a	mess	736	e0674	{color3}クミコ{color0}{n}「え？{n}　今から？{n}{n}{wait}{scroll}　わたし、これから友達と{scroll}　会う約束があるの。{scroll}　それじゃ、急ぐから。{scroll}{end}	Huh? Right now? || I've got plans to meet a friend after this. I'm in a hurry, so bye!
+m07_0414	MESS.MPD	e89da	mess	736	e0678	{color3}クミコ{color0}{n}「誘ってくれるのは{n}　嬉しいけど……{n}{n}{wait}{scroll}　ごめんね{scroll}　今日は疲れちゃったから…{scroll}{scroll}{end}	I'm happy you asked, but... || Sorry. I'm just too tired today...
+m07_0415	MESS.MPD	e8a3e	mess	736	e067c	{color3}クミコ{color0}{n}「ごっめーん{n}　遅くなっちゃった！{n}　ほら、急いで急いで！{end}	Sorryyy, I'm so late! Come on, hurry, hurry!
+m07_0416	MESS.MPD	e8a86	mess	736	e0680	{color3}クミコ{color0}{n}「あ、{NAME}さん。{n}　こっちこっち。{n}{end}	Oh, {NAME}-san. Over here, over here!
+m07_0417	MESS.MPD	e8ab6	mess	736	e0684	{color3}クミコ{color0}{n}「初めてだから知らないかも{n}　知れないけどさ{n}　わたし買い物すると長いからね。{end}	It's your first time, so maybe you don't know this, but I take forever when I shop.
+m07_0418	MESS.MPD	e8b12	mess	736	e0688	{color3}クミコ{color0}{n}「いくら何でもさ…{n}　二回続けて女の子誘うような{n}　場所でもないでしょ？{end}	I mean, seriously... This isn't the kind of place you ask a girl to twice in a row, is it?
+m07_0419	MESS.MPD	e8b68	mess	736	e068c	{color3}クミコ{color0}{n}「さてと、まずは服だよね。{n}　で、小物関係を{n}　一通り流したら喫茶店。{n}{wait}{scroll}　休憩したら{scroll}　デパート内の穴場を{scroll}　全部まわるでしょ……{scroll}{end}	Okay, clothes first. Then we do all the accessories, and then a cafe. || After a break, we hit every single hidden gem in the department store...
+m07_0420	MESS.MPD	e8bfe	mess	736	e0690	勘弁してくれ……{n}仕方ない、付き合うか……{n}一カ所にしておけって{n}{keep}	Give me a break... / Guess I'm stuck tagging along... / Just stick to one place, will you?
+m07_0421	MESS.MPD	e8c42	mess	736	e0694	{color3}クミコ{color0}{n}「はぁ？{n}　何情けないこと言ってんの？{n}　わたしはこれが当たり前なの。{end}	Huh? Quit being such a wimp. This is totally normal for me.
+m07_0422	MESS.MPD	e8c96	mess	736	e0698	{color3}クミコ{color0}{n}「ちょっとちょっと{n}　仕方ない、ってのは何よ？{n}{n}{wait}{scroll}　それじゃあ{scroll}　わたしがわがまま言って{scroll}　付き合わせてるみたいじゃない！{scroll}{end}	Hey, hey, what do you mean, "stuck"? || You're making it sound like I'm being selfish and dragging you around!
+m07_0423	MESS.MPD	e8d24	mess	736	e069c	{color3}クミコ{color0}{n}「う～ん……{n}{n}{n}{wait}{scroll}　それもそうね。{scroll}　たまには一カ所に絞って{scroll}　ゆっくり見てみるのも良いかも。{scroll}{end}	Hmmm... || Good point. Maybe it'd be nice to pick just one place and take our time for once.
+m07_0424	MESS.MPD	e8d96	mess	736	e06a0	{color3}クミコ{color0}{n}「ねぇ、せっかくだから{n}　一緒に選んでよ。{n}{n}{wait}{scroll}　そろそろ、新しい服が{scroll}　欲しくって。{scroll}{scroll}{end}	Hey, since you're here, help me pick something out. || I've been wanting some new clothes.
+m07_0425	MESS.MPD	e8e00	mess	736	e06a4	いいけど、あまり期待しないでよ？{n}一着くらいなら、おごるよ{n}だって、女の子の服だろ？{n}{keep}	Sure, but don't expect too much / I'll treat you, if it's just one / But they're girls' clothes, right?
+m07_0426	MESS.MPD	e8e58	mess	736	e06a8	{color3}クミコ{color0}{n}「大丈夫だって。{n}　{NAME}さん、そんなに{n}　センス悪くないよ。{end}	You'll be fine. Your taste isn't that bad, {NAME}-san.
+m07_0427	MESS.MPD	e8ea0	mess	736	e06ac	{color3}クミコ{color0}{n}「ホント⁉{n}{n}{n}{wait}{scroll}　…あ、でもいいよ。{scroll}　せっかくバイトしてるんだもん。{scroll}　自分で買うよ。{scroll}{n}{wait}{scroll}　でも、ありがと。{scroll}{scroll}{scroll}{end}	Really!? || ...Oh, but that's okay. I've got this job and all. I'll buy it myself. || But thanks.
+m07_0428	MESS.MPD	e8f2a	mess	736	e06b0	{color3}クミコ{color0}{n}「当たり前じゃない、そんなの。{n}{n}{n}{wait}{scroll}　それに、仮にもアイドル班の{scroll}　班長でしょ？{scroll}　そんな事言ってて{scroll}　どうするのよ。{end}	Well, duh! || And you're supposed to be the Chief of the Idol Squad, aren't you? How are you going to manage, talking like that?
+m07_0429	MESS.MPD	e8fb2	mess	736	e06b4	{color3}クミコ{color0}{n}「あ……マズイ。{n}{end}	Oh... This is bad.
+m07_0430	MESS.MPD	e8fd2	mess	736	e06b8	{color3}クミコ{color0}{n}「あの人、有名な記者だわ。{n}　とにかくしつこいって評判の。{n}{n}{wait}{scroll}　こんなとこ見られたら{scroll}　どんな記事出されるか……{scroll}　{NAME}さん、ここで{scroll}　別々に帰ろう。じゃあね。{end}	That's a famous reporter. The kind everybody says never, ever gives up. || If we get caught like this, who knows what they'll write... {NAME}-san, let's split up here and go home. Bye!
+m07_0431	MESS.MPD	e9082	mess	736	e06bc	{color3}クミコ{color0}{n}「すっかり{n}　遅くなっちゃったなぁ……{n}{end}	Wow, it got really late...
+m07_0432	MESS.MPD	e90b8	mess	736	e06c0	{color3}クミコ{color0}{n}「ねえ{n}　ウチまで送ってもらっても{n}　いいかな？{n}{wait}{scroll}　ほら、遅くなっても{scroll}　{NAME}班長と一緒なら{scroll}　怒られないだろうし。{scroll}　ね、お願いっ！{end}	Hey, could you walk me home? || See, even if I'm late, they won't get mad if I'm with you, Chief {NAME}. Come on, pleeease!
+m07_0433	MESS.MPD	e914e	mess	736	e06c4	{color3}クミコ{color0}{n}「そろそろ帰らないと。{n}　一応、わたしにも門限があるし。{n}{n}{wait}{scroll}　それじゃあね。{scroll}　良かったらまた誘ってよ。{scroll}{scroll}{end}	I've got to get home. Even I have a curfew, you know. || Okay, bye. Ask me out again if you want.
+m07_0434	MESS.MPD	e91cc	mess	736	e06c8	{color3}クミコ{color0}{n}「もう、わたし帰らなきゃ。{n}　ウチ門限破るとうるさいのよ。{n}　じゃあね。{end}	I've got to go home now. My parents get so naggy if I break curfew. Bye!
+m07_0435	MESS.MPD	e9222	mess	736	e06cc	{color3}クミコ{color0}{n}「あ、来たね。{n}　じゃ、行こう。{n}{end}	Oh, you made it. Okay, let's go.
+m07_0436	MESS.MPD	e9252	mess	736	e06d0	{color3}クミコ{color0}{n}「ごめん、待った？{n}　待ち合わせ場所間違えちゃった{n}　みたいで……{end}	Sorry, did you wait long? I think I got our meeting place mixed up...
+m07_0437	MESS.MPD	e92a2	mess	736	e06d4	{color3}クミコ{color0}{n}「初めてだよ、ここに来たの。{n}{n}{n}{wait}{scroll}　と言っても、{NAME}さんに{scroll}　誘われなかったら{scroll}　ずっと来なかったと思うけど。{scroll}{end}	This is my first time here. || Then again, if you hadn't asked me, {NAME}-san, I probably never would've come.
+m07_0438	MESS.MPD	e9322	mess	736	e06d8	{color3}クミコ{color0}{n}「ねえ、この前もここに来たのよ？{n}　ここ何もないし{n}　何回来ても同じじゃない？{end}	Hey, we came here last time too, you know? There's nothing here. Isn't it the same no matter how many times you come?
+m07_0439	MESS.MPD	e937e	mess	736	e06dc	{color3}クミコ{color0}{n}「はぁ……{n}{end}	Haaah...
+m07_0440	MESS.MPD	e9398	mess	736	e06e0	{color3}クミコ{color0}{n}「な～んにもないとこだね。{n}　木ばっかり。{n}{end}	There's nothiiing here. Just a bunch of trees.
+m07_0441	MESS.MPD	e93d2	mess	736	e06e4	こういう所は、キライ？{n}そりゃ、自然公園ってくらいだし…{n}何もないってことはないだろ？{n}{keep}	You don't like places like this? / Well, it is called a nature park... / There's not nothing here, is there?
+m07_0442	MESS.MPD	e942c	mess	736	e06e8	{color3}クミコ{color0}{n}「キライって言うか……{n}{n}{n}{wait}{scroll}　こう変化のない景色ばかりじゃ{scroll}　飽きない？{scroll}{scroll}{end}	It's not that I don't like it... || But don't you get bored when the view never changes?
+m07_0443	MESS.MPD	e948a	mess	736	e06ec	{color3}クミコ{color0}{n}「こういうとこって{n}　絶対に一人じゃ来ないわね。{n}{n}{wait}{scroll}　誰かと一緒なら話もできるけど{scroll}　一人でボーッと歩くなんて{scroll}　想像もできないわ。{scroll}{end}	I'd never, ever come to a place like this alone. || With somebody else, at least you can talk. But spacing out and walking around all by yourself? I can't even imagine it.
+m07_0444	MESS.MPD	e9522	mess	736	e06f0	{color3}クミコ{color0}{n}「え～💧{n}　だって……{n}{end}	Awww💧 But...
+m07_0445	MESS.MPD	e9548	mess	736	e06f4	{color3}クミコ{color0}{n}「右見ても……{n}{end}	You look right...
+m07_0446	MESS.MPD	e9566	mess	736	e06f8	{color3}クミコ{color0}{n}「左見ても……{n}{end}	You look left...
+m07_0447	MESS.MPD	e9584	mess	736	e06fc	{color3}クミコ{color0}{n}「木しかないじゃない💧{n}{end}	And it's nothing but trees💧
+m07_0448	MESS.MPD	e95aa	mess	736	e0700	{color3}クミコ{color0}{n}「ねえ、もしかして{n}　ここに来てする事って……{n}{n}{wait}{scroll}　ただ、こうやって歩くだけ？{scroll}{scroll}{scroll}{end}	Hey, don't tell me that what you do here is... || just walk around like this?
+m07_0449	MESS.MPD	e9610	mess	736	e0704	そうだけど？{n}他に何かしたいことでもあるの？{n}結構好きなんだけどね、こういうの{n}{keep}	Yeah, why? / Something else you'd rather do? / I actually like this kind of thing
+m07_0450	MESS.MPD	e9662	mess	736	e0708	{color3}クミコ{color0}{n}「…ダメだわ、わたしパス……{n}　そんなの退屈すぎる……{n}{n}{wait}{scroll}　悪いけど{scroll}　わたし帰らせてもらうわ。{scroll}　それじゃあね。{scroll}{end}	...Nope, can't do it. Count me out... This is way too boring... || Sorry, but I'm going home. Bye.
+m07_0451	MESS.MPD	e96e8	mess	736	e070c	{color3}クミコ{color0}{n}「そうしたいけど……{n}　ここで何が出来るかって{n}　考えると、何もないのよね。{end}	I'd like to, but... When I think about what you can even do here, there's nothing.
+m07_0452	MESS.MPD	e9742	mess	736	e0710	{color3}クミコ{color0}{n}「そうなの？{n}　まあ、そう言われると{n}　何も言えないけど……{end}	You do? Well, if you put it that way, I can't really argue...
+m07_0453	MESS.MPD	e978c	mess	736	e0714	{color3}クミコ{color0}{n}「あ、あの…{n}　気を悪くしないで{n}　欲しいんだけど……{n}{wait}{scroll}　今度はもうちょっと{scroll}　賑やかなところの方が{scroll}　いいかな……なんて。{scroll}{n}{wait}{scroll}　こういう所って{scroll}　どうも落ちつかなくって💧{scroll}{scroll}{end}	U-Um... I don't want you to take this the wrong way, but... || next time, maybe somewhere a little livelier would be better... You know? || I just can't relax in places like this💧
+m07_0454	MESS.MPD	e9852	mess	736	e0718	{color3}クミコ{color0}{n}「それじゃあ、わたし帰るよ。{n}　またね……{n}{end}	Okay, I'm going home. See you...
+m07_0455	MESS.MPD	e988c	mess	736	e071c	{color3}クミコ{color0}{n}「ほらぁ、早く早く。{n}　急がないと場所取り大変だよ？{n}{end}	Come ooon, hurry, hurry! If we don't rush, we'll never get a good spot!
+m07_0456	MESS.MPD	e98d0	mess	736	e0720	{color3}クミコ{color0}{n}「お疲れ。{n}　今日も暑いね。{n}{end}	Hey, good work. Hot again today, huh?
+m07_0457	MESS.MPD	e98fc	mess	736	e0724	{color3}クミコ{color0}{n}「アリガトね、誘ってくれて。{n}　今年は初めてなんだ。{n}　海に泳ぎに来たの。{end}	Thanks for asking me. It's my first time this year. Coming to the beach to swim, I mean.
+m07_0458	MESS.MPD	e9954	mess	736	e0728	{color3}クミコ{color0}{n}「ねえ……{n}　いくら楽しくてもさ{n}　続けて来たら何の意味もないよ。{end}	Hey... No matter how fun it is, there's no point if we come twice in a row.
+m07_0459	MESS.MPD	e99a4	mess	736	e072c	{color3}クミコ{color0}{n}「あ、あんまり見ないでよね。{n}　恥ずかしいんだから。{n}　ちょっと、子供っぽいし💧{end}	D-Don't stare at me so much. It's embarrassing. I look kind of childish, don't I?💧
+m07_0460	MESS.MPD	e9a02	mess	736	e0730	そんなことないよ{n}いいんじゃない？　可愛いよ{n}そう？　じゃあ見ない{n}{keep}	No, you don't / I think it's nice. You look cute / Yeah? Then I won't look
+m07_0461	MESS.MPD	e9a48	mess	736	e0734	{color3}クミコ{color0}{n}「…お世辞でしょ？{n}　……でも、仕方ないよねぇ💧{n}{n}{wait}{scroll}　これでも努力はしてるんだよ？{scroll}　毎日、牛乳も飲んでるし……{scroll}{scroll}{end}	...You're just being nice, aren't you? ...But I guess it can't be helped💧 || I am trying, you know? I even drink milk every day...
+m07_0462	MESS.MPD	e9ace	mess	736	e0738	{color3}クミコ{color0}{n}「……そ、そうかな？{n}{n}{n}{wait}{scroll}　あ、わたし冷たい物でも{scroll}　買ってくるよ。{scroll}　何がいい？{scroll}{end}	...R-Really? || Oh, I'll go buy us something cold. What do you want?
+m07_0463	MESS.MPD	e9b34	mess	736	e073c	{color3}クミコ{color0}{n}「……何だか……{n}{n}{n}{wait}{scroll}　いや、確かにああ言ったけど{scroll}　それはそうなんだけど……{scroll}{scroll}{n}{wait}{scroll}　何だか、悔しいような……{scroll}{scroll}{scroll}{end}	...That's kind of... || I mean, I did say not to, and that's true and all, but... || it still kind of stings...
+m07_0464	MESS.MPD	e9bbe	mess	736	e0740	{color3}クミコ{color0}{n}「あまり長居できないよ？{n}　日焼けはマズイからね。{n}{end}	We can't stay too long, okay? I can't let myself get a tan.
+m07_0465	MESS.MPD	e9c00	mess	736	e0744	さすがはアイドルだね{n}健康的でいいと思うけど？{n}{keep}	Spoken like a true idol / I think a tan looks healthy, though
+m07_0466	MESS.MPD	e9c32	mess	736	e0748	{color3}クミコ{color0}{n}「そうでしょ、そうでしょ。{n}　やっぱりその辺にも{n}　気を使わないとねぇ。{end}	Right? Right? You've got to be careful about that stuff, too.
+m07_0467	MESS.MPD	e9c88	mess	736	e074c	{color3}クミコ{color0}{n}「そうかなぁ？{n}　わたしはあまり{n}　好きじゃないなぁ……{end}	You think so? I don't really like it that much...
+m07_0468	MESS.MPD	e9cce	mess	736	e0750	{color3}クミコ{color0}{n}「飲み物でも買ってくるね。{n}{end}	I'll go buy us something to drink.
 m07_0469	MESS.MPD	e9cf8	mess	736	e0754	……{n}{end}	
 m07_0470	MESS.MPD	e9d00	mess	736	e0758	……{n}{end}	
 m07_0471	MESS.MPD	e9d08	mess	736	e075c	……{n}{end}	
-m07_0472	MESS.MPD	e9d10	mess	736	e0760	{color3}クミコ{color0}{n}「はぁ……やっと帰ってこれた…{n}　もうイヤ、いくら何でも{n}　非常識すぎるわ💧{n}{wait}{scroll}　？　ああ、途中で{scroll}　ファンの子に捕まってたの。{scroll}　全然話やめてくれないんだモン。{scroll}　逃げるワケにもいかないし……{n}{wait}{scroll}　もうダメ{scroll}　何もしたくないわ……{scroll}{scroll}{end}	
-m07_0473	MESS.MPD	e9e0e	mess	736	e0764	{color3}クミコ{color0}{n}「まだ門限まで余裕あるし……{n}　せっかくだから{n}　もう少し付き合ってよ。{n}{wait}{scroll}　せっかく誘ってもらったんだし。{scroll}　いいでしょ？{scroll}{scroll}{end}	
-m07_0474	MESS.MPD	e9e9e	mess	736+4a01	e0768	{color3}クミコ{color0}{n}「んーっ、楽しかったぁ。{n}　ねぇ、わたしお腹空いちゃった。{n}　どこかで食事して帰ろうよ。{end}	
-m07_0475	MESS.MPD	e9f04	mess	736	e076c	{color3}クミコ{color0}{n}「何か……疲れた……{n}　人は多いし、暑いし……{n}{n}{wait}{scroll}　じゃ、わたし帰るね。{scroll}{scroll}{scroll}{end}	
-m07_0476	MESS.MPD	e9f64	mess	736	e0770	{color3}クミコ{color0}{n}「お待たせっ！{n}　ごめんね、待った？{n}{end}	
-m07_0477	MESS.MPD	e9f98	mess	736	e0774	「{NAME}さんっ。{n}{end}	
-m07_0478	MESS.MPD	e9fa8	mess	736	e0778	{color3}クミコ{color0}{n}「お待たせ。{n}　さ、行こっ！{n}{end}	
-m07_0479	MESS.MPD	e9fd4	mess	736	e077c	{color3}クミコ{color0}{n}「ねぇ、初めてだよね？{n}　{NAME}さんと一緒に{n}　来るのって。{end}	
-m07_0480	MESS.MPD	ea01a	mess	736	e0780	{color3}クミコ{color0}{n}「{NAME}さん、もしかして{n}　忘れてる？{n}　この前もここ来たよ？{end}	
-m07_0481	MESS.MPD	ea062	mess	736	e0784	{color3}クミコ{color0}{n}「ほらほら{n}　そんなゆっくり歩いてたら{n}　遊びきれないよ？{end}	
-m07_0482	MESS.MPD	ea0aa	mess	736	e0788	まさか、全部1日でまわる気か⁉{n}まったく、やっぱり子供だな{n}よし、最後まで付き合うよ{n}{keep}	
-m07_0483	MESS.MPD	ea102	mess	736	e078c	{color3}クミコ{color0}{n}「？　何よ、まさか⁉　って。{n}　無理じゃないわ。{n}　わたしの計算なら可能よ。{n}{wait}{scroll}　ほら、急いで急いで。{scroll}　時間がもったいないでしょ。{scroll}{scroll}{end}	
-m07_0484	MESS.MPD	ea19a	mess	736	e0790	{color3}クミコ{color0}{n}「こういうとこに来ると{n}　誰だってこうなるわよ。{n}{n}{wait}{scroll}　あ、勘違いしないでよね。{scroll}　あくまでも子供心を{scroll}　忘れていないだけよ？{scroll}　普段は違うんだからね。{end}	
-m07_0485	MESS.MPD	ea242	mess	736	e0794	{color3}クミコ{color0}{n}「そうこなくっちゃ！{n}　さ、行こ行こっ！{n}{end}	
-m07_0486	MESS.MPD	ea27a	mess	736	e0798	{color3}クミコ{color0}{n}「ねぇねぇ、わたしたちってさ{n}　仲のいいカップルに見えるかな？{n}{end}	
-m07_0487	MESS.MPD	ea2c8	mess	736	e079c	見えるといいけどね{n}兄姉、ってとこかな……{n}{keep}	
-m07_0488	MESS.MPD	ea2f6	mess	736	e07a0	{color3}クミコ{color0}{n}「…うん。{n}　そうだね。{n}{end}	
-m07_0489	MESS.MPD	ea31e	mess	736	e07a4	{color3}クミコ{color0}{n}「え～、そんなことないよ💧{n}　わたし、{NAME}さんのこと{n}　そんな風に見たことないもん。{end}	
-m07_0490	MESS.MPD	ea37e	mess	736	e07a8	{color3}クミコ{color0}{n}「えっと、まずはどこから{n}　いくかな……{n}{n}{wait}{scroll}　……⁉{scroll}{scroll}{scroll}{end}	
-m07_0491	MESS.MPD	ea3ca	mess	736	e07ac	{color3}クミコ{color0}{n}「……ついてないわ、ホント💧{n}　こんなとこで会うなんて。{n}{n}{wait}{scroll}　見つかったらやっかいだし{scroll}　帰ろうよ、ね。{scroll}　また来ればいいんだし。{scroll}{end}	
-m07_0492	MESS.MPD	ea460	mess	736	e07b0	{color3}クミコ{color0}{n}「やっぱり、いいよねぇ。{n}　こういう遊べるとこって。{n}{n}{wait}{scroll}　{NAME}さんと{scroll}　一緒だったからかな？{scroll}　いつもより楽しかったよ♥{scroll}{end}	
-m07_0493	MESS.MPD	ea4ea	mess	736	e07b4	{color3}クミコ{color0}{n}「門限さえなければ{n}　夜までいたいんだけど、{n}{n}{wait}{scroll}　仕方ないね。{scroll}{scroll}{scroll}{n}{wait}{scroll}　ねぇ、せめてウチまで{scroll}　一緒に帰ってくれる？{scroll}{scroll}{end}	
-m07_0494	MESS.MPD	ea578	mess	736	e07b8	{color3}クミコ{color0}{n}「遊び疲れちゃったよ……{n}　ホント。{n}{n}{wait}{scroll}　じゃあ、わたしそろそろ帰るわ。{scroll}　またね。{scroll}{scroll}{end}	
-m07_0495	MESS.MPD	ea5e2	mess	736	e07bc	{color3}クミコ{color0}{n}「あ、ちょうど良かった。{n}　支度できたよ。{n}　行こっ。{end}	
-m07_0496	MESS.MPD	ea626	mess	736	e07c0	{color3}クミコ{color0}{n}「お疲れっ、{NAME}さん。{n}　さっきまで仕事だったんでしょ？{n}　大丈夫？　休まなくて……{end}	
-m07_0497	MESS.MPD	ea686	mess	736	e07c4	{color3}クミコ{color0}{n}「{NAME}さんと映画か……{n}　よくよく考えたら{n}　初めてだね。{end}	
-m07_0498	MESS.MPD	ea6cc	mess	736	e07c8	{color3}クミコ{color0}{n}「まさか{n}　この前も映画見に来たこと{n}　忘れたとか？{n}{wait}{scroll}　しっかりしてよね{scroll}　{NAME}さん。{scroll}{scroll}{end}	
-m07_0499	MESS.MPD	ea736	mess	736	e07cc	{color3}クミコ{color0}{n}「ねぇ、わたし立体映写機の{n}　映像しか見たことないんだけど…{n}{n}{wait}{scroll}　{NAME}さんは{scroll}　スクリーンの方も見たこと{scroll}　あるでしょ？{scroll}{n}{wait}{scroll}　そんなに違うの？{scroll}{scroll}{scroll}{end}	
-m07_0500	MESS.MPD	ea7de	mess	736	e07d0	うん。こんなにハッキリ映らないよ{n}臨場感は、こっちの方が上だね{n}スクリーンの方が好きだなぁ……{n}{keep}	
-m07_0501	MESS.MPD	ea840	mess	736	e07d4	{color3}クミコ{color0}{n}「へぇ……{n}　だったら、こっちになって{n}　正解だったのかな？{end}	
-m07_0502	MESS.MPD	ea88a	mess	736	e07d8	{color3}クミコ{color0}{n}「そうなの？{n}{n}{n}{wait}{scroll}　一回見てみたいな。{scroll}　ねえ、もし見られるとこ{scroll}　見つけたら{scroll}　一緒に行ってくれる？{end}	
-m07_0503	MESS.MPD	ea902	mess	736	e07dc	{color3}クミコ{color0}{n}「……{n}{n}{n}{wait}{scroll}(まず…眠くなってきた……){scroll}{scroll}{scroll}{end}	
-m07_0504	MESS.MPD	ea942	mess	736	e07e0	気付かないフリをしてやるか……{n}一応、起こした方がいいかな{n}一緒に寝ちゃえ{n}{keep}	
-m07_0505	MESS.MPD	ea990	mess	736	e07e4	{color3}クミコ{color0}{n}(……やば…もうダメだ……{n}　ごめんね、{NAME}さん……){n}{end}	
-m07_0506	MESS.MPD	ea9d4	mess	736	e07e8	{color3}クミコ{color0}{n}「…あ、ごめん。つい…{n}　…えへへ……{n}{end}	
+m07_0472	MESS.MPD	e9d10	mess	736	e0760	{color3}クミコ{color0}{n}「はぁ……やっと帰ってこれた…{n}　もうイヤ、いくら何でも{n}　非常識すぎるわ💧{n}{wait}{scroll}　？　ああ、途中で{scroll}　ファンの子に捕まってたの。{scroll}　全然話やめてくれないんだモン。{scroll}　逃げるワケにもいかないし……{n}{wait}{scroll}　もうダメ{scroll}　何もしたくないわ……{scroll}{scroll}{end}	Haaah... I finally made it back... I've had it. Some people have no manners at all💧 || Hm? Oh, some fans caught me on the way. They just would not stop talking. And it's not like I could run away... || I'm done. I don't want to do anything anymore...
+m07_0473	MESS.MPD	e9e0e	mess	736	e0764	{color3}クミコ{color0}{n}「まだ門限まで余裕あるし……{n}　せっかくだから{n}　もう少し付き合ってよ。{n}{wait}{scroll}　せっかく誘ってもらったんだし。{scroll}　いいでしょ？{scroll}{scroll}{end}	There's still plenty of time before my curfew... So stay with me a little longer. || You did ask me out and all. That's okay, right?
+m07_0474	MESS.MPD	e9e9e	mess	736+4a01	e0768	{color3}クミコ{color0}{n}「んーっ、楽しかったぁ。{n}　ねぇ、わたしお腹空いちゃった。{n}　どこかで食事して帰ろうよ。{end}	Mmm, that was fun! Hey, I'm hungry. Let's eat somewhere before we go home.
+m07_0475	MESS.MPD	e9f04	mess	736	e076c	{color3}クミコ{color0}{n}「何か……疲れた……{n}　人は多いし、暑いし……{n}{n}{wait}{scroll}　じゃ、わたし帰るね。{scroll}{scroll}{scroll}{end}	I'm kind of... tired... It's so crowded, and so hot... || Okay, I'm going home.
+m07_0476	MESS.MPD	e9f64	mess	736	e0770	{color3}クミコ{color0}{n}「お待たせっ！{n}　ごめんね、待った？{n}{end}	Thanks for waiting! Sorry, was I long?
+m07_0477	MESS.MPD	e9f98	mess	736	e0774	「{NAME}さんっ。{n}{end}	{NAME}-san!
+m07_0478	MESS.MPD	e9fa8	mess	736	e0778	{color3}クミコ{color0}{n}「お待たせ。{n}　さ、行こっ！{n}{end}	Thanks for waiting. Okay, let's go!
+m07_0479	MESS.MPD	e9fd4	mess	736	e077c	{color3}クミコ{color0}{n}「ねぇ、初めてだよね？{n}　{NAME}さんと一緒に{n}　来るのって。{end}	Hey, it's our first time, isn't it? Coming here together, {NAME}-san.
+m07_0480	MESS.MPD	ea01a	mess	736	e0780	{color3}クミコ{color0}{n}「{NAME}さん、もしかして{n}　忘れてる？{n}　この前もここ来たよ？{end}	{NAME}-san, did you maybe forget? We came here last time too, you know?
+m07_0481	MESS.MPD	ea062	mess	736	e0784	{color3}クミコ{color0}{n}「ほらほら{n}　そんなゆっくり歩いてたら{n}　遊びきれないよ？{end}	Come on, come on! If you walk that slow, we'll never get to do everything!
+m07_0482	MESS.MPD	ea0aa	mess	736	e0788	まさか、全部1日でまわる気か⁉{n}まったく、やっぱり子供だな{n}よし、最後まで付き合うよ{n}{keep}	You want to do it all in one day!? / Yeesh, you really are a kid / Okay, I'm with you to the end
+m07_0483	MESS.MPD	ea102	mess	736	e078c	{color3}クミコ{color0}{n}「？　何よ、まさか⁉　って。{n}　無理じゃないわ。{n}　わたしの計算なら可能よ。{n}{wait}{scroll}　ほら、急いで急いで。{scroll}　時間がもったいないでしょ。{scroll}{scroll}{end}	Hm? What do you mean, "all in one day!?" It's not impossible. By my calculations, we can do it. || Come on, hurry, hurry! You're wasting time!
+m07_0484	MESS.MPD	ea19a	mess	736	e0790	{color3}クミコ{color0}{n}「こういうとこに来ると{n}　誰だってこうなるわよ。{n}{n}{wait}{scroll}　あ、勘違いしないでよね。{scroll}　あくまでも子供心を{scroll}　忘れていないだけよ？{scroll}　普段は違うんだからね。{end}	Everybody gets like this at a place like this! || Oh, and don't get the wrong idea, okay? I just haven't lost my inner child, that's all. I'm not usually like this.
+m07_0485	MESS.MPD	ea242	mess	736	e0794	{color3}クミコ{color0}{n}「そうこなくっちゃ！{n}　さ、行こ行こっ！{n}{end}	Now you're talking! Come on, let's go, let's go!
+m07_0486	MESS.MPD	ea27a	mess	736	e0798	{color3}クミコ{color0}{n}「ねぇねぇ、わたしたちってさ{n}　仲のいいカップルに見えるかな？{n}{end}	Hey, hey, do you think we look like a happy couple?
+m07_0487	MESS.MPD	ea2c8	mess	736	e079c	見えるといいけどね{n}兄姉、ってとこかな……{n}{keep}	I hope we do / More like brother and sister...
+m07_0488	MESS.MPD	ea2f6	mess	736	e07a0	{color3}クミコ{color0}{n}「…うん。{n}　そうだね。{n}{end}	...Yeah. Me too.
+m07_0489	MESS.MPD	ea31e	mess	736	e07a4	{color3}クミコ{color0}{n}「え～、そんなことないよ💧{n}　わたし、{NAME}さんのこと{n}　そんな風に見たことないもん。{end}	Awww, no we don't💧 I've never thought of you that way, {NAME}-san.
+m07_0490	MESS.MPD	ea37e	mess	736	e07a8	{color3}クミコ{color0}{n}「えっと、まずはどこから{n}　いくかな……{n}{n}{wait}{scroll}　……⁉{scroll}{scroll}{scroll}{end}	Let's see, where should we go first... || ...!?
+m07_0491	MESS.MPD	ea3ca	mess	736	e07ac	{color3}クミコ{color0}{n}「……ついてないわ、ホント💧{n}　こんなとこで会うなんて。{n}{n}{wait}{scroll}　見つかったらやっかいだし{scroll}　帰ろうよ、ね。{scroll}　また来ればいいんだし。{scroll}{end}	...Talk about rotten luck💧 Running into them here, of all places. || It'll be a pain if they spot us, so let's go home, okay? We can always come back.
+m07_0492	MESS.MPD	ea460	mess	736	e07b0	{color3}クミコ{color0}{n}「やっぱり、いいよねぇ。{n}　こういう遊べるとこって。{n}{n}{wait}{scroll}　{NAME}さんと{scroll}　一緒だったからかな？{scroll}　いつもより楽しかったよ♥{scroll}{end}	Places where you can really have fun are the best! || Maybe it's because I was with you, {NAME}-san? It was even more fun than usual♥
+m07_0493	MESS.MPD	ea4ea	mess	736	e07b4	{color3}クミコ{color0}{n}「門限さえなければ{n}　夜までいたいんだけど、{n}{n}{wait}{scroll}　仕方ないね。{scroll}{scroll}{scroll}{n}{wait}{scroll}　ねぇ、せめてウチまで{scroll}　一緒に帰ってくれる？{scroll}{scroll}{end}	If it weren't for my curfew, I'd want to stay till night, || but oh well. || Hey, could you at least walk me home?
+m07_0494	MESS.MPD	ea578	mess	736	e07b8	{color3}クミコ{color0}{n}「遊び疲れちゃったよ……{n}　ホント。{n}{n}{wait}{scroll}　じゃあ、わたしそろそろ帰るわ。{scroll}　またね。{scroll}{scroll}{end}	I'm all played out... Seriously. || Okay, I'm going home now. See you.
+m07_0495	MESS.MPD	ea5e2	mess	736	e07bc	{color3}クミコ{color0}{n}「あ、ちょうど良かった。{n}　支度できたよ。{n}　行こっ。{end}	Oh, perfect timing. I'm all ready. Let's go!
+m07_0496	MESS.MPD	ea626	mess	736	e07c0	{color3}クミコ{color0}{n}「お疲れっ、{NAME}さん。{n}　さっきまで仕事だったんでしょ？{n}　大丈夫？　休まなくて……{end}	Good work today, {NAME}-san! You were working until just now, right? Are you okay? Don't you need a rest...?
+m07_0497	MESS.MPD	ea686	mess	736	e07c4	{color3}クミコ{color0}{n}「{NAME}さんと映画か……{n}　よくよく考えたら{n}　初めてだね。{end}	A movie with you, {NAME}-san... Now that I think about it, this is a first.
+m07_0498	MESS.MPD	ea6cc	mess	736	e07c8	{color3}クミコ{color0}{n}「まさか{n}　この前も映画見に来たこと{n}　忘れたとか？{n}{wait}{scroll}　しっかりしてよね{scroll}　{NAME}さん。{scroll}{scroll}{end}	Don't tell me you forgot we came to see a movie last time, too? || Get it together, {NAME}-san.
+m07_0499	MESS.MPD	ea736	mess	736	e07cc	{color3}クミコ{color0}{n}「ねぇ、わたし立体映写機の{n}　映像しか見たことないんだけど…{n}{n}{wait}{scroll}　{NAME}さんは{scroll}　スクリーンの方も見たこと{scroll}　あるでしょ？{scroll}{n}{wait}{scroll}　そんなに違うの？{scroll}{scroll}{scroll}{end}	Hey, I've only ever seen movies on a 3D projector... || But you've seen them on a screen too, right, {NAME}-san? || Is it really that different?
+m07_0500	MESS.MPD	ea7de	mess	736	e07d0	うん。こんなにハッキリ映らないよ{n}臨場感は、こっちの方が上だね{n}スクリーンの方が好きだなぁ……{n}{keep}	Yeah. Screens aren't this sharp / This way feels more like being there / I like the screen better...
+m07_0501	MESS.MPD	ea840	mess	736	e07d4	{color3}クミコ{color0}{n}「へぇ……{n}　だったら、こっちになって{n}　正解だったのかな？{end}	Huh... So maybe switching to this was the right idea?
+m07_0502	MESS.MPD	ea88a	mess	736	e07d8	{color3}クミコ{color0}{n}「そうなの？{n}{n}{n}{wait}{scroll}　一回見てみたいな。{scroll}　ねえ、もし見られるとこ{scroll}　見つけたら{scroll}　一緒に行ってくれる？{end}	Really? || I want to see one sometime. Hey, if I find a place that still shows them, will you go with me?
+m07_0503	MESS.MPD	ea902	mess	736	e07dc	{color3}クミコ{color0}{n}「……{n}{n}{n}{wait}{scroll}(まず…眠くなってきた……){scroll}{scroll}{scroll}{end}	... || (Uh-oh... I'm getting sleepy...)
+m07_0504	MESS.MPD	ea942	mess	736	e07e0	気付かないフリをしてやるか……{n}一応、起こした方がいいかな{n}一緒に寝ちゃえ{n}{keep}	I'll pretend I didn't notice... / Maybe I should wake her up / I'll just fall asleep with her
+m07_0505	MESS.MPD	ea990	mess	736	e07e4	{color3}クミコ{color0}{n}(……やば…もうダメだ……{n}　ごめんね、{NAME}さん……){n}{end}	(...Shoot... I can't take it anymore... Sorry, {NAME}-san...)
+m07_0506	MESS.MPD	ea9d4	mess	736	e07e8	{color3}クミコ{color0}{n}「…あ、ごめん。つい…{n}　…えへへ……{n}{end}	...Oh, sorry. I kind of... ...Ehehe...
 m07_0507	MESS.MPD	eaa0a	mess	736	e07ec	{color3}クミコ{color0}{n}(………){n}{end}	
 m07_0508	MESS.MPD	eaa24	mess	736	e07f0	…………{n}{n}{n}{n}{wait}{scroll}………{scroll}{scroll}{scroll}{n}{wait}{scroll}…{scroll}{scroll}{scroll}{end}	
-m07_0509	MESS.MPD	eaa54	mess	736	e07f4	{color3}クミコ{color0}{n}「ん？{n}　あぁ～っ！{n}{n}{wait}{scroll}(！　しまった！{scroll}　つい声出しちゃった！){scroll}{scroll}{end}	
-m07_0510	MESS.MPD	eaaac	mess	736	e07f8	{color3}女性{color0}{n}「ん？{n}　あらぁ、これは大発見！{n}{end}	
-m07_0511	MESS.MPD	eaada	mess	736	e07fc	{color3}クミコ{color0}{n}「あちゃぁ……{n}{n}{n}{wait}{scroll}　ごめん、{NAME}さん……{scroll}{scroll}{scroll}{end}	
-m07_0512	MESS.MPD	eab1a	mess	736	e0800	{color3}クミコ{color0}{n}「あ～面白かった♪{n}{n}{n}{wait}{scroll}　また誘ってよ。{scroll}　別に、面白そうな物じゃ{scroll}　なくてもいいよ。{scroll}　{NAME}さんとだったら。{end}	
-m07_0513	MESS.MPD	eab98	mess	736	e0804	{color3}クミコ{color0}{n}「何か食べて帰らない？{n}　まだ時間あるし。{n}{end}	
-m07_0514	MESS.MPD	eabd2	mess	736	e0808	{color3}クミコ{color0}{n}「じゃ、わたし帰るね。{n}　{NAME}さんもたまには{n}　早く帰って休んだ方がいいよ。{end}	
-m07_0515	MESS.MPD	eac2a	mess	736	e080c	{color3}クミコ{color0}{n}「遅ーいっ。{n}　女の子は待たせるんじゃなくて{n}　待つものよ。{end}	
-m07_0516	MESS.MPD	eac74	mess	736	e0810	{color3}クミコ{color0}{n}「こんにちは、{NAME}さん。{n}{end}	
-m07_0517	MESS.MPD	eac9a	mess	736	e0814	{color3}クミコ{color0}{n}「わたし{n}　船なんて乗ったことないよ。{n}{n}{wait}{scroll}　実は、生まれて初めて{scroll}　だったりして……{scroll}{scroll}{end}	
-m07_0518	MESS.MPD	ead04	mess	736	e0818	{color3}クミコ{color0}{n}「ねえ、またこれに乗るワケ？{n}　この前もそうだったじゃない💧{n}{end}	
-m07_0556	MESS.MPD	ead50	mess	736+470b	e08b0	{color3}クミコ{color0}{n}「…けっこう揺れるね……{n}　もしかしたら{n}　わたし、船って弱いかも……{end}	
-m07_0557	MESS.MPD	eada4	mess	736	e08b4	{color3}クミコ{color0}{n}「…やっぱり、わたし……{n}{end}	
-m07_0558	MESS.MPD	eadcc	mess	736	e08b8	{color3}クミコ{color0}{n}「だから言ったでしょ…{n}　船はダメだってば……{n}{n}{wait}{scroll}　もう、部下の苦手なものくらい{scroll}　いい加減覚えてよ💧{scroll}{scroll}{end}	
-m07_0519	MESS.MPD	eae48	mess	736	e081c	{color3}クミコ{color0}{n}「……わたし{n}　何だか気持ち悪い……{n}　酔ったかな？{end}	
-m07_0520	MESS.MPD	eae8a	mess	736	e0820	まさか船に弱いなんて……{n}大丈夫か？{n}{keep}	
-m07_0521	MESS.MPD	eaeb2	mess	736	e0824	{color3}クミコ{color0}{n}「初めてここ来たときに{n}　言ったじゃない。{n}　船なんて乗ったことないって…{n}{wait}{scroll}　自分でも知らなかったわよ。{scroll}　こんなに弱いなんて……{scroll}{scroll}{end}	
-m07_0522	MESS.MPD	eaf4a	mess	736	e0828	{color3}クミコ{color0}{n}「うん、少し休めば……{n}　ごめんね。{n}{end}	
-m07_0523	MESS.MPD	eaf7e	mess	736	e082c	{color3}クミコ{color0}{n}「……大丈夫だよ。{n}　そんな心配しなくても。{n}　でも、もう船は遠慮したいな。{end}	
-m07_0524	MESS.MPD	eafd8	mess	736	e0830	{color3}クミコ{color0}{n}「まさにプールのための{n}　天気よね。{n}　今日だけはこの暑さも許せるわ。{end}	
-m07_0525	MESS.MPD	eb02c	mess	736	e0834	{color3}クミコ{color0}{n}「こっちだよ、{NAME}さん。{n}{end}	
-m07_0526	MESS.MPD	eb052	mess	736	e0838	{color3}クミコ{color0}{n}「一人で来るのも何だし{n}　今までは{n}　入ったことなかったのよね。{n}{wait}{scroll}　初めてよ、ここに来るの。{scroll}{scroll}{scroll}{end}	
-m07_0527	MESS.MPD	eb0c6	mess	736	e083c	{color3}クミコ{color0}{n}「またプール？{n}{n}{n}{wait}{scroll}　前回もそうだったんだから{scroll}　今回は海に行くとか{scroll}　同じ泳ぐにしても{scroll}　もう少し考えてほしかったな。{end}	
-m07_0528	MESS.MPD	eb150	mess	736	e0840	{color3}クミコ{color0}{n}「室内プールか……{n}{n}{n}{wait}{scroll}　どうせなら、社にも{scroll}　これくらい欲しいわ。{scroll}{scroll}{end}	
-m07_0529	MESS.MPD	eb1aa	mess	736	e0844	シャワールームが精一杯だよ{n}使う暇がないよ{n}予算があれば、作れるかもね{n}{keep}	
-m07_0530	MESS.MPD	eb1f4	mess	736	e0848	{color3}クミコ{color0}{n}「…そんな事言わないでさ{n}　一度社長に言ってみたら？{n}　案外あっさりOKが…{n}{wait}{scroll}　…でるわけない、か。{scroll}{scroll}{scroll}{end}	
-m07_0531	MESS.MPD	eb270	mess	736	e084c	{color3}クミコ{color0}{n}「そんな事ないわよ。{n}{n}{n}{wait}{scroll}　あればあったで{scroll}　みんなそれなりに利用すると{scroll}　思うけど？{scroll}{n}{wait}{scroll}　それに、いざとなれば訓練の{scroll}　一環として水泳を取り入れる{scroll}　とか……{scroll}{n}{wait}{scroll}　……って、こんなこと考えても{scroll}　仕方ないわね。{scroll}{scroll}{end}	
-m07_0532	MESS.MPD	eb362	mess	736	e0850	{color3}クミコ{color0}{n}「あ、あはは……{n}{n}{n}{wait}{scroll}　はぁ、無理ね。{scroll}　本社からのノルマだってあるし{scroll}　そう簡単に予算なんて出ないわ。{scroll}{end}	
-m07_0533	MESS.MPD	eb3de	mess	736	e0854	{color3}クミコ{color0}{n}「ねぇ、{NAME}班長は{n}　泳げるでしょ？{n}{n}{wait}{scroll}　……えっと、その……{scroll}{scroll}{scroll}{n}{wait}{scroll}　わたしに、教えてくれない？{scroll}　水泳だけは苦手で……{scroll}{scroll}{end}	
-m07_0534	MESS.MPD	eb470	mess	736	e0858	いいよ。その代わり、厳しいぞ{n}こっちが教わりたいくらいだよ{n}{keep}	
-m07_0535	MESS.MPD	eb4ae	mess	736	e085c	{color3}クミコ{color0}{n}「あ……お手柔らかに、ね💧{n}{end}	
-m07_0536	MESS.MPD	eb4d8	mess	736	e0860	{color3}クミコ{color0}{n}「うそ……{n}　プールに誘うくらいだから{n}　泳ぎは大丈夫だと思ってたのに。{end}	
-m07_0537	MESS.MPD	eb52e	mess	736	e0864	{color3}クミコ{color0}{n}「あたしが普通に泳げればなぁ…{n}　もっと楽しかったかも{n}　知れないのに。{n}{wait}{scroll}　ごめんね、{NAME}班長。{scroll}{scroll}{scroll}{end}	
-m07_0538	MESS.MPD	eb5a4	mess	736	e0868	{color3}クミコ{color0}{n}「じゃあ、わたしはこの辺で。{n}　門限は守らないとね。{n}{end}	
-m07_0539	MESS.MPD	eb5e8	mess	736	e086c	{color3}クミコ{color0}{n}「はぅ……疲れた💧{n}　じゃ、わたし帰るね。{n}　また会社で……{end}	
-m07_0540	MESS.MPD	eb632	mess	736	e0870	{color3}クミコ{color0}{n}「待った？{n}　{NAME}さん。{n}{end}	
-m07_0541	MESS.MPD	eb658	mess	736	e0874	{color3}クミコ{color0}{n}「こんにちは、{NAME}さん。{n}{end}	
-m07_0542	MESS.MPD	eb67e	mess	736	e0878	{color3}クミコ{color0}{n}「ちょうどこの前{n}　雑誌で見たばかりなの。{n}{n}{wait}{scroll}　ありがと、誘ってくれて。{scroll}　来てみたかったんだよ。{scroll}{scroll}{end}	
-m07_0543	MESS.MPD	eb6f6	mess	736	e087c	{color3}クミコ{color0}{n}「ねぇ……{n}{n}{n}{wait}{scroll}　やっぱりさ、こういうのって{scroll}　続けて来るのは……{scroll}{scroll}{end}	
-m07_0544	MESS.MPD	eb74e	mess	736	e0880	{color3}クミコ{color0}{n}「いいなぁ、ウチにも{n}　これくらい飾りたいなぁ……{n}{end}	
-m07_0545	MESS.MPD	eb790	mess	736	e0884	好きな花とか、ないの？{n}そうなったら、招待して欲しいね{n}{keep}	
-m07_0546	MESS.MPD	eb7ca	mess	736	e0888	{color3}クミコ{color0}{n}「それはもちろん{n}　情熱の赤いバラよ！{n}　当然でしょ？{end}	
-m07_0547	MESS.MPD	eb80e	mess	736	e088c	{color3}クミコ{color0}{n}「そんな事言わなくても{n}　{NAME}さんだったら{n}　いつでも来ていいよ。{end}	
-m07_0548	MESS.MPD	eb85c	mess	736	e0890	{color3}クミコ{color0}{n}「ねぇ、ここで花の香水を{n}　作れるんだって。{n}　あとで行ってみない？{end}	
-m07_0549	MESS.MPD	eb8ae	mess	736	e0894	香水って、クミコが使うの？{n}いいね、行こうか{n}クミコには、何が似合うかな？{n}{keep}	
-m07_0550	MESS.MPD	eb8fc	mess	736	e0898	{color3}クミコ{color0}{n}「あ、失礼ね！{n}　わたしだって{n}　香水くらい使うわ。{end}	
-m07_0551	MESS.MPD	eb93e	mess	736	e089c	{color3}クミコ{color0}{n}「うん。{n}　忘れないでよね。{n}{end}	
-m07_0552	MESS.MPD	eb96a	mess	736	e08a0	{color3}クミコ{color0}{n}「そうだなぁ……{n}{n}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　……何でも、いいよ。{scroll}　{NAME}さんが{scroll}　選んでくれたのならね。{scroll}{end}	
-m07_0553	MESS.MPD	eb9e0	mess	736	e08a4	{color3}クミコ{color0}{n}「ねえ、まだ時間あるよ？{n}　もう少しだけ{n}　ここにいてもいいでしょ？{end}	
-m07_0554	MESS.MPD	eba32	mess	736	e08a8	{color3}クミコ{color0}{n}「帰るのがもったいないけど{n}　また来ればいいんだもんね。{n}{n}{wait}{scroll}　もちろん{scroll}　{NAME}さんと一緒にね。{scroll}{scroll}{end}	
-m07_0555	MESS.MPD	ebaa4	mess	736	e08ac	{color3}クミコ{color0}{n}「それじゃ、今日はありがと。{n}　そろそろ帰るね。{n}{end}	
+m07_0509	MESS.MPD	eaa54	mess	736	e07f4	{color3}クミコ{color0}{n}「ん？{n}　あぁ～っ！{n}{n}{wait}{scroll}(！　しまった！{scroll}　つい声出しちゃった！){scroll}{scroll}{end}	Hm? Aaaah! || (! Oh no! I said that out loud!)
+m07_0510	MESS.MPD	eaaac	mess	736	e07f8	{color3}女性{color0}{n}「ん？{n}　あらぁ、これは大発見！{n}{end}	Hm? My, my, what a find!
+m07_0511	MESS.MPD	eaada	mess	736	e07fc	{color3}クミコ{color0}{n}「あちゃぁ……{n}{n}{n}{wait}{scroll}　ごめん、{NAME}さん……{scroll}{scroll}{scroll}{end}	Oh, nooo... || Sorry, {NAME}-san...
+m07_0512	MESS.MPD	eab1a	mess	736	e0800	{color3}クミコ{color0}{n}「あ～面白かった♪{n}{n}{n}{wait}{scroll}　また誘ってよ。{scroll}　別に、面白そうな物じゃ{scroll}　なくてもいいよ。{scroll}　{NAME}さんとだったら。{end}	Ahh, that was good♪ || Ask me out again. It doesn't even have to be anything fun. Not if it's with you, {NAME}-san.
+m07_0513	MESS.MPD	eab98	mess	736	e0804	{color3}クミコ{color0}{n}「何か食べて帰らない？{n}　まだ時間あるし。{n}{end}	Want to eat something before we go home? There's still time.
+m07_0514	MESS.MPD	eabd2	mess	736	e0808	{color3}クミコ{color0}{n}「じゃ、わたし帰るね。{n}　{NAME}さんもたまには{n}　早く帰って休んだ方がいいよ。{end}	Okay, I'm going home. You should go home early and rest once in a while too, {NAME}-san.
+m07_0515	MESS.MPD	eac2a	mess	736	e080c	{color3}クミコ{color0}{n}「遅ーいっ。{n}　女の子は待たせるんじゃなくて{n}　待つものよ。{end}	You're laaate! You don't make a girl wait. You're the one who waits for her!
+m07_0516	MESS.MPD	eac74	mess	736	e0810	{color3}クミコ{color0}{n}「こんにちは、{NAME}さん。{n}{end}	Hello, {NAME}-san.
+m07_0517	MESS.MPD	eac9a	mess	736	e0814	{color3}クミコ{color0}{n}「わたし{n}　船なんて乗ったことないよ。{n}{n}{wait}{scroll}　実は、生まれて初めて{scroll}　だったりして……{scroll}{scroll}{end}	I've never been on a boat. || Actually, this might be the first time in my whole life...
+m07_0518	MESS.MPD	ead04	mess	736	e0818	{color3}クミコ{color0}{n}「ねえ、またこれに乗るワケ？{n}　この前もそうだったじゃない💧{n}{end}	Hey, we're riding this again? We did this last time, too💧
+m07_0556	MESS.MPD	ead50	mess	736+470b	e08b0	{color3}クミコ{color0}{n}「…けっこう揺れるね……{n}　もしかしたら{n}　わたし、船って弱いかも……{end}	...It really rocks, huh... I think maybe I'm not so good with boats...
+m07_0557	MESS.MPD	eada4	mess	736	e08b4	{color3}クミコ{color0}{n}「…やっぱり、わたし……{n}{end}	...I knew it, I'm...
+m07_0558	MESS.MPD	eadcc	mess	736	e08b8	{color3}クミコ{color0}{n}「だから言ったでしょ…{n}　船はダメだってば……{n}{n}{wait}{scroll}　もう、部下の苦手なものくらい{scroll}　いい加減覚えてよ💧{scroll}{scroll}{end}	I told you... I can't do boats... || Come on, at least remember what your own team can't handle already💧
+m07_0519	MESS.MPD	eae48	mess	736	e081c	{color3}クミコ{color0}{n}「……わたし{n}　何だか気持ち悪い……{n}　酔ったかな？{end}	...I feel kind of sick... Am I seasick?
+m07_0520	MESS.MPD	eae8a	mess	736	e0820	まさか船に弱いなんて……{n}大丈夫か？{n}{keep}	I never knew you got seasick... / Are you okay?
+m07_0521	MESS.MPD	eaeb2	mess	736	e0824	{color3}クミコ{color0}{n}「初めてここ来たときに{n}　言ったじゃない。{n}　船なんて乗ったことないって…{n}{wait}{scroll}　自分でも知らなかったわよ。{scroll}　こんなに弱いなんて……{scroll}{scroll}{end}	I told you when we got here, didn't I? That I'd never been on a boat... || I didn't know either. That I'd be this bad with them...
+m07_0522	MESS.MPD	eaf4a	mess	736	e0828	{color3}クミコ{color0}{n}「うん、少し休めば……{n}　ごめんね。{n}{end}	Yeah, if I just rest a little... Sorry.
+m07_0523	MESS.MPD	eaf7e	mess	736	e082c	{color3}クミコ{color0}{n}「……大丈夫だよ。{n}　そんな心配しなくても。{n}　でも、もう船は遠慮したいな。{end}	...I'm fine. You don't have to worry so much. But no more boats for me, please.
+m07_0524	MESS.MPD	eafd8	mess	736	e0830	{color3}クミコ{color0}{n}「まさにプールのための{n}　天気よね。{n}　今日だけはこの暑さも許せるわ。{end}	This weather was just made for the pool. Today's the one day I can forgive this heat.
+m07_0525	MESS.MPD	eb02c	mess	736	e0834	{color3}クミコ{color0}{n}「こっちだよ、{NAME}さん。{n}{end}	Over here, {NAME}-san.
+m07_0526	MESS.MPD	eb052	mess	736	e0838	{color3}クミコ{color0}{n}「一人で来るのも何だし{n}　今までは{n}　入ったことなかったのよね。{n}{wait}{scroll}　初めてよ、ここに来るの。{scroll}{scroll}{scroll}{end}	It's kind of weird to come alone, so I'd never been inside until now. || It's my first time here.
+m07_0527	MESS.MPD	eb0c6	mess	736	e083c	{color3}クミコ{color0}{n}「またプール？{n}{n}{n}{wait}{scroll}　前回もそうだったんだから{scroll}　今回は海に行くとか{scroll}　同じ泳ぐにしても{scroll}　もう少し考えてほしかったな。{end}	The pool again? || We did that last time, so this time I wish you'd put a little more thought into it. Even if we're swimming, we could've gone to the beach or something.
+m07_0528	MESS.MPD	eb150	mess	736	e0840	{color3}クミコ{color0}{n}「室内プールか……{n}{n}{n}{wait}{scroll}　どうせなら、社にも{scroll}　これくらい欲しいわ。{scroll}{scroll}{end}	An indoor pool... || I wish we had one like this at work, too.
+m07_0529	MESS.MPD	eb1aa	mess	736	e0844	シャワールームが精一杯だよ{n}使う暇がないよ{n}予算があれば、作れるかもね{n}{keep}	A shower room is the best we can do / We'd have no time to use it / Maybe if we had the budget for it
+m07_0530	MESS.MPD	eb1f4	mess	736	e0848	{color3}クミコ{color0}{n}「…そんな事言わないでさ{n}　一度社長に言ってみたら？{n}　案外あっさりOKが…{n}{wait}{scroll}　…でるわけない、か。{scroll}{scroll}{scroll}{end}	...Don't say that. Why not just ask the president? Maybe she'll say okay just like... || ...that. Yeah, no way.
+m07_0531	MESS.MPD	eb270	mess	736	e084c	{color3}クミコ{color0}{n}「そんな事ないわよ。{n}{n}{n}{wait}{scroll}　あればあったで{scroll}　みんなそれなりに利用すると{scroll}　思うけど？{scroll}{n}{wait}{scroll}　それに、いざとなれば訓練の{scroll}　一環として水泳を取り入れる{scroll}　とか……{scroll}{n}{wait}{scroll}　……って、こんなこと考えても{scroll}　仕方ないわね。{scroll}{scroll}{end}	That's not true. || If we had one, I think everybody would get some use out of it, you know? || Besides, if it came to that, we could make swimming part of our training or something... || ...Not that there's any point in thinking about it.
+m07_0532	MESS.MPD	eb362	mess	736	e0850	{color3}クミコ{color0}{n}「あ、あはは……{n}{n}{n}{wait}{scroll}　はぁ、無理ね。{scroll}　本社からのノルマだってあるし{scroll}　そう簡単に予算なんて出ないわ。{scroll}{end}	Ah, ahaha... || Haaah, it's hopeless. We've got that quota from Head Office, too. They'd never hand over the budget that easily.
+m07_0533	MESS.MPD	eb3de	mess	736	e0854	{color3}クミコ{color0}{n}「ねぇ、{NAME}班長は{n}　泳げるでしょ？{n}{n}{wait}{scroll}　……えっと、その……{scroll}{scroll}{scroll}{n}{wait}{scroll}　わたしに、教えてくれない？{scroll}　水泳だけは苦手で……{scroll}{scroll}{end}	Hey, you can swim, right, Chief {NAME}? || ...Um, well... || Could you teach me? Swimming's the one thing I'm no good at...
+m07_0534	MESS.MPD	eb470	mess	736	e0858	いいよ。その代わり、厳しいぞ{n}こっちが教わりたいくらいだよ{n}{keep}	Sure. But I'm a strict teacher / I'm the one who needs lessons
+m07_0535	MESS.MPD	eb4ae	mess	736	e085c	{color3}クミコ{color0}{n}「あ……お手柔らかに、ね💧{n}{end}	Oh... Go easy on me, okay?💧
+m07_0536	MESS.MPD	eb4d8	mess	736	e0860	{color3}クミコ{color0}{n}「うそ……{n}　プールに誘うくらいだから{n}　泳ぎは大丈夫だと思ってたのに。{end}	No way... You asked me to the pool, so I figured you'd be fine at swimming.
+m07_0537	MESS.MPD	eb52e	mess	736	e0864	{color3}クミコ{color0}{n}「あたしが普通に泳げればなぁ…{n}　もっと楽しかったかも{n}　知れないのに。{n}{wait}{scroll}　ごめんね、{NAME}班長。{scroll}{scroll}{scroll}{end}	If only I could swim like a normal person... Maybe it would've been more fun. || Sorry, Chief {NAME}.
+m07_0538	MESS.MPD	eb5a4	mess	736	e0868	{color3}クミコ{color0}{n}「じゃあ、わたしはこの辺で。{n}　門限は守らないとね。{n}{end}	Okay, this is where I say bye. I've got to keep my curfew.
+m07_0539	MESS.MPD	eb5e8	mess	736	e086c	{color3}クミコ{color0}{n}「はぅ……疲れた💧{n}　じゃ、わたし帰るね。{n}　また会社で……{end}	Haaah... I'm tired💧 Okay, I'm going home. See you at work...
+m07_0540	MESS.MPD	eb632	mess	736	e0870	{color3}クミコ{color0}{n}「待った？{n}　{NAME}さん。{n}{end}	Did you wait long, {NAME}-san?
+m07_0541	MESS.MPD	eb658	mess	736	e0874	{color3}クミコ{color0}{n}「こんにちは、{NAME}さん。{n}{end}	Hello, {NAME}-san.
+m07_0542	MESS.MPD	eb67e	mess	736	e0878	{color3}クミコ{color0}{n}「ちょうどこの前{n}　雑誌で見たばかりなの。{n}{n}{wait}{scroll}　ありがと、誘ってくれて。{scroll}　来てみたかったんだよ。{scroll}{scroll}{end}	I just saw this place in a magazine the other day. || Thanks for asking me. I've been wanting to come.
+m07_0543	MESS.MPD	eb6f6	mess	736	e087c	{color3}クミコ{color0}{n}「ねぇ……{n}{n}{n}{wait}{scroll}　やっぱりさ、こういうのって{scroll}　続けて来るのは……{scroll}{scroll}{end}	Hey... || You know, coming to a place like this twice in a row is kind of...
+m07_0544	MESS.MPD	eb74e	mess	736	e0880	{color3}クミコ{color0}{n}「いいなぁ、ウチにも{n}　これくらい飾りたいなぁ……{n}{end}	This is so nice... I wish I could put this many flowers in my house...
+m07_0545	MESS.MPD	eb790	mess	736	e0884	好きな花とか、ないの？{n}そうなったら、招待して欲しいね{n}{keep}	Don't you have a favorite flower? / If you do, I'd like an invitation
+m07_0546	MESS.MPD	eb7ca	mess	736	e0888	{color3}クミコ{color0}{n}「それはもちろん{n}　情熱の赤いバラよ！{n}　当然でしょ？{end}	Red roses, of course! The flower of passion! Isn't it obvious?
+m07_0547	MESS.MPD	eb80e	mess	736	e088c	{color3}クミコ{color0}{n}「そんな事言わなくても{n}　{NAME}さんだったら{n}　いつでも来ていいよ。{end}	You don't have to say that. You can come over anytime, {NAME}-san.
+m07_0548	MESS.MPD	eb85c	mess	736	e0890	{color3}クミコ{color0}{n}「ねぇ、ここで花の香水を{n}　作れるんだって。{n}　あとで行ってみない？{end}	Hey, it says you can make flower perfume here. Want to go try it later?
+m07_0549	MESS.MPD	eb8ae	mess	736	e0894	香水って、クミコが使うの？{n}いいね、行こうか{n}クミコには、何が似合うかな？{n}{keep}	Perfume? You mean you'd wear it? / Sounds good. Let's go / What scent would suit you, Kumiko?
+m07_0550	MESS.MPD	eb8fc	mess	736	e0898	{color3}クミコ{color0}{n}「あ、失礼ね！{n}　わたしだって{n}　香水くらい使うわ。{end}	Hey, that's so rude! Even I wear perfume, you know!
+m07_0551	MESS.MPD	eb93e	mess	736	e089c	{color3}クミコ{color0}{n}「うん。{n}　忘れないでよね。{n}{end}	Yeah. Don't you forget, okay?
+m07_0552	MESS.MPD	eb96a	mess	736	e08a0	{color3}クミコ{color0}{n}「そうだなぁ……{n}{n}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　……何でも、いいよ。{scroll}　{NAME}さんが{scroll}　選んでくれたのならね。{scroll}{end}	Let me think... || ... || ...Anything's fine. As long as you're the one who picks it, {NAME}-san.
+m07_0553	MESS.MPD	eb9e0	mess	736	e08a4	{color3}クミコ{color0}{n}「ねえ、まだ時間あるよ？{n}　もう少しだけ{n}　ここにいてもいいでしょ？{end}	Hey, there's still time, isn't there? We can stay here just a little longer, right?
+m07_0554	MESS.MPD	eba32	mess	736	e08a8	{color3}クミコ{color0}{n}「帰るのがもったいないけど{n}　また来ればいいんだもんね。{n}{n}{wait}{scroll}　もちろん{scroll}　{NAME}さんと一緒にね。{scroll}{scroll}{end}	It's a shame to go home, but we can always come again. || With you, of course, {NAME}-san.
+m07_0555	MESS.MPD	ebaa4	mess	736	e08ac	{color3}クミコ{color0}{n}「それじゃ、今日はありがと。{n}　そろそろ帰るね。{n}{end}	Okay, thanks for today. I'm going home now.
 m07_1996	MESS.MPD	ebae4	mess	736	e1f30	　{n}{end}	

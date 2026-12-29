@@ -96,6 +96,14 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 | 控え室 | Ready Room / ready room / Dressing Room / dressing room | | 実働班控え室 Field Team Ready Room; at concerts Dressing Room | |
 | 楽屋 | Dressing Room / dressing room / backstage | | | |
 | 整備ガレージ | Maintenance Garage / maintenance garage / garage | | | |
+| 医務室 | Infirmary / infirmary | | | Medical Office |
+| 映画館 | Movie Theater / movie theater / theater | | | |
+| 港 | Harbor / harbor / port / pier | | menus and captions: Harbor | |
+| 海岸班 | Coast Team | | | |
+| 遊覧船 | sightseeing boat / Sightseeing Boat / boat | | | |
+| 屋上 | Rooftop / rooftop / roof | | | |
+| 着ぐるみ | mascot costume / Mascot Costume / costume | | | |
+| 正義の味方 | hero of justice / heroes of justice | | | |
 | ロボット格納庫 | Robot Hangar / robot hangar | | 格納庫 hangar | |
 | オペレーションルーム | Operation Room / operation room | | | |
 | 本社 | Head Office / head office / headquarters | | the parent insurance company; 本部 is G.E.O. HQ | |
@@ -103,7 +111,7 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 地球防衛隊 | Earth Defenders / Earth Defenders Corp. / Defenders / G.E.O. | | Official company name (`MOVIE.STR` stream 0): Earth Defenders Corp. Captions: `~ G.E.O. Hallway ~` | Earth Defense Force |
+| 地球防衛隊 | Earth Defenders / Earth Defenders Corp. / Defenders / G.E.O. | | Official company name (`MOVIE.STR` stream 0): Earth Defenders Corp. Captions: `~ Earth Defenders Hallway ~`, `~ Earth Defenders Entrance ~` | Earth Defense Force |
 | GEO | G.E.O. | | Official (`MOVIE.STR` stream 1) | GEO |
 | LOGOS | LOG.OS | | In-game OS | |
 | アイドル班 | Idol Squad | | | idol squad |
@@ -137,7 +145,7 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 | ネットスイーパー | Net Sweeper | | hacker group | |
 | 新房総ラジオ | New Boso Radio | | | |
 | 妖精像 | fairy statue / Fairy Statue | | | |
-| トリモチ | sticky trap / Sticky / sticky / glue | | P・トリモチ Power Sticky Trap | birdlime |
+| トリモチ | Glue Trap / glue trap / sticky trap / Sticky / sticky / glue | | P・トリモチ Power Glue Trap | birdlime |
 | マルチセンサー | Multi-Sensor / multi-sensor | | | |
 | メガホン | Megaphone / megaphone | | | |
 | ワイヤーガン | Wire Gun / wire gun | | | |
@@ -159,3 +167,6 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 - Phase 1 (recon): Official English spellings verified from `MOVIE.STR` and `EARTH.MPD` slots 972/980.
 - Phase 6: readings from furigana and self-introductions in the script: Kannomiya, Takazaki, Kikuuchi, Norisuke.
 - Phase 6: status words 体力 Stamina, 気力 Willpower, 知識 Knowledge, 直感 Intuition, 分析力 Analysis, 運動力 Athletics, 発声 Vocals, 音感 Pitch, 演技力 Acting, 魅力 Charm, 人気 Popularity, ストレス Stress, 活動規模 Activity Scale.
+- Phase 6, wave 1: date spots are Harbor, Beach (海 as a place or caption; "the sea" for the water), Pool, Movie Theater. Kiku is "Big Brother Kiku" to the ones who call him キク兄さん. Captions read `~ Earth Defenders Entrance ~` (正面 dropped for width), `Hallway`, `Rooftop`, `Vegetable Garden`. 打ち上げ / 2次会 after-party. パパ Papa. 業務提携 business alliance. 桜木女史 Ms. Sakuragi. メインシステム main system. パーソナルカード personal card. ホンコン分室 Hong Kong office. 地球防衛隊 in a caption is Earth Defenders, never G.E.O.
+- Phase 6, mission terms: ATN / アンチ・タンク・ネズミ取り ATN / Anti-Tank mouse-Nabber; ATN設置 Set ATN; 反対派グループ protest group; 警官隊 police; 機動隊 riot police; 避難勧告 evacuation warning; 大型輸送ヘリ heavy transport helicopter; 部隊編成 form the squads; オペレーター operator; 通信士 communications officer; ルート1 Route 1; 台風27号 Typhoon 27; ゴミ処理場 waste plant; 関東テレビ Kanto TV; 免許: Bike / Regular / Large / Heavy Machine License.
+- Phase 6, wave 2: 交通情報集積管理局 Traffic Information Collection and Control Bureau; 釣り竿式マルチセンサー Fishing-Rod Multi-Sensor; ゴム弾 rubber rounds; スモーク弾 smoke rounds; 閃光弾 flashbang; 目標地点 / 目標ポイント target point; 演習場 training ground; 地下電源 underground power plant; 変電所 substation; 堤防 levee; 避難場所 shelter; 土砂崩れ landslide; 自衛隊 Self-Defense Forces; 警察庁 National Police Agency; アイルランド独立戦線 Irish Independence Front; 爆発物処理班 bomb disposal team; 化学防護服 chemical protective suit; 万博会場 Expo site; リニア maglev; 隊長 (Dai, Aoi to Kiku) Captain; 班長代理 acting chief; 菊内はんちょ Kikuuchi-Chiefy; 企画第3課 Planning Section 3; 専用回線 private line; ポケベル pager; 立体映写機 3D projector; 新若洲港 Shin-Wakasu Harbor; 新横須賀港 New Yokosuka Harbor; 安全保障中央統制事務局 Central Security Control Bureau; 学術研究都市 Science City; プロテクト protection (on data), lock (on a robot).

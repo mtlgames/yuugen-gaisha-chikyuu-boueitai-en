@@ -54,7 +54,7 @@ Dry-run one line with `python -X utf8 tools/batches.py fit "text" --id <id>`.
   misreads: 岸 for 洋 (岸食 = 洋食), 滲 for 漁, 惨/唇 for 賞/盾 (惨状 = 賞状, 後ろ唇 = 後ろ盾), 麻洲 = 麻痺, 刃設 = 創設,
   1砂 = 1秒, 清き = 沸き, 歯り = 祟り, 捨物/捨設 = 建物/建設, 額う = 飼う, 狙る = 絞る, 審見 = 露見, 濃って = 浸って,
   震/駐 = 罠, 遂行 can be 尾行, 儘まない = 怯まない, お勧め = お咎め, 結那 = 結婚, 旦沢 = 旦那, 印 = 吉, 催定 = 推定, 阪抗 = 抵抗,
-  漏涙 = 漏洩, 江闇 = 盲点, 旋風 = 潮風, 霊って = 曇って, 添う = 喰う, 畑け = 賭け, 鐘 = 瞳, 陰 = 役.
+  大阪の = 大抵の, 岸画 = 洋画, 費やされる can be 癒される, 水着の泉 = 水着の跡, 漏涙 = 漏洩, 江闇 = 盲点, 旋風 = 潮風, 霊って = 曇って, 添う = 喰う, 畑け = 賭け, 鐘 = 瞳, 陰 = 役.
 - Original typos and wrong speaker labels exist: translate the intended line.
 
 ## Consistency

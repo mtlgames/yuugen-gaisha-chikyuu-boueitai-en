@@ -1,0 +1,8 @@
+# name font size ink outline(or -) [edge=px] [aa=0|1] [ink2=#bottom colour] [pitch=px] [v=t|m] [solid=1] [rot=1|3]
+banner LiberationSansNarrow-Bold.ttf 16 #ffffff -
+basetitle LiberationSansNarrow-Bold.ttf 15 #f0f000 -
+cardno LiberationSerif-Bold.ttf 22 #f8f0e0 #702018 edge=2 solid=1
+card LiberationSerif-Bold.ttf 24 #f8f0e0 #702018 edge=2 pitch=31 solid=1
+cardno8 LiberationSans-Bold.ttf 15 #ffffff -
+card8 LiberationSans-Bold.ttf 17 #ffffff -
+here LiberationSans-Bold.ttf 12 #ffffff -

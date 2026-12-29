@@ -8,7 +8,8 @@ import check_rom
 ROOT = check_rom.ROOT
 SRC = ROOT / "rom/Yuugen Gaisha Chikyuu Boueitai (Japan).bin"
 OUT = ROOT / "build/yuugen-gaisha-chikyuu-boueitai_en.bin"
-DISC = ROOT / "work/disc"
+DISC = ROOT / "work/disc"    # the original files; extract.py and gfx.py read them
+STAGE = ROOT / "work/stage"  # the copy a build patches
 TOOLS = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
 
 
@@ -32,12 +33,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--marker", action="store_true", help="insert English ID probes")
     args = parser.parse_args()
-    tree = unpack(DISC)
+    tree = unpack(STAGE)
     if args.marker:
         import marker
         marker.insert(tree)
     out = OUT.with_stem(OUT.stem + '_marker') if args.marker else OUT
-    pack(DISC, out)
+    pack(STAGE, out)
     print(f"built {out.relative_to(ROOT)}")
 
 

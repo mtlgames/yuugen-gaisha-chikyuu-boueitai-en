@@ -636,7 +636,7 @@ def main(argv):
         return check_all(entries, terms_, cmd == "lint")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, ready = 0, {}
     for batch in names:
         bad, rows = check_batch(batch, entries, terms_)
         failed += bool(bad)
@@ -644,7 +644,9 @@ def main(argv):
         for line in bad:
             print("  " + line)
         if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+            ready.update(rows)
+    if ready:
+        merge(ready, overwrite)
     return 1 if failed else 0
 
 

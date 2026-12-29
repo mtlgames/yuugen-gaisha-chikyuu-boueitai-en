@@ -1,0 +1,50 @@
+929+930	257,18,50,32	row:307	Squad / Formation	squad	c
+931+932	10,56,66,19	ink:#ffff00,#cdc500,#a48b10:110:1	Mission Over	over	c
+931+932	16,90,90,18	ink:#00ff94,#08cd73,#10ac5a:100:1	Success Rate	green	c
+931+932	154,87,38,19	ink:#00ff94,#08cd73,#10ac5a,#108a4a:130:1	Funds	green	c
+931+932	147,113,33,15	ink:#7bffee,#6acdd5,#5aa4cd:150:1	Income	label	c
+931+932	147,137,33,15	ink:#7bffee,#6acdd5,#5aa4cd:150:1	Expenses	label	c
+931+932	147,161,33,15	ink:#7bffee,#6acdd5,#5aa4cd:150:1	Total	label	c
+931+932	218,114,18,15	col:113	M	money	c
+931+932	218,140,18,13	col:139	M	money	c
+931+932	218,162,18,15	col:161	M	money	c
+931+932	280,114,29,15	col:113	K yen	money	c
+931+932	280,140,29,13	col:139	K yen	money	c
+931+932	280,162,29,15	col:161	K yen	money	c
+933+934	29,184,135,12	row:28	L1: Save/Load	help	l
+933+934	46,196,59,12	row:28	: Back	back	l
+933+934	170,184,122,12	row:28	R1: Sound	help	l
+933+934	170,196,122,12	row:28	R2: Vibration	help	l
+935+936	137,24,108,17	row:136	Is this all right?	ask	c
+935+936	82,48,41,18	ink:#ff62f6,#d55ad5,#ac62c5:110:1	Start	pill	c
+935+936	82,71,41,18	ink:#ff62f6,#d55ad5,#ac62c5:110:1	Length	pill	c
+935+936	82,95,41,18	ink:#ff62f6,#d55ad5,#ac62c5:110:1	Type	pill	c
+935+936	82,119,41,18	ink:#ff62f6,#d55ad5,#ac62c5:110:1	Venue	pill	c
+935+936	82,143,41,18	ink:#ff62f6,#d55ad5,#ac62c5:110:1	Publicity	pill	c
+935+936	82,167,41,18	ink:#ff62f6,#d55ad5,#ac62c5:110:1	Lineup	pill	c
+937+938	260,45,44,17	row:240	-	-	l
+937+938	262,45,16,17	none	/	slash	c
+937+938	274,162,35,34	row:240	-	-	l
+937+938	276,164,18,16	none	M	unit	c
+937+938	276,180,32,16	none	K yen	unit	c
+939+940	50,203,32,14	row:37	Confirm	ok	l
+939+940	105,203,32,14	#081820	Delete	del	l
+941+942	71,33,75,166	row:150	-	-	l
+941+942	72,33,74,15	none	Knowledge	stat	l
+941+942	72,49,74,15	none	Intuition	stat	l
+941+942	72,65,74,15	none	Analysis	stat	l
+941+942	72,81,74,15	none	Athletics	stat	l
+941+942	72,104,74,15	none	Vocals	stat	l
+941+942	72,120,74,15	none	Pitch	stat	l
+941+942	72,137,74,15	none	Acting	stat	l
+941+942	72,153,74,15	none	Charm	stat	l
+941+942	72,168,74,15	none	Popularity	stat	l
+941+942	72,183,74,15	none	Promotion	stat	l
+941+942	240,44,68,22	row:239	Results	result	c
+941+942	259,83,40,17	row:242	: Done	done	l
+941+942	273,119,35,33	row:250	-	-	l
+941+942	275,120,18,15	none	M	unit	c
+941+942	275,135,33,16	none	K yen	unit	c
+941+942	273,162,35,32	row:250	-	-	l
+941+942	275,163,18,15	none	M	unit	c
+941+942	275,178,33,16	none	K yen	unit	c

@@ -1,0 +1,4 @@
+logo1 EastSeaDokdo-Regular.ttf 78 #000000 -
+logo2 EastSeaDokdo-Regular.ttf 104 #000000 -
+logo3 EastSeaDokdo-Regular.ttf 46 #000000 -
+copy LiberationSans-Bold.ttf 9 #000000 -

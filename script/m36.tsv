@@ -1,408 +1,408 @@
 id	file	offset	kind	font	pointers	jp	en
-m36_0000	MESS.MPD	4819c0	mess	745	480000,480160,480180,480320,480324,480328,48032c,480330,480334,480338,48033c,480340,480344,480348,48034c,480350,480354,480358,48035c,480360,480364,480368,48036c,480370,480374,480378,48037c,480380,480384,480388,48038c,480390,480394,480398,48039c,4803a0,4803a4,4803a8,4803ac,4803b0,4803b4,4803b8,4803bc,4803c0,4803c4,4803c8,4803cc,4803d0,4803d4,4803d8,4803dc,4803e0,4803e4,4803e8,4803ec,4803f0,4803f4,4803f8,4803fc,480400,480404,480408,48040c,480410,480414,480418,48041c,480420,480424,480428,48042c,480430,480434,480438,48043c,480440,480444,480448,48044c,480450,480454,480458,48045c,480460,480464,480468,48046c,480470,480474,480478,48047c,480480,480484,480488,48048c,480490,480494,480498,48049c,4804a0,4804a4,4804a8,4804ac,4804b0,4804b4,4804b8,4804bc,4804c0,4804c4,4804c8,4804cc,4804d0,4804d4,4804d8,4804dc,4804e0,4804e4,4804e8,4804ec,4804f0,4804f4,4804f8,4804fc,480500,480504,480508,48050c,480510,480514,480518,48051c,480520,480524,480528,48052c,480530,480534,480538,48053c,480540,480544,480548,48054c,480550,480554,480558,48055c,480560,480564,480568,48056c,480570,480574,480578,48057c,480580,480584,480588,48058c,480590,480594,480598,48059c,4805a0,4805a4,4805a8,4805ac,4805b0,4805b4,4805b8,4805bc,4805c0,4805c4,4805c8,4805cc,4805d0,4805d4,4805d8,4805dc,4805e0,4805e4,4805e8,4805ec,4805f0,4805f4,4805f8,4805fc,480600,480604,480608,48060c,480610,480614,480618,48061c,480620,480624,480628,48062c,480630,480634,480638,48063c,480640,480644,480648,48064c,480650,480654,480658,48065c,480660,480664,480668,48066c,480670,480674,480678,48067c,480680,480684,480688,48068c,480690,480694,480698,48069c,4806a0,4806a4,4806a8,4806ac,4806b0,4806b4,4806b8,4806bc,4806c0,4806c4,4806c8,4806cc,4806d0,4806d4,4806d8,4806dc,4806e0,4806e4,4806e8,4806ec,4806f0,4806f4,4806f8,4806fc,480700,480704,480708,48070c,480710,480714,480718,48071c,480720,480724,480728,48072c,480730,480734,480738,48073c,480740,480744,480748,48074c,480750,480754,480758,48075c,480760,480764,480768,48076c,480770,480774,480778,48077c,480780,480784,480788,48078c,480790,480794,480798,48079c,4807a0,4807a4,4807a8,4807ac,4807b0,4807b4,4807b8,4807bc,4807c0,4807c4,4807c8,4807cc,4807d0,4807d4,4807d8,4807dc,4807e0,4807e4,4807e8,4807ec,4807f0,4807f4,4807f8,4807fc,480800,480804,480808,48080c,480810,480814,480818,48081c,480820,480824,480828,48082c,480830,480834,480838,48083c,480840,480844,480848,48084c,480850,480854,480858,48085c,480860,480864,480868,48086c,480870,480874,480878,48087c,480880,480884,480888,48088c,480890,480894,480898,48089c,4808a0,4808a4,4808a8,4808ac,4808b0,4808b4,4808b8,4808bc,4808c0,4808c4,4808c8,4808cc,4808d0,4808d4,4808d8,4808dc,4808e0,4808e4,4808e8,4808ec,4808f0,4808f4,4808f8,4808fc,480900,480904,480908,48090c,480910,480914,480918,48091c,480920,480924,480928,48092c,480930,480934,480938,48093c,480940,480944,480948,48094c,480950,480954,480958,48095c,480960,480964,480968,48096c,480970,480974,480978,48097c,480980,480984,480988,48098c,480990,480994,480998,48099c,4809a0,4809a4,4809a8,4809ac,4809b0,4809b4,4809b8,4809bc,4809c0,4809c4,4809c8,4809cc,4809d0,4809d4,4809d8,4809dc,4809e0,4809e4,4809e8,4809ec,4809f0,4809f4,4809f8,4809fc,480a00,480a04,480a08,480a0c,480a10,480a14,480a18,480a1c,480a20,480a24,480a28,480a2c,480a30,480a34,480a38,480a3c,480a40,480a44,480a48,480a4c,480a50,480a54,480a58,480a5c,480a60,480a64,480a68,480a6c,480a70,480a74,480a78,480a7c,480a80,480a84,480a88,480a8c,480a90,480a94,480a98,480a9c,480aa0,480aa4,480aa8,480aac,480ab0,480ab4,480ab8,480abc,480ac0,480ac4,480ac8,480acc,480ad0,480ad4,480ad8,480adc,480ae0,480ae4,480ae8,480aec,480af0,480af4,480af8,480afc,480b00,480b04,480b08,480b0c,480b10,480b14,480b18,480b1c,480b20,480b24,480b28,480b2c,480b30,480b34,480b38,480b3c,480b40,480b44,480b48,480b4c,480b50,480b54,480b58,480b5c,480b60,480b64,480b68,480b6c,480b70,480b74,480b78,480b7c,480b80,480b84,480b88,480b8c,480b90,480b94,480b98,480b9c,480ba0,480ba4,480ba8,480bac,480bb0,480bb4,480bb8,480bbc,480bc0,480bc4,480bc8,480bcc,480bd0,480bd4,480bd8,480bdc,480be0,480be4,480be8,480bec,480bf0,480bf4,480bf8,480bfc,480c00,480c04,480c08,480c0c,480c10,480c14,480c18,480c1c,480c20,480c24,480c28,480c2c,480c30,480c34,480c38,480c3c,480c40,480c44,480c48,480c4c,480c50,480c54,480c58,480c5c,480c60,480c64,480c68,480c6c,480c70,480c74,480c78,480c7c,480c80,480c84,480c88,480c8c,480c90,480c94,480c98,480c9c,480ca0,480ca4,480ca8,480cac,480cb0,480cb4,480cb8,480cbc,480cc0,480cc4,480cc8,480ccc,480cd0,480cd4,480cd8,480cdc,480ce0,480ce4,480ce8,480cec,480cf0,480cf4,480cf8,480cfc,480d00,480d04,480d08,480d0c,480d10,480d14,480d18,480d1c,480d20,480d24,480d28,480d2c,480d30,480d34,480d38,480d3c,480d40,480d44,480d48,480d4c,480d50,480d54,480d58,480d5c,480d60,480d64,480d68,480d6c,480d70,480d74,480d78,480d7c,480d80,480d84,480d88,480d8c,480d90,480d94,480d98,480d9c,480da0,480da4,480da8,480dac,480db0,480db4,480db8,480dbc,480dc0,480dc4,480dc8,480dcc,480dd0,480dd4,480dd8,480ddc,480de0,480de4,480de8,480dec,480df0,480df4,480df8,480dfc,480e00,480e04,480e08,480e0c,480e10,480e14,480e18,480e1c,480e20,480e24,480e28,480e2c,480e30,480e34,480e38,480e3c,480e40,480e44,480e48,480e4c,480e50,480e54,480e58,480e5c,480e60,480e64,480e68,480e6c,480e70,480e74,480e78,480e7c,480e80,480e84,480e88,480e8c,480e90,480e94,480e98,480e9c,480ea0,480ea4,480ea8,480eac,480eb0,480eb4,480eb8,480ebc,480ec0,480ec4,480ec8,480ecc,480ed0,480ed4,480ed8,480edc,480ee0,480ee4,480ee8,480eec,480ef0,480ef4,480ef8,480efc,480f00,480f04,480f08,480f0c,480f10,480f14,480f18,480f1c,480f20,480f24,480f28,480f2c,480f30,480f34,480f38,480f3c,480f40,480f44,480f48,480f4c,480f50,480f54,480f58,480f5c,480f60,480f64,480f68,480f6c,480f70,480f74,480f78,480f7c,480f80,480f84,480f88,480f8c,480f90,480f94,480f98,480f9c,480fa0,480fa4,480fa8,480fac,480fb0,480fb4,480fb8,480fbc,480fc0,480fc4,480fc8,480fcc,480fd0,480fd4,480fd8,480fdc,480fe0,480fe4,480fe8,480fec,480ff0,480ff4,480ff8,480ffc,481000,481004,481008,48100c,481010,481014,481018,48101c,481020,481024,481028,48102c,481030,481034,481038,48103c,481040,481044,481048,48104c,481050,481054,481058,48105c,481060,481064,481068,48106c,481070,481074,481078,48107c,481080,481084,481088,48108c,481104,481108,481110,481194,481198,48119c,4811a0,4811a4,4811a8,4811ac,4811b0,4811b4,4811b8,4811bc,4811c0,4811c4,4811c8,4811cc,4811d0,4811d4,4811d8,4811dc,4811e0,4811e4,4811e8,4811ec,4811f0,4811f4,4811f8,4811fc,481200,481204,481208,48120c,481210,481214,481218,48121c,481220,481224,481228,48122c,481230,481234,481238,48123c,481240,481244,481248,48124c,481250,481254,481258,48125c,481260,481264,481268,48126c,481270,481274,481278,48127c,481280,481284,481288,48128c,481290,481294,481298,48129c,4812a0,4812a4,4812a8,4812ac,4812b0,4812b4,4812b8,4812bc,4812c0,4812c4,4812c8,4812cc,4812d0,4812d4,4812d8,4812dc,4812e0,4812e4,4812e8,4812ec,4812f0,4812f4,4812f8,4812fc,481300,481304,481308,48130c,481310,481314,481318,48131c,481320,481324,481328,48132c,481330,481334,481338,48133c,481340,481344,481348,48134c,481350,481354,481358,48135c,481360,481364,481368,48136c,481370,481374,481378,48137c,481380,481384,481388,48138c,481390,481394,481398,48139c,4813a0,4813a4,4813a8,4813ac,4813b0,4813b4,4813b8,4813bc,4813c0,4813c4,4813c8,4813cc,4813d0,4813d4,4813d8,4813dc,4813e0,4813e4,4813e8,4813ec,4813f0,4813f4,4813f8,4813fc,481400,481404,481408,48140c,481410,481414,481418,48141c,481420,481424,481428,48142c,481430,481434,481438,48143c,481440,481444,481448,48144c,481450,481454,481458,48145c,481460,481464,481468,48146c,481470,481474,481478,48147c,481480,481484,481488,48148c,481490,481494,481498,48149c,4814a0,4814a4,4814a8,4814ac,4814b0,4814b4,4814b8,4814bc,4814c0,4814c4,4814c8,4814cc,4814d0,4814d4,4814d8,4814dc,4814e0,4814e4,4814e8,4814ec,4814f0,4814f4,4814f8,4814fc,481500,481504,481508,48150c,481510,481514,481518,48151c,481520,481524,481528,48152c,481530,481534,481538,48153c,481540,481544,481548,48154c,481550,481554,481558,48155c,481560,481564,481568,48156c,481570,481574,481578,48157c,481580,481584,481588,48158c,481590,481594,481598,48159c,4815a0,4815a4,4815a8,4815ac,4815b0,4815b4,4815b8,4815bc,4815c0,4815c4,4815c8,4815cc,4815d0,4815d4,4815d8,4815dc,4815e0,4815e4,4815e8,4815ec,4815f0,4815f4,4815f8,4815fc,481600,481604,481608,48160c,481610,481614,481618,48161c,481620,481624,481628,48162c,481630,481634,481638,48163c,481640,481644,481648,48164c,481650,481654,481658,48165c,481660,481664,481668,48166c,481670,481674,481678,48167c,481680,481684,481688,48168c,481690,481694,481698,48169c,4816a0,4816a4,4816a8,4816ac,4816b0,4816b4,4816b8,4816bc,4816c0,4816c4,4816c8,4816cc,4816d0,4816d4,4816d8,4816dc,4816e0,4816e4,4816e8,4816ec,4816f0,4816f4,4816f8,4816fc,481700,481704,481708,48170c,481710,481714,481718,48171c,481720,481724,481728,48172c,481730,481734,481738,48173c,481740,481744,481748,48174c,481750,481754,481758,48175c,481760,481764,481768,48176c,481990	{color3}ニュースキャスター{color0}{n}「次のニュースです。{page}　来日されたイギリスの{n}　ブラム首相は、先日行われた{n}　首脳会談において、{page}　日本の景気回復に伴い{n}　実質的に閉鎖状態にあった{n}　日本との貿易ルートを、{page}　近いうちに元に戻すことを{n}　検討していると表明しました。{page}　なお、ブラム首相は{n}　明日、房総新都市を視察した後{n}　イギリスに帰国する{n}　予定となっております。{end}	
-m36_1060	MESS.MPD	481b2a	mess	745	481090	{color3}モトコ{color0}{n}「視察、か……{page}　ウチの地元ってこともあるけど{n}　あの都市が外国の人に{n}　どう評価されるか{n}　正直、気になるわね。{end}	
-m36_1061	MESS.MPD	481baa	mess	745	481094	{color3}ユーリ{color0}{n}「何を気楽なことを……{page}　首相ともなれば{n}　周りはSPだらけよ？{n}　ゆっくり視察なんて{n}　できるものじゃないわ。{end}	
-m36_1062	MESS.MPD	481c28	mess	745	481098	{color3}モトコ{color0}{n}「仕方ないわよ。{n}　相手は私たちとは違うのだから。{page}　さて、いつまでも{n}　ノンビリしていられないわ。{n}　今日も一日頑張りましょう。{n}{end}	
-m36_1063	MESS.MPD	481cba	mess	745	48109c	{color3}ユーリ{color0}{n}「ええ。{n}{end}	
-m36_1064	MESS.MPD	481cd2	mess	745	4810a0	{color3}モトコ{color0}{n}「はい、社長室。{n}　チカちゃん？{n}　どうしたの？{page}　……ウェルズ？{n}　わかったわ、繋いでちょうだい。{page}　……お世話になってます。{n}　今日は、何か？{page}　……はい。{n}　ええ、ついさっきまで{n}　テレビで見ていましたが。{page}　……なっ⁉{n}　わかりました。{n}　すぐに向かわせます。{n}　状況を詳しく聞かせて下さい。{page}　あ、少々お待ちを。{n}{end}	
-m36_1065	MESS.MPD	481e24	mess	745	4810a4	{color3}モトコ{color0}{n}「ユーリ、出動指令を。{n}　すぐに行くから、全員を{n}　ミッションルームに集めて。{page}　それから、菊内さんをここに。{n}　急いで、時間がないわ。{n}{end}	
-m36_1066	MESS.MPD	481ebc	mess	745	4810a8	{color3}ユーリ{color0}{n}「…わかったわ。{n}{end}	
-m36_1067	MESS.MPD	481edc	mess	745	4810ac	{color3}モトコ{color0}{n}「お待たせしました。{n}　それでは、詳しい状況を……{n}{end}	
-m36_1068	MESS.MPD	481f1e	mess	745	4810b0	{color3}キク{color0}{n}「全員揃ったな。{n}　緊急出動だ。{n}　もしかしたら……{page}　いや、間違いなく{n}　GEO創設以来の大仕事だろう。{n}　時間がないので{n}　手短に説明する。{end}	
-m36_1069	MESS.MPD	481fba	mess	745	4810b4	{color3}キク{color0}{n}「今回の出動は{n}　ウェルズ社からの依頼だ。{page}　依頼内容は、強奪された{n}　「インペリアル」と呼ばれる{n}　試作型多砲塔戦車の奪回。{n}　相手は……{page}　オフィラ・カーナだ。{n}{end}	
-m36_1070	MESS.MPD	48206c	mess	745	4810b8	{color3}ジーナ{color0}{n}「カーナ⁉{n}{end}	
-m36_1071	MESS.MPD	482086	mess	745	4810bc	{color3}ハルカ{color0}{n}「そんな！{n}　今度は何を⁉{n}{end}	
-m36_1072	MESS.MPD	4820b0	mess	745	4810c0	{color3}ミキ{color0}{n}「またぁ⁉{n}　まったく、全然こりてないなぁ💧{n}{end}	
-m36_1073	MESS.MPD	4820ea	mess	745	4810c4	{color3}アオイ{color0}{n}「よりによって{n}　オフィラ・カーナの手に{n}　ウェルズの新型兵器が……{end}	
-m36_1074	MESS.MPD	48213c	mess	745	4810c8	{color3}ミチル{color0}{n}「子供に刃物を{n}　持たせるようなものね…{n}{end}	
-m36_1075	MESS.MPD	482174	mess	745	4810cc	{color3}クミコ{color0}{n}「何だってのよ⁉{n}　また、そんなバカなことして！{n}{end}	
-m36_1076	MESS.MPD	4821b4	mess	745	4810d0	{color3}キク{color0}{n}「まあ、聞け。{page}　ウェルズの話では{n}　インペリアルのシステムには{n}　プロテクトがかけられた{n}　ままらしい。{page}　試作型と言うこともあって{n}　武装の超長距離砲は{n}　使えなくなっているそうだ。{n}{end}	
-m36_1077	MESS.MPD	48227c	mess	745	4810d4	{color3}リュウ{color0}{n}「火器管制システムは{n}　生きてるってことだな？{page}　にしても、ヤツらは何で{n}　ウェルズの新兵器なんかに{n}　手を出したんだ？{page}　テロリストが兵器を求めるのは{n}　理解できるが{n}　ウェルズが相手となると{n}　リスクが大きすぎる。{end}	
-m36_1078	MESS.MPD	482364	mess	745	4810d8	{color3}キク{color0}{n}「さすがだな。{n}　俺が言う前に{n}　そこに気が付くとは。{page}　インペリアルに{n}　目を付けたのには、理由がある。{n}　ヤツらは{n}　新都市を破壊するつもりだ。{page}　インペリアルに搭載された{n}　超長距離砲でな。{n}　それも、今日。{page}　まあ、プロテクトのおかげで{n}　実際に砲撃を受けることは{n}　免れたが。{n}{end}	
-m36_1079	MESS.MPD	482490	mess	745	4810dc	{color3}ジーナ{color0}{n}「今日？{n}　……まさか、カーナは！{n}{end}	
-m36_1080	MESS.MPD	4824c2	mess	745	4810e0	{color3}ハルカ{color0}{n}「どうして今日なんですか？{n}　別に……あっ⁉{n}{end}	
-m36_1081	MESS.MPD	4824fe	mess	745	4810e4	{color3}アオイ{color0}{n}「新都市を砲撃⁉{n}　あ、今日と言うことは{n}　オフィラ・カーナは……{end}	
-m36_1082	MESS.MPD	48254e	mess	745+3604	4810e8	{color3}ミチル{color0}{n}「あからさますぎるわ……{n}　狙いは新都市だけじゃないわね。{n}{end}	
-m36_1083	MESS.MPD	482598	mess	745	4810ec	{color3}ミキ{color0}{n}「何？　今日、って何かあった？{n}{end}	
-m36_1084	MESS.MPD	4825c4	mess	745	4810f0	{color3}クミコ{color0}{n}「今日……何？{n}{end}	
-m36_1124	MESS.MPD	4825e2	mess	745	481190	{color3}ユカリ{color0}{n}「何だってんだ？{n}{end}	
-m36_1085	MESS.MPD	482602	mess	745	4810f4	{color3}タカ{color0}{n}「一体、カーナは？{n}{end}	
-m36_1086	MESS.MPD	482622	mess	745+3604	4810f8	{color3}キク{color0}{n}「気付いた者もいるようだな？{page}　そうだ。{n}　ヤツらは、新都市視察に来た{n}　ブラム首相も、一緒に{n}　狙うつもりだったんだ。{end}	
-m36_1087	MESS.MPD	4826a6	mess	745	4810fc	{color3}リュウ{color0}{n}「なるほどな。{n}　だが、そのプロテクトのせいで{n}　それができなくなった、と。{end}	
-m36_1088	MESS.MPD	482700	mess	745+3c0b	481100	{color3}キク{color0}{n}「そうだ。{page}　ウェルズは、ブラム首相の{n}　新都市内における警備に{n}　人員を割いているため{n}　カーナまで相手にできない。{page}　よって、奪還はGEOに{n}　依頼してきたというわけだ。{n}　場所は、ここ。{n}　この人工島だ。{page}　かなり前に物資輸送用の{n}　中継基地として作られたが{n}　今は放棄されたままだ。{page}　同じく物資輸送用に作られた{n}　海底トンネルを使って{n}　潜入する。{n}{end}	
-m36_1500	MESS.MPD	482874	mess	745	481770	{color3}キク{color0}{n}「インペリアルの反応を{n}　逆探知して調べたらしい。{n}　衛星で確認したそうだ。{page}　長くなってしまったな。{n}　作戦の説明をするから{n}　出動準備に入ってくれ。{page}　今回は、部隊を二つに分ける。{n}　これは、最初から一つの部隊で{n}　攻め込んで返り討ちに遭うのを{n}　防ぐためだ。{page}　なお、出せる車両は全て出す。{n}　もっとも、人数以上の数は{n}　出せないがな。{page}　第1部隊は先行して{n}　現場におけるカーナの様子を{n}　偵察後、捕獲作業を開始。{page}　相手が相手だけに{n}　無理はしなくてもいい。{n}　島からヤツらを出すな。{page}　第2部隊は第1部隊の{n}　偵察報告を受けつつ{n}　少し遅れて島に入る。{n}　ちょうど、援軍のような形だな。{page}　そして、第2部隊は最後に突入し{n}　インペリアルの処理に{n}　当たってもらう。{page}　なお、第2部隊は{n}　ロボ二号機と三号機のみで{n}　構成することになる。{page}　もしインペリアルが{n}　暴走するようなことがあったら{n}　他の車両ではどうにもできん。{page}　それに、そういった事態のため{n}　ウェルズ側から届くことに{n}　なっているんだが{n}　ロボ専用なんだ。{page}　細かいことは{n}　移動中に通信で連絡を入れるが…{n}{end}	
-m36_1501	MESS.MPD	482c5a	mess	745	481774	{color3}ヤベ{color0}{n}「悪いが、それはできん相談や。{n}　二号機はともかく{n}　三号機は調整中や。{page}　代わりと言っちゃなんやけど{n}　高圧放電車と組ませてくれや。{n}　前にウェルズの無人兵器と{n}　やったことがあったやろ？{page}　あれから、ウチのロボにも{n}　ある程度の武装は必要かと{n}　思うてな。改造したんや。{n}　そのために……{end}	
-m36_1502	MESS.MPD	482d8a	mess	745	481778	{color3}リュウ{color0}{n}「高圧放電車が必要だってのか？{n}{end}	
-m36_1503	MESS.MPD	482db8	mess	745	48177c	{color3}ヤベ{color0}{n}「せや。{n}　とにかく、今のロボにできる{n}　最強の荒技や。{page}　三号機をそれ用に改造中や。{n}　終わり次第追いかけさせる{n}　さかい、アイドル班の子{n}　一人置いてってくれや。{page}　実働班の奴が残ると{n}　戦力ダウンやろうし{n}　アイドルの方が操縦にも{n}　慣れてるやろ。{page}　それから、二号機の方も{n}　アイドルを乗せてくれや。{n}　こっちも、ある程度の慣れが{n}　必要やからな。{page}　ま、上手くいけば{n}　高圧放電車でも{n}　勝てるかもしれんから{n}　あれは持っていってくれや。{end}	
-m36_1091	MESS.MPD	482f84	mess	745	48110c	{color3}キク{color0}{n}「荒技、か……{page}　今まで、ヤベさんの新装備が{n}　役に立たなかったことはない。{n}　今回も、頼りにさせてもらうよ。{n}{end}	
-m36_1504	MESS.MPD	483000	mess	745	481780	{color3}ヤベ{color0}{n}「おおきに。{n}　詳しいことは、あとで通信で{n}　連絡するさかい。{end}	
-m36_1093	MESS.MPD	48304a	mess	745	481114	{color3}キク{color0}{n}「聞いての通りだ。{page}　時間がないから{n}　すまないとは思うが{n}　こちらで割り当てる。{n}　まず、三号機だが……{end}	
-m36_1094	MESS.MPD	4830c0	mess	745	481118	{color3}キク{color0}{n}「ハルカに乗ってもらう。{n}{end}	
-m36_1095	MESS.MPD	4830e6	mess	745	48111c	{color3}ハルカ{color0}{n}「わかりました。{n}{end}	
-m36_1096	MESS.MPD	483106	mess	745	481120	{color3}キク{color0}{n}「ミキに乗ってもらう。{n}{end}	
-m36_1097	MESS.MPD	48312a	mess	745	481124	{color3}ミキ{color0}{n}「了解。{n}　がんばるよ。{n}{end}	
-m36_1098	MESS.MPD	483150	mess	745	481128	{color3}キク{color0}{n}「ジーナに乗ってもらう。{n}{end}	
-m36_1099	MESS.MPD	483176	mess	745	48112c	{color3}ジーナ{color0}{n}「はい。{page}(イヴリー……{n}　なぜ、こんなバカなマネを……){n}{end}	
-m36_1100	MESS.MPD	4831c0	mess	745	481130	{color3}キク{color0}{n}「アオイに乗ってもらう。{n}{end}	
-m36_1101	MESS.MPD	4831e6	mess	745	481134	{color3}アオイ{color0}{n}「了解。{n}{end}	
-m36_1102	MESS.MPD	4831fe	mess	745	481138	{color3}キク{color0}{n}「ミチルに乗ってもらう。{n}{end}	
-m36_1103	MESS.MPD	483224	mess	745	48113c	{color3}ミチル{color0}{n}「了解。{n}{end}	
-m36_1104	MESS.MPD	48323c	mess	745	481140	{color3}キク{color0}{n}「ユカリに乗ってもらう。{n}{end}	
+m36_0000	MESS.MPD	4819c0	mess	745	480000,480160,480180,480320,480324,480328,48032c,480330,480334,480338,48033c,480340,480344,480348,48034c,480350,480354,480358,48035c,480360,480364,480368,48036c,480370,480374,480378,48037c,480380,480384,480388,48038c,480390,480394,480398,48039c,4803a0,4803a4,4803a8,4803ac,4803b0,4803b4,4803b8,4803bc,4803c0,4803c4,4803c8,4803cc,4803d0,4803d4,4803d8,4803dc,4803e0,4803e4,4803e8,4803ec,4803f0,4803f4,4803f8,4803fc,480400,480404,480408,48040c,480410,480414,480418,48041c,480420,480424,480428,48042c,480430,480434,480438,48043c,480440,480444,480448,48044c,480450,480454,480458,48045c,480460,480464,480468,48046c,480470,480474,480478,48047c,480480,480484,480488,48048c,480490,480494,480498,48049c,4804a0,4804a4,4804a8,4804ac,4804b0,4804b4,4804b8,4804bc,4804c0,4804c4,4804c8,4804cc,4804d0,4804d4,4804d8,4804dc,4804e0,4804e4,4804e8,4804ec,4804f0,4804f4,4804f8,4804fc,480500,480504,480508,48050c,480510,480514,480518,48051c,480520,480524,480528,48052c,480530,480534,480538,48053c,480540,480544,480548,48054c,480550,480554,480558,48055c,480560,480564,480568,48056c,480570,480574,480578,48057c,480580,480584,480588,48058c,480590,480594,480598,48059c,4805a0,4805a4,4805a8,4805ac,4805b0,4805b4,4805b8,4805bc,4805c0,4805c4,4805c8,4805cc,4805d0,4805d4,4805d8,4805dc,4805e0,4805e4,4805e8,4805ec,4805f0,4805f4,4805f8,4805fc,480600,480604,480608,48060c,480610,480614,480618,48061c,480620,480624,480628,48062c,480630,480634,480638,48063c,480640,480644,480648,48064c,480650,480654,480658,48065c,480660,480664,480668,48066c,480670,480674,480678,48067c,480680,480684,480688,48068c,480690,480694,480698,48069c,4806a0,4806a4,4806a8,4806ac,4806b0,4806b4,4806b8,4806bc,4806c0,4806c4,4806c8,4806cc,4806d0,4806d4,4806d8,4806dc,4806e0,4806e4,4806e8,4806ec,4806f0,4806f4,4806f8,4806fc,480700,480704,480708,48070c,480710,480714,480718,48071c,480720,480724,480728,48072c,480730,480734,480738,48073c,480740,480744,480748,48074c,480750,480754,480758,48075c,480760,480764,480768,48076c,480770,480774,480778,48077c,480780,480784,480788,48078c,480790,480794,480798,48079c,4807a0,4807a4,4807a8,4807ac,4807b0,4807b4,4807b8,4807bc,4807c0,4807c4,4807c8,4807cc,4807d0,4807d4,4807d8,4807dc,4807e0,4807e4,4807e8,4807ec,4807f0,4807f4,4807f8,4807fc,480800,480804,480808,48080c,480810,480814,480818,48081c,480820,480824,480828,48082c,480830,480834,480838,48083c,480840,480844,480848,48084c,480850,480854,480858,48085c,480860,480864,480868,48086c,480870,480874,480878,48087c,480880,480884,480888,48088c,480890,480894,480898,48089c,4808a0,4808a4,4808a8,4808ac,4808b0,4808b4,4808b8,4808bc,4808c0,4808c4,4808c8,4808cc,4808d0,4808d4,4808d8,4808dc,4808e0,4808e4,4808e8,4808ec,4808f0,4808f4,4808f8,4808fc,480900,480904,480908,48090c,480910,480914,480918,48091c,480920,480924,480928,48092c,480930,480934,480938,48093c,480940,480944,480948,48094c,480950,480954,480958,48095c,480960,480964,480968,48096c,480970,480974,480978,48097c,480980,480984,480988,48098c,480990,480994,480998,48099c,4809a0,4809a4,4809a8,4809ac,4809b0,4809b4,4809b8,4809bc,4809c0,4809c4,4809c8,4809cc,4809d0,4809d4,4809d8,4809dc,4809e0,4809e4,4809e8,4809ec,4809f0,4809f4,4809f8,4809fc,480a00,480a04,480a08,480a0c,480a10,480a14,480a18,480a1c,480a20,480a24,480a28,480a2c,480a30,480a34,480a38,480a3c,480a40,480a44,480a48,480a4c,480a50,480a54,480a58,480a5c,480a60,480a64,480a68,480a6c,480a70,480a74,480a78,480a7c,480a80,480a84,480a88,480a8c,480a90,480a94,480a98,480a9c,480aa0,480aa4,480aa8,480aac,480ab0,480ab4,480ab8,480abc,480ac0,480ac4,480ac8,480acc,480ad0,480ad4,480ad8,480adc,480ae0,480ae4,480ae8,480aec,480af0,480af4,480af8,480afc,480b00,480b04,480b08,480b0c,480b10,480b14,480b18,480b1c,480b20,480b24,480b28,480b2c,480b30,480b34,480b38,480b3c,480b40,480b44,480b48,480b4c,480b50,480b54,480b58,480b5c,480b60,480b64,480b68,480b6c,480b70,480b74,480b78,480b7c,480b80,480b84,480b88,480b8c,480b90,480b94,480b98,480b9c,480ba0,480ba4,480ba8,480bac,480bb0,480bb4,480bb8,480bbc,480bc0,480bc4,480bc8,480bcc,480bd0,480bd4,480bd8,480bdc,480be0,480be4,480be8,480bec,480bf0,480bf4,480bf8,480bfc,480c00,480c04,480c08,480c0c,480c10,480c14,480c18,480c1c,480c20,480c24,480c28,480c2c,480c30,480c34,480c38,480c3c,480c40,480c44,480c48,480c4c,480c50,480c54,480c58,480c5c,480c60,480c64,480c68,480c6c,480c70,480c74,480c78,480c7c,480c80,480c84,480c88,480c8c,480c90,480c94,480c98,480c9c,480ca0,480ca4,480ca8,480cac,480cb0,480cb4,480cb8,480cbc,480cc0,480cc4,480cc8,480ccc,480cd0,480cd4,480cd8,480cdc,480ce0,480ce4,480ce8,480cec,480cf0,480cf4,480cf8,480cfc,480d00,480d04,480d08,480d0c,480d10,480d14,480d18,480d1c,480d20,480d24,480d28,480d2c,480d30,480d34,480d38,480d3c,480d40,480d44,480d48,480d4c,480d50,480d54,480d58,480d5c,480d60,480d64,480d68,480d6c,480d70,480d74,480d78,480d7c,480d80,480d84,480d88,480d8c,480d90,480d94,480d98,480d9c,480da0,480da4,480da8,480dac,480db0,480db4,480db8,480dbc,480dc0,480dc4,480dc8,480dcc,480dd0,480dd4,480dd8,480ddc,480de0,480de4,480de8,480dec,480df0,480df4,480df8,480dfc,480e00,480e04,480e08,480e0c,480e10,480e14,480e18,480e1c,480e20,480e24,480e28,480e2c,480e30,480e34,480e38,480e3c,480e40,480e44,480e48,480e4c,480e50,480e54,480e58,480e5c,480e60,480e64,480e68,480e6c,480e70,480e74,480e78,480e7c,480e80,480e84,480e88,480e8c,480e90,480e94,480e98,480e9c,480ea0,480ea4,480ea8,480eac,480eb0,480eb4,480eb8,480ebc,480ec0,480ec4,480ec8,480ecc,480ed0,480ed4,480ed8,480edc,480ee0,480ee4,480ee8,480eec,480ef0,480ef4,480ef8,480efc,480f00,480f04,480f08,480f0c,480f10,480f14,480f18,480f1c,480f20,480f24,480f28,480f2c,480f30,480f34,480f38,480f3c,480f40,480f44,480f48,480f4c,480f50,480f54,480f58,480f5c,480f60,480f64,480f68,480f6c,480f70,480f74,480f78,480f7c,480f80,480f84,480f88,480f8c,480f90,480f94,480f98,480f9c,480fa0,480fa4,480fa8,480fac,480fb0,480fb4,480fb8,480fbc,480fc0,480fc4,480fc8,480fcc,480fd0,480fd4,480fd8,480fdc,480fe0,480fe4,480fe8,480fec,480ff0,480ff4,480ff8,480ffc,481000,481004,481008,48100c,481010,481014,481018,48101c,481020,481024,481028,48102c,481030,481034,481038,48103c,481040,481044,481048,48104c,481050,481054,481058,48105c,481060,481064,481068,48106c,481070,481074,481078,48107c,481080,481084,481088,48108c,481104,481108,481110,481194,481198,48119c,4811a0,4811a4,4811a8,4811ac,4811b0,4811b4,4811b8,4811bc,4811c0,4811c4,4811c8,4811cc,4811d0,4811d4,4811d8,4811dc,4811e0,4811e4,4811e8,4811ec,4811f0,4811f4,4811f8,4811fc,481200,481204,481208,48120c,481210,481214,481218,48121c,481220,481224,481228,48122c,481230,481234,481238,48123c,481240,481244,481248,48124c,481250,481254,481258,48125c,481260,481264,481268,48126c,481270,481274,481278,48127c,481280,481284,481288,48128c,481290,481294,481298,48129c,4812a0,4812a4,4812a8,4812ac,4812b0,4812b4,4812b8,4812bc,4812c0,4812c4,4812c8,4812cc,4812d0,4812d4,4812d8,4812dc,4812e0,4812e4,4812e8,4812ec,4812f0,4812f4,4812f8,4812fc,481300,481304,481308,48130c,481310,481314,481318,48131c,481320,481324,481328,48132c,481330,481334,481338,48133c,481340,481344,481348,48134c,481350,481354,481358,48135c,481360,481364,481368,48136c,481370,481374,481378,48137c,481380,481384,481388,48138c,481390,481394,481398,48139c,4813a0,4813a4,4813a8,4813ac,4813b0,4813b4,4813b8,4813bc,4813c0,4813c4,4813c8,4813cc,4813d0,4813d4,4813d8,4813dc,4813e0,4813e4,4813e8,4813ec,4813f0,4813f4,4813f8,4813fc,481400,481404,481408,48140c,481410,481414,481418,48141c,481420,481424,481428,48142c,481430,481434,481438,48143c,481440,481444,481448,48144c,481450,481454,481458,48145c,481460,481464,481468,48146c,481470,481474,481478,48147c,481480,481484,481488,48148c,481490,481494,481498,48149c,4814a0,4814a4,4814a8,4814ac,4814b0,4814b4,4814b8,4814bc,4814c0,4814c4,4814c8,4814cc,4814d0,4814d4,4814d8,4814dc,4814e0,4814e4,4814e8,4814ec,4814f0,4814f4,4814f8,4814fc,481500,481504,481508,48150c,481510,481514,481518,48151c,481520,481524,481528,48152c,481530,481534,481538,48153c,481540,481544,481548,48154c,481550,481554,481558,48155c,481560,481564,481568,48156c,481570,481574,481578,48157c,481580,481584,481588,48158c,481590,481594,481598,48159c,4815a0,4815a4,4815a8,4815ac,4815b0,4815b4,4815b8,4815bc,4815c0,4815c4,4815c8,4815cc,4815d0,4815d4,4815d8,4815dc,4815e0,4815e4,4815e8,4815ec,4815f0,4815f4,4815f8,4815fc,481600,481604,481608,48160c,481610,481614,481618,48161c,481620,481624,481628,48162c,481630,481634,481638,48163c,481640,481644,481648,48164c,481650,481654,481658,48165c,481660,481664,481668,48166c,481670,481674,481678,48167c,481680,481684,481688,48168c,481690,481694,481698,48169c,4816a0,4816a4,4816a8,4816ac,4816b0,4816b4,4816b8,4816bc,4816c0,4816c4,4816c8,4816cc,4816d0,4816d4,4816d8,4816dc,4816e0,4816e4,4816e8,4816ec,4816f0,4816f4,4816f8,4816fc,481700,481704,481708,48170c,481710,481714,481718,48171c,481720,481724,481728,48172c,481730,481734,481738,48173c,481740,481744,481748,48174c,481750,481754,481758,48175c,481760,481764,481768,48176c,481990	{color3}ニュースキャスター{color0}{n}「次のニュースです。{page}　来日されたイギリスの{n}　ブラム首相は、先日行われた{n}　首脳会談において、{page}　日本の景気回復に伴い{n}　実質的に閉鎖状態にあった{n}　日本との貿易ルートを、{page}　近いうちに元に戻すことを{n}　検討していると表明しました。{page}　なお、ブラム首相は{n}　明日、房総新都市を視察した後{n}　イギリスに帰国する{n}　予定となっております。{end}	And now for our next story. || Prime Minister Bram of the United Kingdom, who is visiting Japan, addressed trade at the recent summit meeting. || With Japan's economy recovering, he said, trade routes with Japan that had been effectively closed... || ...are being considered for reopening in the near future. || Prime Minister Bram is scheduled to tour the Boso New City tomorrow before returning to the United Kingdom.
+m36_1060	MESS.MPD	481b2a	mess	745	481090	{color3}モトコ{color0}{n}「視察、か……{page}　ウチの地元ってこともあるけど{n}　あの都市が外国の人に{n}　どう評価されるか{n}　正直、気になるわね。{end}	A tour, hm... || It is our own hometown, after all. I have to admit, I'm curious what people from abroad will make of that city.
+m36_1061	MESS.MPD	481baa	mess	745	481094	{color3}ユーリ{color0}{n}「何を気楽なことを……{page}　首相ともなれば{n}　周りはSPだらけよ？{n}　ゆっくり視察なんて{n}　できるものじゃないわ。{end}	You make it sound so carefree... || He's a prime minister. He'll be surrounded by bodyguards, you know. He can hardly take a leisurely look around.
+m36_1062	MESS.MPD	481c28	mess	745	481098	{color3}モトコ{color0}{n}「仕方ないわよ。{n}　相手は私たちとは違うのだから。{page}　さて、いつまでも{n}　ノンビリしていられないわ。{n}　今日も一日頑張りましょう。{n}{end}	It can't be helped. He's not like you and me. || Well, we can't sit around relaxing forever. Let's have another good day, shall we?
+m36_1063	MESS.MPD	481cba	mess	745	48109c	{color3}ユーリ{color0}{n}「ええ。{n}{end}	Yes, let's.
+m36_1064	MESS.MPD	481cd2	mess	745	4810a0	{color3}モトコ{color0}{n}「はい、社長室。{n}　チカちゃん？{n}　どうしたの？{page}　……ウェルズ？{n}　わかったわ、繋いでちょうだい。{page}　……お世話になってます。{n}　今日は、何か？{page}　……はい。{n}　ええ、ついさっきまで{n}　テレビで見ていましたが。{page}　……なっ⁉{n}　わかりました。{n}　すぐに向かわせます。{n}　状況を詳しく聞かせて下さい。{page}　あ、少々お待ちを。{n}{end}	Yes, President's Office. Chika-chan? What's the matter? || ...Wells? All right, put them through. || ...Thank you for your continued business. What can I do for you today? || ...Yes. Yes, we were watching it on TV just now. || ...What!? Understood. I'll send them right away. Please tell me the situation in detail. || Oh, one moment, please.
+m36_1065	MESS.MPD	481e24	mess	745	4810a4	{color3}モトコ{color0}{n}「ユーリ、出動指令を。{n}　すぐに行くから、全員を{n}　ミッションルームに集めて。{page}　それから、菊内さんをここに。{n}　急いで、時間がないわ。{n}{end}	Yuri, give the order to deploy. I'll be right there, so gather everyone in the Mission Room. || And send Kikuuchi-san here. Hurry, there's no time.
+m36_1066	MESS.MPD	481ebc	mess	745	4810a8	{color3}ユーリ{color0}{n}「…わかったわ。{n}{end}	...All right.
+m36_1067	MESS.MPD	481edc	mess	745	4810ac	{color3}モトコ{color0}{n}「お待たせしました。{n}　それでは、詳しい状況を……{n}{end}	Thank you for waiting. Now, the situation in detail...
+m36_1068	MESS.MPD	481f1e	mess	745	4810b0	{color3}キク{color0}{n}「全員揃ったな。{n}　緊急出動だ。{n}　もしかしたら……{page}　いや、間違いなく{n}　GEO創設以来の大仕事だろう。{n}　時間がないので{n}　手短に説明する。{end}	Everyone's here. This is an emergency deployment. It may well be... || No, it's without a doubt the biggest job since G.E.O. was founded. There's no time, so I'll keep it short.
+m36_1069	MESS.MPD	481fba	mess	745	4810b4	{color3}キク{color0}{n}「今回の出動は{n}　ウェルズ社からの依頼だ。{page}　依頼内容は、強奪された{n}　「インペリアル」と呼ばれる{n}　試作型多砲塔戦車の奪回。{n}　相手は……{page}　オフィラ・カーナだ。{n}{end}	This deployment comes at the request of Wells. || The job is to recover a stolen prototype, a multi-turret tank called the "Imperial." We're up against... || ...Ofira Carna.
+m36_1070	MESS.MPD	48206c	mess	745	4810b8	{color3}ジーナ{color0}{n}「カーナ⁉{n}{end}	Carna!?
+m36_1071	MESS.MPD	482086	mess	745	4810bc	{color3}ハルカ{color0}{n}「そんな！{n}　今度は何を⁉{n}{end}	Oh, no! What are they doing this time!?
+m36_1072	MESS.MPD	4820b0	mess	745	4810c0	{color3}ミキ{color0}{n}「またぁ⁉{n}　まったく、全然こりてないなぁ💧{n}{end}	Again!? Honestly, they never learn💧
+m36_1073	MESS.MPD	4820ea	mess	745	4810c4	{color3}アオイ{color0}{n}「よりによって{n}　オフィラ・カーナの手に{n}　ウェルズの新型兵器が……{end}	Of all things, a new Wells weapon in the hands of Ofira Carna...
+m36_1074	MESS.MPD	48213c	mess	745	4810c8	{color3}ミチル{color0}{n}「子供に刃物を{n}　持たせるようなものね…{n}{end}	Like handing a knife to a child...
+m36_1075	MESS.MPD	482174	mess	745	4810cc	{color3}クミコ{color0}{n}「何だってのよ⁉{n}　また、そんなバカなことして！{n}{end}	What is their deal!? Doing something stupid like that again!
+m36_1076	MESS.MPD	4821b4	mess	745	4810d0	{color3}キク{color0}{n}「まあ、聞け。{page}　ウェルズの話では{n}　インペリアルのシステムには{n}　プロテクトがかけられた{n}　ままらしい。{page}　試作型と言うこともあって{n}　武装の超長距離砲は{n}　使えなくなっているそうだ。{n}{end}	Just hear me out. || According to Wells, the Imperial's system is still locked by its protection. || It's a prototype, for one thing, so its main weapon, the ultra-long-range cannon, can't be used.
+m36_1077	MESS.MPD	48227c	mess	745	4810d4	{color3}リュウ{color0}{n}「火器管制システムは{n}　生きてるってことだな？{page}　にしても、ヤツらは何で{n}　ウェルズの新兵器なんかに{n}　手を出したんだ？{page}　テロリストが兵器を求めるのは{n}　理解できるが{n}　ウェルズが相手となると{n}　リスクが大きすぎる。{end}	So the fire control system's still alive, then? || Even so, why'd they go after a new Wells weapon? || I get terrorists wanting weapons. But going up against Wells is way too big a risk.
+m36_1078	MESS.MPD	482364	mess	745	4810d8	{color3}キク{color0}{n}「さすがだな。{n}　俺が言う前に{n}　そこに気が付くとは。{page}　インペリアルに{n}　目を付けたのには、理由がある。{n}　ヤツらは{n}　新都市を破壊するつもりだ。{page}　インペリアルに搭載された{n}　超長距離砲でな。{n}　それも、今日。{page}　まあ、プロテクトのおかげで{n}　実際に砲撃を受けることは{n}　免れたが。{n}{end}	Good eye. You caught that before I could say it. || There's a reason they set their sights on the Imperial. They mean to destroy the New City. || With the ultra-long-range cannon it carries. And they mean to do it today. || Well, thanks to the protection, we've been spared the actual shelling.
+m36_1079	MESS.MPD	482490	mess	745	4810dc	{color3}ジーナ{color0}{n}「今日？{n}　……まさか、カーナは！{n}{end}	Today? ...No, Carna would not...!
+m36_1080	MESS.MPD	4824c2	mess	745	4810e0	{color3}ハルカ{color0}{n}「どうして今日なんですか？{n}　別に……あっ⁉{n}{end}	Why today? It isn't anything... Oh!?
+m36_1081	MESS.MPD	4824fe	mess	745	4810e4	{color3}アオイ{color0}{n}「新都市を砲撃⁉{n}　あ、今日と言うことは{n}　オフィラ・カーナは……{end}	Shell the New City!? Ah, if it is today, then Ofira Carna is...
+m36_1082	MESS.MPD	48254e	mess	745+3604	4810e8	{color3}ミチル{color0}{n}「あからさますぎるわ……{n}　狙いは新都市だけじゃないわね。{n}{end}	They're being way too obvious... The New City isn't their only target.
+m36_1083	MESS.MPD	482598	mess	745	4810ec	{color3}ミキ{color0}{n}「何？　今日、って何かあった？{n}{end}	What? Is something happening today?
+m36_1084	MESS.MPD	4825c4	mess	745	4810f0	{color3}クミコ{color0}{n}「今日……何？{n}{end}	Today... What about it?
+m36_1124	MESS.MPD	4825e2	mess	745	481190	{color3}ユカリ{color0}{n}「何だってんだ？{n}{end}	What the heck's goin' on?
+m36_1085	MESS.MPD	482602	mess	745	4810f4	{color3}タカ{color0}{n}「一体、カーナは？{n}{end}	What in blazes is Carna after?
+m36_1086	MESS.MPD	482622	mess	745+3604	4810f8	{color3}キク{color0}{n}「気付いた者もいるようだな？{page}　そうだ。{n}　ヤツらは、新都市視察に来た{n}　ブラム首相も、一緒に{n}　狙うつもりだったんだ。{end}	Looks like some of you have figured it out. || That's right. Prime Minister Bram is here to tour the New City. They meant to hit him along with it.
+m36_1087	MESS.MPD	4826a6	mess	745	4810fc	{color3}リュウ{color0}{n}「なるほどな。{n}　だが、そのプロテクトのせいで{n}　それができなくなった、と。{end}	I get it. But thanks to that protection, now they can't.
+m36_1088	MESS.MPD	482700	mess	745+3c0b	481100	{color3}キク{color0}{n}「そうだ。{page}　ウェルズは、ブラム首相の{n}　新都市内における警備に{n}　人員を割いているため{n}　カーナまで相手にできない。{page}　よって、奪還はGEOに{n}　依頼してきたというわけだ。{n}　場所は、ここ。{n}　この人工島だ。{page}　かなり前に物資輸送用の{n}　中継基地として作られたが{n}　今は放棄されたままだ。{page}　同じく物資輸送用に作られた{n}　海底トンネルを使って{n}　潜入する。{n}{end}	Right. || Wells has its people tied up guarding Prime Minister Bram inside the New City. They can't deal with Carna on top of that. || So they've asked G.E.O. to get the tank back. The location is here. This artificial island. || It was built long ago as a relay base for shipping supplies, but it's been abandoned ever since. || We'll infiltrate through an undersea tunnel, also built for moving supplies.
+m36_1500	MESS.MPD	482874	mess	745	481770	{color3}キク{color0}{n}「インペリアルの反応を{n}　逆探知して調べたらしい。{n}　衛星で確認したそうだ。{page}　長くなってしまったな。{n}　作戦の説明をするから{n}　出動準備に入ってくれ。{page}　今回は、部隊を二つに分ける。{n}　これは、最初から一つの部隊で{n}　攻め込んで返り討ちに遭うのを{n}　防ぐためだ。{page}　なお、出せる車両は全て出す。{n}　もっとも、人数以上の数は{n}　出せないがな。{page}　第1部隊は先行して{n}　現場におけるカーナの様子を{n}　偵察後、捕獲作業を開始。{page}　相手が相手だけに{n}　無理はしなくてもいい。{n}　島からヤツらを出すな。{page}　第2部隊は第1部隊の{n}　偵察報告を受けつつ{n}　少し遅れて島に入る。{n}　ちょうど、援軍のような形だな。{page}　そして、第2部隊は最後に突入し{n}　インペリアルの処理に{n}　当たってもらう。{page}　なお、第2部隊は{n}　ロボ二号機と三号機のみで{n}　構成することになる。{page}　もしインペリアルが{n}　暴走するようなことがあったら{n}　他の車両ではどうにもできん。{page}　それに、そういった事態のため{n}　ウェルズ側から届くことに{n}　なっているんだが{n}　ロボ専用なんだ。{page}　細かいことは{n}　移動中に通信で連絡を入れるが…{n}{end}	They traced a signal from the Imperial, and confirmed it by satellite. || This has run long. I'll explain the operation, so start getting ready to deploy. || This time we split into two squads. If we attacked as one from the start, they could wipe us all out. This prevents that. || We're sending every vehicle we can. Not that we can send more than we have people for. || Squad 1 goes in first, scouts what Carna is up to on site, then begins the capture operation. || Considering who we're up against, don't push too hard. Just don't let them off the island. || Squad 2 follows Squad 1's scouting reports and lands on the island a little later. Think of it as reinforcements. || Squad 2 then makes the final push and deals with the Imperial. || Squad 2 will be made up of Unit 2 and Unit 3 only. || If the Imperial goes out of control, no other vehicle can do a thing about it. || And Wells is sending us something for just that situation, but it's for robots only. || I'll radio you the details on the way, but...
+m36_1501	MESS.MPD	482c5a	mess	745	481774	{color3}ヤベ{color0}{n}「悪いが、それはできん相談や。{n}　二号機はともかく{n}　三号機は調整中や。{page}　代わりと言っちゃなんやけど{n}　高圧放電車と組ませてくれや。{n}　前にウェルズの無人兵器と{n}　やったことがあったやろ？{page}　あれから、ウチのロボにも{n}　ある程度の武装は必要かと{n}　思うてな。改造したんや。{n}　そのために……{end}	Sorry, but that's a no-can-do. Unit 2's one thing, but Unit 3's still bein' adjusted. || To make up for it, lemme team ya up with the Discharge Truck. Remember when ya fought that unmanned weapon from Wells? || After that, I figured our robots oughta have some weapons of their own. So I did some remodelin'. And for that...
+m36_1502	MESS.MPD	482d8a	mess	745	481778	{color3}リュウ{color0}{n}「高圧放電車が必要だってのか？{n}{end}	You're saying we need the Discharge Truck for it?
+m36_1503	MESS.MPD	482db8	mess	745	48177c	{color3}ヤベ{color0}{n}「せや。{n}　とにかく、今のロボにできる{n}　最強の荒技や。{page}　三号機をそれ用に改造中や。{n}　終わり次第追いかけさせる{n}　さかい、アイドル班の子{n}　一人置いてってくれや。{page}　実働班の奴が残ると{n}　戦力ダウンやろうし{n}　アイドルの方が操縦にも{n}　慣れてるやろ。{page}　それから、二号機の方も{n}　アイドルを乗せてくれや。{n}　こっちも、ある程度の慣れが{n}　必要やからな。{page}　ま、上手くいけば{n}　高圧放電車でも{n}　勝てるかもしれんから{n}　あれは持っていってくれや。{end}	Yup. Anyhow, it's the wildest, strongest move our robots can pull off right now. || I'm refittin' Unit 3 for it as we speak. I'll send it after ya once it's done, so leave me one of them Idol Squad girls. || Keepin' somebody from the Field Team would cost ya firepower, and the idols are more used to drivin' the thing. || And put an idol in Unit 2 while you're at it. That one takes some gettin' used to, too. || Well, if things go right, ya might even win with just the Discharge Truck, so take her along.
+m36_1091	MESS.MPD	482f84	mess	745	48110c	{color3}キク{color0}{n}「荒技、か……{page}　今まで、ヤベさんの新装備が{n}　役に立たなかったことはない。{n}　今回も、頼りにさせてもらうよ。{n}{end}	A wild move, huh... || Yabe-san, your new gear has never let us down yet. We'll be counting on it this time too.
+m36_1504	MESS.MPD	483000	mess	745	481780	{color3}ヤベ{color0}{n}「おおきに。{n}　詳しいことは、あとで通信で{n}　連絡するさかい。{end}	Much obliged. I'll radio ya the details later.
+m36_1093	MESS.MPD	48304a	mess	745	481114	{color3}キク{color0}{n}「聞いての通りだ。{page}　時間がないから{n}　すまないとは思うが{n}　こちらで割り当てる。{n}　まず、三号機だが……{end}	You heard him. || We're short on time, so I'm sorry, but I'll be assigning the seats myself. First, Unit 3...
+m36_1094	MESS.MPD	4830c0	mess	745	481118	{color3}キク{color0}{n}「ハルカに乗ってもらう。{n}{end}	Haruka, you'll pilot it.
+m36_1095	MESS.MPD	4830e6	mess	745	48111c	{color3}ハルカ{color0}{n}「わかりました。{n}{end}	Understood.
+m36_1096	MESS.MPD	483106	mess	745	481120	{color3}キク{color0}{n}「ミキに乗ってもらう。{n}{end}	Miki, you'll pilot it.
+m36_1097	MESS.MPD	48312a	mess	745	481124	{color3}ミキ{color0}{n}「了解。{n}　がんばるよ。{n}{end}	Roger! I'll give it my best!
+m36_1098	MESS.MPD	483150	mess	745	481128	{color3}キク{color0}{n}「ジーナに乗ってもらう。{n}{end}	Jeena, you'll pilot it.
+m36_1099	MESS.MPD	483176	mess	745	48112c	{color3}ジーナ{color0}{n}「はい。{page}(イヴリー……{n}　なぜ、こんなバカなマネを……){n}{end}	Yes. || (Evely... Why would you do something so foolish...)
+m36_1100	MESS.MPD	4831c0	mess	745	481130	{color3}キク{color0}{n}「アオイに乗ってもらう。{n}{end}	Aoi, you'll pilot it.
+m36_1101	MESS.MPD	4831e6	mess	745	481134	{color3}アオイ{color0}{n}「了解。{n}{end}	Roger.
+m36_1102	MESS.MPD	4831fe	mess	745	481138	{color3}キク{color0}{n}「ミチルに乗ってもらう。{n}{end}	Michiru, you'll pilot it.
+m36_1103	MESS.MPD	483224	mess	745	48113c	{color3}ミチル{color0}{n}「了解。{n}{end}	Roger.
+m36_1104	MESS.MPD	48323c	mess	745	481140	{color3}キク{color0}{n}「ユカリに乗ってもらう。{n}{end}	Yukari, you'll pilot it.
 m36_1105	MESS.MPD	483262	mess	745	481144	{color3}ユカリ{color0}{n}「OK！{n}{end}	
-m36_1106	MESS.MPD	48327a	mess	745	481148	{color3}キク{color0}{n}「クミコに乗ってもらう。{n}{end}	
-m36_1107	MESS.MPD	4832a0	mess	745	48114c	{color3}クミコ{color0}{n}「わ、わたしぃ⁉{n}　……仕方ない、わかったわ。{n}{end}	
-m36_1108	MESS.MPD	4832de	mess	745	481150	{color3}キク{color0}{n}「では次、二号機の担当だが……{n}{end}	
-m36_1109	MESS.MPD	48330a	mess	745	481154	{color3}キク{color0}{n}「ハルカに乗ってもらう。{n}{end}	
-m36_1110	MESS.MPD	483330	mess	745	481158	{color3}ハルカ{color0}{n}「わかりました。{n}{end}	
-m36_1111	MESS.MPD	483350	mess	745	48115c	{color3}キク{color0}{n}「ミキに乗ってもらう。{n}{end}	
-m36_1112	MESS.MPD	483374	mess	745	481160	{color3}ミキ{color0}{n}「了解。{n}　がんばるよ。{n}{end}	
-m36_1113	MESS.MPD	48339a	mess	745	481164	{color3}キク{color0}{n}「ジーナに乗ってもらう。{n}{end}	
-m36_1114	MESS.MPD	4833c0	mess	745	481168	{color3}ジーナ{color0}{n}「はい。{page}(イヴリー……{n}　なぜ、こんなバカなマネを……){n}{end}	
-m36_1115	MESS.MPD	48340a	mess	745	48116c	{color3}キク{color0}{n}「アオイに乗ってもらう。{n}{end}	
-m36_1116	MESS.MPD	483430	mess	745	481170	{color3}アオイ{color0}{n}「了解。{n}{end}	
-m36_1117	MESS.MPD	483448	mess	745	481174	{color3}キク{color0}{n}「ミチルに乗ってもらう。{n}{end}	
-m36_1118	MESS.MPD	48346e	mess	745	481178	{color3}ミチル{color0}{n}「了解。{n}{end}	
-m36_1119	MESS.MPD	483486	mess	745	48117c	{color3}キク{color0}{n}「ユカリに乗ってもらう。{n}{end}	
+m36_1106	MESS.MPD	48327a	mess	745	481148	{color3}キク{color0}{n}「クミコに乗ってもらう。{n}{end}	Kumiko, you'll pilot it.
+m36_1107	MESS.MPD	4832a0	mess	745	48114c	{color3}クミコ{color0}{n}「わ、わたしぃ⁉{n}　……仕方ない、わかったわ。{n}{end}	M-meee!? ...Oh, fine. I'll do it.
+m36_1108	MESS.MPD	4832de	mess	745	481150	{color3}キク{color0}{n}「では次、二号機の担当だが……{n}{end}	Next, the pilot for Unit 2...
+m36_1109	MESS.MPD	48330a	mess	745	481154	{color3}キク{color0}{n}「ハルカに乗ってもらう。{n}{end}	Haruka, you'll pilot it.
+m36_1110	MESS.MPD	483330	mess	745	481158	{color3}ハルカ{color0}{n}「わかりました。{n}{end}	Understood.
+m36_1111	MESS.MPD	483350	mess	745	48115c	{color3}キク{color0}{n}「ミキに乗ってもらう。{n}{end}	Miki, you'll pilot it.
+m36_1112	MESS.MPD	483374	mess	745	481160	{color3}ミキ{color0}{n}「了解。{n}　がんばるよ。{n}{end}	Roger! I'll give it my best!
+m36_1113	MESS.MPD	48339a	mess	745	481164	{color3}キク{color0}{n}「ジーナに乗ってもらう。{n}{end}	Jeena, you'll pilot it.
+m36_1114	MESS.MPD	4833c0	mess	745	481168	{color3}ジーナ{color0}{n}「はい。{page}(イヴリー……{n}　なぜ、こんなバカなマネを……){n}{end}	Yes. || (Evely... Why would you do something so foolish...)
+m36_1115	MESS.MPD	48340a	mess	745	48116c	{color3}キク{color0}{n}「アオイに乗ってもらう。{n}{end}	Aoi, you'll pilot it.
+m36_1116	MESS.MPD	483430	mess	745	481170	{color3}アオイ{color0}{n}「了解。{n}{end}	Roger.
+m36_1117	MESS.MPD	483448	mess	745	481174	{color3}キク{color0}{n}「ミチルに乗ってもらう。{n}{end}	Michiru, you'll pilot it.
+m36_1118	MESS.MPD	48346e	mess	745	481178	{color3}ミチル{color0}{n}「了解。{n}{end}	Roger.
+m36_1119	MESS.MPD	483486	mess	745	48117c	{color3}キク{color0}{n}「ユカリに乗ってもらう。{n}{end}	Yukari, you'll pilot it.
 m36_1120	MESS.MPD	4834ac	mess	745	481180	{color3}ユカリ{color0}{n}「OK！{n}{end}	
-m36_1121	MESS.MPD	4834c4	mess	745	481184	{color3}キク{color0}{n}「クミコに乗ってもらう。{n}{end}	
-m36_1122	MESS.MPD	4834ea	mess	745	481188	{color3}クミコ{color0}{n}「わ、わたしぃ⁉{n}　……仕方ない、わかったわ。{n}{end}	
-m36_1123	MESS.MPD	483528	mess	745	48118c	{color3}キク{color0}{n}「よし、これに高圧放電車を{n}　合わせて、第2部隊とする。{page}　あとはいつも通りだ。{n}　急な話で情報が少ないが{n}　みんな頑張ってくれ。{n}{end}	
-m36_0001	MESS.MPD	4835b8	mess	745	480004	{color3}ハルカ{color0}{n}「現場に到着しました。{n}　指示を願います。{n}{end}	
-m36_0002	MESS.MPD	4835f2	mess	745	480008	{color3}ミキ{color0}{n}「第1部隊、到着。{n}　これから、どうすれば？{n}{end}	
-m36_0003	MESS.MPD	48362c	mess	745+3809	48000c	{color3}ジーナ{color0}{n}「イヴ……{page}(あ、ダメですネ。黙っては……){page}　第1部隊、到着です。{n}{end}	
-m36_0004	MESS.MPD	483680	mess	745	480010	{color3}アオイ{color0}{n}「第1部隊、現場に到着。{n}{end}	
-m36_0005	MESS.MPD	4836a8	mess	745	480014	{color3}ミチル{color0}{n}「現場に着きました。{n}　今後の指示を。{n}{end}	
-m36_0006	MESS.MPD	4836de	mess	745	480018	{color3}ユカリ{color0}{n}「さぁて、ハデにお仕置き……{page}　…っと、偵察が先か💧{n}{end}	
-m36_0007	MESS.MPD	483722	mess	745	48001c	{color3}クミコ{color0}{n}「うわぁ……いるいる💧{n}　これ全部テロリストなワケ？{n}　はぁ…気が知れないわ💧{end}	
-m36_0008	MESS.MPD	48377e	mess	745	480020	{color3}キク{color0}{n}「こちら第1部隊。{n}　今、現場に到着した。{page}　さて、ヤツらどう出る？{n}{end}	
-m36_0009	MESS.MPD	4837d0	mess	745	480024	{color3}リュウ{color0}{n}「第1部隊、到着したぜ。{n}　結構な数がいるみたいだが……{n}{end}	
-m36_0010	MESS.MPD	483818	mess	745	480028	{color3}タカ{color0}{n}「現場に到着しました。{n}　指示を願います。{n}{end}	
-m36_0011	MESS.MPD	483850	mess	745	48002c	{color3}クロ{color0}{n}「うわぁ…{n}　こりゃまた大所帯で……{n}{end}	
-m36_0012	MESS.MPD	483882	mess	745	480030	{color3}ダイ{color0}{n}(来たぜ、オフィラ・カーナ。{n}　覚悟しろよ…){page}「第1部隊、現場到着。{n}　以後の指示を。{n}{end}	
-m36_0013	MESS.MPD	4838e8	mess	745	480034	{color3}ハシ{color0}{n}「了解。{n}　こちらでも確認した。{page}　送られてきた映像だけで{n}　判断するのはキツイが{n}　結構な数がいるな。{page}　とりあえず、こちらで照合した{n}　インペリアルのデータから{n}　推測すると、おそらく……{n}{end}	
-m36_0014	MESS.MPD	4839b6	mess	745	480038	{color3}ハシ{color0}{n}「ここ以外にインペリアルを{n}　格納しておける場所はない。{page}　敵もその辺は{n}　承知しているだろうし{n}　あのゲート周辺は{n}　一番敵の守りが堅いはずだ。{page}　……まいったな{n}　正直、第1部隊ではキツイぞ。{n}{end}	
-m36_0015	MESS.MPD	483a88	mess	745	48003c	{color3}ハルカ{color0}{n}「そんな……{n}　じゃあ、私たちは{n}　どうすればいいの？{end}	
-m36_0016	MESS.MPD	483acc	mess	745	480040	{color3}ミキ{color0}{n}「何言ってるんですか。{n}　何とかなり……{n}{end}	
-m36_0017	MESS.MPD	483b02	mess	745	480044	{color3}ミキ{color0}{n}「……そうもないですよね。{n}　これ💧{n}　後ろに、大物がいるんだし💧{end}	
-m36_0018	MESS.MPD	483b50	mess	745	480048	{color3}ジーナ{color0}{n}「では、このまま待機ですカ？{n}{end}	
-m36_0019	MESS.MPD	483b7c	mess	745	48004c	{color3}アオイ{color0}{n}「何とか、上手く時間を{n}　稼げないでしょうか。{n}　第2部隊が来るまで。{end}	
-m36_0020	MESS.MPD	483bd0	mess	745	480050	{color3}ミチル{color0}{n}「…正しい判断ね。{n}{end}	
-m36_0021	MESS.MPD	483bf2	mess	745	480054	{color3}ユカリ{color0}{n}「んなこと言ってる場合かよ！{n}　頭数は{n}　少しでも減らしておこうぜ！{end}	
-m36_0022	MESS.MPD	483c44	mess	745	480058	{color3}クミコ{color0}{n}「当たり前じゃない。{n}　相手はテロリストよ？{page}　そもそも、私たちが相手する{n}　連中じゃないわ。{n}{end}	
-m36_0023	MESS.MPD	483cb2	mess	745	48005c	{color3}キク{color0}{n}「確かにな。{page}　だが、このまま手を{n}　こまねいているわけにも{n}　いくまい。{n}{end}	
-m36_0024	MESS.MPD	483d0a	mess	745	480060	{color3}リュウ{color0}{n}「いい判断だ、ハシ。{n}　確かに第1部隊だけじゃ{n}　時間稼ぎにしても荷が重い。{end}	
-m36_0025	MESS.MPD	483d64	mess	745	480064	{color3}タカ{color0}{n}「そうは言いますが……{page}　では、どうしろと言うんですか？{n}{end}	
-m36_0026	MESS.MPD	483daa	mess	745	480068	{color3}クロ{color0}{n}「そりゃまあ{n}　この数見ちゃったら{n}　否定的意見の一つも出るよなぁ…{end}	
-m36_0027	MESS.MPD	483dfa	mess	745	48006c	{color3}ダイ{color0}{n}「大丈夫ですよ！{n}　何とかなります！{n}{end}	
-m36_0028	MESS.MPD	483e2c	mess	745	480070	{color3}ハシ{color0}{n}「…よし、比較的守りの薄い{n}　両サイドから攻めよう。{page}　インペリアル格納庫の正面は{n}　できる限り避けて{n}　大きく迂回するように{n}　仕掛ける。{page}　二手に分かれるか{n}　どちらか一方に集中するかは{n}　その場の判断に任せる。{page}　とにかく、ヤツらを混乱させて{n}　統制を乱すんだ。{n}　いけると思ったら、各自の判断で{n}　攻撃に転じても構わない。{page}　第2部隊が到着するまで{n}　現場をかき回してやれ。{n}　上手くすれば、第2部隊は{n}　ヤツらの裏をつける。{end}	
-m36_0029	MESS.MPD	483fea	mess	745	480074	{color3}ハルカ{color0}{n}「了解。{n}　やってみます。{n}{end}	
-m36_0030	MESS.MPD	484014	mess	745	480078	{color3}ミキ{color0}{n}「そうだよね。{n}　ここでジッとしている{n}　ワケにもいかないんだから。{end}	
-m36_0031	MESS.MPD	484064	mess	745	48007c	{color3}ジーナ{color0}{n}「わかりました。{page}(イヴリー、あなたの目を{n}　覚まさせてあげる！){n}{end}	
-m36_0032	MESS.MPD	4840b6	mess	745	480080	{color3}アオイ{color0}{n}「了解。{n}{end}	
-m36_0033	MESS.MPD	4840ce	mess	745	480084	{color3}ミチル{color0}{n}「…了解。{n}{end}	
-m36_0034	MESS.MPD	4840e8	mess	745	480088	{color3}ユカリ{color0}{n}「しゃあない、か。{n}　正面からバカ正直に{n}　突っ込むワケにもいかないしな。{page}　OK！{n}　いくぜ！{n}{end}	
-m36_0035	MESS.MPD	484158	mess	745	48008c	{color3}クミコ{color0}{n}「結局、戦うワケね……{n}{end}	
-m36_0036	MESS.MPD	48417e	mess	745	480090	{color3}キク{color0}{n}「了解した。{page}(ハシのヤツ{n}　俺と全く同じこと考えたか……){n}{end}	
-m36_0037	MESS.MPD	4841c8	mess	745	480094	{color3}リュウ{color0}{n}「おいおい、マジで{n}　第1部隊だけでやるのか？{page}　ったく、正気かよ……{n}　まあ、キライじゃねぇけどな。{n}　そういうの。{n}{end}	
-m36_0038	MESS.MPD	48424e	mess	745	480098	{color3}タカ{color0}{n}「了解。{page}　さて、どっちから行くか……{n}{end}	
-m36_0039	MESS.MPD	484282	mess	745	48009c	{color3}クロ{color0}{n}「右も左も、大して変わらないか？{n}　まあ、やってみるしかないな。{n}{end}	
-m36_0040	MESS.MPD	4842d0	mess	745	4800a0	{color3}ダイ{color0}{n}「了解！{n}　腕が鳴るぜ！{n}{end}	
-m36_0041	MESS.MPD	4842f6	mess	745	4800a4	{color3}イヴリー{color0}{n}「何だ⁉{n}　表に妙な集団がいるようだが……{page}　！　あれは、GEO！{n}　どうしてここに⁉{page}　…ウェルズに頼まれたな。{n}　ちっ、まさか自社の兵器を{n}　取り戻すのに{n}　外の組織を使うとは！{page}　インペリアルを{n}　奪い返すつもりか……{n}　そうはさせるか！{n}{end}	
-m36_0042	MESS.MPD	4843fc	mess	745	4800a8	{color3}ハシ{color0}{n}「第2部隊、聞こえるか？{page}　第1部隊がヤツらに仕掛けた。{n}　現場に着く頃には{n}　多少は頭数が減っているはずだ。{page}　だが、長くは保たない。{n}　今は奇襲が成功して{n}　相手側も戸惑っているが{n}　それもいつまで続くか……{page}　急いでやってくれ。{n}　たとえ第1部隊が{n}　持ちこたえたとしても{n}　それも逆効果になりかねない。{end}	
-m36_0043	MESS.MPD	48453e	mess	745	4800ac	{color3}ハルカ{color0}{n}「どういうこと？{n}{end}	
-m36_0044	MESS.MPD	48455e	mess	745	4800b0	{color3}ミキ{color0}{n}「何で？{n}　それはそれで悪くないと{n}　思うんだけど……{end}	
-m36_0045	MESS.MPD	4845a0	mess	745	4800b4	{color3}ジーナ{color0}{n}「逆効果？{n}{end}	
-m36_0046	MESS.MPD	4845ba	mess	745	4800b8	{color3}アオイ{color0}{n}「何か、問題でも？{n}{end}	
+m36_1121	MESS.MPD	4834c4	mess	745	481184	{color3}キク{color0}{n}「クミコに乗ってもらう。{n}{end}	Kumiko, you'll pilot it.
+m36_1122	MESS.MPD	4834ea	mess	745	481188	{color3}クミコ{color0}{n}「わ、わたしぃ⁉{n}　……仕方ない、わかったわ。{n}{end}	M-meee!? ...Oh, fine. I'll do it.
+m36_1123	MESS.MPD	483528	mess	745	48118c	{color3}キク{color0}{n}「よし、これに高圧放電車を{n}　合わせて、第2部隊とする。{page}　あとはいつも通りだ。{n}　急な話で情報が少ないが{n}　みんな頑張ってくれ。{n}{end}	Good. Add the Discharge Truck to that, and you have Squad 2. || The rest is the same as always. This is sudden and we don't have much to go on, but do your best, everyone.
+m36_0001	MESS.MPD	4835b8	mess	745	480004	{color3}ハルカ{color0}{n}「現場に到着しました。{n}　指示を願います。{n}{end}	We've arrived on site. Awaiting instructions.
+m36_0002	MESS.MPD	4835f2	mess	745	480008	{color3}ミキ{color0}{n}「第1部隊、到着。{n}　これから、どうすれば？{n}{end}	Squad 1, we're here! What do we do now?
+m36_0003	MESS.MPD	48362c	mess	745+3809	48000c	{color3}ジーナ{color0}{n}「イヴ……{page}(あ、ダメですネ。黙っては……){page}　第1部隊、到着です。{n}{end}	Eve... || (Ah, this is no good. I must not go quiet...) || Squad 1 has arrived.
+m36_0004	MESS.MPD	483680	mess	745	480010	{color3}アオイ{color0}{n}「第1部隊、現場に到着。{n}{end}	Squad 1, arrived on site.
+m36_0005	MESS.MPD	4836a8	mess	745	480014	{color3}ミチル{color0}{n}「現場に着きました。{n}　今後の指示を。{n}{end}	We're on site. Next instructions.
+m36_0006	MESS.MPD	4836de	mess	745	480018	{color3}ユカリ{color0}{n}「さぁて、ハデにお仕置き……{page}　…っと、偵察が先か💧{n}{end}	All riiight, time to dish out some serious punishment... || ...Oops, scoutin' comes first, huh💧
+m36_0007	MESS.MPD	483722	mess	745	48001c	{color3}クミコ{color0}{n}「うわぁ……いるいる💧{n}　これ全部テロリストなワケ？{n}　はぁ…気が知れないわ💧{end}	Uwaaah... There's tons of them💧 These are ALL terrorists? Haah... What is wrong with people💧
+m36_0008	MESS.MPD	48377e	mess	745	480020	{color3}キク{color0}{n}「こちら第1部隊。{n}　今、現場に到着した。{page}　さて、ヤツらどう出る？{n}{end}	This is Squad 1. We've just arrived on site. || Now, what's their move?
+m36_0009	MESS.MPD	4837d0	mess	745	480024	{color3}リュウ{color0}{n}「第1部隊、到着したぜ。{n}　結構な数がいるみたいだが……{n}{end}	Squad 1, we're here. Looks like there's a fair few of 'em...
+m36_0010	MESS.MPD	483818	mess	745	480028	{color3}タカ{color0}{n}「現場に到着しました。{n}　指示を願います。{n}{end}	We have arrived on site. Your instructions, if you please.
+m36_0011	MESS.MPD	483850	mess	745	48002c	{color3}クロ{color0}{n}「うわぁ…{n}　こりゃまた大所帯で……{n}{end}	Whoa... That's quite the big family they've got...
+m36_0012	MESS.MPD	483882	mess	745	480030	{color3}ダイ{color0}{n}(来たぜ、オフィラ・カーナ。{n}　覚悟しろよ…){page}「第1部隊、現場到着。{n}　以後の指示を。{n}{end}	(Here I come, Ofira Carna. You'd better be ready...) || Squad 1, on site! What's next, sir?
+m36_0013	MESS.MPD	4838e8	mess	745	480034	{color3}ハシ{color0}{n}「了解。{n}　こちらでも確認した。{page}　送られてきた映像だけで{n}　判断するのはキツイが{n}　結構な数がいるな。{page}　とりあえず、こちらで照合した{n}　インペリアルのデータから{n}　推測すると、おそらく……{n}{end}	Roger. We've confirmed it here too. || It's tough to judge from the video feed alone, but that's a lot of them. || For now, going by the Imperial data we've matched on this end, most likely...
+m36_0014	MESS.MPD	4839b6	mess	745	480038	{color3}ハシ{color0}{n}「ここ以外にインペリアルを{n}　格納しておける場所はない。{page}　敵もその辺は{n}　承知しているだろうし{n}　あのゲート周辺は{n}　一番敵の守りが堅いはずだ。{page}　……まいったな{n}　正直、第1部隊ではキツイぞ。{n}{end}	There's nowhere else they could be storing the Imperial. || The enemy must know that too. The area around that gate will be their most heavily guarded spot. || ...This is bad. Honestly, it's too much for Squad 1.
+m36_0015	MESS.MPD	483a88	mess	745	48003c	{color3}ハルカ{color0}{n}「そんな……{n}　じゃあ、私たちは{n}　どうすればいいの？{end}	Oh no... Then what should we do?
+m36_0016	MESS.MPD	483acc	mess	745	480040	{color3}ミキ{color0}{n}「何言ってるんですか。{n}　何とかなり……{n}{end}	What are you talking about? We'll manage some...
+m36_0017	MESS.MPD	483b02	mess	745	480044	{color3}ミキ{color0}{n}「……そうもないですよね。{n}　これ💧{n}　後ろに、大物がいるんだし💧{end}	...Or maybe we won't. Not against this💧 And there's a big one waiting behind them💧
+m36_0018	MESS.MPD	483b50	mess	745	480048	{color3}ジーナ{color0}{n}「では、このまま待機ですカ？{n}{end}	Then we stay here on standby, yes?
+m36_0019	MESS.MPD	483b7c	mess	745	48004c	{color3}アオイ{color0}{n}「何とか、上手く時間を{n}　稼げないでしょうか。{n}　第2部隊が来るまで。{end}	Is there no way to buy time? Until Squad 2 arrives.
+m36_0020	MESS.MPD	483bd0	mess	745	480050	{color3}ミチル{color0}{n}「…正しい判断ね。{n}{end}	...The right call.
+m36_0021	MESS.MPD	483bf2	mess	745	480054	{color3}ユカリ{color0}{n}「んなこと言ってる場合かよ！{n}　頭数は{n}　少しでも減らしておこうぜ！{end}	This ain't the time for that! Let's thin 'em out, even just a little!
+m36_0022	MESS.MPD	483c44	mess	745	480058	{color3}クミコ{color0}{n}「当たり前じゃない。{n}　相手はテロリストよ？{page}　そもそも、私たちが相手する{n}　連中じゃないわ。{n}{end}	Well, duh! They're terrorists, you know? || They're not the kind of people WE should be dealing with in the first place!
+m36_0023	MESS.MPD	483cb2	mess	745	48005c	{color3}キク{color0}{n}「確かにな。{page}　だが、このまま手を{n}　こまねいているわけにも{n}　いくまい。{n}{end}	True enough. || But we can't just stand here with our arms folded, either.
+m36_0024	MESS.MPD	483d0a	mess	745	480060	{color3}リュウ{color0}{n}「いい判断だ、ハシ。{n}　確かに第1部隊だけじゃ{n}　時間稼ぎにしても荷が重い。{end}	Good call, Hashi. Even just buying time is a heavy load for Squad 1 alone.
+m36_0025	MESS.MPD	483d64	mess	745	480064	{color3}タカ{color0}{n}「そうは言いますが……{page}　では、どうしろと言うんですか？{n}{end}	That is all very well, but... || What, then, would you have us do?
+m36_0026	MESS.MPD	483daa	mess	745	480068	{color3}クロ{color0}{n}「そりゃまあ{n}　この数見ちゃったら{n}　否定的意見の一つも出るよなぁ…{end}	Well, sure. Anyone would get a little negative after seeing numbers like these...
+m36_0027	MESS.MPD	483dfa	mess	745	48006c	{color3}ダイ{color0}{n}「大丈夫ですよ！{n}　何とかなります！{n}{end}	It'll be fine! We'll manage somehow!
+m36_0028	MESS.MPD	483e2c	mess	745	480070	{color3}ハシ{color0}{n}「…よし、比較的守りの薄い{n}　両サイドから攻めよう。{page}　インペリアル格納庫の正面は{n}　できる限り避けて{n}　大きく迂回するように{n}　仕掛ける。{page}　二手に分かれるか{n}　どちらか一方に集中するかは{n}　その場の判断に任せる。{page}　とにかく、ヤツらを混乱させて{n}　統制を乱すんだ。{n}　いけると思ったら、各自の判断で{n}　攻撃に転じても構わない。{page}　第2部隊が到着するまで{n}　現場をかき回してやれ。{n}　上手くすれば、第2部隊は{n}　ヤツらの裏をつける。{end}	...All right, attack from the two sides, where the guard is fairly thin. || Avoid the front of the Imperial's hangar as much as you can. Swing wide around it when you strike. || Split into two groups or concentrate on one side. I'll leave that to your judgment on the spot. || Just throw them into confusion and break up their command. If you think you can take them, go on the offensive at your own discretion. || Keep the place stirred up until Squad 2 arrives. If it goes well, Squad 2 can hit them from behind.
+m36_0029	MESS.MPD	483fea	mess	745	480074	{color3}ハルカ{color0}{n}「了解。{n}　やってみます。{n}{end}	Roger. We'll give it a try.
+m36_0030	MESS.MPD	484014	mess	745	480078	{color3}ミキ{color0}{n}「そうだよね。{n}　ここでジッとしている{n}　ワケにもいかないんだから。{end}	Yeah, you're right. It's not like we can just sit here.
+m36_0031	MESS.MPD	484064	mess	745	48007c	{color3}ジーナ{color0}{n}「わかりました。{page}(イヴリー、あなたの目を{n}　覚まさせてあげる！){n}{end}	Understood. || (Evely, I will open your eyes!)
+m36_0032	MESS.MPD	4840b6	mess	745	480080	{color3}アオイ{color0}{n}「了解。{n}{end}	Roger.
+m36_0033	MESS.MPD	4840ce	mess	745	480084	{color3}ミチル{color0}{n}「…了解。{n}{end}	...Roger.
+m36_0034	MESS.MPD	4840e8	mess	745	480088	{color3}ユカリ{color0}{n}「しゃあない、か。{n}　正面からバカ正直に{n}　突っ込むワケにもいかないしな。{page}　OK！{n}　いくぜ！{n}{end}	Guess there's no helpin' it. We can't just go chargin' in the front like a buncha idiots. || Okay! Let's go!
+m36_0035	MESS.MPD	484158	mess	745	48008c	{color3}クミコ{color0}{n}「結局、戦うワケね……{n}{end}	So we're fighting after all...
+m36_0036	MESS.MPD	48417e	mess	745	480090	{color3}キク{color0}{n}「了解した。{page}(ハシのヤツ{n}　俺と全く同じこと考えたか……){n}{end}	Roger that. || (Hashi, you had exactly the same idea I did...)
+m36_0037	MESS.MPD	4841c8	mess	745	480094	{color3}リュウ{color0}{n}「おいおい、マジで{n}　第1部隊だけでやるのか？{page}　ったく、正気かよ……{n}　まあ、キライじゃねぇけどな。{n}　そういうの。{n}{end}	Whoa, whoa, seriously? Just Squad 1, all on our own? || Sheesh, are you nuts...? Heh, not that I mind. I kinda like that sort of thing.
+m36_0038	MESS.MPD	48424e	mess	745	480098	{color3}タカ{color0}{n}「了解。{page}　さて、どっちから行くか……{n}{end}	Roger. || Now then, which way shall we go...
+m36_0039	MESS.MPD	484282	mess	745	48009c	{color3}クロ{color0}{n}「右も左も、大して変わらないか？{n}　まあ、やってみるしかないな。{n}{end}	Right or left, it's about the same, isn't it? Well, we'll just have to try.
+m36_0040	MESS.MPD	4842d0	mess	745	4800a0	{color3}ダイ{color0}{n}「了解！{n}　腕が鳴るぜ！{n}{end}	Roger! I'm itching for this!
+m36_0041	MESS.MPD	4842f6	mess	745	4800a4	{color3}イヴリー{color0}{n}「何だ⁉{n}　表に妙な集団がいるようだが……{page}　！　あれは、GEO！{n}　どうしてここに⁉{page}　…ウェルズに頼まれたな。{n}　ちっ、まさか自社の兵器を{n}　取り戻すのに{n}　外の組織を使うとは！{page}　インペリアルを{n}　奪い返すつもりか……{n}　そうはさせるか！{n}{end}	What!? There is some strange group outside... || Ah! That is G.E.O.! What are they doing here!? || ...Wells put them up to it. Tch, using outsiders to take back their own weapon! || So you mean to steal back the Imperial... I won't let you!
+m36_0042	MESS.MPD	4843fc	mess	745	4800a8	{color3}ハシ{color0}{n}「第2部隊、聞こえるか？{page}　第1部隊がヤツらに仕掛けた。{n}　現場に着く頃には{n}　多少は頭数が減っているはずだ。{page}　だが、長くは保たない。{n}　今は奇襲が成功して{n}　相手側も戸惑っているが{n}　それもいつまで続くか……{page}　急いでやってくれ。{n}　たとえ第1部隊が{n}　持ちこたえたとしても{n}　それも逆効果になりかねない。{end}	Squad 2, do you read me? || Squad 1 has engaged them. By the time you get there, their numbers should be down a bit. || But it won't last long. The surprise attack worked and they're rattled for now, but who knows how long that'll hold... || Move fast. Even if Squad 1 does hold out, that could end up backfiring.
+m36_0043	MESS.MPD	48453e	mess	745	4800ac	{color3}ハルカ{color0}{n}「どういうこと？{n}{end}	What do you mean?
+m36_0044	MESS.MPD	48455e	mess	745	4800b0	{color3}ミキ{color0}{n}「何で？{n}　それはそれで悪くないと{n}　思うんだけど……{end}	How come? That doesn't sound so bad to me...
+m36_0045	MESS.MPD	4845a0	mess	745	4800b4	{color3}ジーナ{color0}{n}「逆効果？{n}{end}	Backfire?
+m36_0046	MESS.MPD	4845ba	mess	745	4800b8	{color3}アオイ{color0}{n}「何か、問題でも？{n}{end}	Is there some problem with that?
 m36_0047	MESS.MPD	4845dc	mess	745	4800bc	{color3}ミチル{color0}{n}「…{n}{end}	
-m36_0048	MESS.MPD	4845f0	mess	745	4800c0	{color3}ユカリ{color0}{n}「何でだよ？{n}　頑張ってる分には{n}　構わないじゃんか。{end}	
-m36_0049	MESS.MPD	484634	mess	745	4800c4	{color3}クミコ{color0}{n}「？　それって{n}　どういうことよ……{n}{end}	
-m36_0050	MESS.MPD	484668	mess	745	4800c8	{color3}キク{color0}{n}「何が言いたいんだ、ハシ。{n}{end}	
-m36_0051	MESS.MPD	484690	mess	745	4800cc	{color3}リュウ{color0}{n}「逆効果だぁ？{n}　おいおい、マジで言ってんのか？{n}{end}	
-m36_0052	MESS.MPD	4846d0	mess	745	4800d0	{color3}タカ{color0}{n}「それは、どういう意味ですか？{n}{end}	
-m36_0053	MESS.MPD	4846fc	mess	745	4800d4	{color3}クロ{color0}{n}「何でですか？{n}{end}	
-m36_0054	MESS.MPD	484718	mess	745	4800d8	{color3}ダイ{color0}{n}「何言ってんスか！{n}　みんながやられるより{n}　全然いいじゃないッスか！{end}	
-m36_0055	MESS.MPD	48476a	mess	745	4800dc	{color3}ハシ{color0}{n}「下手にこっちが抵抗し続けると{n}　相手はインペリアルを持ち出す{n}　可能性がある。{page}　主武装が使えないとは言え{n}　あんな化けモンに{n}　追っかけ回されてみろ。{page}　潰されるか{n}　海に落とされるか。{n}　二つに一つだ。{page}　だから、適当に{n}　頑張ってもらう必要があるのさ。{n}　とりあえず急いでくれ。{n}{end}	
-m36_0056	MESS.MPD	484896	mess	745	4800e0	{color3}ハルカ{color0}{n}「わかりました！{n}{end}	
-m36_0057	MESS.MPD	4848b6	mess	745	4800e4	{color3}ミキ{color0}{n}「なるほどね。{n}　さすが、考えが深いわ。{n}{end}	
-m36_0058	MESS.MPD	4848ec	mess	745	4800e8	{color3}ジーナ{color0}{n}「そんな……{n}　急ぎます！{n}{end}	
-m36_0059	MESS.MPD	484916	mess	745	4800ec	{color3}アオイ{color0}{n}「了解！{n}{end}	
-m36_0060	MESS.MPD	48492e	mess	745	4800f0	{color3}ミチル{color0}{n}「了解。{page}(…見直したわ、少しは){n}{end}	
-m36_0061	MESS.MPD	484960	mess	745	4800f4	{color3}ユカリ{color0}{n}「んじゃ、急がなきゃ！{n}　待ってろよ！{n}{end}	
-m36_0062	MESS.MPD	484996	mess	745	4800f8	{color3}クミコ{color0}{n}「そういうことは{n}　最初に言ってよね！{n}{end}	
-m36_0063	MESS.MPD	4849cc	mess	745	4800fc	{color3}キク{color0}{n}「わかった。{n}　スピードを上げよう。{n}{end}	
-m36_0064	MESS.MPD	4849fe	mess	745	480100	{color3}リュウ{color0}{n}「ヒュウ、さすがだね。{n}　OK！{n}　急ぐとするか！{end}	
-m36_0065	MESS.MPD	484a3e	mess	745	480104	{color3}タカ{color0}{n}「なるほど……{page}　確かに一理ありますな。{n}　わかりました。{n}{end}	
-m36_0066	MESS.MPD	484a86	mess	745	480108	{color3}クロ{color0}{n}「じゃあ、急がないと！{n}{end}	
-m36_0067	MESS.MPD	484aaa	mess	745	48010c	{color3}ダイ{color0}{n}「そんな！{n}　ヤバイじゃないッスか！{n}{end}	
-m36_0068	MESS.MPD	484adc	mess	745	480110	{color3}ハルカ{color0}{n}「大丈夫ですか！{n}{end}	
-m36_0069	MESS.MPD	484afc	mess	745	480114	{color3}ミキ{color0}{n}「お待たせ！{n}　もう安心だよ！{n}{end}	
-m36_0070	MESS.MPD	484b28	mess	745	480118	{color3}ジーナ{color0}{n}「スミマセン、遅くなって！{n}　みなさん、大丈夫ですか？{n}{end}	
-m36_0071	MESS.MPD	484b6e	mess	745	48011c	{color3}アオイ{color0}{n}「現場に到着しました。{n}　第1部隊を援護します。{n}{end}	
-m36_0072	MESS.MPD	484bae	mess	745	480120	{color3}ミチル{color0}{n}「…間に合ったの？{n}{end}	
-m36_0073	MESS.MPD	484bd0	mess	745	480124	{color3}ユカリ{color0}{n}「お待たせっ！{page}　さぁ、お仕置きだぜ！{n}　オフィラ・カーナ！{n}{end}	
-m36_0074	MESS.MPD	484c1c	mess	745	480128	{color3}クミコ{color0}{n}「援軍到着！{n}　うぁ～……{n}　生でテロリスト見ちゃったよ💧{end}	
-m36_0075	MESS.MPD	484c64	mess	745	48012c	{color3}キク{color0}{n}「すまん、待たせたな！{n}{end}	
-m36_0076	MESS.MPD	484c88	mess	745	480130	{color3}リュウ{color0}{n}「さぁて{n}　一気に片付けちまおうぜ！{n}　デカブツも控えてるしな！{end}	
-m36_0077	MESS.MPD	484cd6	mess	745	480134	{color3}タカ{color0}{n}「お待たせしました！{n}{end}	
-m36_0078	MESS.MPD	484cf8	mess	745	480138	{color3}クロ{color0}{n}「第2部隊、到着！{n}{end}	
-m36_0079	MESS.MPD	484d18	mess	745	48013c	{color3}ダイ{color0}{n}「やっと着いたか。{n}　いくぜ、テロリストども！{n}　全員、とっ捕まえてやる！{end}	
-m36_0193	MESS.MPD	484d6e	mess	745	480304	{color3}イヴリー{color0}{n}　マサキ！　{n}　インペリアルは⁉{n}{end}	
-m36_0080	MESS.MPD	484da0	mess	745	480140	{color3}マサキ{color0}{n}「あせんなよ。{n}　こいつのコンピューターは{n}　デリケートなんだぜ。{page}　……っと、こいつか。{n}　そうだな、あと1時間も{n}　ありゃ十分だ。{n}{end}	
-m36_0194	MESS.MPD	484e36	mess	745	480308	{color3}イヴリー{color0}{n}「遅い！{n}　15分で終わらせろ！{n}{end}	
-m36_0081	MESS.MPD	484e68	mess	745	480144	{color3}ハルカ{color0}{n}「新型装備なんて言うから{n}　何かと思ったら……{n}{end}	
-m36_0082	MESS.MPD	484ea6	mess	745	480148	{color3}ミキ{color0}{n}「何だかなぁ……{n}{end}	
-m36_0083	MESS.MPD	484ec4	mess	745	48014c	{color3}ジーナ{color0}{n}「これが専用装備……{n}{end}	
-m36_0084	MESS.MPD	484ee8	mess	745	480150	{color3}アオイ{color0}{n}「この新装備は……{n}{end}	
-m36_0085	MESS.MPD	484f0a	mess	745	480154	{color3}ミチル{color0}{n}「…こんな物、本当に必要なの？{n}{end}	
-m36_0086	MESS.MPD	484f38	mess	745	480158	{color3}ユカリ{color0}{n}「改めて思い知ったよ。{n}　やっぱ、ヤベさん天才だぜ。{n}{end}	
-m36_0087	MESS.MPD	484f7c	mess	745	48015c	{color3}クミコ{color0}{n}「殆ど趣味の産物よね…これ。{n}{end}	
-m36_1505	MESS.MPD	484fa8	mess	745	481784	{color3}ヤベ{color0}{n}「黙って聞きや。{page}　ええか？{n}　三号機にはジェットドリルの{n}　ジェネレーターが載っとる。{page}　あのデカブツ用の{n}　ジェネレーターやから{n}　三号機にはちとツライかもな。{page}　例えるなら、軽自動車に{n}　F1のエンジン載せた感じや。{n}{end}	
-m36_0089	MESS.MPD	485094	mess	745	480164	{color3}ハルカ{color0}{n}「……大丈夫なんですか？{n}{end}	
-m36_0090	MESS.MPD	4850bc	mess	745	480168	{color3}ミキ{color0}{n}「正気じゃないわよ、それ。{n}{end}	
-m36_0091	MESS.MPD	4850e4	mess	745	48016c	{color3}ジーナ{color0}{n}「そんなコトしては{n}　三号機が壊れたりしませんカ？{n}{end}	
-m36_0092	MESS.MPD	485126	mess	745	480170	{color3}アオイ{color0}{n}「不安です。{n}　ものすごく……💧{n}{end}	
-m36_0093	MESS.MPD	485156	mess	745	480174	{color3}ミチル{color0}{n}「…どこまで本気なんだか。{n}{end}	
-m36_0094	MESS.MPD	485180	mess	745	480178	{color3}ユカリ{color0}{n}「おいおい！{n}　この機体には高出力過ぎるぜ！{n}{end}	
-m36_0095	MESS.MPD	4851bc	mess	745	48017c	{color3}クミコ{color0}{n}「爆発したりしないでしょうね？{n}　すっごく不安💧{n}{end}	
-m36_1506	MESS.MPD	4851fc	mess	745	481788	{color3}ヤベ{color0}{n}「ワシは無茶な改造はしても{n}　無理な改造はせん。{n}　その辺の心配は無用や。{page}　そのジェネレーターは{n}　コンピュータに繋がっとる。{n}　三号機の動力とは{n}　繋がっとらん。{page}　機体の方では出力制御しか{n}　できんようになっとる。{n}　そいつはな{n}　一言で言えば、弾倉や。{end}	
-m36_1507	MESS.MPD	48530c	mess	745	48178c	{color3}ハルカ{color0}{n}「……弾倉？{n}　でも、これしか{n}　持ってないんじゃ……{end}	
-m36_1508	MESS.MPD	485350	mess	745	481790	{color3}ミキ{color0}{n}「弾倉って？{n}　銃もないのに、そんな物……{n}{end}	
-m36_1509	MESS.MPD	485388	mess	745	481794	{color3}ジーナ{color0}{n}「？　どういうコトですカ？{n}{end}	
-m36_1510	MESS.MPD	4853b2	mess	745	481798	{color3}アオイ{color0}{n}「弾倉？{n}　ジェネレーターがですか？{n}{end}	
+m36_0048	MESS.MPD	4845f0	mess	745	4800c0	{color3}ユカリ{color0}{n}「何でだよ？{n}　頑張ってる分には{n}　構わないじゃんか。{end}	How come? If they're hangin' in there, what's wrong with that?
+m36_0049	MESS.MPD	484634	mess	745	4800c4	{color3}クミコ{color0}{n}「？　それって{n}　どういうことよ……{n}{end}	Huh? What's THAT supposed to mean...?
+m36_0050	MESS.MPD	484668	mess	745	4800c8	{color3}キク{color0}{n}「何が言いたいんだ、ハシ。{n}{end}	What are you getting at, Hashi?
+m36_0051	MESS.MPD	484690	mess	745	4800cc	{color3}リュウ{color0}{n}「逆効果だぁ？{n}　おいおい、マジで言ってんのか？{n}{end}	Backfire? Hey now, are you serious?
+m36_0052	MESS.MPD	4846d0	mess	745	4800d0	{color3}タカ{color0}{n}「それは、どういう意味ですか？{n}{end}	And what might you mean by that?
+m36_0053	MESS.MPD	4846fc	mess	745	4800d4	{color3}クロ{color0}{n}「何でですか？{n}{end}	Why is that?
+m36_0054	MESS.MPD	484718	mess	745	4800d8	{color3}ダイ{color0}{n}「何言ってんスか！{n}　みんながやられるより{n}　全然いいじゃないッスか！{end}	What're you talking about!? That's way better than everybody getting taken out!
+m36_0055	MESS.MPD	48476a	mess	745	4800dc	{color3}ハシ{color0}{n}「下手にこっちが抵抗し続けると{n}　相手はインペリアルを持ち出す{n}　可能性がある。{page}　主武装が使えないとは言え{n}　あんな化けモンに{n}　追っかけ回されてみろ。{page}　潰されるか{n}　海に落とされるか。{n}　二つに一つだ。{page}　だから、適当に{n}　頑張ってもらう必要があるのさ。{n}　とりあえず急いでくれ。{n}{end}	If we keep putting up a fight, they might bring out the Imperial. || Its main gun may be out of action, but picture being chased around by a monster like that. || You get crushed, or you get knocked into the sea. One or the other. || So we need them to hold out, but only so much. Anyway, just hurry.
+m36_0056	MESS.MPD	484896	mess	745	4800e0	{color3}ハルカ{color0}{n}「わかりました！{n}{end}	Understood!
+m36_0057	MESS.MPD	4848b6	mess	745	4800e4	{color3}ミキ{color0}{n}「なるほどね。{n}　さすが、考えが深いわ。{n}{end}	I get it. Wow, you really think things through.
+m36_0058	MESS.MPD	4848ec	mess	745	4800e8	{color3}ジーナ{color0}{n}「そんな……{n}　急ぎます！{n}{end}	Oh no... We will hurry!
+m36_0059	MESS.MPD	484916	mess	745	4800ec	{color3}アオイ{color0}{n}「了解！{n}{end}	Roger!
+m36_0060	MESS.MPD	48492e	mess	745	4800f0	{color3}ミチル{color0}{n}「了解。{page}(…見直したわ、少しは){n}{end}	Roger. || (...I think better of him now. A little.)
+m36_0061	MESS.MPD	484960	mess	745	4800f4	{color3}ユカリ{color0}{n}「んじゃ、急がなきゃ！{n}　待ってろよ！{n}{end}	Then we gotta hurry! Hang on, guys!
+m36_0062	MESS.MPD	484996	mess	745	4800f8	{color3}クミコ{color0}{n}「そういうことは{n}　最初に言ってよね！{n}{end}	You should've said that in the FIRST place!
+m36_0063	MESS.MPD	4849cc	mess	745	4800fc	{color3}キク{color0}{n}「わかった。{n}　スピードを上げよう。{n}{end}	Understood. Let's pick up speed.
+m36_0064	MESS.MPD	4849fe	mess	745	480100	{color3}リュウ{color0}{n}「ヒュウ、さすがだね。{n}　OK！{n}　急ぐとするか！{end}	Whew, that's our Hashi. Okay! Guess we'd better hustle!
+m36_0065	MESS.MPD	484a3e	mess	745	480104	{color3}タカ{color0}{n}「なるほど……{page}　確かに一理ありますな。{n}　わかりました。{n}{end}	I see... || Indeed, there is some truth in that. Understood.
+m36_0066	MESS.MPD	484a86	mess	745	480108	{color3}クロ{color0}{n}「じゃあ、急がないと！{n}{end}	Then we'd better hurry!
+m36_0067	MESS.MPD	484aaa	mess	745	48010c	{color3}ダイ{color0}{n}「そんな！{n}　ヤバイじゃないッスか！{n}{end}	No way! Then they're in big trouble!
+m36_0068	MESS.MPD	484adc	mess	745	480110	{color3}ハルカ{color0}{n}「大丈夫ですか！{n}{end}	Are you all right!?
+m36_0069	MESS.MPD	484afc	mess	745	480114	{color3}ミキ{color0}{n}「お待たせ！{n}　もう安心だよ！{n}{end}	Sorry to keep you waiting! You're safe now!
+m36_0070	MESS.MPD	484b28	mess	745	480118	{color3}ジーナ{color0}{n}「スミマセン、遅くなって！{n}　みなさん、大丈夫ですか？{n}{end}	I am sorry we are late! Is everyone all right?
+m36_0071	MESS.MPD	484b6e	mess	745	48011c	{color3}アオイ{color0}{n}「現場に到着しました。{n}　第1部隊を援護します。{n}{end}	We have arrived on site. We will cover Squad 1.
+m36_0072	MESS.MPD	484bae	mess	745	480120	{color3}ミチル{color0}{n}「…間に合ったの？{n}{end}	...Did we make it?
+m36_0073	MESS.MPD	484bd0	mess	745	480124	{color3}ユカリ{color0}{n}「お待たせっ！{page}　さぁ、お仕置きだぜ！{n}　オフィラ・カーナ！{n}{end}	Thanks for waitin'! || Now it's punishment time, Ofira Carna!
+m36_0074	MESS.MPD	484c1c	mess	745	480128	{color3}クミコ{color0}{n}「援軍到着！{n}　うぁ～……{n}　生でテロリスト見ちゃったよ💧{end}	Reinforcements are here! Uwaaah... I'm seeing real live terrorists💧
+m36_0075	MESS.MPD	484c64	mess	745	48012c	{color3}キク{color0}{n}「すまん、待たせたな！{n}{end}	Sorry to keep you waiting!
+m36_0076	MESS.MPD	484c88	mess	745	480130	{color3}リュウ{color0}{n}「さぁて{n}　一気に片付けちまおうぜ！{n}　デカブツも控えてるしな！{end}	All right, let's clean 'em up in one go! We've still got the big guy waiting, after all!
+m36_0077	MESS.MPD	484cd6	mess	745	480134	{color3}タカ{color0}{n}「お待たせしました！{n}{end}	My apologies for the wait!
+m36_0078	MESS.MPD	484cf8	mess	745	480138	{color3}クロ{color0}{n}「第2部隊、到着！{n}{end}	Squad 2, arrived!
+m36_0079	MESS.MPD	484d18	mess	745	48013c	{color3}ダイ{color0}{n}「やっと着いたか。{n}　いくぜ、テロリストども！{n}　全員、とっ捕まえてやる！{end}	Here at last! Let's go, terrorists! I'm gonna nab every last one of you!
+m36_0193	MESS.MPD	484d6e	mess	745	480304	{color3}イヴリー{color0}{n}　マサキ！　{n}　インペリアルは⁉{n}{end}	{color3}Evely{color0} / Masaki! What about the Imperial!?
+m36_0080	MESS.MPD	484da0	mess	745	480140	{color3}マサキ{color0}{n}「あせんなよ。{n}　こいつのコンピューターは{n}　デリケートなんだぜ。{page}　……っと、こいつか。{n}　そうだな、あと1時間も{n}　ありゃ十分だ。{n}{end}	Chill out. This baby's computer is delicate, y'know. || ...Oh, here we go. Yeah, gimme another hour and that's plenty.
+m36_0194	MESS.MPD	484e36	mess	745	480308	{color3}イヴリー{color0}{n}「遅い！{n}　15分で終わらせろ！{n}{end}	Too slow! Finish it in 15 minutes!
+m36_0081	MESS.MPD	484e68	mess	745	480144	{color3}ハルカ{color0}{n}「新型装備なんて言うから{n}　何かと思ったら……{n}{end}	They said "new equipment," so I wondered what it could be, but...
+m36_0082	MESS.MPD	484ea6	mess	745	480148	{color3}ミキ{color0}{n}「何だかなぁ……{n}{end}	I dunno about this...
+m36_0083	MESS.MPD	484ec4	mess	745	48014c	{color3}ジーナ{color0}{n}「これが専用装備……{n}{end}	So this is the special equipment...
+m36_0084	MESS.MPD	484ee8	mess	745	480150	{color3}アオイ{color0}{n}「この新装備は……{n}{end}	This new equipment is...
+m36_0085	MESS.MPD	484f0a	mess	745	480154	{color3}ミチル{color0}{n}「…こんな物、本当に必要なの？{n}{end}	...Do we really need a thing like this?
+m36_0086	MESS.MPD	484f38	mess	745	480158	{color3}ユカリ{color0}{n}「改めて思い知ったよ。{n}　やっぱ、ヤベさん天才だぜ。{n}{end}	This proves it all over again. Yabe-san's a genius, no doubt about it.
+m36_0087	MESS.MPD	484f7c	mess	745	48015c	{color3}クミコ{color0}{n}「殆ど趣味の産物よね…これ。{n}{end}	This is pretty much just his hobby, isn't it...?
+m36_1505	MESS.MPD	484fa8	mess	745	481784	{color3}ヤベ{color0}{n}「黙って聞きや。{page}　ええか？{n}　三号機にはジェットドリルの{n}　ジェネレーターが載っとる。{page}　あのデカブツ用の{n}　ジェネレーターやから{n}　三号機にはちとツライかもな。{page}　例えるなら、軽自動車に{n}　F1のエンジン載せた感じや。{n}{end}	Hush up and listen. || Ya with me? Unit 3's carryin' the generator from the Jet Drill. || That generator's made for that great big lug, so it might be a tad rough on Unit 3. || It's like stickin' a Formula 1 engine in a compact car.
+m36_0089	MESS.MPD	485094	mess	745	480164	{color3}ハルカ{color0}{n}「……大丈夫なんですか？{n}{end}	...Will it be all right?
+m36_0090	MESS.MPD	4850bc	mess	745	480168	{color3}ミキ{color0}{n}「正気じゃないわよ、それ。{n}{end}	That's just insane.
+m36_0091	MESS.MPD	4850e4	mess	745	48016c	{color3}ジーナ{color0}{n}「そんなコトしては{n}　三号機が壊れたりしませんカ？{n}{end}	If you do such a thing, will Unit 3 not break?
+m36_0092	MESS.MPD	485126	mess	745	480170	{color3}アオイ{color0}{n}「不安です。{n}　ものすごく……💧{n}{end}	I am uneasy. Extremely so...💧
+m36_0093	MESS.MPD	485156	mess	745	480174	{color3}ミチル{color0}{n}「…どこまで本気なんだか。{n}{end}	...I can't tell how serious he is.
+m36_0094	MESS.MPD	485180	mess	745	480178	{color3}ユカリ{color0}{n}「おいおい！{n}　この機体には高出力過ぎるぜ！{n}{end}	Hey, hey! That's way too much power for this machine!
+m36_0095	MESS.MPD	4851bc	mess	745	48017c	{color3}クミコ{color0}{n}「爆発したりしないでしょうね？{n}　すっごく不安💧{n}{end}	It's not going to explode, is it? I am SO not okay with this💧
+m36_1506	MESS.MPD	4851fc	mess	745	481788	{color3}ヤベ{color0}{n}「ワシは無茶な改造はしても{n}　無理な改造はせん。{n}　その辺の心配は無用や。{page}　そのジェネレーターは{n}　コンピュータに繋がっとる。{n}　三号機の動力とは{n}　繋がっとらん。{page}　機体の方では出力制御しか{n}　できんようになっとる。{n}　そいつはな{n}　一言で言えば、弾倉や。{end}	I may do reckless remodelin', but I never do the impossible kind. No need to fret about that. || That generator's hooked up to the computer. It ain't hooked up to Unit 3's own power. || All the machine can do is control the output. Put it in a word, that thing's a magazine.
+m36_1507	MESS.MPD	48530c	mess	745	48178c	{color3}ハルカ{color0}{n}「……弾倉？{n}　でも、これしか{n}　持ってないんじゃ……{end}	...A magazine? But this is all we have. There's no...
+m36_1508	MESS.MPD	485350	mess	745	481790	{color3}ミキ{color0}{n}「弾倉って？{n}　銃もないのに、そんな物……{n}{end}	A magazine? But there's no gun, so what good is...
+m36_1509	MESS.MPD	485388	mess	745	481794	{color3}ジーナ{color0}{n}「？　どういうコトですカ？{n}{end}	Hm? What do you mean by that?
+m36_1510	MESS.MPD	4853b2	mess	745	481798	{color3}アオイ{color0}{n}「弾倉？{n}　ジェネレーターがですか？{n}{end}	A magazine? The generator is?
 m36_1511	MESS.MPD	4853e6	mess	745	48179c	{color3}ミチル{color0}{n}「…{n}{end}	
-m36_1512	MESS.MPD	4853fa	mess	745	4817a0	{color3}ユカリ{color0}{n}「何言ってんだ？{n}{end}	
-m36_1513	MESS.MPD	48541a	mess	745	4817a4	{color3}クミコ{color0}{n}「？{n}　はぁ？{n}{end}	
-m36_1514	MESS.MPD	485438	mess	745	4817a8	{color3}ヤベ{color0}{n}「弾倉は、弾倉。{n}　正確には、放電ユニットの弾や。{page}　メンテの都合上{n}　高圧放電車の放電ユニットは{n}　取り外し可能になっとる。{page}　で、ピンと来てな{n}　三号機と放電ユニットを{n}　直結して、三号機の装備として{n}　使えるように改造したんや。{page}　ジェネレーターは{n}　放電ユニット用や。{n}　三号機のエネルギー使うたら{n}　一発撃っただけで終わりやから。{page}　ジェットドリルはあの図体と{n}　ドリルを同時に扱う都合上{n}　かなりのエネルギーを{n}　扱うことができるんや。{end}	
-m36_1515	MESS.MPD	485604	mess	745	4817ac	{color3}ハルカ{color0}{n}「すごいことしますね……{n}{end}	
-m36_1516	MESS.MPD	48562c	mess	745	4817b0	{color3}ミキ{color0}{n}「カッコイイじゃん！{n}　必殺技って感じだね！{n}{end}	
-m36_1517	MESS.MPD	485666	mess	745	4817b4	{color3}ジーナ{color0}{n}「そこまでやれるなんて{n}　スゴイを通り越して{n}　呆れますネ💧{end}	
-m36_1518	MESS.MPD	4856b0	mess	745	4817b8	{color3}アオイ{color0}{n}「信じられないことしますね💧{n}{end}	
-m36_1519	MESS.MPD	4856dc	mess	745	4817bc	{color3}ミチル{color0}{n}「…ピンと来て、か……{n}{end}	
-m36_1520	MESS.MPD	485702	mess	745	4817c0	{color3}ユカリ{color0}{n}「すっげー！{n}　まさに最強だぜ！{n}{end}	
-m36_1521	MESS.MPD	485732	mess	745	4817c4	{color3}クミコ{color0}{n}「どうしてこう、男ってのは……{page}　まあ、趣味もここまで来れば{n}　立派なモノだわ💧{n}{end}	
-m36_1522	MESS.MPD	485792	mess	745+3c12	4817c8	{color3}ヤベ{color0}{n}「ただし、欠点もある。{n}　一発撃つと、{color3}エネルギー充満に{n}　一分かかる。{color0}{page}　ま、早い話が連射は{n}　不可能っちゅうことやな。{page}　それと、目標との距離が{n}　近い場合は、ジェネレーターに{n}　ロックがかかる。{n}　ある程度離れて撃ってや。{page}　ま、理想としては{n}　今持っとるP・タネガシマで{n}　ケリ付けることやけどな。{n}{end}	
-m36_0097	MESS.MPD	4858d4	mess	745	480184	{color3}ハシ{color0}{n}「全員、無事か！{n}{end}	
-m36_0098	MESS.MPD	4858f2	mess	745	480188	{color3}ハルカ{color0}{n}「無傷というわけには{n}　いかないけど{n}　どうにか……{end}	
-m36_0099	MESS.MPD	485934	mess	745	48018c	{color3}ミキ{color0}{n}「一通り片づいたしね。{n}　誰も大きなケガは{n}　してないと思うけど……{end}	
-m36_0195	MESS.MPD	485984	mess	745	48030c	{color3}ジーナ{color0}{n}「大きなケガをした人は{n}　いませんが{n}　車両関係は限界ですネ。{end}	
-m36_0100	MESS.MPD	4859d0	mess	745	480190	{color3}アオイ{color0}{n}「ギリギリです。{n}　……ダメだわ{n}　もうこの車も動かない。{end}	
-m36_0101	MESS.MPD	485a18	mess	745	480194	{color3}ミチル{color0}{n}「…生きては、いるけど。{n}{end}	
-m36_0102	MESS.MPD	485a40	mess	745	480198	{color3}ユカリ{color0}{n}「当然だぜ！{n}　あんなヤツらに{n}　負けてたまるかよ！{end}	
-m36_0103	MESS.MPD	485a82	mess	745	48019c	{color3}クミコ{color0}{n}「二度と体験したくないわよ{n}　こんなこと……💧{n}{end}	
-m36_0104	MESS.MPD	485ac0	mess	745	4801a0	{color3}キク{color0}{n}「そうだな{n}　とりあえずは無事だよ。{page}　車両の方はそうもいかない{n}　みたいだがな。{n}{end}	
-m36_0105	MESS.MPD	485b20	mess	745	4801a4	{color3}リュウ{color0}{n}「ああ、何とかな。{n}{end}	
-m36_0106	MESS.MPD	485b42	mess	745	4801a8	{color3}タカ{color0}{n}「生きてますよ、全員。{n}{end}	
-m36_0107	MESS.MPD	485b66	mess	745	4801ac	{color3}クロ{color0}{n}「負けるわけないじゃないですか。{n}{end}	
-m36_0108	MESS.MPD	485b94	mess	745	4801b0	{color3}ダイ{color0}{n}「当然ッスよ！{n}{end}	
-m36_0109	MESS.MPD	485bb0	mess	745	4801b4	{color3}ハルカ{color0}{n}「けど、おかしいわ。{n}　あの人……{n}　イヴリーの姿が見えない。{end}	
-m36_0110	MESS.MPD	485bfc	mess	745	4801b8	{color3}ミキ{color0}{n}「あれ？{n}　……{page}　そうだよ！{n}　あいつがいない！{n}{end}	
-m36_0111	MESS.MPD	485c3c	mess	745	4801bc	{color3}ジーナ{color0}{n}「……おかしい、イヴリーは⁉{n}　カーナが動いているのだから{n}　姿を見ないハズない……{end}	
-m36_0112	MESS.MPD	485c9e	mess	745	4801c0	{color3}アオイ{color0}{n}「妙です。{n}　イヴリーの姿が見あたりません。{n}{end}	
-m36_0113	MESS.MPD	485cda	mess	745	4801c4	{color3}ミチル{color0}{n}「…肝心な人が、抜けてるわね。{n}{end}	
-m36_0114	MESS.MPD	485d08	mess	745	4801c8	{color3}ユカリ{color0}{n}「？　{n}　ちょっと待ってくれよ！{n}　あいつ、イヴリーは⁉{end}	
-m36_0115	MESS.MPD	485d4e	mess	745	4801cc	{color3}クミコ{color0}{n}「…おっかしいわねぇ……{n}　なぁ～んか忘れてるような……{page}　！{n}　そうよ、あの女！{n}{end}	
-m36_0116	MESS.MPD	485db0	mess	745	4801d0	{color3}キク{color0}{n}「ちょっと待て！{n}　イヴリーはどうした！{n}{end}	
-m36_0117	MESS.MPD	485de6	mess	745	4801d4	{color3}リュウ{color0}{n}「おい、おかしいぜ。{n}　あの姉ちゃんはどこだ？{n}{end}	
-m36_0118	MESS.MPD	485e24	mess	745	4801d8	{color3}タカ{color0}{n}「？　{n}　待って下さい！{n}　あの女がいません！{end}	
-m36_0119	MESS.MPD	485e5e	mess	745	4801dc	{color3}クロ{color0}{n}「終わったか。{n}　あとはインペリアルを……{page}　いや、まだだ！{n}　イヴリーがいない！{n}{end}	
-m36_0120	MESS.MPD	485ebe	mess	745	4801e0	{color3}ダイ{color0}{n}「？{n}　おかしいぞ！{n}　あの女は⁉{end}	
-m36_0121	MESS.MPD	485eec	mess	745	4801e4	{color3}ハシ{color0}{n}「イヴリーがいない、だと？{n}　そんなバカな……{n}{end}	
-m36_0122	MESS.MPD	485f28	mess	745	4801e8	{color3}チカ{color0}{n}「ウェルズ衛星から入電！{n}　大きな熱反応が近くにあるよ！{n}{end}	
-m36_0123	MESS.MPD	485f6e	mess	745	4801ec	{color3}ハシ{color0}{n}「何⁉{n}{end}	
-m36_0124	MESS.MPD	485f82	mess	745	4801f0	{color3}チカ{color0}{n}「この反応…{n}　データ照合します！{page}　……間違いないよ！{n}　みんな逃げて！{n}　インペリアルだよ！{n}{end}	
-m36_0125	MESS.MPD	485ff0	mess	745	4801f4	{color3}ハルカ{color0}{n}「遅くなりました！{page}　⁉{n}　そんな！{n}{end}	
-m36_0126	MESS.MPD	486024	mess	745	4801f8	{color3}ミキ{color0}{n}「みんな、お待たせ！{page}　…って、ウソでしょ⁉{n}{end}	
-m36_0127	MESS.MPD	48605e	mess	745	4801fc	{color3}ジーナ{color0}{n}「二号機、到着しました！{page}　…ああっ⁉{n}{end}	
-m36_0128	MESS.MPD	486094	mess	745	480200	{color3}アオイ{color0}{n}「現場に到着しました！{n}　これより、作業に……{page}　…あ……そんな⁉{n}{end}	
-m36_0129	MESS.MPD	4860e6	mess	745	480204	{color3}ミチル{color0}{n}「到着。{page}　…⁉{n}{end}	
-m36_0130	MESS.MPD	486106	mess	745	480208	{color3}ユカリ{color0}{n}「お待たせ！　あとはこっちで…{page}　…なっ⁉　ウソだろ⁉{n}{end}	
-m36_0131	MESS.MPD	48614c	mess	745	48020c	{color3}クミコ{color0}{n}「みんな、待った？{n}　遅くなって…{page}　…⁉{n}　何よ、これ⁉{n}{end}	
-m36_0132	MESS.MPD	486196	mess	745	480210	{color3}マサキ{color0}{n}「ひゃひゃ！{n}　コイツぁいいや！{page}　すげぇぜ！{n}　予備の銃しか撃ってねぇのに{n}　跡形もなくフッ飛びやがった！{n}{end}	
-m36_0133	MESS.MPD	486212	mess	745	480214	{color3}ハシ{color0}{n}「⁉　あの声……{page}　チカ、二号機を中継して{n}　こっちに音声を送ってくれ。{n}{end}	
-m36_0134	MESS.MPD	486268	mess	745	480218	{color3}チカ{color0}{n}「りょ～かい。{page}　んっと……{n}　おっけ～。{n}　これで聞けるハズだよ。{n}{end}	
-m36_0135	MESS.MPD	4862ba	mess	745	48021c	{color3}イヴリー{color0}{n}「来たね、GEOのみなさん。{n}　また会えてうれしいよ。{n}　{end}	
-m36_0136	MESS.MPD	486304	mess	745	480220	{color3}マサキ{color0}{n}「片っ端から{n}　叩きつぶしてやるぜ！{n}　{end}	
-m36_0137	MESS.MPD	48633a	mess	745	480224	{color3}ハシ{color0}{n}「ちっ、やっぱりマサキだ！{n}　あのクソガキ{n}　ロクなことしやしない！{page}　……⁉　待てよ？{n}　何で、イヴリーがあんな{n}　役にも立たないクソガキと{n}　組んでるんだ？{end}	
-m36_0138	MESS.MPD	4863e6	mess	745	480228	{color3}イヴリー{color0}{n}「いずれ邪魔になる組織だ。{n}　まずはお前達から始末して{n}　あげるわ。{end}	
-m36_0139	MESS.MPD	48643a	mess	745	48022c	{color3}ハルカ{color0}{n}「イヴリー⁉{n}　バカなことはやめなさい！{n}{end}	
-m36_0140	MESS.MPD	486472	mess	745	480230	{color3}ミキ{color0}{n}「冗談じゃないわ！{n}　あんたなんかに殺されて{n}　やるもんですか！{end}	
-m36_0141	MESS.MPD	4864be	mess	745	480234	{color3}ジーナ{color0}{n}「イヴリー！{n}　これ以上、無関係の人を{n}　傷つけるのはやめて！{end}	
-m36_0142	MESS.MPD	48650a	mess	745	480238	{color3}アオイ{color0}{n}「あなたみたいな人{n}　許せないわ。{n}{end}	
-m36_0143	MESS.MPD	48653c	mess	745	48023c	{color3}ミチル{color0}{n}「……子供ね。{n}{end}	
-m36_0144	MESS.MPD	48655a	mess	745	480240	{color3}ユカリ{color0}{n}「やっぱり{n}　関わってやがったな！{n}　{end}	
-m36_0145	MESS.MPD	48658e	mess	745	480244	{color3}クミコ{color0}{n}「お、おとなしくしなさい！{n}{end}	
-m36_0146	MESS.MPD	4865b8	mess	745	480248	{color3}ハシ{color0}{n}「……そうか！{n}　待て、下手に挑発するな！{n}{end}	
-m36_0147	MESS.MPD	4865f0	mess	745	48024c	{color3}マサキ{color0}{n}「へへっ、やる気になったな！{n}　ハデにいこうぜ！{n}{end}	
-m36_0148	MESS.MPD	486630	mess	745	480250	{color3}ハルカ{color0}{n}「なっ⁉{n}{end}	
-m36_0149	MESS.MPD	486648	mess	745	480254	{color3}ミキ{color0}{n}「ウソでしょ⁉{n}{end}	
-m36_0150	MESS.MPD	486664	mess	745	480258	{color3}ジーナ{color0}{n}「イヴリー！{n}{end}	
-m36_0151	MESS.MPD	486680	mess	745	48025c	{color3}アオイ{color0}{n}「プロテクトが{n}　かかってたんじゃないの⁉{n}{end}	
-m36_0152	MESS.MPD	4866ba	mess	745	480260	{color3}ミチル{color0}{n}「…狂ってるわ。{n}{end}	
-m36_0153	MESS.MPD	4866da	mess	745	480264	{color3}ユカリ{color0}{n}「な、何だよ、あれ……{n}　{end}	
-m36_0154	MESS.MPD	486702	mess	745	480268	{color3}クミコ{color0}{n}「動かないはずじゃなかったの⁉{n}{end}	
-m36_0155	MESS.MPD	486730	mess	745	48026c	{color3}ハシ{color0}{n}「やはりな……マサキに{n}　プロテクトを外させていたのか。{page}　聞こえるか？{n}　今の一撃はタワーを直撃した。{n}　おそらく{n}　かなりの被害が出たはずだ。{page}　これ以上はやらせるな！{n}　チャフがあるから{n}　ミサイルは何とかなるはずだ！{n}　何としても止めるんだ！{end}	
-m36_0156	MESS.MPD	486836	mess	745	480270	{color3}ハルカ{color0}{n}「はい！{n}{end}	
-m36_0157	MESS.MPD	48684e	mess	745	480274	{color3}ミキ{color0}{n}「了解！{n}　必ず決めるわ！{end}	
-m36_0158	MESS.MPD	486874	mess	745	480278	{color3}ジーナ{color0}{n}「イヴリー……{n}　止めてみせる！{n}　{end}	
-m36_0159	MESS.MPD	4868a6	mess	745	48027c	{color3}アオイ{color0}{n}「了解！{n}{end}	
-m36_0160	MESS.MPD	4868be	mess	745	480280	{color3}ミチル{color0}{n}「了解。{n}{end}	
-m36_0161	MESS.MPD	4868d6	mess	745	480284	{color3}ユカリ{color0}{n}「当然だ！{n}　これ以上好き勝手させるか！{n}　{end}	
-m36_0162	MESS.MPD	486910	mess	745	480288	{color3}クミコ{color0}{n}「もちろんよ！{n}　わたし、完全に怒ったわ！{n}{end}	
-m36_0163	MESS.MPD	48694a	mess	745	48028c	三号機のP・タネガシマは{n}構えに1ターン。{n}発射に1ターン。{n}計2ターン使います。{page}20分(10ターン)以内に{n}二号機を盾にして{n}インペリアルを誘導して下さい。{page}P・タネガシマの射程に{n}制限はありません。{n}{end}	
-m36_1523	MESS.MPD	486a1a	mess	745	4817cc	{color3}マサキ{color0}{n}「おいおい、今何かしたか？{n}　ご自慢の巨大ロボットも{n}　所詮はその程度かよ？{page}　へっ、結局は見てくれだけ。{n}　戦闘用に開発されたコイツには{n}　通用しねぇってことだ！{n}　今までの礼、させてもらうぜ！{end}	
-m36_1524	MESS.MPD	486aec	mess	745	4817d0	{color3}ハルカ{color0}{n}「？{n}　大して効いてない！{n}{end}	
-m36_1525	MESS.MPD	486b16	mess	745	4817d4	{color3}ミキ{color0}{n}「冗談じゃないわ！{n}　あんたなんかに{n}　やられるワケにはいかないのよ！{end}	
-m36_1526	MESS.MPD	486b68	mess	745	4817d8	{color3}ジーナ{color0}{n}「どうしようもないの？{n}{end}	
-m36_1527	MESS.MPD	486b8e	mess	745	4817dc	{color3}イヴリー{color0}{n}「終わりだな……ジーナ。{n}{end}	
-m36_1528	MESS.MPD	486bb8	mess	745	4817e0	{color3}ジーナ{color0}{n}「クッ！{n}{end}	
-m36_1529	MESS.MPD	486bd0	mess	745	4817e4	{color3}アオイ{color0}{n}「さすがにウェルズの最新型。{n}　生半可なことでは{n}　傷も付かない……{end}	
-m36_1530	MESS.MPD	486c22	mess	745	4817e8	{color3}ミチル{color0}{n}「…打つ手、無し？{n}{end}	
-m36_1531	MESS.MPD	486c44	mess	745	4817ec	{color3}ユカリ{color0}{n}「何だよ、コイツ！{n}　直撃したハズなのに{n}　全然効いてねぇ！{end}	
-m36_1532	MESS.MPD	486c8e	mess	745	4817f0	{color3}クミコ{color0}{n}「冗談じゃないわ！{n}　こんなの相手に{n}　どうしろってのよ⁉{end}	
-m36_1533	MESS.MPD	486cd6	mess	745	4817f4	{color3}ハシ{color0}{n}「忘れたのか？{n}　何を聞いていたんだ！{n}　まだ……{end}	
-m36_1534	MESS.MPD	486d14	mess	745	4817f8	{color3}ヤベ{color0}{n}「ドアホ！{n}　高圧放電車や！{page}　ワシが何のために三号機{n}　いじったか忘れたんか！{page}　高圧放電車に接触して{n}　三号機の方で{color3}接続{color0}すれば{n}　使えるようになる！{n}{end}	
-m36_1535	MESS.MPD	486dbe	mess	745	4817fc	{color3}ハルカ{color0}{n}「そうか。{n}　えっと……{n}{end}	
-m36_1536	MESS.MPD	486de6	mess	745	481800	{color3}ハルカ{color0}{n}「あそこね。{n}　止めてみせるわ、必ず！{n}{end}	
-m36_1537	MESS.MPD	486e1c	mess	745	481804	{color3}ミキ{color0}{n}「まだ終わりじゃないって{n}　ことね。{n}　高圧放電車は……{end}	
-m36_1538	MESS.MPD	486e60	mess	745	481808	{color3}ミキ{color0}{n}「あそこね。{n}{end}	
-m36_1539	MESS.MPD	486e7a	mess	745	48180c	{color3}ジーナ{color0}{n}「できれば使いたくは{n}　なかったケド……{n}{end}	
-m36_1540	MESS.MPD	486eb2	mess	745	481810	{color3}ジーナ{color0}{n}「仕方ないですネ。{n}{end}	
-m36_1541	MESS.MPD	486ed4	mess	745	481814	{color3}アオイ{color0}{n}「了解！{n}　やってみます！{n}{end}	
-m36_1542	MESS.MPD	486efe	mess	745	481818	{color3}アオイ{color0}{n}「まずは、あそこまで{n}　行かないと。{n}{end}	
-m36_1543	MESS.MPD	486f32	mess	745	48181c	{color3}ミチル{color0}{n}「…忘れたわけじゃないわ。{n}{end}	
-m36_1544	MESS.MPD	486f5c	mess	745	481820	{color3}ミチル{color0}{n}「使いたくなかっただけよ。{n}{end}	
-m36_1545	MESS.MPD	486f86	mess	745	481824	{color3}ユカリ{color0}{n}「へへ、そうだったな。{n}　まだコイツには{n}　とっておきが残ってるんだ！{end}	
-m36_1546	MESS.MPD	486fda	mess	745	481828	{color3}ユカリ{color0}{n}「あそこか。{n}　頼むぜ、もう一頑張りだ！{n}{end}	
-m36_1547	MESS.MPD	487012	mess	745	48182c	{color3}クミコ{color0}{n}「ホントにやるのぉ⁉{n}　大丈夫なんでしょうね？{n}　爆発とかしない⁉{end}	
-m36_1548	MESS.MPD	487062	mess	745	481830	{color3}クミコ{color0}{n}「……今さら、こんなコト{n}　言ってる場合じゃないか。{n}　やるだけやってみる！{end}	
-m36_1549	MESS.MPD	4870bc	mess	745	481834	{color3}ハルカ{color0}{n}「うまく動いてね。{n}　お願いだから。{n}{end}	
-m36_1550	MESS.MPD	4870f0	mess	745	481838	{color3}ミキ{color0}{n}「これでダメなら終わり……{n}　頼むよ！{n}{end}	
-m36_1551	MESS.MPD	487124	mess	745	48183c	{color3}ジーナ{color0}{n}「かなり重いですネ。{n}{end}	
-m36_1552	MESS.MPD	487148	mess	745	481840	{color3}アオイ{color0}{n}「エネルギーパイプ接続確認。{n}　いきます！{n}{end}	
-m36_1553	MESS.MPD	487182	mess	745	481844	{color3}ミチル{color0}{n}「…これで終わりにしたいわ……{n}{end}	
-m36_1554	MESS.MPD	4871b0	mess	745	481848	{color3}ユカリ{color0}{n}「接続完了！{n}　いくぜ！{n}{end}	
-m36_1555	MESS.MPD	4871d8	mess	745	48184c	{color3}クミコ{color0}{n}「これで、いいのよね？{n}　ちゃんと動いてよ？{n}{end}	
-m36_1556	MESS.MPD	487214	mess	745	481850	{color3}ハルカ{color0}{n}「ジェネレーターが限界だわ。{n}　もう、チャージはできない。{n}　お願い、これで……{page}　決まって！{n}{end}	
-m36_1557	MESS.MPD	487282	mess	745	481854	{color3}ミキ{color0}{n}「ったく……{n}　しつこいのよ！{n}{end}	
-m36_1558	MESS.MPD	4872ae	mess	745	481858	{color3}ジーナ{color0}{n}「目を覚まして、イヴリー！{n}　アナタは、間違ってる！{n}{end}	
-m36_1559	MESS.MPD	4872f2	mess	745	48185c	{color3}イヴリー{color0}{n}「うるさい！{n}　理想を実現させるには{n}　力で突き進むしかない！{page}　いつまでも子供みたいな{n}　甘い戯れ言だけでは{n}　何も変わらないのよ！！{n}{end}	
-m36_1560	MESS.MPD	48738c	mess	745	481860	{color3}ジーナ{color0}{n}「……違う、違うわ！！{n}　イヴリー！！{n}{end}	
-m36_1561	MESS.MPD	4873c2	mess	745	481864	{color3}アオイ{color0}{n}「これが最後。{n}　もう……{page}　終わりにしましょう！{n}{end}	
-m36_1562	MESS.MPD	487404	mess	745	481868	{color3}ミチル{color0}{n}「…いい大人がいつまでも……{page}　情けないのよ。{n}{end}	
-m36_1563	MESS.MPD	487442	mess	745	48186c	{color3}ユカリ{color0}{n}「悪いな、壊させてもらうぜ…{page}　止まれ！{n}　インペリアル！{n}{end}	
-m36_1564	MESS.MPD	48748c	mess	745	481870	{color3}クミコ{color0}{n}「いい加減にしてよね！{n}　いつまでも{n}　付き合ってられないのよ！{end}	
-m36_0164	MESS.MPD	4874da	mess	745	480290	{color3}マサキ{color0}{n}「くそっ、動け！{n}　動けってんだよ！{n}{end}	
-m36_0165	MESS.MPD	48750e	mess	745	480294	{color3}チカ{color0}{n}「インペリアルの活動停止を確認！{n}　ふんじばっちゃってくださ～い！{n}{end}	
-m36_0166	MESS.MPD	48755e	mess	745	480298	{color3}ハルカ{color0}{n}「あなたの身柄を拘束します。{n}　従わない場合は{n}　実力行使に出ます！{end}	
-m36_0167	MESS.MPD	4875b0	mess	745	48029c	{color3}ミキ{color0}{n}「さぁ、つかまえたわよ！{n}　時間はたっぷりあるわ。{n}　ゆっくりと反省するのね！{end}	
-m36_0168	MESS.MPD	48760a	mess	745	4802a0	{color3}ジーナ{color0}{n}「さあ、もう観念して。{n}　こんなことをして…{n}　罪は重いですヨ。{end}	
-m36_0169	MESS.MPD	487658	mess	745	4802a4	{color3}アオイ{color0}{n}「動くな！{n}　両手を頭の後ろで組んで{n}　じっとしていなさい！{end}	
-m36_0170	MESS.MPD	4876a2	mess	745	4802a8	{color3}ユカリ{color0}{n}「年貢の納め時だね。{n}　おとなしく捕まりな！{n}{end}	
-m36_0171	MESS.MPD	4876de	mess	745	4802ac	{color3}ミチル{color0}{n}「動かないで。{n}　あなたを拘束します。{n}{end}	
-m36_0172	MESS.MPD	487714	mess	745	4802b0	{color3}クミコ{color0}{n}「逃げられないわよ！{n}　おとなしくしなさい！{n}{end}	
-m36_0173	MESS.MPD	487750	mess	745	4802b4	{color3}ハシ{color0}{n}「イヴリーも忘れるなよ。{n}{end}	
-m36_0174	MESS.MPD	487776	mess	745	4802b8	{color3}ジーナ{color0}{n}「アナタの負けね{n}　イヴリー。{n}{end}	
-m36_0175	MESS.MPD	4877a4	mess	745	4802bc	{color3}イヴリー{color0}{n}「…そのようだね。{n}　でも、ワタシを捕まえただけじゃ{n}　何も変わりはしないよ。{page}　それとも{n}　ここですべてを終わらせる{n}　度胸があるかい？{n}{end}	
-m36_0176	MESS.MPD	487840	mess	745	4802c0	{color3}ジーナ{color0}{n}「えっ？{end}	
-m36_0177	MESS.MPD	487856	mess	745	4802c4	{color3}イヴリー{color0}{n}「捕らえられても、自由になる{n}　方法はいくらでもあるんだよ。{page}　生きている限り{n}　何も終わりはしないんだ。{n}{end}	
-m36_0178	MESS.MPD	4878d2	mess	745	4802c8	{color3}ジーナ{color0}{n}「……アナタらしい考えネ。{n}　いつも近道をして{n}　もっとも早い手段を選ぶ。{page}　ワタシは遠回りでも{n}　自分の信じる方法で{n}　生きていくわ。{n}{end}	
-m36_0179	MESS.MPD	48796a	mess	745	4802cc	{color3}イヴリー{color0}{n}「…甘いね。{n}　いつまでたっても…{n}{end}	
-m36_0180	MESS.MPD	48799e	mess	745	4802d0	{color3}ハルカ{color0}{n}「もう逃げられないわ！{n}　観念しなさい！{n}{end}	
-m36_0181	MESS.MPD	4879d6	mess	745	4802d4	{color3}イヴリー{color0}{n}「さすがはジーナの仲間だ。{n}　しつこさに負けたね。{n}{end}	
-m36_0182	MESS.MPD	487a1a	mess	745	4802d8	{color3}ミキ{color0}{n}「やっと捕まえた！{n}　もう逃がさない{n}　警察につきだしてやる！{end}	
-m36_0183	MESS.MPD	487a64	mess	745	4802dc	{color3}イヴリー{color0}{n}「さすがはジーナの仲間だ。{n}　しつこさに負けたね。{n}{end}	
-m36_0184	MESS.MPD	487aa8	mess	745	4802e0	{color3}アオイ{color0}{n}「すみやかに投降しなさい！{n}　さもなくば、無力化のための{n}　手段をとります！{end}	
-m36_0185	MESS.MPD	487b02	mess	745	4802e4	{color3}イヴリー{color0}{n}「フッ、気を失ってブザマに{n}　引きずり出されるよりはマシだ。{n}　おとなしくしたがっておこう。{end}	
-m36_0186	MESS.MPD	487b6e	mess	745	4802e8	{color3}ユカリ{color0}{n}「さあ、とっとと降りてきな！{n}{end}	
-m36_0187	MESS.MPD	487b9a	mess	745	4802ec	{color3}イヴリー{color0}{n}「さすがはジーナの仲間だ。{n}　しつこさに負けたね。{n}{end}	
-m36_0188	MESS.MPD	487bde	mess	745	4802f0	{color3}ミチル{color0}{n}「…投降しなさい。{n}{end}	
-m36_0189	MESS.MPD	487c00	mess	745+3a04	4802f4	{color3}イヴリー{color0}{n}「そう怖い顔をするな。{n}　言われなくとも{n}　これ以上の抵抗はしない{end}	
-m36_0190	MESS.MPD	487c52	mess	745	4802f8	{color3}クミコ{color0}{n}「も、もう動かないわよね？{n}　さあ、早く降りて！{n}　さもないと……{end}	
-m36_0191	MESS.MPD	487ca2	mess	745+3a04	4802fc	{color3}イヴリー{color0}{n}「そうわめくな。{page}　やれやれ……{n}　どんなエキスパートよりも{n}　シロウトが最も怖い。{n}{end}	
-m36_0192	MESS.MPD	487d08	mess	745	480300	{color3}ハシ{color0}{n}「とりあえず、終わったな。{n}　二人を逃がすなよ。{n}　ちゃんと連れてきてくれ。{end}	
-m36_0196	MESS.MPD	487d60	mess	745	480310	　<<GAME　OVER>>{n}　{n}　リセットボタンを押してください。{n}{end}	
-m36_0197	MESS.MPD	487da8	mess	745	480314	{page}　強奪されたウェルズの新型戦車{n}インペリアルを{n}オフィラ・カーナより奪回する。{n}　場所は房総半島近海の人工島。{n}カーナ側の拠点であるため{n}激しい戦闘が予想される。{n}{end}	
-m36_0198	MESS.MPD	487e50	mess	745	480318	『テロリスト集団を掃討せよ！！』{n}{end}	
-m36_0199	MESS.MPD	487e74	mess	745	48031c	『大型多砲塔戦車インペリアルを{n}　　　　　　　　　　破壊せよ！！』{n}{end}	
-m36_1565	MESS.MPD	487eba	mess	745	481874	{color3}ハルカ{color0}{n}「いい加減にしなさい！{n}{end}	
-m36_1566	MESS.MPD	487ee0	mess	745	481878	{color3}ミキ{color0}{n}「そこまでよ！{n}　これ以上は許さないわ！{n}{end}	
-m36_1567	MESS.MPD	487f16	mess	745	48187c	{color3}ジーナ{color0}{n}「イヴリー！{n}　今日こそアナタの目を{n}　覚まさせてあげる！{end}	
-m36_1568	MESS.MPD	487f5e	mess	745+3911	481880	{color3}イヴリー{color0}{n}「ムリだよ。{n}　いつまでも……{page}　甘い戯れ言を{n}　捨てられないままの{n}　あんたには！{n}{end}	
-m36_1569	MESS.MPD	487fc4	mess	745	481884	{color3}アオイ{color0}{n}「許さない……{n}　絶対に止めて見せます！{n}{end}	
-m36_1570	MESS.MPD	487ffc	mess	745	481888	{color3}ミチル{color0}{n}「初めてよ。{n}　こんなに誰かを{n}　許せないと思ったこと……{end}	
-m36_1571	MESS.MPD	488044	mess	745	48188c	{color3}ユカリ{color0}{n}「このヤロ……{n}　よくもやってくれたな！{n}{end}	
-m36_1572	MESS.MPD	48807c	mess	745	481890	{color3}クミコ{color0}{n}「何よ、これ⁉{n}　あんたがやったのね……　{n}　絶対に……{page}　許さない！{n}{end}	
-m36_1573	MESS.MPD	4880d2	mess	745	481894	{color3}マサキ{color0}{n}「へっ、また来やがったか……{page}　何機来ようが{n}　クズはクズなんだよ！！{page}　粉々にしてやるぜ！{n}{end}	
-m36_1574	MESS.MPD	48813e	mess	745	481898	{color3}ハルカ{color0}{n}「いやに静かね……{n}{end}	
-m36_1575	MESS.MPD	488160	mess	745	48189c	{color3}ミキ{color0}{n}「どうしたんだろう……{n}　何も聞こえない？{n}{end}	
-m36_1576	MESS.MPD	488198	mess	745	4818a0	{color3}ジーナ{color0}{n}「これがカーナの本拠地？{n}　静かすぎマス。{n}{end}	
-m36_1577	MESS.MPD	4881d2	mess	745	4818a4	{color3}アオイ{color0}{n}「変です。{n}　先行しているはずの{n}　部隊が見あたりません！{end}	
-m36_1578	MESS.MPD	48821a	mess	745	4818a8	{color3}ミチル{color0}{n}「…静かすぎる。{n}{end}	
-m36_1579	MESS.MPD	48823a	mess	745	4818ac	{color3}ユカリ{color0}{n}「ホントに、ここが本拠地？{n}　変だぜ、もっと騒がしくても{n}　いいハズだろ⁉{end}	
-m36_1580	MESS.MPD	488292	mess	745	4818b0	{color3}クミコ{color0}{n}「ハデにやり合ってると{n}　思ったけど……{n}　もう終わっちゃったの？{end}	
-m36_1581	MESS.MPD	4882e2	mess	745	4818b4	{color3}ハシ{color0}{n}「聞こえるか？{n}　さっきから、先行した両部隊と{n}　交信不能になっている。{page}　何かあったのは間違いない。{n}　P・タネガシマの用意だ。{n}　気を抜くな。{n}　これ以上ないくらい用心しろ。{end}	
-m36_1582	MESS.MPD	4883a0	mess	745	4818b8	{color3}ハルカ{color0}{n}「……はい。{page}(お願い、みんな無事でいて……){n}{end}	
-m36_1583	MESS.MPD	4883de	mess	745	4818bc	{color3}ミキ{color0}{n}「うん、わかった……{n}{end}	
-m36_1584	MESS.MPD	488400	mess	745	4818c0	{color3}ジーナ{color0}{n}「了解……{n}(何をしたの？{n}　イヴリー……){end}	
-m36_1585	MESS.MPD	48843a	mess	745	4818c4	{color3}アオイ{color0}{n}「了解。{n}{end}	
-m36_1586	MESS.MPD	488452	mess	745	4818c8	{color3}ミチル{color0}{n}「…了解。{n}{end}	
-m36_1587	MESS.MPD	48846c	mess	745	4818cc	{color3}ユカリ{color0}{n}「わかった。{n}{end}	
-m36_1588	MESS.MPD	488488	mess	745	4818d0	{color3}クミコ{color0}{n}「お、おどかさないでよ💧{n}{end}	
-m36_1589	MESS.MPD	4884b0	mess	745	4818d4	『放電ユニットは、コマンドの{n}　{color3}チャージ{color0}を使うことにより{n}　使用可能になります。』{page}『{color3}チャージ{color0}は機動力を{n}　{color3}6{color0}消費します。』{n}{end}	
-m36_1590	MESS.MPD	48853c	mess	745	4818d8	『機動力が足りません。{n}　残存機動力が{color3}6{color0}必要です。』{n}{end}	
-m36_1591	MESS.MPD	488578	mess	745	4818dc	『チャージ完了！！！』{n}{end}	
-m36_1592	MESS.MPD	488592	mess	745	4818e0	{color3}リュウ{color0}{n}「やりやがったな！{n}　…⁉{page}　コンピューターが{n}　イカレちまった！{n}　今のショックが{n}　大きすぎたってのか⁉{page}　クソッ！{n}　動作制御が効かない！{n}{end}	
-m36_1593	MESS.MPD	488632	mess	745	4818e4	{color3}マサキ{color0}{n}「うざってぇんだよ、この……{page}　クズがぁ！！{n}{end}	
-m36_1594	MESS.MPD	48866e	mess	745	4818e8	{color3}ハルカ{color0}{n}「キャアァ！！{n}{end}	
-m36_1595	MESS.MPD	48868c	mess	745	4818ec	{color3}ミキ{color0}{n}「わあぁっ！！{n}{end}	
-m36_1596	MESS.MPD	4886a8	mess	745	4818f0	{color3}ジーナ{color0}{n}「キャアァ！！{n}{end}	
-m36_1597	MESS.MPD	4886c6	mess	745	4818f4	{color3}アオイ{color0}{n}「くっ！！{n}{end}	
+m36_1512	MESS.MPD	4853fa	mess	745	4817a0	{color3}ユカリ{color0}{n}「何言ってんだ？{n}{end}	What're ya talkin' about?
+m36_1513	MESS.MPD	48541a	mess	745	4817a4	{color3}クミコ{color0}{n}「？{n}　はぁ？{n}{end}	Huh? Whaaat?
+m36_1514	MESS.MPD	485438	mess	745	4817a8	{color3}ヤベ{color0}{n}「弾倉は、弾倉。{n}　正確には、放電ユニットの弾や。{page}　メンテの都合上{n}　高圧放電車の放電ユニットは{n}　取り外し可能になっとる。{page}　で、ピンと来てな{n}　三号機と放電ユニットを{n}　直結して、三号機の装備として{n}　使えるように改造したんや。{page}　ジェネレーターは{n}　放電ユニット用や。{n}　三号機のエネルギー使うたら{n}　一発撃っただけで終わりやから。{page}　ジェットドリルはあの図体と{n}　ドリルを同時に扱う都合上{n}　かなりのエネルギーを{n}　扱うことができるんや。{end}	A magazine's a magazine. To be exact, it's the ammo for the Discharge Unit. || For the sake of maintenance, the Discharge Truck's Discharge Unit is made to come off. || So it hit me. I rigged it so ya can hook Unit 3 straight up to the Discharge Unit and use it as Unit 3's own gear. || The generator's there for the Discharge Unit. If ya used Unit 3's energy, one shot and you'd be done for. || The Jet Drill's gotta move that big body and run the drill at the same time, so its generator can handle a whole heap of energy.
+m36_1515	MESS.MPD	485604	mess	745	4817ac	{color3}ハルカ{color0}{n}「すごいことしますね……{n}{end}	You do some amazing things...
+m36_1516	MESS.MPD	48562c	mess	745	4817b0	{color3}ミキ{color0}{n}「カッコイイじゃん！{n}　必殺技って感じだね！{n}{end}	That's so cool! It's like a finishing move!
+m36_1517	MESS.MPD	485666	mess	745	4817b4	{color3}ジーナ{color0}{n}「そこまでやれるなんて{n}　スゴイを通り越して{n}　呆れますネ💧{end}	That you would go so far... I am past amazed. Now I am only stunned💧
+m36_1518	MESS.MPD	4856b0	mess	745	4817b8	{color3}アオイ{color0}{n}「信じられないことしますね💧{n}{end}	You do unbelievable things💧
+m36_1519	MESS.MPD	4856dc	mess	745	4817bc	{color3}ミチル{color0}{n}「…ピンと来て、か……{n}{end}	...It just "hit him," huh...
+m36_1520	MESS.MPD	485702	mess	745	4817c0	{color3}ユカリ{color0}{n}「すっげー！{n}　まさに最強だぜ！{n}{end}	Awesome! That's gotta be the strongest thing ever!
+m36_1521	MESS.MPD	485732	mess	745	4817c4	{color3}クミコ{color0}{n}「どうしてこう、男ってのは……{page}　まあ、趣味もここまで来れば{n}　立派なモノだわ💧{n}{end}	Why are men always like this...? || Well, when a hobby goes this far, I guess you've got to hand it to him💧
+m36_1522	MESS.MPD	485792	mess	745+3c12	4817c8	{color3}ヤベ{color0}{n}「ただし、欠点もある。{n}　一発撃つと、{color3}エネルギー充満に{n}　一分かかる。{color0}{page}　ま、早い話が連射は{n}　不可能っちゅうことやな。{page}　それと、目標との距離が{n}　近い場合は、ジェネレーターに{n}　ロックがかかる。{n}　ある程度離れて撃ってや。{page}　ま、理想としては{n}　今持っとるP・タネガシマで{n}　ケリ付けることやけどな。{n}{end}	She's got her drawbacks, though. After one shot, it takes {color3}one minute to fully recharge{color0}. || Long story short, there's no rapid fire. || And if you're too close to the target, the generator locks up. Back off some before ya shoot. || 'Course, the ideal thing'd be to settle it with that Power Tanegashima ya got there.
+m36_0097	MESS.MPD	4858d4	mess	745	480184	{color3}ハシ{color0}{n}「全員、無事か！{n}{end}	Is everyone all right!?
+m36_0098	MESS.MPD	4858f2	mess	745	480188	{color3}ハルカ{color0}{n}「無傷というわけには{n}　いかないけど{n}　どうにか……{end}	We're not exactly unharmed, but we're managing...
+m36_0099	MESS.MPD	485934	mess	745	48018c	{color3}ミキ{color0}{n}「一通り片づいたしね。{n}　誰も大きなケガは{n}　してないと思うけど……{end}	Well, we've pretty much cleaned them up. I don't think anyone's badly hurt...
+m36_0195	MESS.MPD	485984	mess	745	48030c	{color3}ジーナ{color0}{n}「大きなケガをした人は{n}　いませんが{n}　車両関係は限界ですネ。{end}	No one is badly injured, but the vehicles are at their limit.
+m36_0100	MESS.MPD	4859d0	mess	745	480190	{color3}アオイ{color0}{n}「ギリギリです。{n}　……ダメだわ{n}　もうこの車も動かない。{end}	Just barely. ...It's no use. This vehicle won't move anymore, either.
+m36_0101	MESS.MPD	485a18	mess	745	480194	{color3}ミチル{color0}{n}「…生きては、いるけど。{n}{end}	...We're alive, at least.
+m36_0102	MESS.MPD	485a40	mess	745	480198	{color3}ユカリ{color0}{n}「当然だぜ！{n}　あんなヤツらに{n}　負けてたまるかよ！{end}	Course we are! Like we'd ever lose to those creeps!
+m36_0103	MESS.MPD	485a82	mess	745	48019c	{color3}クミコ{color0}{n}「二度と体験したくないわよ{n}　こんなこと……💧{n}{end}	I never, EVER want to go through that again...💧
+m36_0104	MESS.MPD	485ac0	mess	745	4801a0	{color3}キク{color0}{n}「そうだな{n}　とりあえずは無事だよ。{page}　車両の方はそうもいかない{n}　みたいだがな。{n}{end}	Yeah. We're safe, for now. || Can't say the same for the vehicles.
+m36_0105	MESS.MPD	485b20	mess	745	4801a4	{color3}リュウ{color0}{n}「ああ、何とかな。{n}{end}	Yeah, more or less.
+m36_0106	MESS.MPD	485b42	mess	745	4801a8	{color3}タカ{color0}{n}「生きてますよ、全員。{n}{end}	Alive, sir. Every one of us.
+m36_0107	MESS.MPD	485b66	mess	745	4801ac	{color3}クロ{color0}{n}「負けるわけないじゃないですか。{n}{end}	There's no way we'd lose, is there?
+m36_0108	MESS.MPD	485b94	mess	745	4801b0	{color3}ダイ{color0}{n}「当然ッスよ！{n}{end}	Of course we are, sir!
+m36_0109	MESS.MPD	485bb0	mess	745	4801b4	{color3}ハルカ{color0}{n}「けど、おかしいわ。{n}　あの人……{n}　イヴリーの姿が見えない。{end}	But something's strange. That woman... I don't see Evely anywhere.
+m36_0110	MESS.MPD	485bfc	mess	745	4801b8	{color3}ミキ{color0}{n}「あれ？{n}　……{page}　そうだよ！{n}　あいつがいない！{n}{end}	Huh? ... || That's right! She's not here!
+m36_0111	MESS.MPD	485c3c	mess	745	4801bc	{color3}ジーナ{color0}{n}「……おかしい、イヴリーは⁉{n}　カーナが動いているのだから{n}　姿を見ないハズない……{end}	...This is strange. Where is Evely!? If Carna is on the move, she would have to be here...
+m36_0112	MESS.MPD	485c9e	mess	745	4801c0	{color3}アオイ{color0}{n}「妙です。{n}　イヴリーの姿が見あたりません。{n}{end}	This is odd. Evely is nowhere to be seen.
+m36_0113	MESS.MPD	485cda	mess	745	4801c4	{color3}ミチル{color0}{n}「…肝心な人が、抜けてるわね。{n}{end}	...The one who matters is missing.
+m36_0114	MESS.MPD	485d08	mess	745	4801c8	{color3}ユカリ{color0}{n}「？　{n}　ちょっと待ってくれよ！{n}　あいつ、イヴリーは⁉{end}	Huh? Hold on a sec! Where's that Evely!?
+m36_0115	MESS.MPD	485d4e	mess	745	4801cc	{color3}クミコ{color0}{n}「…おっかしいわねぇ……{n}　なぁ～んか忘れてるような……{page}　！{n}　そうよ、あの女！{n}{end}	...That's funny... I feel like we're forgetting something... || Ah! That's it, that woman!
+m36_0116	MESS.MPD	485db0	mess	745	4801d0	{color3}キク{color0}{n}「ちょっと待て！{n}　イヴリーはどうした！{n}{end}	Wait! What happened to Evely!?
+m36_0117	MESS.MPD	485de6	mess	745	4801d4	{color3}リュウ{color0}{n}「おい、おかしいぜ。{n}　あの姉ちゃんはどこだ？{n}{end}	Hey, something's off. Where's that lady?
+m36_0118	MESS.MPD	485e24	mess	745	4801d8	{color3}タカ{color0}{n}「？　{n}　待って下さい！{n}　あの女がいません！{end}	Hm? One moment, please! That woman is not here!
+m36_0119	MESS.MPD	485e5e	mess	745	4801dc	{color3}クロ{color0}{n}「終わったか。{n}　あとはインペリアルを……{page}　いや、まだだ！{n}　イヴリーがいない！{n}{end}	Is it over? Now there's just the Imperial... || No, not yet! Evely's not here!
+m36_0120	MESS.MPD	485ebe	mess	745	4801e0	{color3}ダイ{color0}{n}「？{n}　おかしいぞ！{n}　あの女は⁉{end}	Huh? Something's wrong! Where's that woman!?
+m36_0121	MESS.MPD	485eec	mess	745	4801e4	{color3}ハシ{color0}{n}「イヴリーがいない、だと？{n}　そんなバカな……{n}{end}	Evely's not there? That can't be...
+m36_0122	MESS.MPD	485f28	mess	745	4801e8	{color3}チカ{color0}{n}「ウェルズ衛星から入電！{n}　大きな熱反応が近くにあるよ！{n}{end}	Message from the Wells satellite! There's a biiig heat reading nearby!
+m36_0123	MESS.MPD	485f6e	mess	745	4801ec	{color3}ハシ{color0}{n}「何⁉{n}{end}	What!?
+m36_0124	MESS.MPD	485f82	mess	745	4801f0	{color3}チカ{color0}{n}「この反応…{n}　データ照合します！{page}　……間違いないよ！{n}　みんな逃げて！{n}　インペリアルだよ！{n}{end}	This reading... Matching the data! || ...No mistake! Everybody, run! It's the Imperial!!
+m36_0125	MESS.MPD	485ff0	mess	745	4801f4	{color3}ハルカ{color0}{n}「遅くなりました！{page}　⁉{n}　そんな！{n}{end}	Sorry we're late! || ...!? Oh no!
+m36_0126	MESS.MPD	486024	mess	745	4801f8	{color3}ミキ{color0}{n}「みんな、お待たせ！{page}　…って、ウソでしょ⁉{n}{end}	Thanks for waiting, everyone! || ...Wait, you've got to be kidding!?
+m36_0127	MESS.MPD	48605e	mess	745	4801fc	{color3}ジーナ{color0}{n}「二号機、到着しました！{page}　…ああっ⁉{n}{end}	Unit 2 has arrived! || ...Aah!?
+m36_0128	MESS.MPD	486094	mess	745	480200	{color3}アオイ{color0}{n}「現場に到着しました！{n}　これより、作業に……{page}　…あ……そんな⁉{n}{end}	Arrived on site! We will now begin... || ...Ah... No!?
+m36_0129	MESS.MPD	4860e6	mess	745	480204	{color3}ミチル{color0}{n}「到着。{page}　…⁉{n}{end}	We're here. || ...!?
+m36_0130	MESS.MPD	486106	mess	745	480208	{color3}ユカリ{color0}{n}「お待たせ！　あとはこっちで…{page}　…なっ⁉　ウソだろ⁉{n}{end}	Thanks for waitin'! We'll take it from... || ...Wha!? No way!?
+m36_0131	MESS.MPD	48614c	mess	745	48020c	{color3}クミコ{color0}{n}「みんな、待った？{n}　遅くなって…{page}　…⁉{n}　何よ、これ⁉{n}{end}	Did you wait long, everyone? Sorry we're... || ...!? What IS this!?
+m36_0132	MESS.MPD	486196	mess	745	480210	{color3}マサキ{color0}{n}「ひゃひゃ！{n}　コイツぁいいや！{page}　すげぇぜ！{n}　予備の銃しか撃ってねぇのに{n}　跡形もなくフッ飛びやがった！{n}{end}	Hyahaha! Oh man, this thing's great! || Awesome! I only fired the backup gun, and it blew 'em away without a trace!
+m36_0133	MESS.MPD	486212	mess	745	480214	{color3}ハシ{color0}{n}「⁉　あの声……{page}　チカ、二号機を中継して{n}　こっちに音声を送ってくれ。{n}{end}	...!? That voice... || Chika, relay through Unit 2 and send me the audio.
+m36_0134	MESS.MPD	486268	mess	745	480218	{color3}チカ{color0}{n}「りょ～かい。{page}　んっと……{n}　おっけ～。{n}　これで聞けるハズだよ。{n}{end}	Rogerrr. || Ummm... Okaaay. You should be able to hear it now.
+m36_0135	MESS.MPD	4862ba	mess	745	48021c	{color3}イヴリー{color0}{n}「来たね、GEOのみなさん。{n}　また会えてうれしいよ。{n}　{end}	So you came, ladies and gentlemen of G.E.O. How lovely to see you again.
+m36_0136	MESS.MPD	486304	mess	745	480220	{color3}マサキ{color0}{n}「片っ端から{n}　叩きつぶしてやるぜ！{n}　{end}	I'm gonna crush you all, one after another!
+m36_0137	MESS.MPD	48633a	mess	745	480224	{color3}ハシ{color0}{n}「ちっ、やっぱりマサキだ！{n}　あのクソガキ{n}　ロクなことしやしない！{page}　……⁉　待てよ？{n}　何で、イヴリーがあんな{n}　役にも立たないクソガキと{n}　組んでるんだ？{end}	Tch, it IS Masaki! That damn brat never does anything but trouble! || ...!? Wait a minute. Why would Evely team up with a useless little brat like him?
+m36_0138	MESS.MPD	4863e6	mess	745	480228	{color3}イヴリー{color0}{n}「いずれ邪魔になる組織だ。{n}　まずはお前達から始末して{n}　あげるわ。{end}	You are an organization that would get in our way sooner or later. I'll dispose of you first.
+m36_0139	MESS.MPD	48643a	mess	745	48022c	{color3}ハルカ{color0}{n}「イヴリー⁉{n}　バカなことはやめなさい！{n}{end}	Evely!? Stop this foolishness!
+m36_0140	MESS.MPD	486472	mess	745	480230	{color3}ミキ{color0}{n}「冗談じゃないわ！{n}　あんたなんかに殺されて{n}　やるもんですか！{end}	Don't give me that! Like I'd let myself get killed by the likes of you!
+m36_0141	MESS.MPD	4864be	mess	745	480234	{color3}ジーナ{color0}{n}「イヴリー！{n}　これ以上、無関係の人を{n}　傷つけるのはやめて！{end}	Evely! Stop hurting people who have nothing to do with this!
+m36_0142	MESS.MPD	48650a	mess	745	480238	{color3}アオイ{color0}{n}「あなたみたいな人{n}　許せないわ。{n}{end}	I cannot forgive a person like you.
+m36_0143	MESS.MPD	48653c	mess	745	48023c	{color3}ミチル{color0}{n}「……子供ね。{n}{end}	...What a child.
+m36_0144	MESS.MPD	48655a	mess	745	480240	{color3}ユカリ{color0}{n}「やっぱり{n}　関わってやがったな！{n}　{end}	I knew you were mixed up in this!
+m36_0145	MESS.MPD	48658e	mess	745	480244	{color3}クミコ{color0}{n}「お、おとなしくしなさい！{n}{end}	B-behave yourselves!
+m36_0146	MESS.MPD	4865b8	mess	745	480248	{color3}ハシ{color0}{n}「……そうか！{n}　待て、下手に挑発するな！{n}{end}	...That's it! Wait, don't provoke them!
+m36_0147	MESS.MPD	4865f0	mess	745	48024c	{color3}マサキ{color0}{n}「へへっ、やる気になったな！{n}　ハデにいこうぜ！{n}{end}	Heheh, now you're in the mood! Let's go out with a bang!
+m36_0148	MESS.MPD	486630	mess	745	480250	{color3}ハルカ{color0}{n}「なっ⁉{n}{end}	What!?
+m36_0149	MESS.MPD	486648	mess	745	480254	{color3}ミキ{color0}{n}「ウソでしょ⁉{n}{end}	You're kidding!?
+m36_0150	MESS.MPD	486664	mess	745	480258	{color3}ジーナ{color0}{n}「イヴリー！{n}{end}	Evely!
+m36_0151	MESS.MPD	486680	mess	745	48025c	{color3}アオイ{color0}{n}「プロテクトが{n}　かかってたんじゃないの⁉{n}{end}	Wasn't it supposed to be locked!?
+m36_0152	MESS.MPD	4866ba	mess	745	480260	{color3}ミチル{color0}{n}「…狂ってるわ。{n}{end}	...They're insane.
+m36_0153	MESS.MPD	4866da	mess	745	480264	{color3}ユカリ{color0}{n}「な、何だよ、あれ……{n}　{end}	Wh-what the heck was that...?
+m36_0154	MESS.MPD	486702	mess	745	480268	{color3}クミコ{color0}{n}「動かないはずじゃなかったの⁉{n}{end}	Wasn't that thing not supposed to work!?
+m36_0155	MESS.MPD	486730	mess	745	48026c	{color3}ハシ{color0}{n}「やはりな……マサキに{n}　プロテクトを外させていたのか。{page}　聞こえるか？{n}　今の一撃はタワーを直撃した。{n}　おそらく{n}　かなりの被害が出たはずだ。{page}　これ以上はやらせるな！{n}　チャフがあるから{n}　ミサイルは何とかなるはずだ！{n}　何としても止めるんだ！{end}	I knew it... She had Masaki remove the lock. || Do you read me? That last shot hit the tower dead on. The damage is probably severe. || Don't let them do any more! You've got chaff, so you should be able to handle the missiles! Stop them, whatever it takes!
+m36_0156	MESS.MPD	486836	mess	745	480270	{color3}ハルカ{color0}{n}「はい！{n}{end}	Yes!
+m36_0157	MESS.MPD	48684e	mess	745	480274	{color3}ミキ{color0}{n}「了解！{n}　必ず決めるわ！{end}	Roger! I won't miss!
+m36_0158	MESS.MPD	486874	mess	745	480278	{color3}ジーナ{color0}{n}「イヴリー……{n}　止めてみせる！{n}　{end}	Evely... I will stop you!
+m36_0159	MESS.MPD	4868a6	mess	745	48027c	{color3}アオイ{color0}{n}「了解！{n}{end}	Roger!
+m36_0160	MESS.MPD	4868be	mess	745	480280	{color3}ミチル{color0}{n}「了解。{n}{end}	Roger.
+m36_0161	MESS.MPD	4868d6	mess	745	480284	{color3}ユカリ{color0}{n}「当然だ！{n}　これ以上好き勝手させるか！{n}　{end}	You bet! Like I'd let 'em do whatever they want any longer!
+m36_0162	MESS.MPD	486910	mess	745	480288	{color3}クミコ{color0}{n}「もちろんよ！{n}　わたし、完全に怒ったわ！{n}{end}	Of course! Now I'm REALLY mad!
+m36_0163	MESS.MPD	48694a	mess	745	48028c	三号機のP・タネガシマは{n}構えに1ターン。{n}発射に1ターン。{n}計2ターン使います。{page}20分(10ターン)以内に{n}二号機を盾にして{n}インペリアルを誘導して下さい。{page}P・タネガシマの射程に{n}制限はありません。{n}{end}	Unit 3's Power Tanegashima takes 1 turn to aim and 1 turn to fire, for 2 turns in all. || Within 20 minutes (10 turns), use Unit 2 as a shield and lure the Imperial in. || The Power Tanegashima's range is unlimited.
+m36_1523	MESS.MPD	486a1a	mess	745	4817cc	{color3}マサキ{color0}{n}「おいおい、今何かしたか？{n}　ご自慢の巨大ロボットも{n}　所詮はその程度かよ？{page}　へっ、結局は見てくれだけ。{n}　戦闘用に開発されたコイツには{n}　通用しねぇってことだ！{n}　今までの礼、させてもらうぜ！{end}	Hey, hey, did you do something just now? Is that all your precious giant robot's got? || Ha! In the end it's all looks. It can't touch this baby, built for combat! Time to pay you back for everything!
+m36_1524	MESS.MPD	486aec	mess	745	4817d0	{color3}ハルカ{color0}{n}「？{n}　大して効いてない！{n}{end}	Huh? It barely had any effect!
+m36_1525	MESS.MPD	486b16	mess	745	4817d4	{color3}ミキ{color0}{n}「冗談じゃないわ！{n}　あんたなんかに{n}　やられるワケにはいかないのよ！{end}	Don't give me that! I can't let the likes of you beat me!
+m36_1526	MESS.MPD	486b68	mess	745	4817d8	{color3}ジーナ{color0}{n}「どうしようもないの？{n}{end}	Is there nothing we can do?
+m36_1527	MESS.MPD	486b8e	mess	745	4817dc	{color3}イヴリー{color0}{n}「終わりだな……ジーナ。{n}{end}	This is the end... Jeena.
+m36_1528	MESS.MPD	486bb8	mess	745	4817e0	{color3}ジーナ{color0}{n}「クッ！{n}{end}	Ugh!
+m36_1529	MESS.MPD	486bd0	mess	745	4817e4	{color3}アオイ{color0}{n}「さすがにウェルズの最新型。{n}　生半可なことでは{n}　傷も付かない……{end}	As expected of the newest model from Wells. Half measures won't even scratch it...
+m36_1530	MESS.MPD	486c22	mess	745	4817e8	{color3}ミチル{color0}{n}「…打つ手、無し？{n}{end}	...Nothing we can do?
+m36_1531	MESS.MPD	486c44	mess	745	4817ec	{color3}ユカリ{color0}{n}「何だよ、コイツ！{n}　直撃したハズなのに{n}　全然効いてねぇ！{end}	What is this thing!? It was a direct hit, and it ain't workin' at all!
+m36_1532	MESS.MPD	486c8e	mess	745	4817f0	{color3}クミコ{color0}{n}「冗談じゃないわ！{n}　こんなの相手に{n}　どうしろってのよ⁉{end}	This is not okay! What are we supposed to do against something like this!?
+m36_1533	MESS.MPD	486cd6	mess	745	4817f4	{color3}ハシ{color0}{n}「忘れたのか？{n}　何を聞いていたんだ！{n}　まだ……{end}	Did you forget? What were you listening to!? There's still...
+m36_1534	MESS.MPD	486d14	mess	745	4817f8	{color3}ヤベ{color0}{n}「ドアホ！{n}　高圧放電車や！{page}　ワシが何のために三号機{n}　いじったか忘れたんか！{page}　高圧放電車に接触して{n}　三号機の方で{color3}接続{color0}すれば{n}　使えるようになる！{n}{end}	Ya numbskulls! Use the Discharge Truck! || Have ya forgotten why I went and tinkered with Unit 3!? || Move up to the Discharge Truck and {color3}Connect{color0} with Unit 3, and ya can use it!
+m36_1535	MESS.MPD	486dbe	mess	745	4817fc	{color3}ハルカ{color0}{n}「そうか。{n}　えっと……{n}{end}	That's right. Um...
+m36_1536	MESS.MPD	486de6	mess	745	481800	{color3}ハルカ{color0}{n}「あそこね。{n}　止めてみせるわ、必ず！{n}{end}	There it is. I will stop them, no matter what!
+m36_1537	MESS.MPD	486e1c	mess	745	481804	{color3}ミキ{color0}{n}「まだ終わりじゃないって{n}　ことね。{n}　高圧放電車は……{end}	So it's not over yet. The Discharge Truck is...
+m36_1538	MESS.MPD	486e60	mess	745	481808	{color3}ミキ{color0}{n}「あそこね。{n}{end}	There it is.
+m36_1539	MESS.MPD	486e7a	mess	745	48180c	{color3}ジーナ{color0}{n}「できれば使いたくは{n}　なかったケド……{n}{end}	If possible, I did not want to use this...
+m36_1540	MESS.MPD	486eb2	mess	745	481810	{color3}ジーナ{color0}{n}「仕方ないですネ。{n}{end}	There is no choice.
+m36_1541	MESS.MPD	486ed4	mess	745	481814	{color3}アオイ{color0}{n}「了解！{n}　やってみます！{n}{end}	Roger! I will try it!
+m36_1542	MESS.MPD	486efe	mess	745	481818	{color3}アオイ{color0}{n}「まずは、あそこまで{n}　行かないと。{n}{end}	First, I must get over there.
+m36_1543	MESS.MPD	486f32	mess	745	48181c	{color3}ミチル{color0}{n}「…忘れたわけじゃないわ。{n}{end}	...I didn't forget.
+m36_1544	MESS.MPD	486f5c	mess	745	481820	{color3}ミチル{color0}{n}「使いたくなかっただけよ。{n}{end}	I just didn't want to use it.
+m36_1545	MESS.MPD	486f86	mess	745	481824	{color3}ユカリ{color0}{n}「へへ、そうだったな。{n}　まだコイツには{n}　とっておきが残ってるんだ！{end}	Heheh, that's right. This baby's still got an ace up its sleeve!
+m36_1546	MESS.MPD	486fda	mess	745	481828	{color3}ユカリ{color0}{n}「あそこか。{n}　頼むぜ、もう一頑張りだ！{n}{end}	Over there, huh? C'mon, just hang in there a little longer!
+m36_1547	MESS.MPD	487012	mess	745	48182c	{color3}クミコ{color0}{n}「ホントにやるのぉ⁉{n}　大丈夫なんでしょうね？{n}　爆発とかしない⁉{end}	Do I really have to do thiiis!? It's going to be okay, right? It won't explode or anything!?
+m36_1548	MESS.MPD	487062	mess	745	481830	{color3}クミコ{color0}{n}「……今さら、こんなコト{n}　言ってる場合じゃないか。{n}　やるだけやってみる！{end}	...It's too late to be saying stuff like that. I'll give it a shot!
+m36_1549	MESS.MPD	4870bc	mess	745	481834	{color3}ハルカ{color0}{n}「うまく動いてね。{n}　お願いだから。{n}{end}	Please work. I'm begging you.
+m36_1550	MESS.MPD	4870f0	mess	745	481838	{color3}ミキ{color0}{n}「これでダメなら終わり……{n}　頼むよ！{n}{end}	If this doesn't do it, we're done for... I'm counting on you!
+m36_1551	MESS.MPD	487124	mess	745	48183c	{color3}ジーナ{color0}{n}「かなり重いですネ。{n}{end}	It is quite heavy.
+m36_1552	MESS.MPD	487148	mess	745	481840	{color3}アオイ{color0}{n}「エネルギーパイプ接続確認。{n}　いきます！{n}{end}	Energy pipe connection confirmed. Here I go!
+m36_1553	MESS.MPD	487182	mess	745	481844	{color3}ミチル{color0}{n}「…これで終わりにしたいわ……{n}{end}	...I'd like this to be the end of it...
+m36_1554	MESS.MPD	4871b0	mess	745	481848	{color3}ユカリ{color0}{n}「接続完了！{n}　いくぜ！{n}{end}	Connection complete! Here we go!
+m36_1555	MESS.MPD	4871d8	mess	745	48184c	{color3}クミコ{color0}{n}「これで、いいのよね？{n}　ちゃんと動いてよ？{n}{end}	This is right, isn't it? You'd better work, okay?
+m36_1556	MESS.MPD	487214	mess	745	481850	{color3}ハルカ{color0}{n}「ジェネレーターが限界だわ。{n}　もう、チャージはできない。{n}　お願い、これで……{page}　決まって！{n}{end}	The generator's at its limit. It can't charge anymore. Please, let this... || Hit the mark!
+m36_1557	MESS.MPD	487282	mess	745	481854	{color3}ミキ{color0}{n}「ったく……{n}　しつこいのよ！{n}{end}	Sheesh... || You just don't know when to quit!
+m36_1558	MESS.MPD	4872ae	mess	745	481858	{color3}ジーナ{color0}{n}「目を覚まして、イヴリー！{n}　アナタは、間違ってる！{n}{end}	Open your eyes, Evely! You are wrong!
+m36_1559	MESS.MPD	4872f2	mess	745	48185c	{color3}イヴリー{color0}{n}「うるさい！{n}　理想を実現させるには{n}　力で突き進むしかない！{page}　いつまでも子供みたいな{n}　甘い戯れ言だけでは{n}　何も変わらないのよ！！{n}{end}	Silence! To make our ideals real, we must push forward by force! || Nothing will ever change with your sweet, childish nonsense!!
+m36_1560	MESS.MPD	48738c	mess	745	481860	{color3}ジーナ{color0}{n}「……違う、違うわ！！{n}　イヴリー！！{n}{end}	...No. No, you're wrong!! Evely!!
+m36_1561	MESS.MPD	4873c2	mess	745	481864	{color3}アオイ{color0}{n}「これが最後。{n}　もう……{page}　終わりにしましょう！{n}{end}	This is the last one. Let us... || End this now!
+m36_1562	MESS.MPD	487404	mess	745	481868	{color3}ミチル{color0}{n}「…いい大人がいつまでも……{page}　情けないのよ。{n}{end}	...A grown adult, still acting like this... || It's pathetic.
+m36_1563	MESS.MPD	487442	mess	745	48186c	{color3}ユカリ{color0}{n}「悪いな、壊させてもらうぜ…{page}　止まれ！{n}　インペリアル！{n}{end}	Sorry, but I'm gonna have to wreck ya... || Stop! Imperial!
+m36_1564	MESS.MPD	48748c	mess	745	481870	{color3}クミコ{color0}{n}「いい加減にしてよね！{n}　いつまでも{n}　付き合ってられないのよ！{end}	Cut it out already! I can't play along with you forever!
+m36_0164	MESS.MPD	4874da	mess	745	480290	{color3}マサキ{color0}{n}「くそっ、動け！{n}　動けってんだよ！{n}{end}	Damn it, move! I said MOVE!
+m36_0165	MESS.MPD	48750e	mess	745	480294	{color3}チカ{color0}{n}「インペリアルの活動停止を確認！{n}　ふんじばっちゃってくださ～い！{n}{end}	Imperial shutdown confirmed! Tie 'em up niiice and tight!
+m36_0166	MESS.MPD	48755e	mess	745	480298	{color3}ハルカ{color0}{n}「あなたの身柄を拘束します。{n}　従わない場合は{n}　実力行使に出ます！{end}	We are placing you under restraint. If you do not comply, we will use force!
+m36_0167	MESS.MPD	4875b0	mess	745	48029c	{color3}ミキ{color0}{n}「さぁ、つかまえたわよ！{n}　時間はたっぷりあるわ。{n}　ゆっくりと反省するのね！{end}	There, got you! You'll have plenty of time. Think long and hard about what you did!
+m36_0168	MESS.MPD	48760a	mess	745	4802a0	{color3}ジーナ{color0}{n}「さあ、もう観念して。{n}　こんなことをして…{n}　罪は重いですヨ。{end}	Now, please give up. To do such a thing... Your crime is a grave one.
+m36_0169	MESS.MPD	487658	mess	745	4802a4	{color3}アオイ{color0}{n}「動くな！{n}　両手を頭の後ろで組んで{n}　じっとしていなさい！{end}	Don't move! Hands behind your head and stay still!
+m36_0170	MESS.MPD	4876a2	mess	745	4802a8	{color3}ユカリ{color0}{n}「年貢の納め時だね。{n}　おとなしく捕まりな！{n}{end}	Time to face the music. Come along quietly!
+m36_0171	MESS.MPD	4876de	mess	745	4802ac	{color3}ミチル{color0}{n}「動かないで。{n}　あなたを拘束します。{n}{end}	Don't move. I'm restraining you.
+m36_0172	MESS.MPD	487714	mess	745	4802b0	{color3}クミコ{color0}{n}「逃げられないわよ！{n}　おとなしくしなさい！{n}{end}	You can't get away! Behave yourself!
+m36_0173	MESS.MPD	487750	mess	745	4802b4	{color3}ハシ{color0}{n}「イヴリーも忘れるなよ。{n}{end}	Don't forget Evely, either.
+m36_0174	MESS.MPD	487776	mess	745	4802b8	{color3}ジーナ{color0}{n}「アナタの負けね{n}　イヴリー。{n}{end}	You have lost, Evely.
+m36_0175	MESS.MPD	4877a4	mess	745	4802bc	{color3}イヴリー{color0}{n}「…そのようだね。{n}　でも、ワタシを捕まえただけじゃ{n}　何も変わりはしないよ。{page}　それとも{n}　ここですべてを終わらせる{n}　度胸があるかい？{n}{end}	...So it seems. But capturing me alone will not change a thing. || Or do you have the nerve to end everything, right here?
+m36_0176	MESS.MPD	487840	mess	745	4802c0	{color3}ジーナ{color0}{n}「えっ？{end}	What?
+m36_0177	MESS.MPD	487856	mess	745	4802c4	{color3}イヴリー{color0}{n}「捕らえられても、自由になる{n}　方法はいくらでもあるんだよ。{page}　生きている限り{n}　何も終わりはしないんだ。{n}{end}	Even when one is caught, there are any number of ways to go free. || As long as I live, nothing is ever over.
+m36_0178	MESS.MPD	4878d2	mess	745	4802c8	{color3}ジーナ{color0}{n}「……アナタらしい考えネ。{n}　いつも近道をして{n}　もっとも早い手段を選ぶ。{page}　ワタシは遠回りでも{n}　自分の信じる方法で{n}　生きていくわ。{n}{end}	...That is so like you. Always taking the shortcut, choosing the quickest means. || Even if it is the long way around, I will live by the way I believe in.
+m36_0179	MESS.MPD	48796a	mess	745	4802cc	{color3}イヴリー{color0}{n}「…甘いね。{n}　いつまでたっても…{n}{end}	...You're naive. You always were...
+m36_0180	MESS.MPD	48799e	mess	745	4802d0	{color3}ハルカ{color0}{n}「もう逃げられないわ！{n}　観念しなさい！{n}{end}	There's no escape now! Please give up!
+m36_0181	MESS.MPD	4879d6	mess	745	4802d4	{color3}イヴリー{color0}{n}「さすがはジーナの仲間だ。{n}　しつこさに負けたね。{n}{end}	As expected of Jeena's friends. Your persistence beat me.
+m36_0182	MESS.MPD	487a1a	mess	745	4802d8	{color3}ミキ{color0}{n}「やっと捕まえた！{n}　もう逃がさない{n}　警察につきだしてやる！{end}	Finally caught you! You're not getting away again. I'm handing you to the police!
+m36_0183	MESS.MPD	487a64	mess	745	4802dc	{color3}イヴリー{color0}{n}「さすがはジーナの仲間だ。{n}　しつこさに負けたね。{n}{end}	As expected of Jeena's friends. Your persistence beat me.
+m36_0184	MESS.MPD	487aa8	mess	745	4802e0	{color3}アオイ{color0}{n}「すみやかに投降しなさい！{n}　さもなくば、無力化のための{n}　手段をとります！{end}	Surrender at once! Otherwise, I will take measures to incapacitate you!
+m36_0185	MESS.MPD	487b02	mess	745	4802e4	{color3}イヴリー{color0}{n}「フッ、気を失ってブザマに{n}　引きずり出されるよりはマシだ。{n}　おとなしくしたがっておこう。{end}	Hmph. Better that than being dragged out unconscious and disgraced. I'll go quietly.
+m36_0186	MESS.MPD	487b6e	mess	745	4802e8	{color3}ユカリ{color0}{n}「さあ、とっとと降りてきな！{n}{end}	C'mon, get yourself down here!
+m36_0187	MESS.MPD	487b9a	mess	745	4802ec	{color3}イヴリー{color0}{n}「さすがはジーナの仲間だ。{n}　しつこさに負けたね。{n}{end}	As expected of Jeena's friends. Your persistence beat me.
+m36_0188	MESS.MPD	487bde	mess	745	4802f0	{color3}ミチル{color0}{n}「…投降しなさい。{n}{end}	...Surrender.
+m36_0189	MESS.MPD	487c00	mess	745+3a04	4802f4	{color3}イヴリー{color0}{n}「そう怖い顔をするな。{n}　言われなくとも{n}　これ以上の抵抗はしない{end}	Don't make such a scary face. You needn't tell me. I won't resist any further.
+m36_0190	MESS.MPD	487c52	mess	745	4802f8	{color3}クミコ{color0}{n}「も、もう動かないわよね？{n}　さあ、早く降りて！{n}　さもないと……{end}	Y-you're not going to move anymore, right? Come on, get down here! Or else...
+m36_0191	MESS.MPD	487ca2	mess	745+3a04	4802fc	{color3}イヴリー{color0}{n}「そうわめくな。{page}　やれやれ……{n}　どんなエキスパートよりも{n}　シロウトが最も怖い。{n}{end}	Don't make such a racket. || Good grief... There is nothing more frightening than an amateur. Not even the finest expert.
+m36_0192	MESS.MPD	487d08	mess	745	480300	{color3}ハシ{color0}{n}「とりあえず、終わったな。{n}　二人を逃がすなよ。{n}　ちゃんと連れてきてくれ。{end}	Well, that's that. Don't let those two get away. Make sure you bring them in.
+m36_0196	MESS.MPD	487d60	mess	745	480310	　<<GAME　OVER>>{n}　{n}　リセットボタンを押してください。{n}{end}	<<GAME OVER>> / Press the RESET button.
+m36_0197	MESS.MPD	487da8	mess	745	480314	{page}　強奪されたウェルズの新型戦車{n}インペリアルを{n}オフィラ・カーナより奪回する。{n}　場所は房総半島近海の人工島。{n}カーナ側の拠点であるため{n}激しい戦闘が予想される。{n}{end}	Retake the stolen new Wells tank, the Imperial, from Ofira Carna. The site is an artificial island off the Boso Peninsula. As it is Carna's base, expect fierce fighting.
+m36_0198	MESS.MPD	487e50	mess	745	480318	『テロリスト集団を掃討せよ！！』{n}{end}	"Wipe out the terrorist group!!"
+m36_0199	MESS.MPD	487e74	mess	745	48031c	『大型多砲塔戦車インペリアルを{n}　　　　　　　　　　破壊せよ！！』{n}{end}	"Destroy the giant multi-turret tank / Imperial!!"
+m36_1565	MESS.MPD	487eba	mess	745	481874	{color3}ハルカ{color0}{n}「いい加減にしなさい！{n}{end}	That's enough!
+m36_1566	MESS.MPD	487ee0	mess	745	481878	{color3}ミキ{color0}{n}「そこまでよ！{n}　これ以上は許さないわ！{n}{end}	That's as far as you go! I won't let you get away with any more of this!
+m36_1567	MESS.MPD	487f16	mess	745	48187c	{color3}ジーナ{color0}{n}「イヴリー！{n}　今日こそアナタの目を{n}　覚まさせてあげる！{end}	Evely! Today is the day I open your eyes!
+m36_1568	MESS.MPD	487f5e	mess	745+3911	481880	{color3}イヴリー{color0}{n}「ムリだよ。{n}　いつまでも……{page}　甘い戯れ言を{n}　捨てられないままの{n}　あんたには！{n}{end}	Impossible. Not for you... || Not while you still cling to that sweet nonsense!
+m36_1569	MESS.MPD	487fc4	mess	745	481884	{color3}アオイ{color0}{n}「許さない……{n}　絶対に止めて見せます！{n}{end}	Unforgivable... I will stop you, without fail!
+m36_1570	MESS.MPD	487ffc	mess	745	481888	{color3}ミチル{color0}{n}「初めてよ。{n}　こんなに誰かを{n}　許せないと思ったこと……{end}	This is a first. I've never found anyone this hard to forgive...
+m36_1571	MESS.MPD	488044	mess	745	48188c	{color3}ユカリ{color0}{n}「このヤロ……{n}　よくもやってくれたな！{n}{end}	Why, you... You're gonna pay for that!
+m36_1572	MESS.MPD	48807c	mess	745	481890	{color3}クミコ{color0}{n}「何よ、これ⁉{n}　あんたがやったのね……　{n}　絶対に……{page}　許さない！{n}{end}	What IS this!? You did this, didn't you...? I'll never... || Forgive you!
+m36_1573	MESS.MPD	4880d2	mess	745	481894	{color3}マサキ{color0}{n}「へっ、また来やがったか……{page}　何機来ようが{n}　クズはクズなんだよ！！{page}　粉々にしてやるぜ！{n}{end}	Ha, back again, huh... || Doesn't matter how many of you come! Trash is trash!! || I'll smash you to bits!
+m36_1574	MESS.MPD	48813e	mess	745	481898	{color3}ハルカ{color0}{n}「いやに静かね……{n}{end}	It's awfully quiet...
+m36_1575	MESS.MPD	488160	mess	745	48189c	{color3}ミキ{color0}{n}「どうしたんだろう……{n}　何も聞こえない？{n}{end}	What's going on...? I can't hear a thing.
+m36_1576	MESS.MPD	488198	mess	745	4818a0	{color3}ジーナ{color0}{n}「これがカーナの本拠地？{n}　静かすぎマス。{n}{end}	This is Carna's stronghold? It is too quiet.
+m36_1577	MESS.MPD	4881d2	mess	745	4818a4	{color3}アオイ{color0}{n}「変です。{n}　先行しているはずの{n}　部隊が見あたりません！{end}	This is odd. The squads that went ahead are nowhere to be seen!
+m36_1578	MESS.MPD	48821a	mess	745	4818a8	{color3}ミチル{color0}{n}「…静かすぎる。{n}{end}	...Too quiet.
+m36_1579	MESS.MPD	48823a	mess	745	4818ac	{color3}ユカリ{color0}{n}「ホントに、ここが本拠地？{n}　変だぜ、もっと騒がしくても{n}　いいハズだろ⁉{end}	This is really their stronghold? Somethin's off. Shouldn't it be noisier than this!?
+m36_1580	MESS.MPD	488292	mess	745	4818b0	{color3}クミコ{color0}{n}「ハデにやり合ってると{n}　思ったけど……{n}　もう終わっちゃったの？{end}	I thought they'd be having a huge fight... Is it over already?
+m36_1581	MESS.MPD	4882e2	mess	745	4818b4	{color3}ハシ{color0}{n}「聞こえるか？{n}　さっきから、先行した両部隊と{n}　交信不能になっている。{page}　何かあったのは間違いない。{n}　P・タネガシマの用意だ。{n}　気を抜くな。{n}　これ以上ないくらい用心しろ。{end}	Do you read me? We lost contact with both of the squads ahead of you a while ago. || Something's happened, no question. Get the Power Tanegashima ready. Stay sharp. Be as careful as you've ever been.
+m36_1582	MESS.MPD	4883a0	mess	745	4818b8	{color3}ハルカ{color0}{n}「……はい。{page}(お願い、みんな無事でいて……){n}{end}	...Yes. || (Please, everyone, be safe...)
+m36_1583	MESS.MPD	4883de	mess	745	4818bc	{color3}ミキ{color0}{n}「うん、わかった……{n}{end}	Yeah, got it...
+m36_1584	MESS.MPD	488400	mess	745	4818c0	{color3}ジーナ{color0}{n}「了解……{n}(何をしたの？{n}　イヴリー……){end}	Roger... (What have you done? Evely...)
+m36_1585	MESS.MPD	48843a	mess	745	4818c4	{color3}アオイ{color0}{n}「了解。{n}{end}	Roger.
+m36_1586	MESS.MPD	488452	mess	745	4818c8	{color3}ミチル{color0}{n}「…了解。{n}{end}	...Roger.
+m36_1587	MESS.MPD	48846c	mess	745	4818cc	{color3}ユカリ{color0}{n}「わかった。{n}{end}	Got it.
+m36_1588	MESS.MPD	488488	mess	745	4818d0	{color3}クミコ{color0}{n}「お、おどかさないでよ💧{n}{end}	D-don't scare me like that💧
+m36_1589	MESS.MPD	4884b0	mess	745	4818d4	『放電ユニットは、コマンドの{n}　{color3}チャージ{color0}を使うことにより{n}　使用可能になります。』{page}『{color3}チャージ{color0}は機動力を{n}　{color3}6{color0}消費します。』{n}{end}	"The Discharge Unit can be used after the {color3}Charge{color0} command." || "{color3}Charge{color0} uses {color3}6{color0} Mobility."
+m36_1590	MESS.MPD	48853c	mess	745	4818d8	『機動力が足りません。{n}　残存機動力が{color3}6{color0}必要です。』{n}{end}	"Not enough Mobility. You need {color3}6{color0} Mobility remaining."
+m36_1591	MESS.MPD	488578	mess	745	4818dc	『チャージ完了！！！』{n}{end}	"Charge complete!!!"
+m36_1592	MESS.MPD	488592	mess	745	4818e0	{color3}リュウ{color0}{n}「やりやがったな！{n}　…⁉{page}　コンピューターが{n}　イカレちまった！{n}　今のショックが{n}　大きすぎたってのか⁉{page}　クソッ！{n}　動作制御が効かない！{n}{end}	Now you've done it! ...!? || The computer's fried! Was that last hit too much for it!? || Damn! I've got no control!
+m36_1593	MESS.MPD	488632	mess	745	4818e4	{color3}マサキ{color0}{n}「うざってぇんだよ、この……{page}　クズがぁ！！{n}{end}	You're pissing me off, you... || Trash!!
+m36_1594	MESS.MPD	48866e	mess	745	4818e8	{color3}ハルカ{color0}{n}「キャアァ！！{n}{end}	Kyaaah!!
+m36_1595	MESS.MPD	48868c	mess	745	4818ec	{color3}ミキ{color0}{n}「わあぁっ！！{n}{end}	Waaah!!
+m36_1596	MESS.MPD	4886a8	mess	745	4818f0	{color3}ジーナ{color0}{n}「キャアァ！！{n}{end}	Kyaaah!!
+m36_1597	MESS.MPD	4886c6	mess	745	4818f4	{color3}アオイ{color0}{n}「くっ！！{n}{end}	Ngh!!
 m36_1598	MESS.MPD	4886e0	mess	745	4818f8	{color3}ミチル{color0}{n}「！！{n}{end}	
-m36_1599	MESS.MPD	4886f6	mess	745	4818fc	{color3}ユカリ{color0}{n}「うわっ！！{n}{end}	
-m36_1600	MESS.MPD	488712	mess	745	481900	{color3}クミコ{color0}{n}「いやあぁっ！！{n}{end}	
-m36_1601	MESS.MPD	488732	mess	745	481904	{color3}リュウ{color0}{n}「脱出しろ！{n}　もう二号機は動けん！{n}　あとはオレがやる！{end}	
-m36_1602	MESS.MPD	48877a	mess	745	481908	{color3}マサキ{color0}{n}「そういや、{n}　そこにもいたよなぁ……{page}　役立たずのデカブツがよぉ！！{n}{end}	
-m36_1603	MESS.MPD	4887d0	mess	745	48190c	{color3}リュウ{color0}{n}「な⁉{n}　この距離で撃てるってのか⁉{n}　ちくしょぉぉっ！{end}	
-m36_1604	MESS.MPD	488816	mess	745	481910	{color3}マサキ{color0}{n}「おわっ！{page}　…のヤロォ……{page}　クズはクズらしく寝てろぉ！！{n}{end}	
-m36_1605	MESS.MPD	488862	mess	745	481914	{color3}リュウ{color0}{n}「な⁉{n}　この距離で撃てるってのか⁉{n}　ちくしょぉぉっ！{end}	
-m36_1606	MESS.MPD	4888a8	mess	745	481918	{color3}ハルカ{color0}{n}「龍見さん！！{n}{end}	
-m36_1607	MESS.MPD	4888c6	mess	745	48191c	{color3}ミキ{color0}{n}「龍見さん！！{n}{end}	
-m36_1608	MESS.MPD	4888e2	mess	745	481920	{color3}ジーナ{color0}{n}「龍見さん！！{n}{end}	
-m36_1609	MESS.MPD	488900	mess	745	481924	{color3}アオイ{color0}{n}「先輩！！{n}{end}	
+m36_1599	MESS.MPD	4886f6	mess	745	4818fc	{color3}ユカリ{color0}{n}「うわっ！！{n}{end}	Whoa!!
+m36_1600	MESS.MPD	488712	mess	745	481900	{color3}クミコ{color0}{n}「いやあぁっ！！{n}{end}	Nooooo!!
+m36_1601	MESS.MPD	488732	mess	745	481904	{color3}リュウ{color0}{n}「脱出しろ！{n}　もう二号機は動けん！{n}　あとはオレがやる！{end}	Bail out! Unit 2 can't move anymore! I'll handle the rest!
+m36_1602	MESS.MPD	48877a	mess	745	481908	{color3}マサキ{color0}{n}「そういや、{n}　そこにもいたよなぁ……{page}　役立たずのデカブツがよぉ！！{n}{end}	Oh yeah, there was one over there too, wasn't there... || A big useless hunk of junk!!
+m36_1603	MESS.MPD	4887d0	mess	745	48190c	{color3}リュウ{color0}{n}「な⁉{n}　この距離で撃てるってのか⁉{n}　ちくしょぉぉっ！{end}	What!? It can fire from this range!? Damn iiit!
+m36_1604	MESS.MPD	488816	mess	745	481910	{color3}マサキ{color0}{n}「おわっ！{page}　…のヤロォ……{page}　クズはクズらしく寝てろぉ！！{n}{end}	Whoa! || ...Why, you... || Trash oughta lie down like trash!!
+m36_1605	MESS.MPD	488862	mess	745	481914	{color3}リュウ{color0}{n}「な⁉{n}　この距離で撃てるってのか⁉{n}　ちくしょぉぉっ！{end}	What!? It can fire from this range!? Damn iiit!
+m36_1606	MESS.MPD	4888a8	mess	745	481918	{color3}ハルカ{color0}{n}「龍見さん！！{n}{end}	Tatsumi-san!!
+m36_1607	MESS.MPD	4888c6	mess	745	48191c	{color3}ミキ{color0}{n}「龍見さん！！{n}{end}	Tatsumi-san!!
+m36_1608	MESS.MPD	4888e2	mess	745	481920	{color3}ジーナ{color0}{n}「龍見さん！！{n}{end}	Tatsumi-san!!
+m36_1609	MESS.MPD	488900	mess	745	481924	{color3}アオイ{color0}{n}「先輩！！{n}{end}	Senpai!!
 m36_1610	MESS.MPD	48891a	mess	745	481928	{color3}ミチル{color0}{n}「！！{n}{end}	
-m36_1611	MESS.MPD	488930	mess	745	48192c	{color3}ユカリ{color0}{n}「龍見さんっ！！{n}{end}	
-m36_1612	MESS.MPD	488950	mess	745	481930	{color3}クミコ{color0}{n}「龍見さん！！{n}{end}	
-m36_1613	MESS.MPD	48896e	mess	745	481934	{color3}リュウ{color0}{n}「すまん、もう動けない！{n}　脱出する！{n}{end}	
-m36_1614	MESS.MPD	4889a4	mess	745	481938	{color3}マサキ{color0}{n}「そういや、{n}　もう一匹いたよなぁ……{page}　チョロチョロと{n}　うるせぇハエがよぉ！！{n}{end}	
-m36_1615	MESS.MPD	488a06	mess	745	48193c	{color3}ハルカ{color0}{n}「キャアァ！！{n}{end}	
-m36_1616	MESS.MPD	488a24	mess	745	481940	{color3}ミキ{color0}{n}「わあぁっ！！{n}{end}	
-m36_1617	MESS.MPD	488a40	mess	745	481944	{color3}ジーナ{color0}{n}「キャアァ！！{n}{end}	
-m36_1618	MESS.MPD	488a5e	mess	745	481948	{color3}アオイ{color0}{n}「くっ！！{n}{end}	
+m36_1611	MESS.MPD	488930	mess	745	48192c	{color3}ユカリ{color0}{n}「龍見さんっ！！{n}{end}	Tatsumi-san!!
+m36_1612	MESS.MPD	488950	mess	745	481930	{color3}クミコ{color0}{n}「龍見さん！！{n}{end}	Tatsumi-san!!
+m36_1613	MESS.MPD	48896e	mess	745	481934	{color3}リュウ{color0}{n}「すまん、もう動けない！{n}　脱出する！{n}{end}	Sorry, she won't move anymore! I'm bailing out!
+m36_1614	MESS.MPD	4889a4	mess	745	481938	{color3}マサキ{color0}{n}「そういや、{n}　もう一匹いたよなぁ……{page}　チョロチョロと{n}　うるせぇハエがよぉ！！{n}{end}	Oh yeah, there was one more, wasn't there... || A noisy little fly buzzing around!!
+m36_1615	MESS.MPD	488a06	mess	745	48193c	{color3}ハルカ{color0}{n}「キャアァ！！{n}{end}	Kyaaah!!
+m36_1616	MESS.MPD	488a24	mess	745	481940	{color3}ミキ{color0}{n}「わあぁっ！！{n}{end}	Waaah!!
+m36_1617	MESS.MPD	488a40	mess	745	481944	{color3}ジーナ{color0}{n}「キャアァ！！{n}{end}	Kyaaah!!
+m36_1618	MESS.MPD	488a5e	mess	745	481948	{color3}アオイ{color0}{n}「くっ！！{n}{end}	Ngh!!
 m36_1619	MESS.MPD	488a78	mess	745	48194c	{color3}ミチル{color0}{n}「！！{n}{end}	
-m36_1620	MESS.MPD	488a8e	mess	745	481950	{color3}ユカリ{color0}{n}「うわっ！！{n}{end}	
-m36_1621	MESS.MPD	488aaa	mess	745	481954	{color3}クミコ{color0}{n}「いやあぁっ！！{n}{end}	
-m36_1622	MESS.MPD	488aca	mess	745	481958	{color3}ハルカ{color0}{n}「ダメッ！　もう動かない！！{n}{end}	
-m36_1623	MESS.MPD	488af6	mess	745	48195c	{color3}ミキ{color0}{n}「くっそぉ……動いてよ！{n}{end}	
-m36_1624	MESS.MPD	488b1c	mess	745	481960	{color3}ジーナ{color0}{n}「動かない？{n}　もう限界なの⁉{n}{end}	
-m36_1625	MESS.MPD	488b4a	mess	745	481964	{color3}アオイ{color0}{n}「ダメージが大きすぎる。{n}　動ける？{page}　……{page}　ダメ、か……{n}{end}	
-m36_1626	MESS.MPD	488b96	mess	745	481968	{color3}ミチル{color0}{n}「エンジン停止。{n}　再起動……{page}　起動不能。{n}{end}	
-m36_1627	MESS.MPD	488bd2	mess	745	48196c	{color3}ユカリ{color0}{n}「ウソだろ？{n}　動けっ！　動いてくれよ！{n}{end}	
-m36_1628	MESS.MPD	488c0a	mess	745	481970	{color3}クミコ{color0}{n}「…イタタ……{n}　もう動けないみたいね。{n}{end}	
-m36_1629	MESS.MPD	488c42	mess	745	481974	{color3}リュウ{color0}{n}「脱出しろ！{n}　もうそれ以上はムリだ！{n}{end}	
-m36_1630	MESS.MPD	488c78	mess	745	481978	{color3}ハルカ{color0}{n}「はい……{n}{end}	
-m36_1631	MESS.MPD	488c92	mess	745	48197c	{color3}ミキ{color0}{n}「でも……{page}　…わかった……{n}{end}	
-m36_1632	MESS.MPD	488cbc	mess	745	481980	{color3}ジーナ{color0}{n}「了、解……{n}{end}	
-m36_1633	MESS.MPD	488cd8	mess	745	481984	{color3}アオイ{color0}{n}「…わかりました。{n}{end}	
-m36_1634	MESS.MPD	488cfa	mess	745	481988	{color3}ミチル{color0}{n}「…了解。{n}{end}	
-m36_1635	MESS.MPD	488d14	mess	745	48198c	{color3}ユカリ{color0}{n}「……ちくしょう！{n}クミコ{n}{color3}クミコ{color0}{n}「言われなくても！{n}{end}	
-m36_1637	MESS.MPD	488d5e	mess	745	481994	{color3}マサキ{color0}{n}「お前ら……{page}　うざってぇんだよ！{n}　チョロチョロと！{n}　消えなぁっ！！{n}{end}	
-m36_1638	MESS.MPD	488db6	mess	745	481998	{color3}ハルカ{color0}{n}「キャアァ！！{n}{end}	
-m36_1639	MESS.MPD	488dd4	mess	745	48199c	{color3}ミキ{color0}{n}「わあぁっ！！{n}{end}	
-m36_1640	MESS.MPD	488df0	mess	745	4819a0	{color3}ジーナ{color0}{n}「キャアァ！！{n}{end}	
-m36_1641	MESS.MPD	488e0e	mess	745	4819a4	{color3}アオイ{color0}{n}「くっ！！{n}{end}	
+m36_1620	MESS.MPD	488a8e	mess	745	481950	{color3}ユカリ{color0}{n}「うわっ！！{n}{end}	Whoa!!
+m36_1621	MESS.MPD	488aaa	mess	745	481954	{color3}クミコ{color0}{n}「いやあぁっ！！{n}{end}	Nooooo!!
+m36_1622	MESS.MPD	488aca	mess	745	481958	{color3}ハルカ{color0}{n}「ダメッ！　もう動かない！！{n}{end}	It's no use! It won't move anymore!!
+m36_1623	MESS.MPD	488af6	mess	745	48195c	{color3}ミキ{color0}{n}「くっそぉ……動いてよ！{n}{end}	Damn iiit... Move, will you!
+m36_1624	MESS.MPD	488b1c	mess	745	481960	{color3}ジーナ{color0}{n}「動かない？{n}　もう限界なの⁉{n}{end}	It will not move? Is it at its limit already!?
+m36_1625	MESS.MPD	488b4a	mess	745	481964	{color3}アオイ{color0}{n}「ダメージが大きすぎる。{n}　動ける？{page}　……{page}　ダメ、か……{n}{end}	The damage is too great. Can you move? || ... || No good...
+m36_1626	MESS.MPD	488b96	mess	745	481968	{color3}ミチル{color0}{n}「エンジン停止。{n}　再起動……{page}　起動不能。{n}{end}	Engine stopped. Restarting... || Unable to start.
+m36_1627	MESS.MPD	488bd2	mess	745	48196c	{color3}ユカリ{color0}{n}「ウソだろ？{n}　動けっ！　動いてくれよ！{n}{end}	No way! Move! C'mon, move!
+m36_1628	MESS.MPD	488c0a	mess	745	481970	{color3}クミコ{color0}{n}「…イタタ……{n}　もう動けないみたいね。{n}{end}	...Owww... Looks like it can't move anymore.
+m36_1629	MESS.MPD	488c42	mess	745	481974	{color3}リュウ{color0}{n}「脱出しろ！{n}　もうそれ以上はムリだ！{n}{end}	Bail out! You can't do any more than that!
+m36_1630	MESS.MPD	488c78	mess	745	481978	{color3}ハルカ{color0}{n}「はい……{n}{end}	Yes...
+m36_1631	MESS.MPD	488c92	mess	745	48197c	{color3}ミキ{color0}{n}「でも……{page}　…わかった……{n}{end}	But... || ...Okay...
+m36_1632	MESS.MPD	488cbc	mess	745	481980	{color3}ジーナ{color0}{n}「了、解……{n}{end}	Under... stood...
+m36_1633	MESS.MPD	488cd8	mess	745	481984	{color3}アオイ{color0}{n}「…わかりました。{n}{end}	...Understood.
+m36_1634	MESS.MPD	488cfa	mess	745	481988	{color3}ミチル{color0}{n}「…了解。{n}{end}	...Roger.
+m36_1635	MESS.MPD	488d14	mess	745	48198c	{color3}ユカリ{color0}{n}「……ちくしょう！{n}クミコ{n}{color3}クミコ{color0}{n}「言われなくても！{n}{end}	...Damn it! Kumiko! / {color3}Kumiko{color0} / You don't have to tell me!
+m36_1637	MESS.MPD	488d5e	mess	745	481994	{color3}マサキ{color0}{n}「お前ら……{page}　うざってぇんだよ！{n}　チョロチョロと！{n}　消えなぁっ！！{n}{end}	You people... || You're pissing me off, scurrying around! Get lost!!
+m36_1638	MESS.MPD	488db6	mess	745	481998	{color3}ハルカ{color0}{n}「キャアァ！！{n}{end}	Kyaaah!!
+m36_1639	MESS.MPD	488dd4	mess	745	48199c	{color3}ミキ{color0}{n}「わあぁっ！！{n}{end}	Waaah!!
+m36_1640	MESS.MPD	488df0	mess	745	4819a0	{color3}ジーナ{color0}{n}「キャアァ！！{n}{end}	Kyaaah!!
+m36_1641	MESS.MPD	488e0e	mess	745	4819a4	{color3}アオイ{color0}{n}「くっ！！{n}{end}	Ngh!!
 m36_1642	MESS.MPD	488e28	mess	745	4819a8	{color3}ミチル{color0}{n}「！！{n}{end}	
-m36_1643	MESS.MPD	488e3e	mess	745	4819ac	{color3}ユカリ{color0}{n}「うわっ！！{n}{end}	
-m36_1644	MESS.MPD	488e5a	mess	745	4819b0	{color3}クミコ{color0}{n}「いやあぁっ！！{n}{end}	
-m36_1645	MESS.MPD	488e7a	mess	745	4819b4	{color3}リュウ{color0}{n}「ぐうっ！！{n}{end}	
-m36_1646	MESS.MPD	488e96	mess	745	4819b8	{color3}マサキ{color0}{n}「はっ！{n}　思い知ったか、クズが！{n}{end}	
+m36_1643	MESS.MPD	488e3e	mess	745	4819ac	{color3}ユカリ{color0}{n}「うわっ！！{n}{end}	Whoa!!
+m36_1644	MESS.MPD	488e5a	mess	745	4819b0	{color3}クミコ{color0}{n}「いやあぁっ！！{n}{end}	Nooooo!!
+m36_1645	MESS.MPD	488e7a	mess	745	4819b4	{color3}リュウ{color0}{n}「ぐうっ！！{n}{end}	Guh!!
+m36_1646	MESS.MPD	488e96	mess	745	4819b8	{color3}マサキ{color0}{n}「はっ！{n}　思い知ったか、クズが！{n}{end}	Ha! Learned your lesson, trash!?
 m36_1647	MESS.MPD	488ec8	mess	745	4819bc	　{n}{end}	

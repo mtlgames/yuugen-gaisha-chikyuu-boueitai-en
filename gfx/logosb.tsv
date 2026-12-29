@@ -1,0 +1,46 @@
+945+946	10,69,35,17	row:50	Unread	unread	l
+945+946	69,78,14,17	row:60	-	-	l
+945+946	276,192,25,13	row:300	Back	back	l
+947+948	128,20,55,12	row:183	: Start Week	start	l
+947+948	194,20,72,12	row:183	: Reset	reset	l
+947+948	277,20,28,12	row:183	: Back	back	l
+947+948	117,31,150,12	row:183	L1/R1: Switch List	help	l
+949+950	144,28,44,12	row:142	Skip	help	c
+951+952	9,19,79,28	ink:#ffff30,#c8c820,#90901c:150:2	Choose Your / Idol Candidates	choose	c
+951+952	126,17,33,16	row:159	Pick	pick	l
+951+952	185,17,31,16	row:165	Drop	drop	l
+951+952	237,17,62,16	row:298	Finish	fin	l
+951+952	28,206,258,18	ink:#70ffc8,#50d8a0:120:2	Please choose at least three idol candidates.	plea	c
+953+954	30,197,105,12	row:27	L1: Settings	help	l
+953+954	49,210,50,11	row:27	: Back	back	l
+953+954	142,196,150,12	row:27	R1: Save/Load	help	l
+953+954	142,208,150,13	row:27	R2: Switch Slot	help	l
+953+954	262,139,40,12	row:300	SLOT	slot	l
+955+956	181,35,113,13	row:293	L1/R1: Change File	help	l
+955+956	196,48,50,12	row:293	: Back	back	l
+957+958	186,23,124,17	row:185	Idol Activity Plan	head	c
+957+958	18,40,63,17	row:81	Budget Left	yellow	c
+957+958	130,49,45,16	row:100	Confirm	pick	l
+957+958	210,49,65,16	row:190	Finish	fin	l
+957+958	133,69,135,13	row:112	Leave Without a Plan	skiprow	l
+957+958	27,73,49,15	ink:#00ffff,#00c8d8,#2898a8:130:1	Start	label	c
+957+958	27,93,49,15	ink:#00ffff,#00c8d8,#2898a8:130:1	Length	label	c
+957+958	27,113,49,15	ink:#00ffff,#00c8d8,#2898a8:130:1	Type	label	c
+957+958	27,133,49,15	ink:#00ffff,#00c8d8,#2898a8:130:1	Scale	label	c
+957+958	27,153,49,15	ink:#00ffff,#00c8d8,#2898a8:130:1	Publicity	label	c
+957+958	27,173,49,15	ink:#00ffff,#00c8d8,#2898a8:130:1	Lineup	label	c
+957+958	26,206,72,17	row:96	Plan Cost	yellow	c
+959+960	192,21,108,18	row:192	Equipment Development	head2	c
+959+960	18,42,63,16	row:79	Budget Left	yellow	c
+959+960	115,44,33,16	row:92	Select	pick	l
+959+960	167,44,34,16	row:164	Undo	drop	l
+959+960	222,44,62,16	row:219	Finish	fin	l
+959+960	27,206,55,17	row:26	Cost	yellow	c
+971+972	59,17,112,18	row:57	Quota Progress	quota	c
+971+972	32,49,16,88	col:140	Idol Rating	vert	c
+971+972	275,49,16,88	col:140	Team Rating	vert	c
+973+974	181,35,113,13	row:293	L1/R1: Change File	help	l
+973+974	196,48,50,12	row:293	: Back	back	l
+985+986	49,210,50,11	row:27	: Back	back	l
+985+986	142,208,150,13	row:27	R2: Switch Slot	help	l
+985+986	262,139,40,12	row:300	SLOT	slot	l

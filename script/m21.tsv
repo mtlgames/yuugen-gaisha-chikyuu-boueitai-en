@@ -1,267 +1,267 @@
 id	file	offset	kind	font	pointers	jp	en
-m21_0000	MESS.MPD	2a1f44	mess	742	2a0000,2a01b8,2a01dc,2a01f0,2a01f4,2a01f8,2a0200,2a0204,2a02b4,2a02e4,2a02e8,2a02ec,2a02f0,2a02f4,2a02f8,2a02fc,2a0300,2a0304,2a0308,2a030c,2a0310,2a0314,2a0318,2a031c,2a0360,2a0364,2a0368,2a036c,2a0374,2a0378,2a037c,2a0380,2a0384,2a0388,2a038c,2a0390,2a0394,2a0398,2a039c,2a03a0,2a03a4,2a03a8,2a03ac,2a03b0,2a03b4,2a03b8,2a03bc,2a03c0,2a03c4,2a03c8,2a03cc,2a03d0,2a03d4,2a03d8,2a03dc,2a03e0,2a03e4,2a03e8,2a03ec,2a03f0,2a03f4,2a03f8,2a03fc,2a0400,2a0404,2a0408,2a040c,2a0410,2a0414,2a0418,2a041c,2a0420,2a0424,2a0428,2a042c,2a0430,2a0434,2a0438,2a043c,2a0440,2a0444,2a0448,2a044c,2a0450,2a0454,2a0458,2a045c,2a0460,2a0464,2a0468,2a046c,2a0470,2a0474,2a0478,2a047c,2a0480,2a0484,2a0488,2a048c,2a0490,2a0494,2a0498,2a049c,2a04a0,2a04a4,2a04a8,2a04ac,2a04b0,2a04b4,2a04b8,2a04bc,2a04c0,2a04c4,2a04c8,2a04cc,2a04d0,2a04d4,2a04d8,2a04dc,2a04e0,2a04e4,2a04e8,2a04ec,2a04f0,2a04f4,2a04f8,2a04fc,2a0500,2a0504,2a0508,2a050c,2a0510,2a0514,2a0518,2a051c,2a0520,2a0524,2a0528,2a052c,2a0530,2a0534,2a0538,2a053c,2a0540,2a0544,2a0548,2a054c,2a0550,2a0554,2a0558,2a055c,2a0560,2a0564,2a0568,2a056c,2a0570,2a0574,2a0578,2a057c,2a0580,2a0584,2a0588,2a058c,2a0590,2a0594,2a0598,2a059c,2a05a0,2a05a4,2a05a8,2a05ac,2a05b0,2a05b4,2a05b8,2a05bc,2a05c0,2a05c4,2a05c8,2a05cc,2a05d0,2a05d4,2a05d8,2a05dc,2a05e0,2a05e4,2a05e8,2a05ec,2a05f0,2a05f4,2a05f8,2a05fc,2a0600,2a0604,2a0608,2a060c,2a0610,2a0614,2a0618,2a061c,2a0620,2a0624,2a0628,2a062c,2a0630,2a0634,2a0638,2a063c,2a0640,2a0644,2a0648,2a064c,2a0650,2a0654,2a0658,2a065c,2a0660,2a0664,2a0668,2a066c,2a0670,2a0674,2a0678,2a067c,2a0680,2a0684,2a0688,2a068c,2a0690,2a0694,2a0698,2a069c,2a06a0,2a06a4,2a06a8,2a06ac,2a06b0,2a06b4,2a06b8,2a06bc,2a06c0,2a06c4,2a06c8,2a06cc,2a06d0,2a06d4,2a06d8,2a06dc,2a06e0,2a06e4,2a06e8,2a06ec,2a06f0,2a06f4,2a06f8,2a06fc,2a0700,2a0704,2a0708,2a070c,2a0710,2a0714,2a0718,2a071c,2a0720,2a0724,2a0728,2a072c,2a0730,2a0734,2a0738,2a073c,2a0740,2a0744,2a0748,2a074c,2a0750,2a0754,2a0758,2a075c,2a0760,2a0764,2a0768,2a076c,2a0770,2a0774,2a0778,2a077c,2a0780,2a0784,2a0788,2a078c,2a0790,2a0794,2a0798,2a079c,2a07a0,2a07a4,2a07a8,2a07ac,2a07b0,2a07b4,2a07b8,2a07bc,2a07c0,2a07c4,2a07c8,2a07cc,2a0814,2a0818,2a081c,2a0820,2a0824,2a0828,2a082c,2a0830,2a0834,2a0838,2a083c,2a0840,2a0844,2a0848,2a084c,2a0850,2a0854,2a0858,2a085c,2a0860,2a0864,2a0868,2a086c,2a0870,2a0874,2a0878,2a087c,2a0880,2a0884,2a0888,2a088c,2a0890,2a0894,2a0898,2a089c,2a08a0,2a08a4,2a08a8,2a08ac,2a08b0,2a08b4,2a08b8,2a08bc,2a08c0,2a08c4,2a08c8,2a08cc,2a08d0,2a08d4,2a08d8,2a08dc,2a08e0,2a08e4,2a08e8,2a08ec,2a08f0,2a08f4,2a08f8,2a08fc,2a0900,2a0904,2a0908,2a090c,2a0910,2a0914,2a0918,2a091c,2a0920,2a0924,2a0928,2a092c,2a0930,2a0934,2a0938,2a093c,2a0940,2a0944,2a0948,2a094c,2a0950,2a0954,2a0958,2a095c,2a0960,2a0964,2a0968,2a096c,2a0970,2a0974,2a0978,2a097c,2a0980,2a0984,2a0988,2a098c,2a0990,2a0994,2a0998,2a099c,2a09a0,2a09a4,2a09a8,2a09ac,2a09b0,2a09b4,2a09b8,2a09bc,2a09c0,2a09c4,2a09c8,2a09cc,2a09d0,2a09d4,2a09d8,2a09dc,2a09e0,2a09e4,2a09e8,2a09ec,2a09f0,2a09f4,2a09f8,2a09fc,2a0a00,2a0a04,2a0a08,2a0a0c,2a0a10,2a0a14,2a0a18,2a0a1c,2a0a20,2a0a24,2a0a28,2a0a2c,2a0a30,2a0a34,2a0a38,2a0a3c,2a0a40,2a0a44,2a0a48,2a0a4c,2a0a50,2a0a54,2a0a58,2a0a5c,2a0a60,2a0a64,2a0a68,2a0a6c,2a0a70,2a0a74,2a0a78,2a0a7c,2a0a80,2a0a84,2a0a88,2a0a8c,2a0a90,2a0a94,2a0a98,2a0a9c,2a0aa0,2a0aa4,2a0aa8,2a0aac,2a0ab0,2a0ab4,2a0ab8,2a0abc,2a0ac0,2a0ac4,2a0ac8,2a0acc,2a0ad0,2a0ad4,2a0ad8,2a0adc,2a0ae0,2a0ae4,2a0ae8,2a0aec,2a0b14,2a0b28,2a0b2c,2a0b30,2a0b38,2a0b3c,2a0b40,2a0b58,2a0b5c,2a0b60,2a0b64,2a0b68,2a0b6c,2a0b70,2a0b74,2a0b78,2a0b7c,2a0b80,2a0b84,2a0b88,2a0b8c,2a0b90,2a0b94,2a0b98,2a0b9c,2a0ba0,2a0ba4,2a0ba8,2a0bac,2a0bb0,2a0bb4,2a0bb8,2a0bbc,2a0bc0,2a0bc4,2a0bc8,2a0bcc,2a0bd0,2a0bd4,2a0bd8,2a0bdc,2a0be0,2a0be4,2a0be8,2a0bec,2a0bf0,2a0bf4,2a0bf8,2a0bfc,2a0c00,2a0c04,2a0c08,2a0c0c,2a0c10,2a0c14,2a0c18,2a0c1c,2a0c20,2a0c24,2a0c28,2a0c2c,2a0c30,2a0c34,2a0c38,2a0c3c,2a0c40,2a0c44,2a0c48,2a0c4c,2a0c50,2a0c54,2a0c58,2a0c5c,2a0c60,2a0c64,2a0c68,2a0c6c,2a0c70,2a0c74,2a0c78,2a0c7c,2a0c80,2a0c84,2a0c88,2a0c8c,2a0c90,2a0c94,2a0c98,2a0c9c,2a0ca0,2a0ca4,2a0ca8,2a0cac,2a0cb0,2a0cb4,2a0cb8,2a0cbc,2a0cc0,2a0cc4,2a0cc8,2a0ccc,2a0cd0,2a0cd4,2a0cd8,2a0cdc,2a0ce0,2a0ce4,2a0ce8,2a0cec,2a0cf0,2a0cf4,2a0cf8,2a0cfc,2a0d00,2a0d04,2a0d08,2a0d0c,2a0d10,2a0d14,2a0d18,2a0d1c,2a0d20,2a0d24,2a0d28,2a0d2c,2a0d30,2a0d34,2a0d38,2a0d3c,2a0d40,2a0d44,2a0d48,2a0d4c,2a0d50,2a0d54,2a0d58,2a0d5c,2a0d60,2a0d64,2a0d68,2a0d6c,2a0d70,2a0d74,2a0d78,2a0d7c,2a0d80,2a0d84,2a0d88,2a0d8c,2a0d90,2a0d94,2a0d98,2a0d9c,2a0da0,2a0da4,2a0da8,2a0dac,2a0db0,2a0db4,2a0db8,2a0dbc,2a0dc0,2a0dc4,2a0dc8,2a0dcc,2a0dd0,2a0dd4,2a0dd8,2a0ddc,2a0de0,2a0de4,2a0de8,2a0dec,2a0df0,2a0df4,2a0df8,2a0dfc,2a0e00,2a0e04,2a0e08,2a0e0c,2a0e10,2a0e14,2a0e18,2a0e1c,2a0e20,2a0e24,2a0e28,2a0e2c,2a0e30,2a0e34,2a0e38,2a0e3c,2a0e40,2a0e44,2a0e48,2a0e4c,2a0e50,2a0e54,2a0e58,2a0e5c,2a0e60,2a0e64,2a0e68,2a0e6c,2a0e70,2a0e74,2a0e78,2a0e7c,2a0e80,2a0e84,2a0e88,2a0e8c,2a0e90,2a0e94,2a0e98,2a0e9c,2a0ea0,2a0ea4,2a0ea8,2a0eac,2a0eb0,2a0eb4,2a0eb8,2a0ebc,2a0ec0,2a0ec4,2a0ec8,2a0ecc,2a0ed0,2a0ed4,2a0ed8,2a0edc,2a0ee0,2a0ee4,2a0ee8,2a0eec,2a0ef0,2a0ef4,2a0ef8,2a0efc,2a0f00,2a0f04,2a0f08,2a0f0c,2a0f10,2a0f14,2a0f18,2a0f1c,2a0f20,2a0f24,2a0f28,2a0f2c,2a0f30,2a0f34,2a0f38,2a0f3c,2a0f40,2a0f44,2a0f48,2a0f4c,2a0f50,2a0f54,2a0f58,2a0f5c,2a0f60,2a0f64,2a0f68,2a0f6c,2a0f70,2a0f74,2a0f78,2a0f7c,2a0f80,2a0f84,2a0f88,2a0f8c,2a0f90,2a0f94,2a0f98,2a0f9c,2a0fa8,2a0fac,2a0fb0,2a0fb4,2a0fb8,2a0fbc,2a0fc0,2a0fc4,2a0fc8,2a0fcc,2a0fd0,2a0fd4,2a0fd8,2a0fdc,2a0fe0,2a0fe4,2a0fe8,2a0fec,2a0ff0,2a0ff4,2a0ff8,2a0ffc,2a1000,2a1004,2a1008,2a100c,2a1010,2a1014,2a1018,2a101c,2a1020,2a1024,2a1028,2a102c,2a1030,2a1034,2a1038,2a103c,2a1040,2a1044,2a1048,2a104c,2a1050,2a1054,2a1058,2a105c,2a1060,2a1064,2a1068,2a106c,2a1070,2a1074,2a1078,2a107c,2a1080,2a1084,2a1088,2a108c,2a1090,2a1094,2a1098,2a109c,2a10a0,2a10a4,2a10a8,2a10ac,2a10b0,2a10b4,2a10b8,2a10bc,2a10c0,2a10c4,2a10c8,2a10cc,2a10d0,2a10d4,2a10d8,2a10dc,2a10e0,2a10e4,2a10e8,2a10ec,2a10f0,2a10f4,2a10f8,2a10fc,2a1100,2a1104,2a1108,2a110c,2a1110,2a1114,2a1118,2a111c,2a1120,2a1124,2a1128,2a112c,2a11b0,2a11b4,2a11b8,2a11bc,2a11c0,2a11c4,2a11c8,2a11cc,2a11d0,2a11d4,2a11d8,2a11dc,2a11e0,2a11e4,2a11e8,2a11ec,2a11f0,2a11f4,2a11f8,2a11fc,2a1200,2a1204,2a1208,2a120c,2a1210,2a1214,2a1218,2a121c,2a1220,2a1224,2a1228,2a122c,2a1230,2a1234,2a1238,2a123c,2a1240,2a1244,2a1248,2a124c,2a1250,2a1254,2a1258,2a125c,2a1260,2a1264,2a1268,2a126c,2a1270,2a1274,2a1278,2a127c,2a1280,2a1284,2a1288,2a128c,2a1290,2a1294,2a1298,2a129c,2a12a0,2a12a4,2a12a8,2a12ac,2a12b0,2a12b4,2a12b8,2a12bc,2a12c0,2a12c4,2a12c8,2a12cc,2a12d0,2a12d4,2a12d8,2a12dc,2a12e0,2a12e4,2a12e8,2a12ec,2a12f0,2a12f4,2a12f8,2a12fc,2a1300,2a1304,2a1308,2a130c,2a1310,2a1314,2a1318,2a131c,2a1320,2a1324,2a1328,2a132c,2a1330,2a1334,2a1338,2a133c,2a1340,2a1344,2a1348,2a134c,2a1350,2a1354,2a1358,2a135c,2a1360,2a1364,2a1368,2a136c,2a1370,2a1374,2a1378,2a137c,2a1380,2a1384,2a1388,2a138c,2a1390,2a1394,2a1398,2a139c,2a13a0,2a13a4,2a13a8,2a13ac,2a13b0,2a13b4,2a13b8,2a13bc,2a13c0,2a13c4,2a13c8,2a13cc,2a13d0,2a13d4,2a13d8,2a13dc,2a13e0,2a13e4,2a13e8,2a13ec,2a13f0,2a13f4,2a13f8,2a13fc,2a1400,2a1404,2a1408,2a140c,2a1410,2a1414,2a1418,2a141c,2a1420,2a1424,2a1428,2a142c,2a1430,2a1434,2a1438,2a143c,2a1440,2a1444,2a1448,2a144c,2a1450,2a1454,2a1458,2a145c,2a1460,2a1464,2a1468,2a146c,2a1470,2a1474,2a1478,2a147c,2a1480,2a1484,2a1488,2a148c,2a1490,2a1494,2a1498,2a149c,2a14a0,2a14a4,2a14a8,2a14ac,2a14b0,2a14b4,2a14b8,2a14bc,2a14c0,2a14c4,2a14c8,2a14cc,2a14d0,2a14d4,2a14d8,2a14dc,2a14e0,2a14e4,2a14e8,2a14ec,2a14f0,2a14f4,2a14f8,2a14fc,2a1500,2a1504,2a1508,2a150c,2a1510,2a1514,2a1518,2a151c,2a1520,2a1524,2a1528,2a152c,2a1530,2a1534,2a1538,2a153c,2a1540,2a1544,2a1548,2a154c,2a1550,2a1554,2a1558,2a155c,2a1560,2a1564,2a1568,2a156c,2a1570,2a1574,2a1578,2a157c,2a1580,2a1584,2a1588,2a158c,2a1590,2a1594,2a1598,2a159c,2a15a0,2a15a4,2a15a8,2a15ac,2a15b0,2a15b4,2a15b8,2a15bc,2a15c0,2a15c4,2a15c8,2a15cc,2a15d0,2a15d4,2a15d8,2a15dc,2a15e0,2a15e4,2a15e8,2a15ec,2a15f0,2a15f4,2a15f8,2a15fc,2a1600,2a1604,2a1608,2a160c,2a1610,2a1614,2a1618,2a161c,2a1620,2a1624,2a1628,2a162c,2a1630,2a1634,2a1638,2a163c,2a1640,2a1644,2a1648,2a164c,2a1650,2a1654,2a1658,2a165c,2a1660,2a1664,2a1668,2a166c,2a1670,2a1674,2a1678,2a167c,2a1680,2a1684,2a1688,2a168c,2a1690,2a1694,2a1698,2a169c,2a16a0,2a16a4,2a16a8,2a16ac,2a16b0,2a16b4,2a16b8,2a16bc,2a16c0,2a16c4,2a16c8,2a16cc,2a16d0,2a16d4,2a16d8,2a16dc,2a16e0,2a16e4,2a16e8,2a16ec,2a16f0,2a16f4,2a16f8,2a16fc,2a1700,2a1704,2a1708,2a170c,2a1710,2a1714,2a1718,2a171c,2a1720,2a1724,2a1728,2a172c,2a1730,2a1734,2a1738,2a173c,2a1740,2a1744,2a1748,2a174c,2a1750,2a1754,2a1758,2a175c,2a1760,2a1764,2a1768,2a176c,2a1770,2a1774,2a1778,2a177c,2a1780,2a1784,2a1788,2a178c,2a1790,2a1794,2a1798,2a179c,2a17a0,2a17a4,2a17a8,2a17ac,2a17b0,2a17b4,2a17b8,2a17bc,2a17c0,2a17c4,2a17c8,2a17cc,2a17d0,2a17d4,2a17d8,2a17dc,2a17e0,2a17e4,2a17e8,2a17ec,2a17f0,2a17f4,2a17f8,2a17fc,2a1800,2a1804,2a1808,2a180c,2a1810,2a1814,2a1818,2a181c,2a1820,2a1824,2a1828,2a182c,2a1830,2a1834,2a1838,2a183c,2a1840,2a1844,2a1848,2a184c,2a1850,2a1854,2a1858,2a185c,2a1860,2a1864,2a1868,2a186c,2a1870,2a1874,2a1878,2a187c,2a1880,2a1884,2a1888,2a188c,2a1890,2a1894,2a1898,2a189c,2a18a0,2a18a4,2a18a8,2a18ac,2a18b0,2a18b4,2a18b8,2a18bc,2a18c0,2a18c4,2a18c8,2a18cc,2a18d0,2a18d4,2a18d8,2a18dc,2a18e0,2a18e4,2a18e8,2a18ec,2a18f0,2a18f4,2a18f8,2a18fc,2a1900,2a1904,2a1908,2a190c,2a1910,2a1914,2a1918,2a191c,2a1920,2a1924,2a1928,2a192c,2a1930,2a1934,2a1938,2a193c,2a1940,2a1944,2a1948,2a194c,2a1950,2a1954,2a1958,2a195c,2a1960,2a1964,2a1968,2a196c,2a1970,2a1974,2a1978,2a197c,2a1980,2a1984,2a1988,2a198c,2a1990,2a1994,2a1998,2a199c,2a19a0,2a19a4,2a19a8,2a19ac,2a19b0,2a19b4,2a19b8,2a19bc,2a19c0,2a19c4,2a19c8,2a19cc,2a19d0,2a19d4,2a19d8,2a19dc,2a19e0,2a19e4,2a19e8,2a19ec,2a19f0,2a19f4,2a19f8,2a19fc,2a1a00,2a1a04,2a1a08,2a1a0c,2a1a10,2a1a14,2a1a18,2a1a1c,2a1a20,2a1a24,2a1a28,2a1a2c,2a1a30,2a1a34,2a1a38,2a1a3c,2a1a40,2a1a44,2a1a48,2a1a4c,2a1a50,2a1a54,2a1a58,2a1a5c,2a1a60,2a1a64,2a1a68,2a1a6c,2a1a70,2a1a74,2a1a78,2a1a7c,2a1a80,2a1a84,2a1a88,2a1a8c,2a1a90,2a1a94,2a1a98,2a1a9c,2a1aa0,2a1aa4,2a1aa8,2a1aac,2a1ab0,2a1ab4,2a1ab8,2a1abc,2a1ac0,2a1ac4,2a1ac8,2a1acc,2a1ad0,2a1ad4,2a1ad8,2a1adc,2a1ae0,2a1ae4,2a1ae8,2a1aec,2a1af0,2a1af4,2a1af8,2a1afc,2a1b00,2a1b04,2a1b08,2a1b0c,2a1b10,2a1b14,2a1b18,2a1b1c,2a1b20,2a1b24,2a1b28,2a1b2c,2a1b30,2a1b34,2a1b38,2a1b3c,2a1b40,2a1b44,2a1b48,2a1b4c,2a1b50,2a1b54,2a1b58,2a1b5c,2a1b60,2a1b64,2a1b68,2a1b6c,2a1b70,2a1b74,2a1b78,2a1b7c,2a1b80,2a1b84,2a1b88,2a1b8c,2a1b90,2a1b94,2a1b98,2a1b9c,2a1ba0,2a1ba4,2a1ba8,2a1bac,2a1bb0,2a1bb4,2a1bb8,2a1bbc,2a1bc0,2a1bc4,2a1bc8,2a1bcc,2a1bd0,2a1bd4,2a1bd8,2a1bdc,2a1be0,2a1be4,2a1be8,2a1bec,2a1bf0,2a1bf4,2a1bf8,2a1bfc,2a1c00,2a1c04,2a1c08,2a1c0c,2a1c10,2a1c14,2a1c18,2a1c1c,2a1c20,2a1c24,2a1c28,2a1c2c,2a1c30,2a1c34,2a1c38,2a1c3c,2a1c40,2a1c44,2a1c48,2a1c4c,2a1c50,2a1c54,2a1c58,2a1c5c,2a1c60,2a1c64,2a1c68,2a1c6c,2a1c70,2a1c74,2a1c78,2a1c7c,2a1c80,2a1c84,2a1c88,2a1c8c,2a1c90,2a1c94,2a1c98,2a1c9c,2a1ca0,2a1ca4,2a1ca8,2a1cac,2a1cb0,2a1cb4,2a1cb8,2a1cbc,2a1cc0,2a1cc4,2a1cc8,2a1ccc,2a1cd0,2a1cd4,2a1cd8,2a1cdc,2a1ce0,2a1ce4,2a1ce8,2a1cec,2a1cf0,2a1cf4,2a1cf8,2a1cfc,2a1d00,2a1d04,2a1d08,2a1d0c,2a1d10,2a1d14,2a1d18,2a1d1c,2a1d20,2a1d24,2a1d28,2a1d2c,2a1d30,2a1d34,2a1d38,2a1d3c,2a1d40,2a1d44,2a1d48,2a1d4c,2a1d50,2a1d54,2a1d58,2a1d5c,2a1d60,2a1d64,2a1d68,2a1d6c,2a1d70,2a1d74,2a1d78,2a1d7c,2a1d80,2a1d84,2a1d88,2a1d8c,2a1d90,2a1d94,2a1d98,2a1d9c,2a1da0,2a1da4,2a1da8,2a1dac,2a1db0,2a1db4,2a1db8,2a1dbc,2a1dc0,2a1dc4,2a1dc8,2a1dcc,2a1dd0,2a1dd4,2a1dd8,2a1ddc,2a1de0,2a1de4,2a1de8,2a1dec,2a1df0,2a1df4,2a1df8,2a1dfc,2a1e00,2a1e04,2a1e08,2a1e0c,2a1e10,2a1e14,2a1e18,2a1e1c,2a1e20,2a1e24,2a1e28,2a1e2c,2a1e30,2a1e34,2a1e38,2a1e3c,2a1e40,2a1e44,2a1e48,2a1e4c,2a1e50,2a1e54,2a1e58,2a1e5c,2a1e60,2a1e64,2a1e68,2a1e6c,2a1e70,2a1e74,2a1e78,2a1e7c,2a1e80,2a1e84,2a1e88,2a1e8c,2a1e90,2a1e94,2a1e98,2a1e9c,2a1ea0,2a1ea4,2a1ea8,2a1eac,2a1eb0,2a1eb4,2a1eb8,2a1ebc,2a1ec0,2a1ec4,2a1ec8,2a1ecc,2a1ed0,2a1ed4,2a1ed8,2a1edc,2a1ee0,2a1ee4,2a1ee8,2a1eec,2a1ef0,2a1ef4,2a1ef8,2a1efc,2a1f00,2a1f04,2a1f08,2a1f0c,2a1f10,2a1f14,2a1f18,2a1f1c,2a1f20,2a1f24,2a1f28,2a1f2c,2a1f30,2a1f34,2a1f38	{color3}キク{color0}{n}「まず、事故現場周辺の渋滞に関して{n}　説明しておこう。{page}　事故現場周辺が{n}　ひどい交通渋滞になってるのは{n}　2つ理由がある。{n}{end}	
-m21_0002	MESS.MPD	2a1fce	mess	742	2a0008	　1つは、本日は自然環境問題と{n}　新都市構想に関するシンポジウムが{n}　行われる為、交通量が増えた事だ。{page}　海外からの視察や、現地住民など{n}　多くの人が参加した為{n}　予想されていた倍以上の人が{n}　集まってしまった。{end}	
-m21_0003	MESS.MPD	2a20a4	mess	742	2a000c	　もう1つは、新都市の交通整備が{n}　まだ十分に行われていない{n}　と言う点が　あげられる。{page}　南北に伸びている高速道と{n}　狭い一般道が数カ所。{n}　その上、電車は通ってない。{n}{end}	
-m21_0004	MESS.MPD	2a2152	mess	742	2a0010	　まぁ、こんな所だな。{n}{end}	
-m21_0005	MESS.MPD	2a216c	mess	742	2a0014	{color3}リュウ{color0}{n}「それにしても、やっかいだな。{n}　一号機は　ともかくとして{n}　簡単に近付けないぜ。{end}	
-m21_0006	MESS.MPD	2a21cc	mess	742	2a0018	{color3}タカ{color0}{n}「どうしたもんですかな？{n}　空輸できる一号機はともかく{n}　俺たちは到着に時間が掛かります。{end}	
-m21_0154	MESS.MPD	2a2232	mess	742	2a0268	{color3}キク{color0}{n}「だから困っているんだろう？{n}　俺たちの腕の見せ所だな。{n}{end}	
-m21_0007	MESS.MPD	2a2278	mess	742	2a001c	{color3}ハルカ{color0}{n}「何だか緊張します。{n}　うまくやれるかしら？{n}{end}	
-m21_0008	MESS.MPD	2a22b4	mess	742	2a0020	{color3}キク{color0}{n}「だいじょうぶだ。{n}　訓練の中で学んだ事を{n}　発揮すれば　いいんだからな。{end}	
-m21_0009	MESS.MPD	2a230a	mess	742	2a0024	{color3}ハルカ{color0}{n}「はい、頑張ります。{n}{end}	
-m21_0010	MESS.MPD	2a232e	mess	742	2a0028	{color3}ミキ{color0}{n}「エヘヘ、なんだか緊張するなぁ。{n}　ガンバんなきゃ！{n}{end}	
-m21_0011	MESS.MPD	2a2370	mess	742	2a002c	{color3}キク{color0}{n}「その意気だ。{n}　訓練で学んだ事を思い出しながら{n}　精一杯やってくれ。{end}	
-m21_0012	MESS.MPD	2a23c2	mess	742	2a0030	{color3}ジーナ{color0}{n}「最初の仕事ですから{n}　私たちの力で成功させなくては{n}　なりませんネ。{end}	
-m21_0013	MESS.MPD	2a2416	mess	742	2a0034	{color3}キク{color0}{n}「確かにそうだが{n}　あんまり気負うもんじゃない。{page}　訓練で学んだ事を最大限に生かせる{n}　ようにな。{n}{end}	
-m21_0014	MESS.MPD	2a2486	mess	742	2a0038	{color3}ジーナ{color0}{n}「はい、わかりました。{n}{end}	
-m21_0155	MESS.MPD	2a24ac	mess	742	2a026c	{color3}アオイ{color0}{n}「何としてでも成功させなくては{n}　いけませんね。{n}　急がなくては……{end}	
-m21_0156	MESS.MPD	2a24fe	mess	742	2a0270	{color3}キク{color0}{n}「焦りは禁物だぞ{n}　今できる最善の手を尽くせば{n}　いいんだ。{end}	
-m21_0157	MESS.MPD	2a2546	mess	742	2a0274	{color3}アオイ{color0}{n}「は、はい。{n}{end}	
-m21_0015	MESS.MPD	2a2562	mess	742	2a003c	{color3}チカ{color0}{n}「チカちゃんからの{n}　新情報ですぅ。{n}{end}	
-m21_0176	MESS.MPD	2a2594	mess	742	2a02c0	　運転手は事故のショックで{n}　気を失ってます。{n}　もし、目が覚めたらパニックを{n}　起こすかも知れないです。{end}	
-m21_0016	MESS.MPD	2a2600	mess	742	2a0040	{color3}ハシ{color0}{n}「それは　ともかくとして{n}　マスコミのヘリが、その辺を{n}　飛び回っている。{page}　ただでさえ微妙なバランスだ{n}　ヘリの風圧が与える影響も{n}　考慮して欲しいものだ。{n}{end}	
-m21_0017	MESS.MPD	2a26ac	mess	742	2a0044	{color3}キク{color0}{n}「そうだな。{n}　ハシの方で注意を呼びかけて{n}　見てくれ。{end}	
-m21_0018	MESS.MPD	2a26f0	mess	742	2a0048	{color3}ハルカ{color0}{n}「ヘリがあるのに近付けないなんて{n}　皮肉ですね。{n}　何とかしてあげたい……{end}	
-m21_0019	MESS.MPD	2a2748	mess	742	2a004c	{color3}ミキ{color0}{n}「ヘリがあるのに近付けないなんて{n}　うざったいなぁ。{n}　スパッと問題解決できないの？{end}	
-m21_0020	MESS.MPD	2a27a8	mess	742	2a0050	{color3}ジーナ{color0}{n}「ヘリしか現場に行く事ができない{n}　のに、近付けないなんて……{n}{end}	
-m21_0177	MESS.MPD	2a27f6	mess	742	2a02c4	{color3}キク{color0}{n}「我々には、現在の状況の中で{n}　できうる最善の方法を尽くす{n}　しかない。頑張ろう。{end}	
-m21_0021	MESS.MPD	2a2854	mess	742	2a0054	{color3}リュウ{color0}{n}「難しく考えなくても{n}　できる事の中から一番良い方法を{n}　選べばいいのさ。{end}	
-m21_0022	MESS.MPD	2a28ac	mess	742	2a0058	{color3}タカ{color0}{n}「今できる最善の方法を行うのが{n}　我々にできる唯一の事です。{n}　がんばりましょう。{end}	
-m21_0158	MESS.MPD	2a290a	mess	742	2a0278	{color3}アオイ{color0}{n}「何にせよ、我々にできる最善を{n}　尽くしましょう。{n}{end}	
-m21_0023	MESS.MPD	2a294c	mess	742	2a005c	{color3}チカ{color0}{n}「チカちゃんの渋滞情報で～す。{page}　登りも下りも、結構な渋滞です。{n}　整備された道が1本しかないん{n}　だから仕方ないんだけどね。{n}　でも、登りはまだマシだよん。{end}	
-m21_0024	MESS.MPD	2a29f6	mess	742	2a0060	{color3}キク{color0}{n}「なら、まだこちらの有利には{n}　動いてくれてるって事か{n}{end}	
-m21_0025	MESS.MPD	2a2a3a	mess	742	2a0064	{color3}リュウ{color0}{n}「まぁ、まだツキには見放されて{n}　ないって事だな。{n}{end}	
-m21_0026	MESS.MPD	2a2a7c	mess	742	2a0068	{color3}タカ{color0}{n}「これからが大変ですな。{n}{end}	
-m21_0159	MESS.MPD	2a2aa2	mess	742	2a027c	{color3}アオイ{color0}{n}「まだまだ{n}　これからが大変ですね。{n}{end}	
-m21_0027	MESS.MPD	2a2ad6	mess	742	2a006c	{color3}キク{color0}{n}「第1部隊、現場付近まで到着{n}{end}	
-m21_0028	MESS.MPD	2a2b00	mess	742	2a0070	　ファミレスの駐車場に向かうぞ。{n}　念の為に許可は　とっておいた{n}　からな。{n}{end}	
-m21_0029	MESS.MPD	2a2b50	mess	742	2a0074	{color3}リュウ{color0}{n}「第1部隊、現場まできたぞ。{n}　ヘリでは接近できないが{n}　どうするんだ？{end}	
-m21_0030	MESS.MPD	2a2ba6	mess	742	2a0078	{color3}タカ{color0}{n}「第1部隊、現場近くに到着。{n}　ヘリでは接近できないですが{n}　いったいどうするんですか？{end}	
-m21_0031	MESS.MPD	2a2c0a	mess	742	2a007c	{color3}ハルカ{color0}{n}「第1部隊、現場近くまで{n}　きました。{n}　どうしましょう？{end}	
-m21_0032	MESS.MPD	2a2c52	mess	742	2a0080	{color3}ミキ{color0}{n}「第1部隊、現場近くに到着です。{n}　ヘリでは近付けないし{n}　どうしたらいいの？{end}	
-m21_0033	MESS.MPD	2a2cac	mess	742	2a0084	{color3}ジーナ{color0}{n}「第1部隊、現場近くに到着です。{n}　これ以上は接近できません。{n}　どうしたらいいでしょう？{end}	
-m21_0160	MESS.MPD	2a2d14	mess	742	2a0280	{color3}アオイ{color0}{n}「第1部隊、現場近くに到着です。{n}　これ以上現場に接近できません。{n}　指示をお願いします。{end}	
-m21_0034	MESS.MPD	2a2d7c	mess	742	2a0088	{color3}キク{color0}{n}「ファミレスの駐車場が見えてると{n}　思うが、そこに向かってくれ。{page}　許可は取ってある{n}　緊急時だからな。{n}{end}	
-m21_0035	MESS.MPD	2a2df2	mess	742	2a008c	{color3}リュウ{color0}{n}「了解。{n}{end}	
-m21_0036	MESS.MPD	2a2e0a	mess	742	2a0090	{color3}タカ{color0}{n}「了解です！{n}{end}	
-m21_0037	MESS.MPD	2a2e24	mess	742	2a0094	{color3}ハルカ{color0}{n}「わかりました！{n}{end}	
-m21_0038	MESS.MPD	2a2e44	mess	742	2a0098	{color3}ミキ{color0}{n}「リョ～カイです！{n}{end}	
-m21_0039	MESS.MPD	2a2e64	mess	742	2a009c	{color3}ジーナ{color0}{n}「はい！　了解しました。{n}{end}	
-m21_0161	MESS.MPD	2a2e8c	mess	742	2a0284	{color3}アオイ{color0}{n}「了解。{n}{end}	
-m21_0040	MESS.MPD	2a2ea4	mess	742	2a00a0	{color3}キク{color0}{n}「第1部隊は下から事故現場に{n}　接近し、{color3}一号機で事故車を{n}　支える。{color0}{end}	
-m21_0041	MESS.MPD	2a2ef8	mess	742	2a00a4	{color3}キク{color0}{n}「俺は、とにかく事故現場周辺の{n}　避難勧告にあたる。{n}{end}	
-m21_0042	MESS.MPD	2a2f3a	mess	742	2a00a8	{color3}キク{color0}{n}「第1部隊は、{color3}一号機を使って{n}　事故車を下から支えてくれ{color0}{n}　時間稼ぎになる。{end}	
-m21_0043	MESS.MPD	2a2f96	mess	742	2a00ac	{color3}キク{color0}{n}「第1部隊は、事故現場付近で{n}　避難勧告を行ってくれ。{n}{end}	
-m21_0044	MESS.MPD	2a2fda	mess	742	2a00b0	{color3}リュウ{color0}{n}「了解だ。{n}{end}	
-m21_0045	MESS.MPD	2a2ff4	mess	742	2a00b4	{color3}タカ{color0}{n}「了解です。{n}{end}	
-m21_0046	MESS.MPD	2a300e	mess	742	2a00b8	{color3}ハルカ{color0}{n}「了解しました。{n}{end}	
-m21_0047	MESS.MPD	2a302e	mess	742	2a00bc	{color3}ミキ{color0}{n}「はい！　了解です。{n}{end}	
-m21_0048	MESS.MPD	2a3050	mess	742	2a00c0	{color3}ジーナ{color0}{n}「了解です。{n}{end}	
-m21_0162	MESS.MPD	2a306c	mess	742	2a0288	{color3}アオイ{color0}{n}「了解。{n}{end}	
-m21_0049	MESS.MPD	2a3084	mess	742	2a00c4	{color3}レポーター{color0}{n}「あれは一体なんでしょうか⁉{n}　大型のロボットです！{page}　この度の事故にGEOが出動した{n}　という情報が入っていましたが{n}　このロボがそうなのでしょうか⁉{n}{end}	
-m21_0050	MESS.MPD	2a3130	mess	742	2a00c8	{color3}モトコ{color0}{n}「さすがに、マスコミの注目度は{n}　高いわね！{n}　がんばってよ！{end}	
-m21_0051	MESS.MPD	2a317c	mess	742	2a00cc	{color3}キク{color0}{n}「……なんだか調子が狂うな。{n}{end}	
-m21_0052	MESS.MPD	2a31a6	mess	742	2a00d0	{color3}リュウ{color0}{n}「ちょっと恥ずかしいがなぁ。{n}{end}	
-m21_0053	MESS.MPD	2a31d2	mess	742	2a00d4	{color3}タカ{color0}{n}「なんだか、面白くなって{n}　きましたねぇ。{n}{end}	
-m21_0054	MESS.MPD	2a320a	mess	742	2a00d8	{color3}ハルカ{color0}{n}「何だか私、恥ずかしいです……{n}{end}	
-m21_0055	MESS.MPD	2a3238	mess	742	2a00dc	{color3}ミキ{color0}{n}「ねぇねぇ？{n}　TV写ってる？{n}{end}	
-m21_0056	MESS.MPD	2a3264	mess	742	2a00e0	{color3}ジーナ{color0}{n}「ひょっとしてTVに出て{n}　るんですか？{n}{end}	
-m21_0163	MESS.MPD	2a329c	mess	742	2a028c	{color3}アオイ{color0}{n}「こんな時に{n}　まったく非常識ですね。{n}{end}	
-m21_0057	MESS.MPD	2a32d2	mess	742	2a00e4	{color3}モトコ{color0}{n}「マスコミは　ともかくとして{n}　救助の方を成功させてね。{n}　そっちが大切なんだから。{end}	
-m21_0058	MESS.MPD	2a3334	mess	742	2a00e8	{color3}キク{color0}{n}「了解です。{n}{end}	
-m21_0059	MESS.MPD	2a334e	mess	742	2a00ec	{color3}キク{color0}{n}「現場への到着が遅れているな。{n}　急いで向かおう。{n}{end}	
-m21_0060	MESS.MPD	2a338e	mess	742	2a00f0	{color3}キク{color0}{n}「到着が遅れているぞ！{n}　急いで事故現場まで行くんだ！{n}{end}	
-m21_0061	MESS.MPD	2a33d2	mess	742	2a00f4	{color3}リュウ{color0}{n}「民間の車両が多いんだ。{n}　もうすぐ到着する{n}{end}	
-m21_0062	MESS.MPD	2a340e	mess	742	2a00f8	{color3}タカ{color0}{n}「道には車が　たくさんあって……{n}　もう到着します。{n}{end}	
-m21_0063	MESS.MPD	2a3450	mess	742	2a00fc	{color3}ハルカ{color0}{n}「道には　たくさん車がいるので{n}　大変なんです。{n}　でも、もうすぐ到着します。{end}	
-m21_0064	MESS.MPD	2a34ac	mess	742	2a0100	{color3}ミキ{color0}{n}「そんな事　言ったって車たくさん{n}　あるんだよ。{n}　もう少し待ってよ。{end}	
-m21_0065	MESS.MPD	2a34fe	mess	742	2a0104	{color3}ジーナ{color0}{n}「スイマセン。道が混んでいる{n}　ものですから……{n}　もうすぐ到着します。{end}	
-m21_0164	MESS.MPD	2a3554	mess	742	2a0290	{color3}アオイ{color0}{n}「すみません。{n}　道が立て込んでいて……{n}{end}	
-m21_0066	MESS.MPD	2a358c	mess	742	2a0108	わ～っ！！{n}{end}	
-m21_0067	MESS.MPD	2a359a	mess	742	2a010c	{color3}キク{color0}{n}「……普通は逃げるよな。{n}{end}	
-m21_0068	MESS.MPD	2a35c0	mess	742	2a0110	{color3}リュウ{color0}{n}「まぁ、こんなのが近付いてくりゃ{n}　当然、逃げるよな{n}{end}	
-m21_0069	MESS.MPD	2a3604	mess	742	2a0114	{color3}タカ{color0}{n}「こんなのが来たら、俺でも{n}　逃げるな……{n}{end}	
-m21_0070	MESS.MPD	2a363c	mess	742	2a0118	{color3}ハルカ{color0}{n}「やっぱり、怖いんでしょうね。{n}　私もそうですけど……{n}{end}	
-m21_0071	MESS.MPD	2a3682	mess	742	2a011c	{color3}ミキ{color0}{n}「別に、取って食ったり{n}　しないのになぁ……{n}　普通は驚くか？　やっぱり。{end}	
-m21_0072	MESS.MPD	2a36d8	mess	742	2a0120	{color3}ジーナ{color0}{n}「……逃げてしまいました。{n}　変ですネ？{n}{end}	
-m21_0165	MESS.MPD	2a3710	mess	742	2a0294	{color3}アオイ{color0}{n}「……もしもの事がありますから{n}　避けていってくれて助かります。{n}{end}	
-m21_0073	MESS.MPD	2a3760	mess	742	2a0124	{color3}キク{color0}{n}「やっちまった……{n}　故意のものだから、精算時に{n}　弁償だな。{end}	
-m21_0074	MESS.MPD	2a37aa	mess	742	2a0128	{color3}リュウ{color0}{n}「やったか⁉{n}　人が乗ってないとはいえ{n}　弁償だな、これは……{end}	
-m21_0075	MESS.MPD	2a37f6	mess	742	2a012c	{color3}タカ{color0}{n}「あっ！　やっちゃいました……{n}{end}	
-m21_0076	MESS.MPD	2a3822	mess	742	2a0130	{color3}ハルカ{color0}{n}「あぁ！　踏み潰しちゃいました！{n}　ど、どうしましょう⁉{n}{end}	
-m21_0077	MESS.MPD	2a386a	mess	742	2a0134	{color3}ミキ{color0}{n}「あっちゃあ……{n}　車、壊しちゃった。{n}{end}	
-m21_0078	MESS.MPD	2a389e	mess	742	2a0138	{color3}ジーナ{color0}{n}「あっ！{n}　どうしましょう。{n}　弁償ですよネ。やっぱり……{end}	
-m21_0166	MESS.MPD	2a38e6	mess	742	2a0298	{color3}アオイ{color0}{n}「あっ⁉{n}　……申し訳ありません。{n}{end}	
-m21_0178	MESS.MPD	2a3918	mess	742	2a02c8	{color3}キク{color0}{n}「よし、下から支えるぞ。{n}{end}	
-m21_0179	MESS.MPD	2a393e	mess	742	2a02cc	{color3}リュウ{color0}{n}「こいつを下から支えりゃ{n}　大丈夫だな。{n}{end}	
-m21_0180	MESS.MPD	2a3976	mess	742	2a02d0	{color3}タカ{color0}{n}「ここでトラックを支えれば……{n}{end}	
-m21_0181	MESS.MPD	2a39a2	mess	742	2a02d4	{color3}ハルカ{color0}{n}「トラックを下から支えるの{n}　ですね？{n}{end}	
-m21_0182	MESS.MPD	2a39d8	mess	742	2a02d8	{color3}ミキ{color0}{n}「よっし！！{n}　事故車を下から支えるわよ！{n}{end}	
-m21_0183	MESS.MPD	2a3a10	mess	742	2a02dc	{color3}ジーナ{color0}{n}「このトラックを下から{n}　支えれば大丈夫ですね？{n}{end}	
-m21_0184	MESS.MPD	2a3a50	mess	742	2a02e0	{color3}アオイ{color0}{n}「事故車を下から支えます。{n}　これで、しばらくは保ちますね。{n}{end}	
-m21_0079	MESS.MPD	2a3a9c	mess	742	2a013c	{color3}キク{color0}{n}「現場への到着が遅れ気味だな。{n}　こればっかりは、どうしようも{n}　ないんだが。{end}	
-m21_0080	MESS.MPD	2a3af6	mess	742	2a0140	{color3}リュウ{color0}{n}「さすがに　この渋滞だとキツイ。{n}　間に合うのか？{n}{end}	
-m21_0081	MESS.MPD	2a3b38	mess	742	2a0144	{color3}タカ{color0}{n}「なかなか、着きませんな。{n}　間に合うのか心配です。{n}{end}	
-m21_0082	MESS.MPD	2a3b7a	mess	742	2a0148	{color3}ハルカ{color0}{n}「急がなきゃいけないのに{n}　前に進めないなんて……{n}　事故現場は大丈夫かしら？{end}	
-m21_0083	MESS.MPD	2a3bd6	mess	742	2a014c	{color3}ミキ{color0}{n}「もう！{n}　何とかならないのかしら⁉{n}　この渋滞！{end}	
-m21_0084	MESS.MPD	2a3c14	mess	742	2a0150	{color3}ジーナ{color0}{n}「事故現場の人は大丈夫かしら？{n}　こうしている間にも……{n}{end}	
-m21_0167	MESS.MPD	2a3c5c	mess	742	2a029c	{color3}アオイ{color0}{n}「それにしても、なかなか渋滞は{n}　解消されませんね。{n}{end}	
-m21_0085	MESS.MPD	2a3ca0	mess	742	2a0154	{color3}キク{color0}{n}「第2部隊、目標地点に到着した。{n}　これより救助活動に移る。{n}{end}	
-m21_0086	MESS.MPD	2a3cea	mess	742	2a0158	{color3}リュウ{color0}{n}「第2部隊、目標地点に到着した。{n}　救助活動に移る。{n}{end}	
-m21_0087	MESS.MPD	2a3d2e	mess	742	2a015c	{color3}タカ{color0}{n}「第2部隊、目標地点に到着です。{n}　これより救助活動に入ります。{n}{end}	
-m21_0088	MESS.MPD	2a3d7c	mess	742	2a0160	{color3}ハルカ{color0}{n}「第2部隊、到着しました。{n}　あの、どうしたら……{n}{end}	
-m21_0089	MESS.MPD	2a3dbe	mess	742	2a0164	{color3}ミキ{color0}{n}「第2部隊、到着しました。{n}　次はどうしたらいいんですか？{n}　菊内班長。{end}	
-m21_0090	MESS.MPD	2a3e12	mess	742	2a0168	{color3}ジーナ{color0}{n}「第2部隊、到着しました。{n}　さて、どうしたらいいのですカ？{n}{end}	
-m21_0168	MESS.MPD	2a3e5e	mess	742	2a02a0	{color3}アオイ{color0}{n}「第2部隊、到着しました。{n}　これより救助活動に入ります。{n}{end}	
-m21_0091	MESS.MPD	2a3ea8	mess	742	2a016c	{color3}キク{color0}{n}「まずは、現場周辺で追突事故を{n}　起こしている車両の撤去だ。{page}　{color3}ワイヤーガンを使用して{n}　車両を移動させる。{color0}{n}{end}	
-m21_0092	MESS.MPD	2a3f26	mess	742	2a0170	{color3}リュウ{color0}{n}「了解だ！{n}{end}	
-m21_0093	MESS.MPD	2a3f40	mess	742	2a0174	{color3}タカ{color0}{n}「了解です！{n}{end}	
-m21_0094	MESS.MPD	2a3f5a	mess	742	2a0178	{color3}ハルカ{color0}{n}「はい！　わかりました！{n}　いえ、了解です……{n}{end}	
-m21_0095	MESS.MPD	2a3f98	mess	742	2a017c	{color3}ミキ{color0}{n}「はい、了解！{n}{end}	
-m21_0096	MESS.MPD	2a3fb4	mess	742	2a0180	{color3}ジーナ{color0}{n}「了解です。{n}{end}	
-m21_0169	MESS.MPD	2a3fd0	mess	742	2a02a4	{color3}アオイ{color0}{n}「了解。{n}{end}	
-m21_0097	MESS.MPD	2a3fe8	mess	742	2a0184	{color3}運転手{color0}{n}「な、なんだ！{n}　どうなってるんだ。{n}{end}	
-m21_0098	MESS.MPD	2a401c	mess	742	2a0188	{color3}チカ{color0}{n}「運転手の人が{n}　目を覚ましちゃったみたい。{n}{end}	
-m21_0099	MESS.MPD	2a4056	mess	742	2a018c	{color3}キク{color0}{n}「まずい！！{n}{end}	
-m21_0100	MESS.MPD	2a4070	mess	742	2a0190	{color3}リュウ{color0}{n}「ヤベェ！！{n}{end}	
-m21_0101	MESS.MPD	2a408c	mess	742	2a0194	{color3}タカ{color0}{n}「あっ！！！{n}{end}	
-m21_0102	MESS.MPD	2a40a6	mess	742	2a0198	{color3}ハルカ{color0}{n}「キャア！！{n}{end}	
-m21_0103	MESS.MPD	2a40c2	mess	742	2a019c	{color3}ミキ{color0}{n}「落ちる～！！！{n}{end}	
-m21_0104	MESS.MPD	2a40e0	mess	742	2a01a0	{color3}ジーナ{color0}{n}「キャア！！{n}{end}	
-m21_0170	MESS.MPD	2a40fc	mess	742	2a02a8	{color3}アオイ{color0}{n}「あっ！！{n}{end}	
-m21_0105	MESS.MPD	2a4116	mess	742	2a01a4	{color3}チカ{color0}{n}「……大丈夫みたい。{n}　以外と冷静でよかった。{n}　ふぅ……{end}	
-m21_0106	MESS.MPD	2a415c	mess	742	2a01a8	{color3}運転手{color0}{n}「クソォ！！{n}　誰か、助けてくれ！！{n}{end}	
-m21_0107	MESS.MPD	2a4190	mess	742	2a01ac	{color3}キク{color0}{n}「しまった！！{n}　トラックが……{n}{end}	
-m21_0108	MESS.MPD	2a41be	mess	742	2a01b0	{color3}リュウ{color0}{n}「ヤベェ！{n}{end}	
-m21_0109	MESS.MPD	2a41d8	mess	742	2a01b4	{color3}タカ{color0}{n}「あっ！！{n}{end}	
-m21_1000	MESS.MPD	2a41f0	mess	742	2a0fa0	{color3}ハルカ{color0}{n}「えっ⁉{n}{end}	
-m21_0111	MESS.MPD	2a4208	mess	742	2a01bc	{color3}ミキ{color0}{n}「キャア！！{n}{end}	
-m21_0112	MESS.MPD	2a4222	mess	742	2a01c0	{color3}ジーナ{color0}{n}「あっ⁉{n}{end}	
-m21_0171	MESS.MPD	2a423a	mess	742	2a02ac	{color3}アオイ{color0}{n}「あっ！！{n}{end}	
-m21_0113	MESS.MPD	2a4254	mess	742	2a01c4	{color3}キク{color0}{n}「慎重に、やらなければ{n}　トラックが落ちてしまうぞ！！{n}{end}	
-m21_0114	MESS.MPD	2a4298	mess	742	2a01c8	{color3}リュウ{color0}{n}「そんな事、言ったってなぁ……{n}　善処するよ。{n}{end}	
-m21_0115	MESS.MPD	2a42d6	mess	742	2a01cc	{color3}タカ{color0}{n}「す、すいません。{n}　気を付けます。{n}{end}	
-m21_0116	MESS.MPD	2a4308	mess	742	2a01d0	{color3}ハルカ{color0}{n}「はい、すみません！{n}{end}	
-m21_0117	MESS.MPD	2a432c	mess	742	2a01d4	{color3}ミキ{color0}{n}「そんな事、言われたって……{n}{end}	
-m21_0118	MESS.MPD	2a4356	mess	742	2a01d8	{color3}ジーナ{color0}{n}「は、ハイ！！{n}　スミマセン、気を付けマス。{n}{end}	
-m21_0172	MESS.MPD	2a4392	mess	742	2a02b0	{color3}アオイ{color0}{n}「申し訳ありません。{n}　以後、気を付けます。{n}{end}	
-m21_1001	MESS.MPD	2a43ce	mess	742	2a0fa4	{color3}キク{color0}{n}「もう限界だぞ！{n}　あまり刺激するな！{n}{end}	
-m21_0120	MESS.MPD	2a4402	mess	742	2a01e0	{color3}レポーター{color0}{n}「GEOが　いち早く現場に{n}　駆けつけております。{n}　事故車を救出する事が……{end}	
-m21_0121	MESS.MPD	2a4462	mess	742	2a01e4	{color3}キク{color0}{n}「ハシ、あのマスコミのヘリを{n}　何とかしてくれ！{n}　下手に近付かれると危険だ！{end}	
-m21_0122	MESS.MPD	2a44bc	mess	742	2a01e8	{color3}ハシ{color0}{n}「わかってる、無線なんて旧式を{n}　使いやがって……{n}　あと、もう少しだ。{end}	
-m21_0123	MESS.MPD	2a4510	mess	742	2a01ec	{color3}キク{color0}{n}「やれやれ、迷惑な連中だ。{n}{end}	
-m21_0717	MESS.MPD	2a4538	mess	742	2a0b34	{color3}キク{color0}{n}「大丈夫だ{n}　今の内に救助してくれ。{n}{end}	
-m21_0721	MESS.MPD	2a456a	mess	742	2a0b44	{color3}リュウ{color0}{n}「押さえが利いてる内は大丈夫だ。{n}　早く救助してくれ。{n}{end}	
-m21_0722	MESS.MPD	2a45b0	mess	742	2a0b48	{color3}タカ{color0}{n}「大丈夫です。{n}　今の内に救助して下さい。{n}{end}	
-m21_0127	MESS.MPD	2a45e8	mess	742	2a01fc	{color3}ハルカ{color0}{n}「大丈夫です。{n}　何とか支えてます。{n}　今の内に何とかして下さい。{end}	
-m21_0711	MESS.MPD	2a4638	mess	742	2a0b1c	{color3}ミキ{color0}{n}「あたしが支えてるから大丈夫よ{n}　今の内に、早く！{n}{end}	
-m21_0712	MESS.MPD	2a4678	mess	742	2a0b20	{color3}ジーナ{color0}{n}「大丈夫です。何とかなってマス。{n}　今の内に救助して下さい。{n}{end}	
-m21_0713	MESS.MPD	2a46c4	mess	742	2a0b24	{color3}アオイ{color0}{n}「大丈夫です。{n}　今の内に救助をお願いします。{n}{end}	
-m21_0130	MESS.MPD	2a4702	mess	742	2a0208	{color3}キク{color0}{n}「しまった！！{n}　落ちる！！{n}{end}	
-m21_0131	MESS.MPD	2a472c	mess	742	2a020c	{color3}リュウ{color0}{n}「しまった！！{n}　落ちる！！{n}{end}	
-m21_0132	MESS.MPD	2a4758	mess	742	2a0210	{color3}タカ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	
-m21_0133	MESS.MPD	2a477e	mess	742	2a0214	{color3}ハルカ{color0}{n}「キャッ！！{n}　落ちる！！{n}{end}	
-m21_0134	MESS.MPD	2a47a8	mess	742	2a0218	{color3}ミキ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	
-m21_0135	MESS.MPD	2a47ce	mess	742	2a021c	{color3}ジーナ{color0}{n}「キャッ！！{n}　落ちマス！！{n}{end}	
-m21_0174	MESS.MPD	2a47fa	mess	742	2a02b8	{color3}アオイ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	
+m21_0000	MESS.MPD	2a1f44	mess	742	2a0000,2a01b8,2a01dc,2a01f0,2a01f4,2a01f8,2a0200,2a0204,2a02b4,2a02e4,2a02e8,2a02ec,2a02f0,2a02f4,2a02f8,2a02fc,2a0300,2a0304,2a0308,2a030c,2a0310,2a0314,2a0318,2a031c,2a0360,2a0364,2a0368,2a036c,2a0374,2a0378,2a037c,2a0380,2a0384,2a0388,2a038c,2a0390,2a0394,2a0398,2a039c,2a03a0,2a03a4,2a03a8,2a03ac,2a03b0,2a03b4,2a03b8,2a03bc,2a03c0,2a03c4,2a03c8,2a03cc,2a03d0,2a03d4,2a03d8,2a03dc,2a03e0,2a03e4,2a03e8,2a03ec,2a03f0,2a03f4,2a03f8,2a03fc,2a0400,2a0404,2a0408,2a040c,2a0410,2a0414,2a0418,2a041c,2a0420,2a0424,2a0428,2a042c,2a0430,2a0434,2a0438,2a043c,2a0440,2a0444,2a0448,2a044c,2a0450,2a0454,2a0458,2a045c,2a0460,2a0464,2a0468,2a046c,2a0470,2a0474,2a0478,2a047c,2a0480,2a0484,2a0488,2a048c,2a0490,2a0494,2a0498,2a049c,2a04a0,2a04a4,2a04a8,2a04ac,2a04b0,2a04b4,2a04b8,2a04bc,2a04c0,2a04c4,2a04c8,2a04cc,2a04d0,2a04d4,2a04d8,2a04dc,2a04e0,2a04e4,2a04e8,2a04ec,2a04f0,2a04f4,2a04f8,2a04fc,2a0500,2a0504,2a0508,2a050c,2a0510,2a0514,2a0518,2a051c,2a0520,2a0524,2a0528,2a052c,2a0530,2a0534,2a0538,2a053c,2a0540,2a0544,2a0548,2a054c,2a0550,2a0554,2a0558,2a055c,2a0560,2a0564,2a0568,2a056c,2a0570,2a0574,2a0578,2a057c,2a0580,2a0584,2a0588,2a058c,2a0590,2a0594,2a0598,2a059c,2a05a0,2a05a4,2a05a8,2a05ac,2a05b0,2a05b4,2a05b8,2a05bc,2a05c0,2a05c4,2a05c8,2a05cc,2a05d0,2a05d4,2a05d8,2a05dc,2a05e0,2a05e4,2a05e8,2a05ec,2a05f0,2a05f4,2a05f8,2a05fc,2a0600,2a0604,2a0608,2a060c,2a0610,2a0614,2a0618,2a061c,2a0620,2a0624,2a0628,2a062c,2a0630,2a0634,2a0638,2a063c,2a0640,2a0644,2a0648,2a064c,2a0650,2a0654,2a0658,2a065c,2a0660,2a0664,2a0668,2a066c,2a0670,2a0674,2a0678,2a067c,2a0680,2a0684,2a0688,2a068c,2a0690,2a0694,2a0698,2a069c,2a06a0,2a06a4,2a06a8,2a06ac,2a06b0,2a06b4,2a06b8,2a06bc,2a06c0,2a06c4,2a06c8,2a06cc,2a06d0,2a06d4,2a06d8,2a06dc,2a06e0,2a06e4,2a06e8,2a06ec,2a06f0,2a06f4,2a06f8,2a06fc,2a0700,2a0704,2a0708,2a070c,2a0710,2a0714,2a0718,2a071c,2a0720,2a0724,2a0728,2a072c,2a0730,2a0734,2a0738,2a073c,2a0740,2a0744,2a0748,2a074c,2a0750,2a0754,2a0758,2a075c,2a0760,2a0764,2a0768,2a076c,2a0770,2a0774,2a0778,2a077c,2a0780,2a0784,2a0788,2a078c,2a0790,2a0794,2a0798,2a079c,2a07a0,2a07a4,2a07a8,2a07ac,2a07b0,2a07b4,2a07b8,2a07bc,2a07c0,2a07c4,2a07c8,2a07cc,2a0814,2a0818,2a081c,2a0820,2a0824,2a0828,2a082c,2a0830,2a0834,2a0838,2a083c,2a0840,2a0844,2a0848,2a084c,2a0850,2a0854,2a0858,2a085c,2a0860,2a0864,2a0868,2a086c,2a0870,2a0874,2a0878,2a087c,2a0880,2a0884,2a0888,2a088c,2a0890,2a0894,2a0898,2a089c,2a08a0,2a08a4,2a08a8,2a08ac,2a08b0,2a08b4,2a08b8,2a08bc,2a08c0,2a08c4,2a08c8,2a08cc,2a08d0,2a08d4,2a08d8,2a08dc,2a08e0,2a08e4,2a08e8,2a08ec,2a08f0,2a08f4,2a08f8,2a08fc,2a0900,2a0904,2a0908,2a090c,2a0910,2a0914,2a0918,2a091c,2a0920,2a0924,2a0928,2a092c,2a0930,2a0934,2a0938,2a093c,2a0940,2a0944,2a0948,2a094c,2a0950,2a0954,2a0958,2a095c,2a0960,2a0964,2a0968,2a096c,2a0970,2a0974,2a0978,2a097c,2a0980,2a0984,2a0988,2a098c,2a0990,2a0994,2a0998,2a099c,2a09a0,2a09a4,2a09a8,2a09ac,2a09b0,2a09b4,2a09b8,2a09bc,2a09c0,2a09c4,2a09c8,2a09cc,2a09d0,2a09d4,2a09d8,2a09dc,2a09e0,2a09e4,2a09e8,2a09ec,2a09f0,2a09f4,2a09f8,2a09fc,2a0a00,2a0a04,2a0a08,2a0a0c,2a0a10,2a0a14,2a0a18,2a0a1c,2a0a20,2a0a24,2a0a28,2a0a2c,2a0a30,2a0a34,2a0a38,2a0a3c,2a0a40,2a0a44,2a0a48,2a0a4c,2a0a50,2a0a54,2a0a58,2a0a5c,2a0a60,2a0a64,2a0a68,2a0a6c,2a0a70,2a0a74,2a0a78,2a0a7c,2a0a80,2a0a84,2a0a88,2a0a8c,2a0a90,2a0a94,2a0a98,2a0a9c,2a0aa0,2a0aa4,2a0aa8,2a0aac,2a0ab0,2a0ab4,2a0ab8,2a0abc,2a0ac0,2a0ac4,2a0ac8,2a0acc,2a0ad0,2a0ad4,2a0ad8,2a0adc,2a0ae0,2a0ae4,2a0ae8,2a0aec,2a0b14,2a0b28,2a0b2c,2a0b30,2a0b38,2a0b3c,2a0b40,2a0b58,2a0b5c,2a0b60,2a0b64,2a0b68,2a0b6c,2a0b70,2a0b74,2a0b78,2a0b7c,2a0b80,2a0b84,2a0b88,2a0b8c,2a0b90,2a0b94,2a0b98,2a0b9c,2a0ba0,2a0ba4,2a0ba8,2a0bac,2a0bb0,2a0bb4,2a0bb8,2a0bbc,2a0bc0,2a0bc4,2a0bc8,2a0bcc,2a0bd0,2a0bd4,2a0bd8,2a0bdc,2a0be0,2a0be4,2a0be8,2a0bec,2a0bf0,2a0bf4,2a0bf8,2a0bfc,2a0c00,2a0c04,2a0c08,2a0c0c,2a0c10,2a0c14,2a0c18,2a0c1c,2a0c20,2a0c24,2a0c28,2a0c2c,2a0c30,2a0c34,2a0c38,2a0c3c,2a0c40,2a0c44,2a0c48,2a0c4c,2a0c50,2a0c54,2a0c58,2a0c5c,2a0c60,2a0c64,2a0c68,2a0c6c,2a0c70,2a0c74,2a0c78,2a0c7c,2a0c80,2a0c84,2a0c88,2a0c8c,2a0c90,2a0c94,2a0c98,2a0c9c,2a0ca0,2a0ca4,2a0ca8,2a0cac,2a0cb0,2a0cb4,2a0cb8,2a0cbc,2a0cc0,2a0cc4,2a0cc8,2a0ccc,2a0cd0,2a0cd4,2a0cd8,2a0cdc,2a0ce0,2a0ce4,2a0ce8,2a0cec,2a0cf0,2a0cf4,2a0cf8,2a0cfc,2a0d00,2a0d04,2a0d08,2a0d0c,2a0d10,2a0d14,2a0d18,2a0d1c,2a0d20,2a0d24,2a0d28,2a0d2c,2a0d30,2a0d34,2a0d38,2a0d3c,2a0d40,2a0d44,2a0d48,2a0d4c,2a0d50,2a0d54,2a0d58,2a0d5c,2a0d60,2a0d64,2a0d68,2a0d6c,2a0d70,2a0d74,2a0d78,2a0d7c,2a0d80,2a0d84,2a0d88,2a0d8c,2a0d90,2a0d94,2a0d98,2a0d9c,2a0da0,2a0da4,2a0da8,2a0dac,2a0db0,2a0db4,2a0db8,2a0dbc,2a0dc0,2a0dc4,2a0dc8,2a0dcc,2a0dd0,2a0dd4,2a0dd8,2a0ddc,2a0de0,2a0de4,2a0de8,2a0dec,2a0df0,2a0df4,2a0df8,2a0dfc,2a0e00,2a0e04,2a0e08,2a0e0c,2a0e10,2a0e14,2a0e18,2a0e1c,2a0e20,2a0e24,2a0e28,2a0e2c,2a0e30,2a0e34,2a0e38,2a0e3c,2a0e40,2a0e44,2a0e48,2a0e4c,2a0e50,2a0e54,2a0e58,2a0e5c,2a0e60,2a0e64,2a0e68,2a0e6c,2a0e70,2a0e74,2a0e78,2a0e7c,2a0e80,2a0e84,2a0e88,2a0e8c,2a0e90,2a0e94,2a0e98,2a0e9c,2a0ea0,2a0ea4,2a0ea8,2a0eac,2a0eb0,2a0eb4,2a0eb8,2a0ebc,2a0ec0,2a0ec4,2a0ec8,2a0ecc,2a0ed0,2a0ed4,2a0ed8,2a0edc,2a0ee0,2a0ee4,2a0ee8,2a0eec,2a0ef0,2a0ef4,2a0ef8,2a0efc,2a0f00,2a0f04,2a0f08,2a0f0c,2a0f10,2a0f14,2a0f18,2a0f1c,2a0f20,2a0f24,2a0f28,2a0f2c,2a0f30,2a0f34,2a0f38,2a0f3c,2a0f40,2a0f44,2a0f48,2a0f4c,2a0f50,2a0f54,2a0f58,2a0f5c,2a0f60,2a0f64,2a0f68,2a0f6c,2a0f70,2a0f74,2a0f78,2a0f7c,2a0f80,2a0f84,2a0f88,2a0f8c,2a0f90,2a0f94,2a0f98,2a0f9c,2a0fa8,2a0fac,2a0fb0,2a0fb4,2a0fb8,2a0fbc,2a0fc0,2a0fc4,2a0fc8,2a0fcc,2a0fd0,2a0fd4,2a0fd8,2a0fdc,2a0fe0,2a0fe4,2a0fe8,2a0fec,2a0ff0,2a0ff4,2a0ff8,2a0ffc,2a1000,2a1004,2a1008,2a100c,2a1010,2a1014,2a1018,2a101c,2a1020,2a1024,2a1028,2a102c,2a1030,2a1034,2a1038,2a103c,2a1040,2a1044,2a1048,2a104c,2a1050,2a1054,2a1058,2a105c,2a1060,2a1064,2a1068,2a106c,2a1070,2a1074,2a1078,2a107c,2a1080,2a1084,2a1088,2a108c,2a1090,2a1094,2a1098,2a109c,2a10a0,2a10a4,2a10a8,2a10ac,2a10b0,2a10b4,2a10b8,2a10bc,2a10c0,2a10c4,2a10c8,2a10cc,2a10d0,2a10d4,2a10d8,2a10dc,2a10e0,2a10e4,2a10e8,2a10ec,2a10f0,2a10f4,2a10f8,2a10fc,2a1100,2a1104,2a1108,2a110c,2a1110,2a1114,2a1118,2a111c,2a1120,2a1124,2a1128,2a112c,2a11b0,2a11b4,2a11b8,2a11bc,2a11c0,2a11c4,2a11c8,2a11cc,2a11d0,2a11d4,2a11d8,2a11dc,2a11e0,2a11e4,2a11e8,2a11ec,2a11f0,2a11f4,2a11f8,2a11fc,2a1200,2a1204,2a1208,2a120c,2a1210,2a1214,2a1218,2a121c,2a1220,2a1224,2a1228,2a122c,2a1230,2a1234,2a1238,2a123c,2a1240,2a1244,2a1248,2a124c,2a1250,2a1254,2a1258,2a125c,2a1260,2a1264,2a1268,2a126c,2a1270,2a1274,2a1278,2a127c,2a1280,2a1284,2a1288,2a128c,2a1290,2a1294,2a1298,2a129c,2a12a0,2a12a4,2a12a8,2a12ac,2a12b0,2a12b4,2a12b8,2a12bc,2a12c0,2a12c4,2a12c8,2a12cc,2a12d0,2a12d4,2a12d8,2a12dc,2a12e0,2a12e4,2a12e8,2a12ec,2a12f0,2a12f4,2a12f8,2a12fc,2a1300,2a1304,2a1308,2a130c,2a1310,2a1314,2a1318,2a131c,2a1320,2a1324,2a1328,2a132c,2a1330,2a1334,2a1338,2a133c,2a1340,2a1344,2a1348,2a134c,2a1350,2a1354,2a1358,2a135c,2a1360,2a1364,2a1368,2a136c,2a1370,2a1374,2a1378,2a137c,2a1380,2a1384,2a1388,2a138c,2a1390,2a1394,2a1398,2a139c,2a13a0,2a13a4,2a13a8,2a13ac,2a13b0,2a13b4,2a13b8,2a13bc,2a13c0,2a13c4,2a13c8,2a13cc,2a13d0,2a13d4,2a13d8,2a13dc,2a13e0,2a13e4,2a13e8,2a13ec,2a13f0,2a13f4,2a13f8,2a13fc,2a1400,2a1404,2a1408,2a140c,2a1410,2a1414,2a1418,2a141c,2a1420,2a1424,2a1428,2a142c,2a1430,2a1434,2a1438,2a143c,2a1440,2a1444,2a1448,2a144c,2a1450,2a1454,2a1458,2a145c,2a1460,2a1464,2a1468,2a146c,2a1470,2a1474,2a1478,2a147c,2a1480,2a1484,2a1488,2a148c,2a1490,2a1494,2a1498,2a149c,2a14a0,2a14a4,2a14a8,2a14ac,2a14b0,2a14b4,2a14b8,2a14bc,2a14c0,2a14c4,2a14c8,2a14cc,2a14d0,2a14d4,2a14d8,2a14dc,2a14e0,2a14e4,2a14e8,2a14ec,2a14f0,2a14f4,2a14f8,2a14fc,2a1500,2a1504,2a1508,2a150c,2a1510,2a1514,2a1518,2a151c,2a1520,2a1524,2a1528,2a152c,2a1530,2a1534,2a1538,2a153c,2a1540,2a1544,2a1548,2a154c,2a1550,2a1554,2a1558,2a155c,2a1560,2a1564,2a1568,2a156c,2a1570,2a1574,2a1578,2a157c,2a1580,2a1584,2a1588,2a158c,2a1590,2a1594,2a1598,2a159c,2a15a0,2a15a4,2a15a8,2a15ac,2a15b0,2a15b4,2a15b8,2a15bc,2a15c0,2a15c4,2a15c8,2a15cc,2a15d0,2a15d4,2a15d8,2a15dc,2a15e0,2a15e4,2a15e8,2a15ec,2a15f0,2a15f4,2a15f8,2a15fc,2a1600,2a1604,2a1608,2a160c,2a1610,2a1614,2a1618,2a161c,2a1620,2a1624,2a1628,2a162c,2a1630,2a1634,2a1638,2a163c,2a1640,2a1644,2a1648,2a164c,2a1650,2a1654,2a1658,2a165c,2a1660,2a1664,2a1668,2a166c,2a1670,2a1674,2a1678,2a167c,2a1680,2a1684,2a1688,2a168c,2a1690,2a1694,2a1698,2a169c,2a16a0,2a16a4,2a16a8,2a16ac,2a16b0,2a16b4,2a16b8,2a16bc,2a16c0,2a16c4,2a16c8,2a16cc,2a16d0,2a16d4,2a16d8,2a16dc,2a16e0,2a16e4,2a16e8,2a16ec,2a16f0,2a16f4,2a16f8,2a16fc,2a1700,2a1704,2a1708,2a170c,2a1710,2a1714,2a1718,2a171c,2a1720,2a1724,2a1728,2a172c,2a1730,2a1734,2a1738,2a173c,2a1740,2a1744,2a1748,2a174c,2a1750,2a1754,2a1758,2a175c,2a1760,2a1764,2a1768,2a176c,2a1770,2a1774,2a1778,2a177c,2a1780,2a1784,2a1788,2a178c,2a1790,2a1794,2a1798,2a179c,2a17a0,2a17a4,2a17a8,2a17ac,2a17b0,2a17b4,2a17b8,2a17bc,2a17c0,2a17c4,2a17c8,2a17cc,2a17d0,2a17d4,2a17d8,2a17dc,2a17e0,2a17e4,2a17e8,2a17ec,2a17f0,2a17f4,2a17f8,2a17fc,2a1800,2a1804,2a1808,2a180c,2a1810,2a1814,2a1818,2a181c,2a1820,2a1824,2a1828,2a182c,2a1830,2a1834,2a1838,2a183c,2a1840,2a1844,2a1848,2a184c,2a1850,2a1854,2a1858,2a185c,2a1860,2a1864,2a1868,2a186c,2a1870,2a1874,2a1878,2a187c,2a1880,2a1884,2a1888,2a188c,2a1890,2a1894,2a1898,2a189c,2a18a0,2a18a4,2a18a8,2a18ac,2a18b0,2a18b4,2a18b8,2a18bc,2a18c0,2a18c4,2a18c8,2a18cc,2a18d0,2a18d4,2a18d8,2a18dc,2a18e0,2a18e4,2a18e8,2a18ec,2a18f0,2a18f4,2a18f8,2a18fc,2a1900,2a1904,2a1908,2a190c,2a1910,2a1914,2a1918,2a191c,2a1920,2a1924,2a1928,2a192c,2a1930,2a1934,2a1938,2a193c,2a1940,2a1944,2a1948,2a194c,2a1950,2a1954,2a1958,2a195c,2a1960,2a1964,2a1968,2a196c,2a1970,2a1974,2a1978,2a197c,2a1980,2a1984,2a1988,2a198c,2a1990,2a1994,2a1998,2a199c,2a19a0,2a19a4,2a19a8,2a19ac,2a19b0,2a19b4,2a19b8,2a19bc,2a19c0,2a19c4,2a19c8,2a19cc,2a19d0,2a19d4,2a19d8,2a19dc,2a19e0,2a19e4,2a19e8,2a19ec,2a19f0,2a19f4,2a19f8,2a19fc,2a1a00,2a1a04,2a1a08,2a1a0c,2a1a10,2a1a14,2a1a18,2a1a1c,2a1a20,2a1a24,2a1a28,2a1a2c,2a1a30,2a1a34,2a1a38,2a1a3c,2a1a40,2a1a44,2a1a48,2a1a4c,2a1a50,2a1a54,2a1a58,2a1a5c,2a1a60,2a1a64,2a1a68,2a1a6c,2a1a70,2a1a74,2a1a78,2a1a7c,2a1a80,2a1a84,2a1a88,2a1a8c,2a1a90,2a1a94,2a1a98,2a1a9c,2a1aa0,2a1aa4,2a1aa8,2a1aac,2a1ab0,2a1ab4,2a1ab8,2a1abc,2a1ac0,2a1ac4,2a1ac8,2a1acc,2a1ad0,2a1ad4,2a1ad8,2a1adc,2a1ae0,2a1ae4,2a1ae8,2a1aec,2a1af0,2a1af4,2a1af8,2a1afc,2a1b00,2a1b04,2a1b08,2a1b0c,2a1b10,2a1b14,2a1b18,2a1b1c,2a1b20,2a1b24,2a1b28,2a1b2c,2a1b30,2a1b34,2a1b38,2a1b3c,2a1b40,2a1b44,2a1b48,2a1b4c,2a1b50,2a1b54,2a1b58,2a1b5c,2a1b60,2a1b64,2a1b68,2a1b6c,2a1b70,2a1b74,2a1b78,2a1b7c,2a1b80,2a1b84,2a1b88,2a1b8c,2a1b90,2a1b94,2a1b98,2a1b9c,2a1ba0,2a1ba4,2a1ba8,2a1bac,2a1bb0,2a1bb4,2a1bb8,2a1bbc,2a1bc0,2a1bc4,2a1bc8,2a1bcc,2a1bd0,2a1bd4,2a1bd8,2a1bdc,2a1be0,2a1be4,2a1be8,2a1bec,2a1bf0,2a1bf4,2a1bf8,2a1bfc,2a1c00,2a1c04,2a1c08,2a1c0c,2a1c10,2a1c14,2a1c18,2a1c1c,2a1c20,2a1c24,2a1c28,2a1c2c,2a1c30,2a1c34,2a1c38,2a1c3c,2a1c40,2a1c44,2a1c48,2a1c4c,2a1c50,2a1c54,2a1c58,2a1c5c,2a1c60,2a1c64,2a1c68,2a1c6c,2a1c70,2a1c74,2a1c78,2a1c7c,2a1c80,2a1c84,2a1c88,2a1c8c,2a1c90,2a1c94,2a1c98,2a1c9c,2a1ca0,2a1ca4,2a1ca8,2a1cac,2a1cb0,2a1cb4,2a1cb8,2a1cbc,2a1cc0,2a1cc4,2a1cc8,2a1ccc,2a1cd0,2a1cd4,2a1cd8,2a1cdc,2a1ce0,2a1ce4,2a1ce8,2a1cec,2a1cf0,2a1cf4,2a1cf8,2a1cfc,2a1d00,2a1d04,2a1d08,2a1d0c,2a1d10,2a1d14,2a1d18,2a1d1c,2a1d20,2a1d24,2a1d28,2a1d2c,2a1d30,2a1d34,2a1d38,2a1d3c,2a1d40,2a1d44,2a1d48,2a1d4c,2a1d50,2a1d54,2a1d58,2a1d5c,2a1d60,2a1d64,2a1d68,2a1d6c,2a1d70,2a1d74,2a1d78,2a1d7c,2a1d80,2a1d84,2a1d88,2a1d8c,2a1d90,2a1d94,2a1d98,2a1d9c,2a1da0,2a1da4,2a1da8,2a1dac,2a1db0,2a1db4,2a1db8,2a1dbc,2a1dc0,2a1dc4,2a1dc8,2a1dcc,2a1dd0,2a1dd4,2a1dd8,2a1ddc,2a1de0,2a1de4,2a1de8,2a1dec,2a1df0,2a1df4,2a1df8,2a1dfc,2a1e00,2a1e04,2a1e08,2a1e0c,2a1e10,2a1e14,2a1e18,2a1e1c,2a1e20,2a1e24,2a1e28,2a1e2c,2a1e30,2a1e34,2a1e38,2a1e3c,2a1e40,2a1e44,2a1e48,2a1e4c,2a1e50,2a1e54,2a1e58,2a1e5c,2a1e60,2a1e64,2a1e68,2a1e6c,2a1e70,2a1e74,2a1e78,2a1e7c,2a1e80,2a1e84,2a1e88,2a1e8c,2a1e90,2a1e94,2a1e98,2a1e9c,2a1ea0,2a1ea4,2a1ea8,2a1eac,2a1eb0,2a1eb4,2a1eb8,2a1ebc,2a1ec0,2a1ec4,2a1ec8,2a1ecc,2a1ed0,2a1ed4,2a1ed8,2a1edc,2a1ee0,2a1ee4,2a1ee8,2a1eec,2a1ef0,2a1ef4,2a1ef8,2a1efc,2a1f00,2a1f04,2a1f08,2a1f0c,2a1f10,2a1f14,2a1f18,2a1f1c,2a1f20,2a1f24,2a1f28,2a1f2c,2a1f30,2a1f34,2a1f38	{color3}キク{color0}{n}「まず、事故現場周辺の渋滞に関して{n}　説明しておこう。{page}　事故現場周辺が{n}　ひどい交通渋滞になってるのは{n}　2つ理由がある。{n}{end}	First, let me explain the traffic jam around the accident site. || There are two reasons it's so bad.
+m21_0002	MESS.MPD	2a1fce	mess	742	2a0008	　1つは、本日は自然環境問題と{n}　新都市構想に関するシンポジウムが{n}　行われる為、交通量が増えた事だ。{page}　海外からの視察や、現地住民など{n}　多くの人が参加した為{n}　予想されていた倍以上の人が{n}　集まってしまった。{end}	One: today there's a symposium on environmental issues and the New City plan, so there's more traffic. || Observers from overseas, local residents... So many people took part that the crowd is over twice what was expected.
+m21_0003	MESS.MPD	2a20a4	mess	742	2a000c	　もう1つは、新都市の交通整備が{n}　まだ十分に行われていない{n}　と言う点が　あげられる。{page}　南北に伸びている高速道と{n}　狭い一般道が数カ所。{n}　その上、電車は通ってない。{n}{end}	Two: the New City's road network still isn't properly developed. || There's an expressway running north to south, and a few narrow local roads. On top of that, there are no trains.
+m21_0004	MESS.MPD	2a2152	mess	742	2a0010	　まぁ、こんな所だな。{n}{end}	Well, that's about it.
+m21_0005	MESS.MPD	2a216c	mess	742	2a0014	{color3}リュウ{color0}{n}「それにしても、やっかいだな。{n}　一号機は　ともかくとして{n}　簡単に近付けないぜ。{end}	Still, this is a tricky one. Unit 1's one thing, but the rest of us can't get close easily.
+m21_0006	MESS.MPD	2a21cc	mess	742	2a0018	{color3}タカ{color0}{n}「どうしたもんですかな？{n}　空輸できる一号機はともかく{n}　俺たちは到着に時間が掛かります。{end}	What's to be done, I wonder? Unit 1 can go by air, but the rest of us will take time to arrive.
+m21_0154	MESS.MPD	2a2232	mess	742	2a0268	{color3}キク{color0}{n}「だから困っているんだろう？{n}　俺たちの腕の見せ所だな。{n}{end}	That's why it's a problem. This is where we show what we can do.
+m21_0007	MESS.MPD	2a2278	mess	742	2a001c	{color3}ハルカ{color0}{n}「何だか緊張します。{n}　うまくやれるかしら？{n}{end}	I'm a little nervous. I wonder if I can do this right.
+m21_0008	MESS.MPD	2a22b4	mess	742	2a0020	{color3}キク{color0}{n}「だいじょうぶだ。{n}　訓練の中で学んだ事を{n}　発揮すれば　いいんだからな。{end}	You'll be fine. Just use what you learned in training.
+m21_0009	MESS.MPD	2a230a	mess	742	2a0024	{color3}ハルカ{color0}{n}「はい、頑張ります。{n}{end}	Yes, sir. I'll do my best.
+m21_0010	MESS.MPD	2a232e	mess	742	2a0028	{color3}ミキ{color0}{n}「エヘヘ、なんだか緊張するなぁ。{n}　ガンバんなきゃ！{n}{end}	Eheheh, I'm kinda nervous. Gotta give it my all!
+m21_0011	MESS.MPD	2a2370	mess	742	2a002c	{color3}キク{color0}{n}「その意気だ。{n}　訓練で学んだ事を思い出しながら{n}　精一杯やってくれ。{end}	That's the spirit. Remember what you learned in training, and do everything you can.
+m21_0012	MESS.MPD	2a23c2	mess	742	2a0030	{color3}ジーナ{color0}{n}「最初の仕事ですから{n}　私たちの力で成功させなくては{n}　なりませんネ。{end}	It is our first job, so we must make it a success with our own strength, yes?
+m21_0013	MESS.MPD	2a2416	mess	742	2a0034	{color3}キク{color0}{n}「確かにそうだが{n}　あんまり気負うもんじゃない。{page}　訓練で学んだ事を最大限に生かせる{n}　ようにな。{n}{end}	True, but don't put too much pressure on yourself. || Just make the most of what you learned in training.
+m21_0014	MESS.MPD	2a2486	mess	742	2a0038	{color3}ジーナ{color0}{n}「はい、わかりました。{n}{end}	Yes, I understand.
+m21_0155	MESS.MPD	2a24ac	mess	742	2a026c	{color3}アオイ{color0}{n}「何としてでも成功させなくては{n}　いけませんね。{n}　急がなくては……{end}	We must make this succeed, whatever it takes. We have to hurry...
+m21_0156	MESS.MPD	2a24fe	mess	742	2a0270	{color3}キク{color0}{n}「焦りは禁物だぞ{n}　今できる最善の手を尽くせば{n}　いいんだ。{end}	Don't rush it. Just do the best you can do right now.
+m21_0157	MESS.MPD	2a2546	mess	742	2a0274	{color3}アオイ{color0}{n}「は、はい。{n}{end}	Y-yes, sir.
+m21_0015	MESS.MPD	2a2562	mess	742	2a003c	{color3}チカ{color0}{n}「チカちゃんからの{n}　新情報ですぅ。{n}{end}	Here's some new infooo from Chika-chan!
+m21_0176	MESS.MPD	2a2594	mess	742	2a02c0	　運転手は事故のショックで{n}　気を失ってます。{n}　もし、目が覚めたらパニックを{n}　起こすかも知れないです。{end}	The driver's passed out from the shock of the accident. If he wakes up, he might panic.
+m21_0016	MESS.MPD	2a2600	mess	742	2a0040	{color3}ハシ{color0}{n}「それは　ともかくとして{n}　マスコミのヘリが、その辺を{n}　飛び回っている。{page}　ただでさえ微妙なバランスだ{n}　ヘリの風圧が与える影響も{n}　考慮して欲しいものだ。{n}{end}	That aside, a news helicopter is flying around the area. || The balance is delicate enough as it is. I'd like them to consider what the downwash could do to it.
+m21_0017	MESS.MPD	2a26ac	mess	742	2a0044	{color3}キク{color0}{n}「そうだな。{n}　ハシの方で注意を呼びかけて{n}　見てくれ。{end}	Right. Hashi, try giving them a warning from your end.
+m21_0018	MESS.MPD	2a26f0	mess	742	2a0048	{color3}ハルカ{color0}{n}「ヘリがあるのに近付けないなんて{n}　皮肉ですね。{n}　何とかしてあげたい……{end}	We have a helicopter, and yet we can't get close. It's ironic, isn't it? I wish I could do something for him...
+m21_0019	MESS.MPD	2a2748	mess	742	2a004c	{color3}ミキ{color0}{n}「ヘリがあるのに近付けないなんて{n}　うざったいなぁ。{n}　スパッと問題解決できないの？{end}	We've got a helicopter and we can't even get close? What a pain! Can't we just fix this in one go?
+m21_0020	MESS.MPD	2a27a8	mess	742	2a0050	{color3}ジーナ{color0}{n}「ヘリしか現場に行く事ができない{n}　のに、近付けないなんて……{n}{end}	Only a helicopter can reach the scene, and yet it cannot go near...
+m21_0177	MESS.MPD	2a27f6	mess	742	2a02c4	{color3}キク{color0}{n}「我々には、現在の状況の中で{n}　できうる最善の方法を尽くす{n}　しかない。頑張ろう。{end}	All we can do is take the best course open to us in the present situation. Let's do our best.
+m21_0021	MESS.MPD	2a2854	mess	742	2a0054	{color3}リュウ{color0}{n}「難しく考えなくても{n}　できる事の中から一番良い方法を{n}　選べばいいのさ。{end}	Don't overthink it. Just pick the best option out of what we can do.
+m21_0022	MESS.MPD	2a28ac	mess	742	2a0058	{color3}タカ{color0}{n}「今できる最善の方法を行うのが{n}　我々にできる唯一の事です。{n}　がんばりましょう。{end}	Doing the best we can at this moment is the one thing open to us. Let's give it our all!
+m21_0158	MESS.MPD	2a290a	mess	742	2a0278	{color3}アオイ{color0}{n}「何にせよ、我々にできる最善を{n}　尽くしましょう。{n}{end}	In any case, let us do the best that we can.
+m21_0023	MESS.MPD	2a294c	mess	742	2a005c	{color3}チカ{color0}{n}「チカちゃんの渋滞情報で～す。{page}　登りも下りも、結構な渋滞です。{n}　整備された道が1本しかないん{n}　だから仕方ないんだけどね。{n}　でも、登りはまだマシだよん。{end}	It's Chika-chan's traffic reporrrt! || It's pretty jammed both inbound and outbound. There's only one proper road, so whaddaya gonna do? But inbound's not quite as baaad!
+m21_0024	MESS.MPD	2a29f6	mess	742	2a0060	{color3}キク{color0}{n}「なら、まだこちらの有利には{n}　動いてくれてるって事か{n}{end}	So things are still moving in our favor, then.
+m21_0025	MESS.MPD	2a2a3a	mess	742	2a0064	{color3}リュウ{color0}{n}「まぁ、まだツキには見放されて{n}　ないって事だな。{n}{end}	Heh, guess our luck hasn't run out on us yet.
+m21_0026	MESS.MPD	2a2a7c	mess	742	2a0068	{color3}タカ{color0}{n}「これからが大変ですな。{n}{end}	The hard part starts now, I dare say.
+m21_0159	MESS.MPD	2a2aa2	mess	742	2a027c	{color3}アオイ{color0}{n}「まだまだ{n}　これからが大変ですね。{n}{end}	The truly difficult part is still ahead of us.
+m21_0027	MESS.MPD	2a2ad6	mess	742	2a006c	{color3}キク{color0}{n}「第1部隊、現場付近まで到着{n}{end}	Squad 1, arrived near the scene.
+m21_0028	MESS.MPD	2a2b00	mess	742	2a0070	　ファミレスの駐車場に向かうぞ。{n}　念の為に許可は　とっておいた{n}　からな。{n}{end}	Heading for the family restaurant's parking lot. I got permission, just in case.
+m21_0029	MESS.MPD	2a2b50	mess	742	2a0074	{color3}リュウ{color0}{n}「第1部隊、現場まできたぞ。{n}　ヘリでは接近できないが{n}　どうするんだ？{end}	Squad 1, we're at the scene. Can't get close by helicopter. What do we do?
+m21_0030	MESS.MPD	2a2ba6	mess	742	2a0078	{color3}タカ{color0}{n}「第1部隊、現場近くに到着。{n}　ヘリでは接近できないですが{n}　いったいどうするんですか？{end}	Squad 1, arrived near the scene. We can't approach by helicopter, sir. What are we to do?
+m21_0031	MESS.MPD	2a2c0a	mess	742	2a007c	{color3}ハルカ{color0}{n}「第1部隊、現場近くまで{n}　きました。{n}　どうしましょう？{end}	Squad 1, we've come close to the scene. What should we do?
+m21_0032	MESS.MPD	2a2c52	mess	742	2a0080	{color3}ミキ{color0}{n}「第1部隊、現場近くに到着です。{n}　ヘリでは近付けないし{n}　どうしたらいいの？{end}	Squad 1, we're near the scene! We can't get close by helicopter, so what do we do?
+m21_0033	MESS.MPD	2a2cac	mess	742	2a0084	{color3}ジーナ{color0}{n}「第1部隊、現場近くに到着です。{n}　これ以上は接近できません。{n}　どうしたらいいでしょう？{end}	Squad 1, we have arrived near the scene. We cannot go any closer. What should we do?
+m21_0160	MESS.MPD	2a2d14	mess	742	2a0280	{color3}アオイ{color0}{n}「第1部隊、現場近くに到着です。{n}　これ以上現場に接近できません。{n}　指示をお願いします。{end}	Squad 1, arrived near the scene. We cannot approach any closer. Requesting instructions.
+m21_0034	MESS.MPD	2a2d7c	mess	742	2a0088	{color3}キク{color0}{n}「ファミレスの駐車場が見えてると{n}　思うが、そこに向かってくれ。{page}　許可は取ってある{n}　緊急時だからな。{n}{end}	You should see a family restaurant's parking lot. Head for that. || I've got permission. This is an emergency.
+m21_0035	MESS.MPD	2a2df2	mess	742	2a008c	{color3}リュウ{color0}{n}「了解。{n}{end}	Roger.
+m21_0036	MESS.MPD	2a2e0a	mess	742	2a0090	{color3}タカ{color0}{n}「了解です！{n}{end}	Roger, sir!
+m21_0037	MESS.MPD	2a2e24	mess	742	2a0094	{color3}ハルカ{color0}{n}「わかりました！{n}{end}	I understand!
+m21_0038	MESS.MPD	2a2e44	mess	742	2a0098	{color3}ミキ{color0}{n}「リョ～カイです！{n}{end}	Rogerrr!
+m21_0039	MESS.MPD	2a2e64	mess	742	2a009c	{color3}ジーナ{color0}{n}「はい！　了解しました。{n}{end}	Yes! Roger that.
+m21_0161	MESS.MPD	2a2e8c	mess	742	2a0284	{color3}アオイ{color0}{n}「了解。{n}{end}	Understood.
+m21_0040	MESS.MPD	2a2ea4	mess	742	2a00a0	{color3}キク{color0}{n}「第1部隊は下から事故現場に{n}　接近し、{color3}一号機で事故車を{n}　支える。{color0}{end}	Squad 1 approaches the accident site from below and {color3}supports the truck with Unit 1.{color0}
+m21_0041	MESS.MPD	2a2ef8	mess	742	2a00a4	{color3}キク{color0}{n}「俺は、とにかく事故現場周辺の{n}　避難勧告にあたる。{n}{end}	I'll handle evacuation warnings around the accident site.
+m21_0042	MESS.MPD	2a2f3a	mess	742	2a00a8	{color3}キク{color0}{n}「第1部隊は、{color3}一号機を使って{n}　事故車を下から支えてくれ{color0}{n}　時間稼ぎになる。{end}	Squad 1, {color3}use Unit 1 to support the truck from below{color0}. It'll buy us time.
+m21_0043	MESS.MPD	2a2f96	mess	742	2a00ac	{color3}キク{color0}{n}「第1部隊は、事故現場付近で{n}　避難勧告を行ってくれ。{n}{end}	Squad 1, give evacuation warnings around the accident site.
+m21_0044	MESS.MPD	2a2fda	mess	742	2a00b0	{color3}リュウ{color0}{n}「了解だ。{n}{end}	You got it.
+m21_0045	MESS.MPD	2a2ff4	mess	742	2a00b4	{color3}タカ{color0}{n}「了解です。{n}{end}	Roger, sir.
+m21_0046	MESS.MPD	2a300e	mess	742	2a00b8	{color3}ハルカ{color0}{n}「了解しました。{n}{end}	Yes, sir. Understood.
+m21_0047	MESS.MPD	2a302e	mess	742	2a00bc	{color3}ミキ{color0}{n}「はい！　了解です。{n}{end}	Yes, sir! You bet!
+m21_0048	MESS.MPD	2a3050	mess	742	2a00c0	{color3}ジーナ{color0}{n}「了解です。{n}{end}	Roger.
+m21_0162	MESS.MPD	2a306c	mess	742	2a0288	{color3}アオイ{color0}{n}「了解。{n}{end}	Understood.
+m21_0049	MESS.MPD	2a3084	mess	742	2a00c4	{color3}レポーター{color0}{n}「あれは一体なんでしょうか⁉{n}　大型のロボットです！{page}　この度の事故にGEOが出動した{n}　という情報が入っていましたが{n}　このロボがそうなのでしょうか⁉{n}{end}	What on earth could that be!? It's a giant robot! || We had word that G.E.O. was deployed to this accident. Could this be their robot!?
+m21_0050	MESS.MPD	2a3130	mess	742	2a00c8	{color3}モトコ{color0}{n}「さすがに、マスコミの注目度は{n}　高いわね！{n}　がんばってよ！{end}	The media really are paying attention! Do your best out there!
+m21_0051	MESS.MPD	2a317c	mess	742	2a00cc	{color3}キク{color0}{n}「……なんだか調子が狂うな。{n}{end}	...This is throwing me off.
+m21_0052	MESS.MPD	2a31a6	mess	742	2a00d0	{color3}リュウ{color0}{n}「ちょっと恥ずかしいがなぁ。{n}{end}	Kinda embarrassing, though.
+m21_0053	MESS.MPD	2a31d2	mess	742	2a00d4	{color3}タカ{color0}{n}「なんだか、面白くなって{n}　きましたねぇ。{n}{end}	Well now, this is getting interesting.
+m21_0054	MESS.MPD	2a320a	mess	742	2a00d8	{color3}ハルカ{color0}{n}「何だか私、恥ずかしいです……{n}{end}	I feel a little embarrassed...
+m21_0055	MESS.MPD	2a3238	mess	742	2a00dc	{color3}ミキ{color0}{n}「ねぇねぇ？{n}　TV写ってる？{n}{end}	Hey, hey! Am I on TV?
+m21_0056	MESS.MPD	2a3264	mess	742	2a00e0	{color3}ジーナ{color0}{n}「ひょっとしてTVに出て{n}　るんですか？{n}{end}	Could it be that we are on TV?
+m21_0163	MESS.MPD	2a329c	mess	742	2a028c	{color3}アオイ{color0}{n}「こんな時に{n}　まったく非常識ですね。{n}{end}	At a time like this? How utterly thoughtless.
+m21_0057	MESS.MPD	2a32d2	mess	742	2a00e4	{color3}モトコ{color0}{n}「マスコミは　ともかくとして{n}　救助の方を成功させてね。{n}　そっちが大切なんだから。{end}	Never mind the media. Just make this rescue a success. That's what matters.
+m21_0058	MESS.MPD	2a3334	mess	742	2a00e8	{color3}キク{color0}{n}「了解です。{n}{end}	Understood.
+m21_0059	MESS.MPD	2a334e	mess	742	2a00ec	{color3}キク{color0}{n}「現場への到着が遅れているな。{n}　急いで向かおう。{n}{end}	I'm running late getting to the scene. I'd better hurry.
+m21_0060	MESS.MPD	2a338e	mess	742	2a00f0	{color3}キク{color0}{n}「到着が遅れているぞ！{n}　急いで事故現場まで行くんだ！{n}{end}	You're running late! Hurry and get to the accident site!
+m21_0061	MESS.MPD	2a33d2	mess	742	2a00f4	{color3}リュウ{color0}{n}「民間の車両が多いんだ。{n}　もうすぐ到着する{n}{end}	There's a lot of civilian cars. We'll be there soon.
+m21_0062	MESS.MPD	2a340e	mess	742	2a00f8	{color3}タカ{color0}{n}「道には車が　たくさんあって……{n}　もう到着します。{n}{end}	The road is simply full of cars... We'll be there any moment.
+m21_0063	MESS.MPD	2a3450	mess	742	2a00fc	{color3}ハルカ{color0}{n}「道には　たくさん車がいるので{n}　大変なんです。{n}　でも、もうすぐ到着します。{end}	There are so many cars on the road, it's hard going. But we'll be there soon.
+m21_0064	MESS.MPD	2a34ac	mess	742	2a0100	{color3}ミキ{color0}{n}「そんな事　言ったって車たくさん{n}　あるんだよ。{n}　もう少し待ってよ。{end}	Easy for you to say! There are tons of cars here! Just wait a little longer!
+m21_0065	MESS.MPD	2a34fe	mess	742	2a0104	{color3}ジーナ{color0}{n}「スイマセン。道が混んでいる{n}　ものですから……{n}　もうすぐ到着します。{end}	I am sorry. The road is crowded... We will arrive soon.
+m21_0164	MESS.MPD	2a3554	mess	742	2a0290	{color3}アオイ{color0}{n}「すみません。{n}　道が立て込んでいて……{n}{end}	I apologize. The road is congested...
+m21_0066	MESS.MPD	2a358c	mess	742	2a0108	わ～っ！！{n}{end}	Waaaaah!!
+m21_0067	MESS.MPD	2a359a	mess	742	2a010c	{color3}キク{color0}{n}「……普通は逃げるよな。{n}{end}	...Anyone would run, I suppose.
+m21_0068	MESS.MPD	2a35c0	mess	742	2a0110	{color3}リュウ{color0}{n}「まぁ、こんなのが近付いてくりゃ{n}　当然、逃げるよな{n}{end}	Well, yeah. Something like this comes at you, you run.
+m21_0069	MESS.MPD	2a3604	mess	742	2a0114	{color3}タカ{color0}{n}「こんなのが来たら、俺でも{n}　逃げるな……{n}{end}	If this thing came my way, even I'd run...
+m21_0070	MESS.MPD	2a363c	mess	742	2a0118	{color3}ハルカ{color0}{n}「やっぱり、怖いんでしょうね。{n}　私もそうですけど……{n}{end}	They must be scared, after all. I would be, too...
+m21_0071	MESS.MPD	2a3682	mess	742	2a011c	{color3}ミキ{color0}{n}「別に、取って食ったり{n}　しないのになぁ……{n}　普通は驚くか？　やっぱり。{end}	It's not like we're gonna eat 'em... I guess people would freak out, though, huh?
+m21_0072	MESS.MPD	2a36d8	mess	742	2a0120	{color3}ジーナ{color0}{n}「……逃げてしまいました。{n}　変ですネ？{n}{end}	...They ran away. That is strange, no?
+m21_0165	MESS.MPD	2a3710	mess	742	2a0294	{color3}アオイ{color0}{n}「……もしもの事がありますから{n}　避けていってくれて助かります。{n}{end}	...In case something should happen, it helps that they are keeping clear of us.
+m21_0073	MESS.MPD	2a3760	mess	742	2a0124	{color3}キク{color0}{n}「やっちまった……{n}　故意のものだから、精算時に{n}　弁償だな。{end}	Now I've done it... It was deliberate, so it'll come out of our pay at settlement time.
+m21_0074	MESS.MPD	2a37aa	mess	742	2a0128	{color3}リュウ{color0}{n}「やったか⁉{n}　人が乗ってないとはいえ{n}　弁償だな、これは……{end}	Did I hit it!? Nobody was in it, but we'll be paying for this one...
+m21_0075	MESS.MPD	2a37f6	mess	742	2a012c	{color3}タカ{color0}{n}「あっ！　やっちゃいました……{n}{end}	Ah! Now I've gone and done it...
+m21_0076	MESS.MPD	2a3822	mess	742	2a0130	{color3}ハルカ{color0}{n}「あぁ！　踏み潰しちゃいました！{n}　ど、どうしましょう⁉{n}{end}	Oh no! I stepped on it! Wh-what should I do!?
+m21_0077	MESS.MPD	2a386a	mess	742	2a0134	{color3}ミキ{color0}{n}「あっちゃあ……{n}　車、壊しちゃった。{n}{end}	Uh-oh... I broke a car.
+m21_0078	MESS.MPD	2a389e	mess	742	2a0138	{color3}ジーナ{color0}{n}「あっ！{n}　どうしましょう。{n}　弁償ですよネ。やっぱり……{end}	Ah! What do I do? We must pay for it, yes? I thought so...
+m21_0166	MESS.MPD	2a38e6	mess	742	2a0298	{color3}アオイ{color0}{n}「あっ⁉{n}　……申し訳ありません。{n}{end}	Ah!? ...I am terribly sorry.
+m21_0178	MESS.MPD	2a3918	mess	742	2a02c8	{color3}キク{color0}{n}「よし、下から支えるぞ。{n}{end}	All right, supporting it from below.
+m21_0179	MESS.MPD	2a393e	mess	742	2a02cc	{color3}リュウ{color0}{n}「こいつを下から支えりゃ{n}　大丈夫だな。{n}{end}	Hold this thing up from below, and we're good.
+m21_0180	MESS.MPD	2a3976	mess	742	2a02d0	{color3}タカ{color0}{n}「ここでトラックを支えれば……{n}{end}	Now, if I support the truck here...
+m21_0181	MESS.MPD	2a39a2	mess	742	2a02d4	{color3}ハルカ{color0}{n}「トラックを下から支えるの{n}　ですね？{n}{end}	I support the truck from below, right?
+m21_0182	MESS.MPD	2a39d8	mess	742	2a02d8	{color3}ミキ{color0}{n}「よっし！！{n}　事故車を下から支えるわよ！{n}{end}	All right!! I'm gonna hold that truck up from below!
+m21_0183	MESS.MPD	2a3a10	mess	742	2a02dc	{color3}ジーナ{color0}{n}「このトラックを下から{n}　支えれば大丈夫ですね？{n}{end}	If I support this truck from below, it will be all right, yes?
+m21_0184	MESS.MPD	2a3a50	mess	742	2a02e0	{color3}アオイ{color0}{n}「事故車を下から支えます。{n}　これで、しばらくは保ちますね。{n}{end}	Supporting the truck from below. This should hold for a while.
+m21_0079	MESS.MPD	2a3a9c	mess	742	2a013c	{color3}キク{color0}{n}「現場への到着が遅れ気味だな。{n}　こればっかりは、どうしようも{n}　ないんだが。{end}	We're running behind getting to the scene. Not that there's anything to be done about it.
+m21_0080	MESS.MPD	2a3af6	mess	742	2a0140	{color3}リュウ{color0}{n}「さすがに　この渋滞だとキツイ。{n}　間に合うのか？{n}{end}	This jam's a killer. Are we gonna make it?
+m21_0081	MESS.MPD	2a3b38	mess	742	2a0144	{color3}タカ{color0}{n}「なかなか、着きませんな。{n}　間に合うのか心配です。{n}{end}	We're not getting any closer, are we? I do worry whether we'll make it in time.
+m21_0082	MESS.MPD	2a3b7a	mess	742	2a0148	{color3}ハルカ{color0}{n}「急がなきゃいけないのに{n}　前に進めないなんて……{n}　事故現場は大丈夫かしら？{end}	We have to hurry, but we can't move forward... I hope everything's all right at the accident site.
+m21_0083	MESS.MPD	2a3bd6	mess	742	2a014c	{color3}ミキ{color0}{n}「もう！{n}　何とかならないのかしら⁉{n}　この渋滞！{end}	Jeez! Can't somebody do something about this traffic!?
+m21_0084	MESS.MPD	2a3c14	mess	742	2a0150	{color3}ジーナ{color0}{n}「事故現場の人は大丈夫かしら？{n}　こうしている間にも……{n}{end}	I wonder if the person at the accident site is all right. Even as we wait here...
+m21_0167	MESS.MPD	2a3c5c	mess	742	2a029c	{color3}アオイ{color0}{n}「それにしても、なかなか渋滞は{n}　解消されませんね。{n}{end}	Even so, this congestion shows little sign of clearing.
+m21_0085	MESS.MPD	2a3ca0	mess	742	2a0154	{color3}キク{color0}{n}「第2部隊、目標地点に到着した。{n}　これより救助活動に移る。{n}{end}	Squad 2, arrived at the target point. Beginning rescue operations.
+m21_0086	MESS.MPD	2a3cea	mess	742	2a0158	{color3}リュウ{color0}{n}「第2部隊、目標地点に到着した。{n}　救助活動に移る。{n}{end}	Squad 2, we're at the target point. Moving on to the rescue.
+m21_0087	MESS.MPD	2a3d2e	mess	742	2a015c	{color3}タカ{color0}{n}「第2部隊、目標地点に到着です。{n}　これより救助活動に入ります。{n}{end}	Squad 2, arrived at the target point. We shall now begin the rescue, sir.
+m21_0088	MESS.MPD	2a3d7c	mess	742	2a0160	{color3}ハルカ{color0}{n}「第2部隊、到着しました。{n}　あの、どうしたら……{n}{end}	Squad 2, we've arrived. Um, what should we do...?
+m21_0089	MESS.MPD	2a3dbe	mess	742	2a0164	{color3}ミキ{color0}{n}「第2部隊、到着しました。{n}　次はどうしたらいいんですか？{n}　菊内班長。{end}	Squad 2, we're here! What do we do next, Chief Kikuuchi?
+m21_0090	MESS.MPD	2a3e12	mess	742	2a0168	{color3}ジーナ{color0}{n}「第2部隊、到着しました。{n}　さて、どうしたらいいのですカ？{n}{end}	Squad 2, we have arrived. Now, what should we do?
+m21_0168	MESS.MPD	2a3e5e	mess	742	2a02a0	{color3}アオイ{color0}{n}「第2部隊、到着しました。{n}　これより救助活動に入ります。{n}{end}	Squad 2, arrived. Commencing rescue operations.
+m21_0091	MESS.MPD	2a3ea8	mess	742	2a016c	{color3}キク{color0}{n}「まずは、現場周辺で追突事故を{n}　起こしている車両の撤去だ。{page}　{color3}ワイヤーガンを使用して{n}　車両を移動させる。{color0}{n}{end}	First, clear the vehicles that have rear-ended each other around the scene. || {color3}Use the Wire Gun to move the vehicles.{color0}
+m21_0092	MESS.MPD	2a3f26	mess	742	2a0170	{color3}リュウ{color0}{n}「了解だ！{n}{end}	You got it!
+m21_0093	MESS.MPD	2a3f40	mess	742	2a0174	{color3}タカ{color0}{n}「了解です！{n}{end}	Roger, sir!
+m21_0094	MESS.MPD	2a3f5a	mess	742	2a0178	{color3}ハルカ{color0}{n}「はい！　わかりました！{n}　いえ、了解です……{n}{end}	Yes! Okay! I mean, roger...
+m21_0095	MESS.MPD	2a3f98	mess	742	2a017c	{color3}ミキ{color0}{n}「はい、了解！{n}{end}	Yes, sir! Roger!
+m21_0096	MESS.MPD	2a3fb4	mess	742	2a0180	{color3}ジーナ{color0}{n}「了解です。{n}{end}	Roger.
+m21_0169	MESS.MPD	2a3fd0	mess	742	2a02a4	{color3}アオイ{color0}{n}「了解。{n}{end}	Understood.
+m21_0097	MESS.MPD	2a3fe8	mess	742	2a0184	{color3}運転手{color0}{n}「な、なんだ！{n}　どうなってるんだ。{n}{end}	Wh-what the!? What's going on?
+m21_0098	MESS.MPD	2a401c	mess	742	2a0188	{color3}チカ{color0}{n}「運転手の人が{n}　目を覚ましちゃったみたい。{n}{end}	I think the driver's woken up.
+m21_0099	MESS.MPD	2a4056	mess	742	2a018c	{color3}キク{color0}{n}「まずい！！{n}{end}	This is bad!!
+m21_0100	MESS.MPD	2a4070	mess	742	2a0190	{color3}リュウ{color0}{n}「ヤベェ！！{n}{end}	Oh, crap!!
+m21_0101	MESS.MPD	2a408c	mess	742	2a0194	{color3}タカ{color0}{n}「あっ！！！{n}{end}	Ah!!!
+m21_0102	MESS.MPD	2a40a6	mess	742	2a0198	{color3}ハルカ{color0}{n}「キャア！！{n}{end}	Eeek!!
+m21_0103	MESS.MPD	2a40c2	mess	742	2a019c	{color3}ミキ{color0}{n}「落ちる～！！！{n}{end}	It's gonna faaall!!!
+m21_0104	MESS.MPD	2a40e0	mess	742	2a01a0	{color3}ジーナ{color0}{n}「キャア！！{n}{end}	Aaah!!
+m21_0170	MESS.MPD	2a40fc	mess	742	2a02a8	{color3}アオイ{color0}{n}「あっ！！{n}{end}	Ah!!
+m21_0105	MESS.MPD	2a4116	mess	742	2a01a4	{color3}チカ{color0}{n}「……大丈夫みたい。{n}　以外と冷静でよかった。{n}　ふぅ……{end}	...Looks like he's okay. He's calmer than I thought. What a relief. Phew...
+m21_0106	MESS.MPD	2a415c	mess	742	2a01a8	{color3}運転手{color0}{n}「クソォ！！{n}　誰か、助けてくれ！！{n}{end}	Dammit!! Somebody help me!!
+m21_0107	MESS.MPD	2a4190	mess	742	2a01ac	{color3}キク{color0}{n}「しまった！！{n}　トラックが……{n}{end}	Damn!! The truck...
+m21_0108	MESS.MPD	2a41be	mess	742	2a01b0	{color3}リュウ{color0}{n}「ヤベェ！{n}{end}	Oh, crap!
+m21_0109	MESS.MPD	2a41d8	mess	742	2a01b4	{color3}タカ{color0}{n}「あっ！！{n}{end}	Ah!!
+m21_1000	MESS.MPD	2a41f0	mess	742	2a0fa0	{color3}ハルカ{color0}{n}「えっ⁉{n}{end}	Oh!?
+m21_0111	MESS.MPD	2a4208	mess	742	2a01bc	{color3}ミキ{color0}{n}「キャア！！{n}{end}	Eeek!!
+m21_0112	MESS.MPD	2a4222	mess	742	2a01c0	{color3}ジーナ{color0}{n}「あっ⁉{n}{end}	Ah!?
+m21_0171	MESS.MPD	2a423a	mess	742	2a02ac	{color3}アオイ{color0}{n}「あっ！！{n}{end}	Ah!!
+m21_0113	MESS.MPD	2a4254	mess	742	2a01c4	{color3}キク{color0}{n}「慎重に、やらなければ{n}　トラックが落ちてしまうぞ！！{n}{end}	Be careful, or the truck will fall!!
+m21_0114	MESS.MPD	2a4298	mess	742	2a01c8	{color3}リュウ{color0}{n}「そんな事、言ったってなぁ……{n}　善処するよ。{n}{end}	Easy for you to say... I'll do what I can.
+m21_0115	MESS.MPD	2a42d6	mess	742	2a01cc	{color3}タカ{color0}{n}「す、すいません。{n}　気を付けます。{n}{end}	M-my apologies, sir. I'll be careful.
+m21_0116	MESS.MPD	2a4308	mess	742	2a01d0	{color3}ハルカ{color0}{n}「はい、すみません！{n}{end}	Yes, I'm sorry!
+m21_0117	MESS.MPD	2a432c	mess	742	2a01d4	{color3}ミキ{color0}{n}「そんな事、言われたって……{n}{end}	That's easy for you to say...
+m21_0118	MESS.MPD	2a4356	mess	742	2a01d8	{color3}ジーナ{color0}{n}「は、ハイ！！{n}　スミマセン、気を付けマス。{n}{end}	Y-yes!! I am sorry. I will be careful.
+m21_0172	MESS.MPD	2a4392	mess	742	2a02b0	{color3}アオイ{color0}{n}「申し訳ありません。{n}　以後、気を付けます。{n}{end}	I apologize. I will be careful from now on.
+m21_1001	MESS.MPD	2a43ce	mess	742	2a0fa4	{color3}キク{color0}{n}「もう限界だぞ！{n}　あまり刺激するな！{n}{end}	It's at its limit! Don't jolt it too much!
+m21_0120	MESS.MPD	2a4402	mess	742	2a01e0	{color3}レポーター{color0}{n}「GEOが　いち早く現場に{n}　駆けつけております。{n}　事故車を救出する事が……{end}	G.E.O. has been the first to rush to the scene. Rescuing the truck will be...
+m21_0121	MESS.MPD	2a4462	mess	742	2a01e4	{color3}キク{color0}{n}「ハシ、あのマスコミのヘリを{n}　何とかしてくれ！{n}　下手に近付かれると危険だ！{end}	Hashi, do something about that news helicopter! It's dangerous if they get too close!
+m21_0122	MESS.MPD	2a44bc	mess	742	2a01e8	{color3}ハシ{color0}{n}「わかってる、無線なんて旧式を{n}　使いやがって……{n}　あと、もう少しだ。{end}	I know. They would have to use something as ancient as radio... Almost got it.
+m21_0123	MESS.MPD	2a4510	mess	742	2a01ec	{color3}キク{color0}{n}「やれやれ、迷惑な連中だ。{n}{end}	Good grief. What a nuisance.
+m21_0717	MESS.MPD	2a4538	mess	742	2a0b34	{color3}キク{color0}{n}「大丈夫だ{n}　今の内に救助してくれ。{n}{end}	It's holding. Make the rescue now.
+m21_0721	MESS.MPD	2a456a	mess	742	2a0b44	{color3}リュウ{color0}{n}「押さえが利いてる内は大丈夫だ。{n}　早く救助してくれ。{n}{end}	We're good as long as I've got it pinned. Hurry up with that rescue.
+m21_0722	MESS.MPD	2a45b0	mess	742	2a0b48	{color3}タカ{color0}{n}「大丈夫です。{n}　今の内に救助して下さい。{n}{end}	All is well. Carry out the rescue while you can!
+m21_0127	MESS.MPD	2a45e8	mess	742	2a01fc	{color3}ハルカ{color0}{n}「大丈夫です。{n}　何とか支えてます。{n}　今の内に何とかして下さい。{end}	It's all right. I'm managing to hold it up. Please, do something while you can.
+m21_0711	MESS.MPD	2a4638	mess	742	2a0b1c	{color3}ミキ{color0}{n}「あたしが支えてるから大丈夫よ{n}　今の内に、早く！{n}{end}	I'm holding it up, so it's okay! Do it now, hurry!
+m21_0712	MESS.MPD	2a4678	mess	742	2a0b20	{color3}ジーナ{color0}{n}「大丈夫です。何とかなってマス。{n}　今の内に救助して下さい。{n}{end}	It is all right. I am managing somehow. Please make the rescue now.
+m21_0713	MESS.MPD	2a46c4	mess	742	2a0b24	{color3}アオイ{color0}{n}「大丈夫です。{n}　今の内に救助をお願いします。{n}{end}	It is stable. Please carry out the rescue now.
+m21_0130	MESS.MPD	2a4702	mess	742	2a0208	{color3}キク{color0}{n}「しまった！！{n}　落ちる！！{n}{end}	Damn!! It's falling!!
+m21_0131	MESS.MPD	2a472c	mess	742	2a020c	{color3}リュウ{color0}{n}「しまった！！{n}　落ちる！！{n}{end}	Oh, hell!! It's going down!!
+m21_0132	MESS.MPD	2a4758	mess	742	2a0210	{color3}タカ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	Ah!! It's falling!!
+m21_0133	MESS.MPD	2a477e	mess	742	2a0214	{color3}ハルカ{color0}{n}「キャッ！！{n}　落ちる！！{n}{end}	Eek!! It's falling!!
+m21_0134	MESS.MPD	2a47a8	mess	742	2a0218	{color3}ミキ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	Ah!! It's gonna fall!!
+m21_0135	MESS.MPD	2a47ce	mess	742	2a021c	{color3}ジーナ{color0}{n}「キャッ！！{n}　落ちマス！！{n}{end}	Eek!! It is falling!!
+m21_0174	MESS.MPD	2a47fa	mess	742	2a02b8	{color3}アオイ{color0}{n}「あっ！！{n}　落ちる！！{n}{end}	Ah!! It is falling!!
 m21_0136	MESS.MPD	2a4822	mess	742	2a0220	{color3}キク{color0}{n}「……………{n}{end}	
-m21_0137	MESS.MPD	2a483c	mess	742	2a0224	{color3}キク{color0}{n}「よし！　引き上げたぞ！！{n}{end}	
-m21_0138	MESS.MPD	2a4864	mess	742	2a0228	{color3}リュウ{color0}{n}「引き上げたぞ！！{n}　うまくいった！{n}{end}	
-m21_0139	MESS.MPD	2a4898	mess	742	2a022c	{color3}タカ{color0}{n}「助けましたぞ！！{n}{end}	
-m21_0140	MESS.MPD	2a48b8	mess	742	2a0230	{color3}ハルカ{color0}{n}「やりました！{n}　引き上げましたよ！！{n}{end}	
-m21_0141	MESS.MPD	2a48ee	mess	742	2a0234	{color3}ミキ{color0}{n}「やったぁ！！{n}　トラック、引き上げたよ！{n}{end}	
-m21_0142	MESS.MPD	2a4926	mess	742	2a0238	{color3}ジーナ{color0}{n}「やりました！{n}　事故車を引き上げましたヨ。{n}{end}	
-m21_0175	MESS.MPD	2a4962	mess	742	2a02bc	{color3}アオイ{color0}{n}「成功です。{n}　事故車を引き上げました。{n}{end}	
-m21_0143	MESS.MPD	2a499a	mess	742	2a023c	{color3}モトコ{color0}{n}「おめでとう！{n}　うまくいったみたいね。{n}{end}	
-m21_0144	MESS.MPD	2a49d2	mess	742	2a0240	{color3}ユーリ{color0}{n}「ちょっと、ハラハラしたけど{n}　うまくいって良かった。{n}{end}	
-m21_1100	MESS.MPD	2a4a18	mess	742	2a1130	{color3}モトコ{color0}{n}「そうだ！{n}　橋口君！{n}　まだマスコミのヘリはいる？{end}	
-m21_1101	MESS.MPD	2a4a5a	mess	742	2a1134	{color3}ハシ{color0}{n}「ええ、いるみたいですが……{n}{end}	
-m21_1102	MESS.MPD	2a4a84	mess	742	2a1138	{color3}モトコ{color0}{n}「何でもいいわ！{n}　理由を付けて引き留めて！{n}{end}	
-m21_1103	MESS.MPD	2a4ac0	mess	742	2a113c	{color3}ハシ{color0}{n}「はぁ？{n}　まあ、やってみます……{n}{end}	
-m21_1104	MESS.MPD	2a4af0	mess	742	2a1140	{color3}モトコ{color0}{n}「ハルカちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	
-m21_1105	MESS.MPD	2a4b44	mess	742	2a1144	{color3}ハルカ{color0}{n}「ハッチ……これ？{page}　……って、何でここに{n}　ステージ衣装が{n}　あるんですか💧{n}{end}	
-m21_1106	MESS.MPD	2a4ba2	mess	742	2a1148	{color3}モトコ{color0}{n}「それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	
-m21_1107	MESS.MPD	2a4ca8	mess	742	2a114c	{color3}ハルカ{color0}{n}「だ、だからって、そんな{n}　突然言われても……💧{n}{end}	
-m21_1108	MESS.MPD	2a4ce8	mess	742	2a1150	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	
-m21_1109	MESS.MPD	2a4d2e	mess	742	2a1154	{color3}ハルカ{color0}{n}(何の自信よ、何の…💧){page}「もう、知りませんよ！{n}　どうなっても！{n}{end}	
-m21_1110	MESS.MPD	2a4d80	mess	742	2a1158	{color3}モトコ{color0}{n}「がんばってねぇ～♪{n}{end}	
-m21_1111	MESS.MPD	2a4da4	mess	742	2a115c	{color3}モトコ{color0}{n}「ミキちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	
-m21_1112	MESS.MPD	2a4df6	mess	742	2a1160	{color3}ミキ{color0}{n}「ハッチ？{n}　……っと、これね？{page}　……って、何でこんなトコに{n}　あたし達のステージ衣装が{n}　あるんですかぁ💧{n}{end}	
-m21_1113	MESS.MPD	2a4e72	mess	742	2a1164	{color3}モトコ{color0}{n}「それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	
-m21_1114	MESS.MPD	2a4f78	mess	742	2a1168	{color3}ミキ{color0}{n}「な、何考えてるんですかぁっ！{n}　いきなりそんなこと{n}　できるワケないですよぉっ！{end}	
-m21_1115	MESS.MPD	2a4fd6	mess	742	2a116c	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	
-m21_1116	MESS.MPD	2a501c	mess	742	2a1170	{color3}ミキ{color0}{n}「自信って……💧{n}　ちょっと、社長⁉{n}　どうなっても知らないから！{end}	
-m21_1117	MESS.MPD	2a506a	mess	742	2a1174	{color3}モトコ{color0}{n}「がんばってねぇ～♪{n}{end}	
-m21_1118	MESS.MPD	2a508e	mess	742	2a1178	{color3}モトコ{color0}{n}「ジーナちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	
-m21_1119	MESS.MPD	2a50e2	mess	742	2a117c	{color3}ジーナ{color0}{n}「ハッチ？{n}　これですネ？{page}　What？{n}　どうして、ここに衣装が？{n}{end}	
-m21_1120	MESS.MPD	2a5136	mess	742	2a1180	{color3}モトコ{color0}{n}「それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	
-m21_1121	MESS.MPD	2a523c	mess	742	2a1184	{color3}ジーナ{color0}{n}「ムチャです！{n}　突然言われても……💧{n}{end}	
-m21_1122	MESS.MPD	2a5272	mess	742	2a1188	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	
-m21_1123	MESS.MPD	2a52b8	mess	742	2a118c	{color3}ジーナ{color0}{n}「社、社長？{page}(…こうなると聞かない人ですし{n}　こうなったら！){n}{end}	
-m21_1124	MESS.MPD	2a5308	mess	742	2a1190	{color3}モトコ{color0}{n}「アオイちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	
-m21_1125	MESS.MPD	2a535c	mess	742	2a1194	{color3}アオイ{color0}{n}「ハッチですか？{n}　何でこんな所に？{n}　非常口にしては、小さ……⁉{page}　…社長、これって……まさか💧{n}{end}	
-m21_1126	MESS.MPD	2a53ce	mess	742	2a1198	{color3}モトコ{color0}{n}「そう、ステージ衣装よ。{page}　それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	
-m21_1127	MESS.MPD	2a54ee	mess	742	2a119c	{color3}アオイ{color0}{n}「非、非常識すぎますっ！{n}　いきなり何を言い出すんですか！{n}{end}	
-m21_1128	MESS.MPD	2a5538	mess	742	2a11a0	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	
-m21_1129	MESS.MPD	2a557e	mess	742	2a11a4	{color3}アオイ{color0}{n}「自信も何もありません！{page}　……ちょっと、社長！{n}　聞いてるんですか⁉{n}{end}	
-m21_1130	MESS.MPD	2a55d4	mess	742	2a11a8	{color3}モトコ{color0}{n}「がんばってねぇ～♪{n}{end}	
-m21_1131	MESS.MPD	2a55f8	mess	742	2a11ac	{color3}アオイ{color0}{n}「社長！！{page}　……はぁ、何だかもう…💧{page}　……これも仕事。{n}　やるだけやってみよう💧{n}{end}	
-m21_0145	MESS.MPD	2a565c	mess	742	2a0244	{color3}チカ{color0}{n}「交通渋滞も、徐々に解消されつつ{n}　ありますぅ。{n}　まもなく警察も到着するよん。{page}　事後処理を警察に任せて{n}　撤収してってさ。{n}{end}	
-m21_0146	MESS.MPD	2a56e8	mess	742	2a0248	{color3}キク{color0}{n}「よし！{n}　これより本部に帰還する。{n}{end}	
-m21_0147	MESS.MPD	2a571a	mess	742	2a024c	{color3}モトコ{color0}{n}「……最悪の事態が{n}　起きてしまったみたいね。{n}{end}	
-m21_0148	MESS.MPD	2a5758	mess	742	2a0250	{color3}チカ{color0}{n}「交通渋滞も、徐々に解消されつつ{n}　ありますぅ。{n}　まもなく警察も到着するよん。{page}　事後処理を警察に任せて{n}　撤収してってさ。{n}{end}	
-m21_0149	MESS.MPD	2a57e4	mess	742	2a0254	{color3}キク{color0}{n}「わかった……{n}　これより撤収する。{n}{end}	
-m21_0150	MESS.MPD	2a5816	mess	742	2a0258	{color3}ハルカ{color0}{n}「すみません……{n}　役に立てなかったみたいで。{n}{end}	
-m21_0151	MESS.MPD	2a5854	mess	742	2a025c	{color3}ミキ{color0}{n}「ごめんなさい……{n}　私、助けられなかった。{n}{end}	
-m21_0152	MESS.MPD	2a588e	mess	742	2a0260	{color3}ジーナ{color0}{n}「……すみません。{n}　ワタシ、役に立てなかった。{n}{end}	
-m21_0153	MESS.MPD	2a58ce	mess	742	2a0264	{color3}キク{color0}{n}「いや、これも一つの現実だ。{n}　仕方ないだろう。{n}{end}	
-m21_0200	MESS.MPD	2a590c	mess	742	2a0320	『落下しそうなトラックを{n}　ロボを使って支えろ！』{n}{keep}	
-m21_0201	MESS.MPD	2a5942	mess	742	2a0324	『落下しそうなトラックを{n}　ワイヤーで引き上げろ！』{n}{keep}	
+m21_0137	MESS.MPD	2a483c	mess	742	2a0224	{color3}キク{color0}{n}「よし！　引き上げたぞ！！{n}{end}	All right! It's up!!
+m21_0138	MESS.MPD	2a4864	mess	742	2a0228	{color3}リュウ{color0}{n}「引き上げたぞ！！{n}　うまくいった！{n}{end}	Pulled it up!! That went well!
+m21_0139	MESS.MPD	2a4898	mess	742	2a022c	{color3}タカ{color0}{n}「助けましたぞ！！{n}{end}	The rescue is a success, sir!!
+m21_0140	MESS.MPD	2a48b8	mess	742	2a0230	{color3}ハルカ{color0}{n}「やりました！{n}　引き上げましたよ！！{n}{end}	We did it! We pulled it up!!
+m21_0141	MESS.MPD	2a48ee	mess	742	2a0234	{color3}ミキ{color0}{n}「やったぁ！！{n}　トラック、引き上げたよ！{n}{end}	Hooray!! We pulled the truck up!
+m21_0142	MESS.MPD	2a4926	mess	742	2a0238	{color3}ジーナ{color0}{n}「やりました！{n}　事故車を引き上げましたヨ。{n}{end}	We did it! We have pulled up the truck!
+m21_0175	MESS.MPD	2a4962	mess	742	2a02bc	{color3}アオイ{color0}{n}「成功です。{n}　事故車を引き上げました。{n}{end}	Success. The truck has been pulled up.
+m21_0143	MESS.MPD	2a499a	mess	742	2a023c	{color3}モトコ{color0}{n}「おめでとう！{n}　うまくいったみたいね。{n}{end}	Congratulations! Sounds like it all went well.
+m21_0144	MESS.MPD	2a49d2	mess	742	2a0240	{color3}ユーリ{color0}{n}「ちょっと、ハラハラしたけど{n}　うまくいって良かった。{n}{end}	It had me on edge for a bit, but I'm glad it worked out.
+m21_1100	MESS.MPD	2a4a18	mess	742	2a1130	{color3}モトコ{color0}{n}「そうだ！{n}　橋口君！{n}　まだマスコミのヘリはいる？{end}	Oh, I know! Hashiguchi-kun! Is that news helicopter still around?
+m21_1101	MESS.MPD	2a4a5a	mess	742	2a1134	{color3}ハシ{color0}{n}「ええ、いるみたいですが……{n}{end}	Yes, it seems to be, but...
+m21_1102	MESS.MPD	2a4a84	mess	742	2a1138	{color3}モトコ{color0}{n}「何でもいいわ！{n}　理由を付けて引き留めて！{n}{end}	Anything will do! Find some excuse to keep it here!
+m21_1103	MESS.MPD	2a4ac0	mess	742	2a113c	{color3}ハシ{color0}{n}「はぁ？{n}　まあ、やってみます……{n}{end}	Huh? Well, I'll give it a try...
+m21_1104	MESS.MPD	2a4af0	mess	742	2a1140	{color3}モトコ{color0}{n}「ハルカちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	Haruka-chan, there's a hatch under the pilot's seat, right? Open it for me.
+m21_1105	MESS.MPD	2a4b44	mess	742	2a1144	{color3}ハルカ{color0}{n}「ハッチ……これ？{page}　……って、何でここに{n}　ステージ衣装が{n}　あるんですか💧{n}{end}	A hatch... This one? || ...Wait, why is there a stage costume in here?💧
+m21_1106	MESS.MPD	2a4ba2	mess	742	2a1148	{color3}モトコ{color0}{n}「それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	You'll be singing on board that thing sometimes, you know. It's nothing to be surprised about. || So, sorry it's such short notice, but you're doing a solo concert right now. Get changed quick and come out of the chest hatch. || After all, this is our very first deployment. We've got to show ourselves off in style!
+m21_1107	MESS.MPD	2a4ca8	mess	742	2a114c	{color3}ハルカ{color0}{n}「だ、だからって、そんな{n}　突然言われても……💧{n}{end}	E-even so, you can't just spring that on me...💧
+m21_1108	MESS.MPD	2a4ce8	mess	742	2a1150	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	You'll be juuust fine. Go out there and sing with confidence.
+m21_1109	MESS.MPD	2a4d2e	mess	742	2a1154	{color3}ハルカ{color0}{n}(何の自信よ、何の…💧){page}「もう、知りませんよ！{n}　どうなっても！{n}{end}	(Confidence in what, exactly...💧) || Oh, honestly! I won't be responsible for what happens!
+m21_1110	MESS.MPD	2a4d80	mess	742	2a1158	{color3}モトコ{color0}{n}「がんばってねぇ～♪{n}{end}	Good luuuck♪
+m21_1111	MESS.MPD	2a4da4	mess	742	2a115c	{color3}モトコ{color0}{n}「ミキちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	Miki-chan, there's a hatch under the pilot's seat, right? Open it for me.
+m21_1112	MESS.MPD	2a4df6	mess	742	2a1160	{color3}ミキ{color0}{n}「ハッチ？{n}　……っと、これね？{page}　……って、何でこんなトコに{n}　あたし達のステージ衣装が{n}　あるんですかぁ💧{n}{end}	A hatch? ...Oh, this one? || ...Wait, what are our stage costumes doing in a place like this?💧
+m21_1113	MESS.MPD	2a4e72	mess	742	2a1164	{color3}モトコ{color0}{n}「それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	You'll be singing on board that thing sometimes, you know. It's nothing to be surprised about. || So, sorry it's such short notice, but you're doing a solo concert right now. Get changed quick and come out of the chest hatch. || After all, this is our very first deployment. We've got to show ourselves off in style!
+m21_1114	MESS.MPD	2a4f78	mess	742	2a1168	{color3}ミキ{color0}{n}「な、何考えてるんですかぁっ！{n}　いきなりそんなこと{n}　できるワケないですよぉっ！{end}	Wh-what are you thinking!? There's no way I can just do that out of the blue!
+m21_1115	MESS.MPD	2a4fd6	mess	742	2a116c	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	You'll be juuust fine. Go out there and sing with confidence.
+m21_1116	MESS.MPD	2a501c	mess	742	2a1170	{color3}ミキ{color0}{n}「自信って……💧{n}　ちょっと、社長⁉{n}　どうなっても知らないから！{end}	Confidence...?💧 Hey, wait, President!? Don't blame me for what happens!
+m21_1117	MESS.MPD	2a506a	mess	742	2a1174	{color3}モトコ{color0}{n}「がんばってねぇ～♪{n}{end}	Good luuuck♪
+m21_1118	MESS.MPD	2a508e	mess	742	2a1178	{color3}モトコ{color0}{n}「ジーナちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	Jeena-chan, there's a hatch under the pilot's seat, right? Open it for me.
+m21_1119	MESS.MPD	2a50e2	mess	742	2a117c	{color3}ジーナ{color0}{n}「ハッチ？{n}　これですネ？{page}　What？{n}　どうして、ここに衣装が？{n}{end}	A hatch? It is this one, yes? || What? Why is there a costume here?
+m21_1120	MESS.MPD	2a5136	mess	742	2a1180	{color3}モトコ{color0}{n}「それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	You'll be singing on board that thing sometimes, you know. It's nothing to be surprised about. || So, sorry it's such short notice, but you're doing a solo concert right now. Get changed quick and come out of the chest hatch. || After all, this is our very first deployment. We've got to show ourselves off in style!
+m21_1121	MESS.MPD	2a523c	mess	742	2a1184	{color3}ジーナ{color0}{n}「ムチャです！{n}　突然言われても……💧{n}{end}	That is crazy! You cannot ask me so suddenly...💧
+m21_1122	MESS.MPD	2a5272	mess	742	2a1188	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	You'll be juuust fine. Go out there and sing with confidence.
+m21_1123	MESS.MPD	2a52b8	mess	742	2a118c	{color3}ジーナ{color0}{n}「社、社長？{page}(…こうなると聞かない人ですし{n}　こうなったら！){n}{end}	P-President? || (...She never listens once she gets like this. In that case, here goes!)
+m21_1124	MESS.MPD	2a5308	mess	742	2a1190	{color3}モトコ{color0}{n}「アオイちゃん、操縦席の下に{n}　ハッチがあるでしょ？{n}　そこを開けて。{end}	Aoi-chan, there's a hatch under the pilot's seat, right? Open it for me.
+m21_1125	MESS.MPD	2a535c	mess	742	2a1194	{color3}アオイ{color0}{n}「ハッチですか？{n}　何でこんな所に？{n}　非常口にしては、小さ……⁉{page}　…社長、これって……まさか💧{n}{end}	A hatch? Why in a place like this? It is too small for an emergency ex--!? || ...President, is this... It cannot be...💧
+m21_1126	MESS.MPD	2a53ce	mess	742	2a1198	{color3}モトコ{color0}{n}「そう、ステージ衣装よ。{page}　それに乗って歌うことも{n}　あるのよ？{n}　驚くようなことでもないわ。{page}　で、急で悪いけど{n}　今からソロコンサートね。{n}　すぐに着替えて{n}　胸部ハッチから出てちょうだい。{page}　何と言っても、これが{n}　ウチの初出動だもの。{n}　大いにアピールしないとね！{n}{end}	That's right, a stage costume. || You'll be singing on board that thing sometimes, you know. It's nothing to be surprised about. || So, sorry it's such short notice, but you're doing a solo concert right now. Get changed quick and come out of the chest hatch. || After all, this is our very first deployment. We've got to show ourselves off in style!
+m21_1127	MESS.MPD	2a54ee	mess	742	2a119c	{color3}アオイ{color0}{n}「非、非常識すぎますっ！{n}　いきなり何を言い出すんですか！{n}{end}	Th-this is beyond irrational! What are you saying all of a sudden!?
+m21_1128	MESS.MPD	2a5538	mess	742	2a11a0	{color3}モトコ{color0}{n}「だぁーぃじょうぶ。{n}　自信を持って、歌ってきなさい。{n}{end}	You'll be juuust fine. Go out there and sing with confidence.
+m21_1129	MESS.MPD	2a557e	mess	742	2a11a4	{color3}アオイ{color0}{n}「自信も何もありません！{page}　……ちょっと、社長！{n}　聞いてるんですか⁉{n}{end}	Confidence has nothing to do with it! || ...Wait, President! Are you listening to me!?
+m21_1130	MESS.MPD	2a55d4	mess	742	2a11a8	{color3}モトコ{color0}{n}「がんばってねぇ～♪{n}{end}	Good luuuck♪
+m21_1131	MESS.MPD	2a55f8	mess	742	2a11ac	{color3}アオイ{color0}{n}「社長！！{page}　……はぁ、何だかもう…💧{page}　……これも仕事。{n}　やるだけやってみよう💧{n}{end}	President!! || ...Haah. I hardly know what to say...💧 || ...This, too, is work. I will do what I can💧
+m21_0145	MESS.MPD	2a565c	mess	742	2a0244	{color3}チカ{color0}{n}「交通渋滞も、徐々に解消されつつ{n}　ありますぅ。{n}　まもなく警察も到着するよん。{page}　事後処理を警察に任せて{n}　撤収してってさ。{n}{end}	The traffic jam's clearing up, little by little. The police'll be here soon, too! || They say to leave the cleanup to the police and head hooome.
+m21_0146	MESS.MPD	2a56e8	mess	742	2a0248	{color3}キク{color0}{n}「よし！{n}　これより本部に帰還する。{n}{end}	Good! We're returning to HQ.
+m21_0147	MESS.MPD	2a571a	mess	742	2a024c	{color3}モトコ{color0}{n}「……最悪の事態が{n}　起きてしまったみたいね。{n}{end}	...It looks like the worst has happened.
+m21_0148	MESS.MPD	2a5758	mess	742	2a0250	{color3}チカ{color0}{n}「交通渋滞も、徐々に解消されつつ{n}　ありますぅ。{n}　まもなく警察も到着するよん。{page}　事後処理を警察に任せて{n}　撤収してってさ。{n}{end}	The traffic jam's clearing up, little by little. The police'll be here soon, too! || They say to leave the cleanup to the police and head hooome.
+m21_0149	MESS.MPD	2a57e4	mess	742	2a0254	{color3}キク{color0}{n}「わかった……{n}　これより撤収する。{n}{end}	Understood... We're pulling out now.
+m21_0150	MESS.MPD	2a5816	mess	742	2a0258	{color3}ハルカ{color0}{n}「すみません……{n}　役に立てなかったみたいで。{n}{end}	I'm sorry... I don't think I was any help.
+m21_0151	MESS.MPD	2a5854	mess	742	2a025c	{color3}ミキ{color0}{n}「ごめんなさい……{n}　私、助けられなかった。{n}{end}	I'm sorry... I couldn't save him.
+m21_0152	MESS.MPD	2a588e	mess	742	2a0260	{color3}ジーナ{color0}{n}「……すみません。{n}　ワタシ、役に立てなかった。{n}{end}	...I am sorry. I could not be of help.
+m21_0153	MESS.MPD	2a58ce	mess	742	2a0264	{color3}キク{color0}{n}「いや、これも一つの現実だ。{n}　仕方ないだろう。{n}{end}	No. This is reality, too. It couldn't be helped.
+m21_0200	MESS.MPD	2a590c	mess	742	2a0320	『落下しそうなトラックを{n}　ロボを使って支えろ！』{n}{keep}	Use the robot to support the truck that's about to fall!
+m21_0201	MESS.MPD	2a5942	mess	742	2a0324	『落下しそうなトラックを{n}　ワイヤーで引き上げろ！』{n}{keep}	Use a wire to pull up the truck that's about to fall!
 m21_0220	MESS.MPD	2a597a	mess	742	2a0370	　{n}{end}	
-m21_0202	MESS.MPD	2a5980	mess	742	2a0328	{color3}キク{color0}{n}「よし！{n}　現場周辺からの避難を終了させ{n}　たぞ！{page}　こっちは現状のまま待機する。{n}　{color3}第2部隊はトラックの引き上げに{n}　専念してくれ。{color0}{n}{end}	
-m21_0203	MESS.MPD	2a5a18	mess	742	2a032c	{color3}リュウ{color0}{n}「キク！{n}　現場周辺の避難は終了させた。{n}{end}	
-m21_0204	MESS.MPD	2a5a50	mess	742	2a0330	{color3}タカ{color0}{n}「菊内班長！{n}　現場周辺の避難は終了させま{n}　した。{end}	
-m21_0205	MESS.MPD	2a5a90	mess	742	2a0334	{color3}ハルカ{color0}{n}「菊内班長。{n}　現場周辺からの避難を終了させ{n}　ました。{end}	
-m21_0206	MESS.MPD	2a5ad6	mess	742	2a0338	{color3}ミキ{color0}{n}「菊内班長！{n}　避難の方は済ませました！{n}{end}	
-m21_0207	MESS.MPD	2a5b0c	mess	742	2a033c	{color3}ジーナ{color0}{n}「菊内班長。{n}　現場周辺の避難を済ませました。{n}{end}	
-m21_0208	MESS.MPD	2a5b4a	mess	742	2a0340	{color3}アオイ{color0}{n}「菊内班長。{n}　現場周辺からの避難を終了させ{n}　ました。{end}	
-m21_0209	MESS.MPD	2a5b90	mess	742	2a0344	{color3}キク{color0}{n}「わかった。{n}　第1部隊は現状のまま待機して{n}　くれ。{end}	
-m21_0210	MESS.MPD	2a5bd2	mess	742	2a0348	{color3}リュウ{color0}{n}「了解！{n}{end}	
-m21_0211	MESS.MPD	2a5bea	mess	742	2a034c	{color3}タカ{color0}{n}「了解！{n}{end}	
-m21_0212	MESS.MPD	2a5c00	mess	742	2a0350	{color3}ハルカ{color0}{n}「了解！{n}{end}	
-m21_0213	MESS.MPD	2a5c18	mess	742	2a0354	{color3}ミキ{color0}{n}「了解！{n}{end}	
-m21_0214	MESS.MPD	2a5c2e	mess	742	2a0358	{color3}ジーナ{color0}{n}「了解！{n}{end}	
-m21_0215	MESS.MPD	2a5c46	mess	742	2a035c	{color3}アオイ{color0}{n}「了解！{n}{end}	
+m21_0202	MESS.MPD	2a5980	mess	742	2a0328	{color3}キク{color0}{n}「よし！{n}　現場周辺からの避難を終了させ{n}　たぞ！{page}　こっちは現状のまま待機する。{n}　{color3}第2部隊はトラックの引き上げに{n}　専念してくれ。{color0}{n}{end}	All right! I've finished evacuating the area around the scene! || I'll stand by here as is. {color3}Squad 2, concentrate on pulling up the truck.{color0}
+m21_0203	MESS.MPD	2a5a18	mess	742	2a032c	{color3}リュウ{color0}{n}「キク！{n}　現場周辺の避難は終了させた。{n}{end}	Kiku! Area around the scene's evacuated.
+m21_0204	MESS.MPD	2a5a50	mess	742	2a0330	{color3}タカ{color0}{n}「菊内班長！{n}　現場周辺の避難は終了させま{n}　した。{end}	Chief Kikuuchi! The area around the scene has been evacuated, sir!
+m21_0205	MESS.MPD	2a5a90	mess	742	2a0334	{color3}ハルカ{color0}{n}「菊内班長。{n}　現場周辺からの避難を終了させ{n}　ました。{end}	Chief Kikuuchi. I've finished evacuating the area around the scene.
+m21_0206	MESS.MPD	2a5ad6	mess	742	2a0338	{color3}ミキ{color0}{n}「菊内班長！{n}　避難の方は済ませました！{n}{end}	Chief Kikuuchi! The evacuation's all done!
+m21_0207	MESS.MPD	2a5b0c	mess	742	2a033c	{color3}ジーナ{color0}{n}「菊内班長。{n}　現場周辺の避難を済ませました。{n}{end}	Chief Kikuuchi. I have finished the evacuation around the scene.
+m21_0208	MESS.MPD	2a5b4a	mess	742	2a0340	{color3}アオイ{color0}{n}「菊内班長。{n}　現場周辺からの避難を終了させ{n}　ました。{end}	Chief Kikuuchi. Evacuation of the area around the scene is complete.
+m21_0209	MESS.MPD	2a5b90	mess	742	2a0344	{color3}キク{color0}{n}「わかった。{n}　第1部隊は現状のまま待機して{n}　くれ。{end}	Got it. Squad 1, stand by as you are.
+m21_0210	MESS.MPD	2a5bd2	mess	742	2a0348	{color3}リュウ{color0}{n}「了解！{n}{end}	You got it!
+m21_0211	MESS.MPD	2a5bea	mess	742	2a034c	{color3}タカ{color0}{n}「了解！{n}{end}	Roger, sir!
+m21_0212	MESS.MPD	2a5c00	mess	742	2a0350	{color3}ハルカ{color0}{n}「了解！{n}{end}	Yes, sir!
+m21_0213	MESS.MPD	2a5c18	mess	742	2a0354	{color3}ミキ{color0}{n}「了解！{n}{end}	Roger!
+m21_0214	MESS.MPD	2a5c2e	mess	742	2a0358	{color3}ジーナ{color0}{n}「了解！{n}{end}	Yes, roger!
+m21_0215	MESS.MPD	2a5c46	mess	742	2a035c	{color3}アオイ{color0}{n}「了解！{n}{end}	Understood!
 m21_1999	MESS.MPD	2a5c5e	mess	742	2a1f3c	　{n}{end}	
-m21_2000	MESS.MPD	2a5c64	mess	742	2a1f40	エラーです。{n}{end}	
-m21_0001	MESS.MPD	2a5c74	mess	742	2a0004	{page}　新都市に向かう高速道路上で{n}事故が発生した。{n}　ガードレールを突き破り、落下{n}直前の大型トラックは、微妙な{n}バランスで落下をまぬがれている。{n}　{color3}第1部隊は大型輸送ヘリで{n}一号機を先行して現地に投入して{n}時間を稼ぎ{color0}、その間に後続の第2{n}部隊が実際の救助にあたる。{n}{end}	
-m21_0500	MESS.MPD	2a5d84	mess	742	2a07d0	「なんだなんだ⁉{n}{end}	
-m21_0501	MESS.MPD	2a5d98	mess	742	2a07d4	「おい！　マジか⁉{n}{end}	
-m21_0502	MESS.MPD	2a5dae	mess	742	2a07d8	「なんなんだ⁉{n}　やべえ！！{n}{end}	
-m21_0503	MESS.MPD	2a5dce	mess	742	2a07dc	「キャア！！！！{n}{end}	
-m21_0504	MESS.MPD	2a5de2	mess	742	2a07e0	『フロントガラスが飛び散って{n}　中は、ひどい状態だ。{page}　しかし、幸いにも運転手は{n}　うまく逃げ出せたようだ』{n}{end}	
-m21_0505	MESS.MPD	2a5e52	mess	742	2a07e4	「うわ！{n}　何をするんだ！！{n}{end}	
-m21_0506	MESS.MPD	2a5e72	mess	742	2a07e8	「うわっ！！{n}　バ、バカヤロウ！！{n}{end}	
-m21_0507	MESS.MPD	2a5e98	mess	742	2a07ec	「うわぁ！！{n}　何なんだ！！{n}{end}	
-m21_0508	MESS.MPD	2a5eb8	mess	742	2a07f0	「キャア！{n}　何するのよ！！{n}{end}	
-m21_0509	MESS.MPD	2a5ed8	mess	742	2a07f4	{color3}キク{color0}{n}「バカ！！{n}　人が乗ってるんだぞ！{page}　ワイヤーで牽引する前に{n}　{color3}メガホンで警告を与える{color0}んだ！{n}　これは演習じゃないんだからな！{n}{end}	
-m21_0510	MESS.MPD	2a5f68	mess	742	2a07f8	「バカヤロウ！！{n}　殺す気か！！{n}{end}	
-m21_0511	MESS.MPD	2a5f8c	mess	742	2a07fc	「バカヤロウ！！{n}　俺の車が……{n}{end}	
-m21_0512	MESS.MPD	2a5fb0	mess	742	2a0800	「まだ、20回もローンが{n}　残ってるのに……{n}{end}	
-m21_0513	MESS.MPD	2a5fe0	mess	742	2a0804	「なにすんのよ！{n}{end}	
-m21_0514	MESS.MPD	2a5ff4	mess	742	2a0808	{color3}キク{color0}{n}「バカ！　人が乗ってるんだぞ！！{n}　{color3}警告も無しに{color0}踏みつぶすヤツが{n}　あるか！！{end}	
-m21_0515	MESS.MPD	2a6052	mess	742	2a080c	『何の返事も無い……』{n}{end}	
-m21_0516	MESS.MPD	2a606c	mess	742	2a0810	{color3}キク{color0}{n}「演習じゃないんだぞ！！{n}　踏みつぶした自動車は{n}　誰が弁償すると思ってるんだ⁉{end}	
-m21_0700	MESS.MPD	2a60c8	mess	742	2a0af0	『助けてくれ～、20』{n}{end}	
-m21_0701	MESS.MPD	2a60e2	mess	742	2a0af4	『助けてくれ～、21』{n}{end}	
-m21_0702	MESS.MPD	2a60fc	mess	742	2a0af8	『助けてくれ～、22』{n}{end}	
-m21_0703	MESS.MPD	2a6116	mess	742	2a0afc	『助けてくれ～、23』{n}{end}	
-m21_0704	MESS.MPD	2a6130	mess	742	2a0b00	『助けてくれ～、24』{n}{end}	
-m21_0705	MESS.MPD	2a614a	mess	742	2a0b04	『助けてくれ～、25』{n}{end}	
-m21_0706	MESS.MPD	2a6164	mess	742	2a0b08	『ガードレールに引っかかって{n}　いるらしく、動かすことが{n}　できないようだ』{n}{end}	
-m21_0707	MESS.MPD	2a61b4	mess	742	2a0b0c	『ガンバレよ～！！』{n}{end}	
-m21_0708	MESS.MPD	2a61cc	mess	742	2a0b10	『早く、何とかしてくれよな』{n}{end}	
-m21_0710	MESS.MPD	2a61ec	mess	742	2a0b18	{color3}ハルカ{color0}{n}「大丈夫です。{n}　何とか支えてます。{n}　今の内に　何とかして下さい。{end}	
-m21_0723	MESS.MPD	2a623e	mess	742	2a0b4c	{color3}チカ{color0}{n}「もう大丈夫だよ！{n}　あとチョットで、警察が到着する{n}　んだって！{end}	
-m21_0724	MESS.MPD	2a628c	mess	742	2a0b50	{color3}モトコ{color0}{n}「一号機が支えてくれてた{n}　おかげで、落ちずに済んだわね。{page}　でも、トラックくらいGEOの{n}　力で引き上げて欲しかったわね。{n}　警察に良いトコ取られちゃった{n}　わよ。{end}	
-m21_0725	MESS.MPD	2a6340	mess	742	2a0b54	{color3}チカ{color0}{n}「交通渋滞も、徐々に解消されつつ{n}　ありますぅ。{page}　事後処理を警察に任せて{n}　撤収してってさ。{n}{end}	
+m21_2000	MESS.MPD	2a5c64	mess	742	2a1f40	エラーです。{n}{end}	Error.
+m21_0001	MESS.MPD	2a5c74	mess	742	2a0004	{page}　新都市に向かう高速道路上で{n}事故が発生した。{n}　ガードレールを突き破り、落下{n}直前の大型トラックは、微妙な{n}バランスで落下をまぬがれている。{n}　{color3}第1部隊は大型輸送ヘリで{n}一号機を先行して現地に投入して{n}時間を稼ぎ{color0}、その間に後続の第2{n}部隊が実際の救助にあたる。{n}{end}	There has been an accident on the highway to the New City. A large truck smashed through the guardrail and is on the verge of falling, held up only by a delicate balance. {color3}Squad 1 will buy time by sending Unit 1 ahead to the site by heavy transport helicopter{color0}, while Squad 2 follows and carries out the actual rescue.
+m21_0500	MESS.MPD	2a5d84	mess	742	2a07d0	「なんだなんだ⁉{n}{end}	What the, what the!?
+m21_0501	MESS.MPD	2a5d98	mess	742	2a07d4	「おい！　マジか⁉{n}{end}	Hey! Are you serious!?
+m21_0502	MESS.MPD	2a5dae	mess	742	2a07d8	「なんなんだ⁉{n}　やべえ！！{n}{end}	What is this!? Oh, crap!!
+m21_0503	MESS.MPD	2a5dce	mess	742	2a07dc	「キャア！！！！{n}{end}	Eeeeek!!!!
+m21_0504	MESS.MPD	2a5de2	mess	742	2a07e0	『フロントガラスが飛び散って{n}　中は、ひどい状態だ。{page}　しかし、幸いにも運転手は{n}　うまく逃げ出せたようだ』{n}{end}	The windshield is shattered, and the inside is in a terrible state. || Luckily, though, the driver seems to have gotten out safely.
+m21_0505	MESS.MPD	2a5e52	mess	742	2a07e4	「うわ！{n}　何をするんだ！！{n}{end}	Whoa! What are you doing!?
+m21_0506	MESS.MPD	2a5e72	mess	742	2a07e8	「うわっ！！{n}　バ、バカヤロウ！！{n}{end}	Whoa!! Y-you idiot!!
+m21_0507	MESS.MPD	2a5e98	mess	742	2a07ec	「うわぁ！！{n}　何なんだ！！{n}{end}	Waaah!! What the heck!?
+m21_0508	MESS.MPD	2a5eb8	mess	742	2a07f0	「キャア！{n}　何するのよ！！{n}{end}	Eeek! What are you doing!?
+m21_0509	MESS.MPD	2a5ed8	mess	742	2a07f4	{color3}キク{color0}{n}「バカ！！{n}　人が乗ってるんだぞ！{page}　ワイヤーで牽引する前に{n}　{color3}メガホンで警告を与える{color0}んだ！{n}　これは演習じゃないんだからな！{n}{end}	You idiot!! There are people in there! || {color3}Give a warning with the Megaphone{color0} before you tow it with the wire! This isn't a drill!
+m21_0510	MESS.MPD	2a5f68	mess	742	2a07f8	「バカヤロウ！！{n}　殺す気か！！{n}{end}	You idiot!! Are you trying to kill me!?
+m21_0511	MESS.MPD	2a5f8c	mess	742	2a07fc	「バカヤロウ！！{n}　俺の車が……{n}{end}	You idiot!! My car...
+m21_0512	MESS.MPD	2a5fb0	mess	742	2a0800	「まだ、20回もローンが{n}　残ってるのに……{n}{end}	And I've still got 20 payments left on it...
+m21_0513	MESS.MPD	2a5fe0	mess	742	2a0804	「なにすんのよ！{n}{end}	What do you think you're doing!?
+m21_0514	MESS.MPD	2a5ff4	mess	742	2a0808	{color3}キク{color0}{n}「バカ！　人が乗ってるんだぞ！！{n}　{color3}警告も無しに{color0}踏みつぶすヤツが{n}　あるか！！{end}	You idiot! There are people in there!! Who crushes a car {color3}without any warning{color0}!?
+m21_0515	MESS.MPD	2a6052	mess	742	2a080c	『何の返事も無い……』{n}{end}	There is no answer...
+m21_0516	MESS.MPD	2a606c	mess	742	2a0810	{color3}キク{color0}{n}「演習じゃないんだぞ！！{n}　踏みつぶした自動車は{n}　誰が弁償すると思ってるんだ⁉{end}	This isn't a drill!! Who do you think has to pay for the cars you crush!?
+m21_0700	MESS.MPD	2a60c8	mess	742	2a0af0	『助けてくれ～、20』{n}{end}	"Somebody help meee, 20"
+m21_0701	MESS.MPD	2a60e2	mess	742	2a0af4	『助けてくれ～、21』{n}{end}	"Somebody help meee, 21"
+m21_0702	MESS.MPD	2a60fc	mess	742	2a0af8	『助けてくれ～、22』{n}{end}	"Somebody help meee, 22"
+m21_0703	MESS.MPD	2a6116	mess	742	2a0afc	『助けてくれ～、23』{n}{end}	"Somebody help meee, 23"
+m21_0704	MESS.MPD	2a6130	mess	742	2a0b00	『助けてくれ～、24』{n}{end}	"Somebody help meee, 24"
+m21_0705	MESS.MPD	2a614a	mess	742	2a0b04	『助けてくれ～、25』{n}{end}	"Somebody help meee, 25"
+m21_0706	MESS.MPD	2a6164	mess	742	2a0b08	『ガードレールに引っかかって{n}　いるらしく、動かすことが{n}　できないようだ』{n}{end}	It seems to be caught on the guardrail and can't be moved.
+m21_0707	MESS.MPD	2a61b4	mess	742	2a0b0c	『ガンバレよ～！！』{n}{end}	"Hang in therrre!!"
+m21_0708	MESS.MPD	2a61cc	mess	742	2a0b10	『早く、何とかしてくれよな』{n}{end}	"Hurry up and do something, will ya?"
+m21_0710	MESS.MPD	2a61ec	mess	742	2a0b18	{color3}ハルカ{color0}{n}「大丈夫です。{n}　何とか支えてます。{n}　今の内に　何とかして下さい。{end}	It's all right. I'm managing to hold it up. Please, do something while you can.
+m21_0723	MESS.MPD	2a623e	mess	742	2a0b4c	{color3}チカ{color0}{n}「もう大丈夫だよ！{n}　あとチョットで、警察が到着する{n}　んだって！{end}	It's okay nowww! The police'll be here in just a teeny bit!
+m21_0724	MESS.MPD	2a628c	mess	742	2a0b50	{color3}モトコ{color0}{n}「一号機が支えてくれてた{n}　おかげで、落ちずに済んだわね。{page}　でも、トラックくらいGEOの{n}　力で引き上げて欲しかったわね。{n}　警察に良いトコ取られちゃった{n}　わよ。{end}	It didn't fall, thanks to Unit 1 holding it up. || Still, I wish G.E.O. could've pulled up one little truck on our own. The police went and stole the best part.
+m21_0725	MESS.MPD	2a6340	mess	742	2a0b54	{color3}チカ{color0}{n}「交通渋滞も、徐々に解消されつつ{n}　ありますぅ。{page}　事後処理を警察に任せて{n}　撤収してってさ。{n}{end}	The traffic jam's clearing up, little by little. || They say to leave the cleanup to the police and head hooome.
