@@ -43,7 +43,7 @@ All slots in `EARTH.MPD` live at fixed 33-sector (`0x10800`-byte) intervals (`se
 | **Schematics & `極秘` blueprints** | `1654–1657`, `1666–1691` | 8bpp 256×240 + 64×240 | `1654–1655`: `高圧放電車` vehicle display; `1656–1657`, `1666–1691`: blueprints stamped `極秘` (alongside existing English `TOP SECRET`) | — |
 | **Idol CD album covers** | `540–546` | 8bpp 180×180 (7 slots) | Single covers (`初恋`, `心のアルバム`, `影法師`, `週に一度のシンデレラ`, etc.; some already English) | — |
 | **Ending credits** | `987–990` + `DATA.MPD` ch 3–4 | 4bpp 256×256 (×4) + `CEL`/`BGD` | 16×16 credits glyph sheets + 20×225 scrolling staff roll tilemap | Translate via English glyphs in `987–990` + rebuilt `CEL`/`BGD` (`D3`) |
-| **Fonts (text engine)** | `736–740` (12×16), `975` (8×8) | 4bpp 256×256 | Engine glyph sheets (`font.md`). Unused copies at `741–750`, `976`, `982–983`. | Handled by Phase 5 font/VWF pipeline |
+| **Fonts (text engine)** | `736–740` and `742–746` (12×16), `975` (8×8) | 4bpp 256×256 | Engine glyph sheets and event page swaps (`font.md`). Check other copies before reusing them. | Handled by Phase 5 font/VWF pipeline |
 
 ### Already English or Environmental / Unused (no translation needed unless noticed in QA)
 - **Already English:** `548–549` and `1403–1404` (`GAME OVER`), `944` (`G.E.O`), `967–970` (`Arm 00..63`), `980` (portrait sheet `HARUKA/MIKI/YUKARI/AOI/KUMIKO/JEENA/MICHIRU/MOTOKO/NO DATA`).

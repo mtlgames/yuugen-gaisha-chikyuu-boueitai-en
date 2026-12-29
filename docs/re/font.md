@@ -5,7 +5,7 @@ All findings below are **verified** from disassembly (`0x80015514..0x800155C4`, 
 ## 1. Main 12×16 Dialogue & UI Font (verified)
 - **Source:** `EARTH.MPD` slots `736..740` (sectors `0x5EE0, 0x5F01, 0x5F22, 0x5F43, 0x5F64`, 33 sectors each).
   - Loaded once at startup by `0x80015484` (`slti $v0, $v0, 5` loop at `0x80015514..0x80015588`).
-  - **Unused font copies in `EARTH.MPD`:** slots `741..745` (`sec 0x5F85..`) and `746..750` (`sec 0x602A..`, extra kanji set) have **zero references** in `SLPS_020.24` (verified by searching all halfwords in EXE).
+  - **Event font swaps.** EVENT.MPD opcode `0x44` references slots 742–746 and restores 739/740. An EXE-only search misses these references. Keep English glyphs off pages 3 and 4 unless the swaps are handled. See [extraction.md](extraction.md).
 - **Format:** 4bpp PS1 TIM (`flag = 0x8`), 256×256 px (`64×256` 16-bit VRAM words).
   - Uploaded to VRAM X = `0x240 + page * 64` (`576, 640, 704, 768, 832`), Y = `0x100` (`256`) -> GPU texture pages `0x19, 0x1A, 0x1B, 0x1C, 0x1D`.
   - CLUT uploaded from the last loaded page (slot 740) to VRAM `(0x20, 0x1E0)`, 16 colors × 16 rows. Rows `0..4` hold the 5 text colors (white, pink/red, blue, yellow, green), all anti-aliased against black (`0x0000` at color index 1; index 0 is transparent or white? Note `pal0[0] = 0x7FFF`, `pal0[1] = 0x0000`, `pal0[2..15]` grayscale/color shades — check exact alpha/transparency bit when generating English glyphs!).

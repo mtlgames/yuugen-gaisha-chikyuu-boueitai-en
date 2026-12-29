@@ -1,0 +1,216 @@
+id	file	offset	kind	font	pointers	jp	en
+m31_0000	MESS.MPD	3e1f40	mess	745	3e0000,3e02e4,3e02e8,3e02ec,3e02f0,3e02f4,3e0300,3e0304,3e0308,3e030c,3e0310,3e0314,3e0318,3e031c,3e0324,3e0328,3e032c,3e0330,3e0334,3e0338,3e033c,3e0340,3e0344,3e0348,3e034c,3e0350,3e0354,3e0358,3e035c,3e0360,3e0364,3e0368,3e036c,3e0370,3e0374,3e0378,3e037c,3e0380,3e0384,3e0388,3e038c,3e0390,3e0394,3e0398,3e039c,3e03a0,3e03a4,3e03a8,3e03ac,3e03b0,3e03b4,3e03b8,3e03bc,3e03c0,3e03c4,3e03c8,3e03cc,3e03d0,3e03d4,3e03d8,3e03dc,3e03e0,3e03e4,3e03e8,3e03ec,3e03f0,3e03f4,3e03f8,3e03fc,3e0400,3e0404,3e0408,3e040c,3e0410,3e0414,3e0418,3e041c,3e0420,3e0424,3e0428,3e042c,3e0430,3e0434,3e0438,3e043c,3e0440,3e0444,3e0448,3e044c,3e0450,3e0454,3e0458,3e045c,3e0460,3e0464,3e0468,3e046c,3e0470,3e0474,3e0478,3e047c,3e0480,3e0484,3e0488,3e048c,3e0490,3e0494,3e0498,3e049c,3e04a0,3e04a4,3e04a8,3e04ac,3e04b0,3e04b4,3e04b8,3e04bc,3e04c0,3e04c4,3e04c8,3e04cc,3e04d0,3e04d4,3e04d8,3e04dc,3e04e0,3e04e4,3e04e8,3e04ec,3e04f0,3e04f4,3e04f8,3e04fc,3e0500,3e0504,3e0508,3e050c,3e0510,3e0514,3e0518,3e051c,3e0520,3e0524,3e0528,3e052c,3e0530,3e0534,3e0538,3e053c,3e0540,3e0544,3e0548,3e054c,3e0550,3e0554,3e0558,3e055c,3e0560,3e0564,3e0568,3e056c,3e0570,3e0574,3e0578,3e057c,3e0580,3e0584,3e0588,3e058c,3e0590,3e0594,3e0598,3e059c,3e05a0,3e05a4,3e05a8,3e05ac,3e05b0,3e05b4,3e05b8,3e05bc,3e05c0,3e05c4,3e05c8,3e05cc,3e05d0,3e05d4,3e05d8,3e05dc,3e05e0,3e05e4,3e05e8,3e05ec,3e05f0,3e05f4,3e05f8,3e05fc,3e0600,3e0604,3e0608,3e060c,3e0610,3e0614,3e0618,3e061c,3e0620,3e0624,3e0628,3e062c,3e0630,3e0634,3e0638,3e063c,3e0640,3e0644,3e0648,3e064c,3e0650,3e0654,3e0658,3e065c,3e0660,3e0664,3e0668,3e066c,3e0670,3e0674,3e0678,3e067c,3e0680,3e0684,3e0688,3e068c,3e0690,3e0694,3e0698,3e069c,3e06a0,3e06a4,3e06a8,3e06ac,3e06b0,3e06b4,3e06b8,3e06bc,3e06c0,3e06c4,3e06c8,3e06cc,3e06d0,3e06d4,3e06d8,3e06dc,3e06e0,3e06e4,3e06e8,3e06ec,3e06f0,3e06f4,3e06f8,3e06fc,3e0700,3e0704,3e0708,3e070c,3e0710,3e0714,3e0718,3e071c,3e0720,3e0724,3e0728,3e072c,3e0730,3e0734,3e0738,3e073c,3e0740,3e0744,3e0748,3e074c,3e0750,3e0754,3e0758,3e075c,3e0760,3e0764,3e0768,3e076c,3e0770,3e0774,3e0778,3e077c,3e0780,3e0784,3e0788,3e078c,3e0790,3e0794,3e0798,3e079c,3e07a0,3e07a4,3e07a8,3e07ac,3e07b0,3e07b4,3e07b8,3e07bc,3e07c0,3e07c4,3e07c8,3e07cc,3e0824,3e0828,3e082c,3e0830,3e0834,3e0838,3e083c,3e0840,3e0844,3e0848,3e084c,3e0850,3e0854,3e0858,3e085c,3e0860,3e0864,3e0868,3e086c,3e0870,3e0874,3e0878,3e087c,3e0880,3e0884,3e0888,3e088c,3e0890,3e0894,3e0898,3e08a8,3e08ac,3e08b0,3e08b4,3e08b8,3e08bc,3e08c0,3e08c4,3e08c8,3e08cc,3e08d0,3e08d4,3e08d8,3e08dc,3e08e0,3e08e4,3e08e8,3e08ec,3e08f0,3e08f4,3e08f8,3e08fc,3e0900,3e0904,3e0908,3e090c,3e0910,3e0914,3e0918,3e091c,3e0920,3e0924,3e0928,3e092c,3e0930,3e0934,3e0938,3e093c,3e0940,3e0944,3e0948,3e094c,3e0950,3e0954,3e0958,3e095c,3e0964,3e0968,3e096c,3e0970,3e0974,3e0978,3e097c,3e0980,3e0984,3e0988,3e098c,3e0990,3e0994,3e0998,3e099c,3e09a0,3e09a4,3e09a8,3e09ac,3e09b0,3e09b4,3e09b8,3e09bc,3e09c0,3e09c4,3e09c8,3e09cc,3e09d0,3e09d4,3e09d8,3e09dc,3e09e0,3e09e4,3e09e8,3e09ec,3e09f0,3e09f4,3e09f8,3e09fc,3e0a00,3e0a04,3e0a08,3e0a0c,3e0a10,3e0a14,3e0a18,3e0a1c,3e0a20,3e0a24,3e0a28,3e0a2c,3e0a30,3e0a34,3e0a38,3e0a3c,3e0a40,3e0a44,3e0a48,3e0a4c,3e0a50,3e0a54,3e0a58,3e0a5c,3e0a60,3e0a64,3e0a68,3e0a6c,3e0a70,3e0a74,3e0a78,3e0a7c,3e0a80,3e0a84,3e0a88,3e0a8c,3e0a90,3e0a94,3e0a98,3e0a9c,3e0aa0,3e0aa4,3e0aa8,3e0aac,3e0ab0,3e0ab4,3e0ab8,3e0abc,3e0ac0,3e0ac4,3e0ac8,3e0acc,3e0ad0,3e0ad4,3e0ad8,3e0adc,3e0ae0,3e0ae4,3e0ae8,3e0aec,3e0af4,3e0af8,3e0afc,3e0b00,3e0b04,3e0b08,3e0b0c,3e0b10,3e0b14,3e0b18,3e0b1c,3e0b20,3e0b24,3e0b28,3e0b2c,3e0b30,3e0b34,3e0b38,3e0b3c,3e0b40,3e0b44,3e0b48,3e0b4c,3e0b50,3e0b54,3e0b58,3e0b5c,3e0b60,3e0b64,3e0b68,3e0b6c,3e0b70,3e0b74,3e0b78,3e0b7c,3e0b80,3e0b84,3e0b88,3e0b8c,3e0b90,3e0b94,3e0b98,3e0b9c,3e0ba0,3e0ba4,3e0ba8,3e0bac,3e0bb0,3e0bb4,3e0bb8,3e0bbc,3e0bc0,3e0bc4,3e0bc8,3e0bcc,3e0bd0,3e0bd4,3e0bd8,3e0bdc,3e0be0,3e0be4,3e0be8,3e0bec,3e0bf0,3e0bf4,3e0bf8,3e0bfc,3e0c00,3e0c04,3e0c08,3e0c0c,3e0c10,3e0c14,3e0c18,3e0c1c,3e0c20,3e0c24,3e0c28,3e0c2c,3e0c30,3e0c34,3e0c38,3e0c3c,3e0c40,3e0c44,3e0c48,3e0c4c,3e0c50,3e0c54,3e0c58,3e0c5c,3e0c60,3e0c64,3e0c68,3e0c6c,3e0c70,3e0c74,3e0c78,3e0c7c,3e0c80,3e0c84,3e0c88,3e0c8c,3e0c90,3e0c94,3e0c98,3e0c9c,3e0ca0,3e0ca4,3e0ca8,3e0cac,3e0cb0,3e0cb4,3e0cb8,3e0cbc,3e0cc0,3e0cc4,3e0cc8,3e0ccc,3e0cd0,3e0cd4,3e0cd8,3e0cdc,3e0ce0,3e0ce4,3e0ce8,3e0cec,3e0cf0,3e0cf4,3e0cf8,3e0cfc,3e0d00,3e0d04,3e0d08,3e0d0c,3e0d10,3e0d14,3e0d18,3e0d1c,3e0d20,3e0d24,3e0d28,3e0d2c,3e0d30,3e0d34,3e0d38,3e0d3c,3e0d40,3e0d44,3e0d48,3e0d4c,3e0d50,3e0d54,3e0d58,3e0d5c,3e0d60,3e0d64,3e0d68,3e0d6c,3e0d70,3e0d74,3e0d78,3e0d7c,3e0d80,3e0d84,3e0d88,3e0d8c,3e0d90,3e0d94,3e0d98,3e0d9c,3e0da0,3e0da4,3e0da8,3e0dac,3e0db0,3e0db4,3e0db8,3e0dbc,3e0dc0,3e0dc4,3e0dc8,3e0dcc,3e0dd0,3e0dd4,3e0dd8,3e0ddc,3e0de0,3e0de4,3e0de8,3e0dec,3e0df0,3e0df4,3e0df8,3e0dfc,3e0e00,3e0e04,3e0e08,3e0e0c,3e0e10,3e0e14,3e0e18,3e0e1c,3e0e20,3e0e24,3e0e28,3e0e2c,3e0e30,3e0e34,3e0e38,3e0e3c,3e0e40,3e0e44,3e0e48,3e0e4c,3e0e50,3e0e54,3e0e58,3e0e5c,3e0e60,3e0e64,3e0e68,3e0e6c,3e0e70,3e0e74,3e0e78,3e0e7c,3e0e80,3e0e84,3e0e88,3e0e8c,3e0e90,3e0e94,3e0e98,3e0e9c,3e0ea0,3e0ea4,3e0ea8,3e0eac,3e0eb0,3e0eb4,3e0eb8,3e0ebc,3e0ec0,3e0ec4,3e0ec8,3e0ecc,3e0ed0,3e0ed4,3e0ed8,3e0edc,3e0ee0,3e0ee4,3e0ee8,3e0eec,3e0ef0,3e0ef4,3e0ef8,3e0efc,3e0f00,3e0f04,3e0f08,3e0f0c,3e0f10,3e0f14,3e0f18,3e0f1c,3e0f20,3e0f24,3e0f28,3e0f2c,3e0f30,3e0f34,3e0f38,3e0f3c,3e0f40,3e0f44,3e0f48,3e0f4c,3e0f50,3e0f54,3e0f58,3e0f5c,3e0f60,3e0f64,3e0f68,3e0f6c,3e0f70,3e0f74,3e0f78,3e0f7c,3e0f80,3e0f84,3e0f88,3e0f8c,3e0f90,3e0f94,3e0f98,3e0f9c,3e0fa0,3e0fa4,3e0fa8,3e0fac,3e0fb0,3e0fb4,3e0fb8,3e0fbc,3e0fc0,3e0fc4,3e0fc8,3e0fcc,3e0fd0,3e0fd4,3e0fd8,3e0fdc,3e0fe0,3e0fe4,3e0fe8,3e0fec,3e0ff0,3e0ff4,3e0ff8,3e0ffc,3e1000,3e1004,3e1008,3e100c,3e1010,3e1014,3e1018,3e101c,3e1020,3e1024,3e1028,3e102c,3e1030,3e1034,3e1038,3e103c,3e1040,3e1044,3e1048,3e104c,3e1050,3e1054,3e1058,3e105c,3e1060,3e1064,3e1068,3e106c,3e1070,3e1074,3e1078,3e107c,3e1080,3e1084,3e1088,3e108c,3e1090,3e1094,3e1098,3e109c,3e10a0,3e10a4,3e10a8,3e10ac,3e10b0,3e10b4,3e10b8,3e10bc,3e10c0,3e10c4,3e10c8,3e10cc,3e10d0,3e10d4,3e10d8,3e10dc,3e10e0,3e10e4,3e10e8,3e10ec,3e10f0,3e10f4,3e10f8,3e10fc,3e1100,3e1104,3e1108,3e110c,3e1110,3e1114,3e1118,3e111c,3e1120,3e1124,3e1128,3e112c,3e1130,3e1134,3e1138,3e113c,3e1140,3e1144,3e1148,3e114c,3e1150,3e1154,3e1158,3e115c,3e1160,3e1164,3e1168,3e116c,3e1170,3e1174,3e1178,3e117c,3e1180,3e1184,3e1188,3e118c,3e1190,3e1194,3e1198,3e119c,3e11a0,3e11a4,3e11a8,3e11ac,3e11b0,3e11b4,3e11b8,3e11bc,3e11c0,3e11c4,3e11c8,3e11cc,3e11d0,3e11d4,3e11d8,3e11dc,3e11e0,3e11e4,3e11e8,3e11ec,3e11f0,3e11f4,3e11f8,3e11fc,3e1200,3e1204,3e1208,3e120c,3e1210,3e1214,3e1218,3e121c,3e1220,3e1224,3e1228,3e122c,3e1230,3e1234,3e1238,3e123c,3e1240,3e1244,3e1248,3e124c,3e1250,3e1254,3e1258,3e125c,3e1260,3e1264,3e1268,3e126c,3e1270,3e1274,3e1278,3e127c,3e1280,3e1284,3e1288,3e128c,3e1290,3e1294,3e1298,3e129c,3e12a0,3e12a4,3e12a8,3e12ac,3e12b0,3e12b4,3e12b8,3e12bc,3e12c0,3e12c4,3e12c8,3e12cc,3e12d0,3e12d4,3e12d8,3e12dc,3e12e0,3e12e4,3e12e8,3e12ec,3e12f0,3e12f4,3e12f8,3e12fc,3e1300,3e1304,3e1308,3e130c,3e1310,3e1314,3e1318,3e131c,3e1320,3e1324,3e1328,3e132c,3e1330,3e1334,3e1338,3e133c,3e1340,3e1344,3e1348,3e134c,3e1350,3e1354,3e1358,3e135c,3e1360,3e1364,3e1368,3e136c,3e1370,3e1374,3e1378,3e137c,3e1380,3e1384,3e1388,3e138c,3e1390,3e1394,3e1398,3e139c,3e13a0,3e13a4,3e13a8,3e13ac,3e13b0,3e13b4,3e13b8,3e13bc,3e13c0,3e13c4,3e13c8,3e13cc,3e13d0,3e13d4,3e13d8,3e13dc,3e13e0,3e13e4,3e13e8,3e13ec,3e13f0,3e13f4,3e13f8,3e13fc,3e1400,3e1404,3e1408,3e140c,3e1410,3e1414,3e1418,3e141c,3e1420,3e1424,3e1428,3e142c,3e1430,3e1434,3e1438,3e143c,3e1440,3e1444,3e1448,3e144c,3e1450,3e1454,3e1458,3e145c,3e1460,3e1464,3e1468,3e146c,3e1470,3e1474,3e1478,3e147c,3e1480,3e1484,3e1488,3e148c,3e1490,3e1494,3e1498,3e149c,3e14a0,3e14a4,3e14a8,3e14ac,3e14b0,3e14b4,3e14b8,3e14bc,3e14c0,3e14c4,3e14c8,3e14cc,3e14d0,3e14d4,3e14d8,3e14dc,3e14e0,3e14e4,3e14e8,3e14ec,3e14f0,3e14f4,3e14f8,3e14fc,3e1500,3e1504,3e1508,3e150c,3e1510,3e1514,3e1518,3e151c,3e1520,3e1524,3e1528,3e152c,3e1530,3e1534,3e1538,3e153c,3e1540,3e1544,3e1548,3e154c,3e1550,3e1554,3e1558,3e155c,3e1560,3e1564,3e1568,3e156c,3e1570,3e1574,3e1578,3e157c,3e1580,3e1584,3e1588,3e158c,3e1590,3e1594,3e1598,3e159c,3e15a0,3e15a4,3e15a8,3e15ac,3e15b0,3e15b4,3e15b8,3e15bc,3e15c0,3e15c4,3e15c8,3e15cc,3e15d0,3e15d4,3e15d8,3e15dc,3e15e0,3e15e4,3e15e8,3e15ec,3e15f0,3e15f4,3e15f8,3e15fc,3e1600,3e1604,3e1608,3e160c,3e1610,3e1614,3e1618,3e161c,3e1620,3e1624,3e1628,3e162c,3e1630,3e1634,3e1638,3e163c,3e1640,3e1644,3e1648,3e164c,3e1650,3e1654,3e1658,3e165c,3e1660,3e1664,3e1668,3e166c,3e1670,3e1674,3e1678,3e167c,3e1680,3e1684,3e1688,3e168c,3e1690,3e1694,3e1698,3e169c,3e16a0,3e16a4,3e16a8,3e16ac,3e16b0,3e16b4,3e16b8,3e16bc,3e16c0,3e16c4,3e16c8,3e16cc,3e16d0,3e16d4,3e16d8,3e16dc,3e16e0,3e16e4,3e16e8,3e16ec,3e16f0,3e16f4,3e16f8,3e16fc,3e1700,3e1704,3e1708,3e170c,3e1710,3e1714,3e1718,3e171c,3e1720,3e1724,3e1728,3e172c,3e1730,3e1734,3e1738,3e173c,3e1740,3e1744,3e1748,3e174c,3e1750,3e1754,3e1758,3e175c,3e1760,3e1764,3e1768,3e176c,3e1770,3e1774,3e1778,3e177c,3e1780,3e1784,3e1788,3e178c,3e1790,3e1794,3e1798,3e179c,3e17a0,3e17a4,3e17a8,3e17ac,3e17b0,3e17b4,3e17b8,3e17bc,3e17c0,3e17c4,3e17c8,3e17cc,3e17d0,3e17d4,3e17d8,3e17dc,3e17e0,3e17e4,3e17e8,3e17ec,3e17f0,3e17f4,3e17f8,3e17fc,3e1800,3e1804,3e1808,3e180c,3e1810,3e1814,3e1818,3e181c,3e1820,3e1824,3e1828,3e182c,3e1830,3e1834,3e1838,3e183c,3e1840,3e1844,3e1848,3e184c,3e1850,3e1854,3e1858,3e185c,3e1860,3e1864,3e1868,3e186c,3e1870,3e1874,3e1878,3e187c,3e1880,3e1884,3e1888,3e188c,3e1890,3e1894,3e1898,3e189c,3e18a0,3e18a4,3e18a8,3e18ac,3e18b0,3e18b4,3e18b8,3e18bc,3e18c0,3e18c4,3e18c8,3e18cc,3e18d0,3e18d4,3e18d8,3e18dc,3e18e0,3e18e4,3e18e8,3e18ec,3e18f0,3e18f4,3e18f8,3e18fc,3e1900,3e1904,3e1908,3e190c,3e1910,3e1914,3e1918,3e191c,3e1920,3e1924,3e1928,3e192c,3e1930,3e1934,3e1938,3e193c,3e1940,3e1944,3e1948,3e194c,3e1950,3e1954,3e1958,3e195c,3e1960,3e1964,3e1968,3e196c,3e1970,3e1974,3e1978,3e197c,3e1980,3e1984,3e1988,3e198c,3e1990,3e1994,3e1998,3e199c,3e19a0,3e19a4,3e19a8,3e19ac,3e19b0,3e19b4,3e19b8,3e19bc,3e19c0,3e19c4,3e19c8,3e19cc,3e19d0,3e19d4,3e19d8,3e19dc,3e19e0,3e19e4,3e19e8,3e19ec,3e19f0,3e19f4,3e19f8,3e19fc,3e1a00,3e1a04,3e1a08,3e1a0c,3e1a10,3e1a14,3e1a18,3e1a1c,3e1a20,3e1a24,3e1a28,3e1a2c,3e1a30,3e1a34,3e1a38,3e1a3c,3e1a40,3e1a44,3e1a48,3e1a4c,3e1a50,3e1a54,3e1a58,3e1a5c,3e1a60,3e1a64,3e1a68,3e1a6c,3e1a70,3e1a74,3e1a78,3e1a7c,3e1a80,3e1a84,3e1a88,3e1a8c,3e1a90,3e1a94,3e1a98,3e1a9c,3e1aa0,3e1aa4,3e1aa8,3e1aac,3e1ab0,3e1ab4,3e1ab8,3e1abc,3e1ac0,3e1ac4,3e1ac8,3e1acc,3e1ad0,3e1ad4,3e1ad8,3e1adc,3e1ae0,3e1ae4,3e1ae8,3e1aec,3e1af0,3e1af4,3e1af8,3e1afc,3e1b00,3e1b04,3e1b08,3e1b0c,3e1b10,3e1b14,3e1b18,3e1b1c,3e1b20,3e1b24,3e1b28,3e1b2c,3e1b30,3e1b34,3e1b38,3e1b3c,3e1b40,3e1b44,3e1b48,3e1b4c,3e1b50,3e1b54,3e1b58,3e1b5c,3e1b60,3e1b64,3e1b68,3e1b6c,3e1b70,3e1b74,3e1b78,3e1b7c,3e1b80,3e1b84,3e1b88,3e1b8c,3e1b90,3e1b94,3e1b98,3e1b9c,3e1ba0,3e1ba4,3e1ba8,3e1bac,3e1bb0,3e1bb4,3e1bb8,3e1bbc,3e1bc0,3e1bc4,3e1bc8,3e1bcc,3e1bd0,3e1bd4,3e1bd8,3e1bdc,3e1be0,3e1be4,3e1be8,3e1bec,3e1bf0,3e1bf4,3e1bf8,3e1bfc,3e1c00,3e1c04,3e1c08,3e1c0c,3e1c10,3e1c14,3e1c18,3e1c1c,3e1c20,3e1c24,3e1c28,3e1c2c,3e1c30,3e1c34,3e1c38,3e1c3c,3e1c40,3e1c44,3e1c48,3e1c4c,3e1c50,3e1c54,3e1c58,3e1c5c,3e1c60,3e1c64,3e1c68,3e1c6c,3e1c70,3e1c74,3e1c78,3e1c7c,3e1c80,3e1c84,3e1c88,3e1c8c,3e1c90,3e1c94,3e1c98,3e1c9c,3e1ca0,3e1ca4,3e1ca8,3e1cac,3e1cb0,3e1cb4,3e1cb8,3e1cbc,3e1cc0,3e1cc4,3e1cc8,3e1ccc,3e1cd0,3e1cd4,3e1cd8,3e1cdc,3e1ce0,3e1ce4,3e1ce8,3e1cec,3e1cf0,3e1cf4,3e1cf8,3e1cfc,3e1d00,3e1d04,3e1d08,3e1d0c,3e1d10,3e1d14,3e1d18,3e1d1c,3e1d20,3e1d24,3e1d28,3e1d2c,3e1d30,3e1d34,3e1d38,3e1d3c,3e1d40,3e1d44,3e1d48,3e1d4c,3e1d50,3e1d54,3e1d58,3e1d5c,3e1d60,3e1d64,3e1d68,3e1d6c,3e1d70,3e1d74,3e1d78,3e1d7c,3e1d80,3e1d84,3e1d88,3e1d8c,3e1d90,3e1d94,3e1d98,3e1d9c,3e1da0,3e1da4,3e1da8,3e1dac,3e1db0,3e1db4,3e1db8,3e1dbc,3e1dc0,3e1dc4,3e1dc8,3e1dcc,3e1dd0,3e1dd4,3e1dd8,3e1ddc,3e1de0,3e1de4,3e1de8,3e1dec,3e1df0,3e1df4,3e1df8,3e1dfc,3e1e00,3e1e04,3e1e08,3e1e0c,3e1e10,3e1e14,3e1e18,3e1e1c,3e1e20,3e1e24,3e1e28,3e1e2c,3e1e30,3e1e34,3e1e38,3e1e3c,3e1e40,3e1e44,3e1e48,3e1e4c,3e1e50,3e1e54,3e1e58,3e1e5c,3e1e60,3e1e64,3e1e68,3e1e6c,3e1e70,3e1e74,3e1e78,3e1e7c,3e1e80,3e1e84,3e1e88,3e1e8c,3e1e90,3e1e94,3e1e98,3e1e9c,3e1ea0,3e1ea4,3e1ea8,3e1eac,3e1eb0,3e1eb4,3e1eb8,3e1ebc,3e1ec0,3e1ec4,3e1ec8,3e1ecc,3e1ed0,3e1ed4,3e1ed8,3e1edc,3e1ee0,3e1ee4,3e1ee8,3e1eec,3e1ef0,3e1ef4,3e1ef8,3e1efc,3e1f00,3e1f04,3e1f08,3e1f0c,3e1f10,3e1f14,3e1f18,3e1f1c,3e1f20,3e1f24,3e1f28,3e1f2c,3e1f30,3e1f34,3e1f38	{color3}チカ{color0}{n}「あっ！{n}　それ何？サル？{n}{end}	
+m31_0551	MESS.MPD	3e1f68	mess	745	3e089c	{color3}ハシ{color0}{n}「コモンリスザル、だな。{n}　確かそこの市長のペットだ。{page}　後で返しておくから、連れて{n}　来てくれ。{n}{end}	
+m31_0552	MESS.MPD	3e1fd8	mess	745	3e08a0	{color3}チカ{color0}{n}「えーっ！{n}　チカのペットにしようと思った{n}　のに～{end}	
+m31_0553	MESS.MPD	3e2018	mess	745	3e08a4	{color3}ハシ{color0}{n}「バカ言うな！{n}　とにかく連れて来てくれ。{n}　頼んだぞ。{end}	
+m31_0500	MESS.MPD	3e205c	mess	745	3e07d0	{color3}ハルカ{color0}{n}「あっ！……{n}　今、何か踏んだような…{n}{end}	
+m31_0501	MESS.MPD	3e2092	mess	745	3e07d4	{color3}ミキ{color0}{n}「あれ？{n}　何か踏んじゃったかな？{n}{end}	
+m31_0502	MESS.MPD	3e20c2	mess	745	3e07d8	{color3}ジーナ{color0}{n}「あ…{n}　何か踏んでしまった様デス。{n}{end}	
+m31_0503	MESS.MPD	3e20f6	mess	745	3e07dc	{color3}アオイ{color0}{n}「あ！{n}　車体の下に何か！{n}{end}	
+m31_0504	MESS.MPD	3e2120	mess	745	3e07e0	{color3}ミチル{color0}{n}「…？{n}　何か、踏みつぶしたみたいです。{n}{end}	
+m31_0505	MESS.MPD	3e2158	mess	745	3e07e4	{color3}ユカリ{color0}{n}「ありゃ？{n}　何か踏んじまったかな？{n}{end}	
+m31_0506	MESS.MPD	3e218c	mess	745	3e07e8	{color3}クミコ{color0}{n}「あれ？{n}　何か踏んだみたいだよ。{n}{end}	
+m31_0507	MESS.MPD	3e21be	mess	745	3e07ec	{color3}キク{color0}{n}「ん？{n}　何か踏んだか？{n}{end}	
+m31_0508	MESS.MPD	3e21e4	mess	745	3e07f0	{color3}リュウ{color0}{n}「あ！{n}　何か踏んじまった！{n}{end}	
+m31_0509	MESS.MPD	3e2210	mess	745	3e07f4	{color3}タカ{color0}{n}「…？{n}　何か踏んでしまった様ですな。{n}{end}	
+m31_0510	MESS.MPD	3e2244	mess	745	3e07f8	{color3}クロ{color0}{n}「あれ？{n}　何か踏んだ様です。{n}{end}	
+m31_0511	MESS.MPD	3e2270	mess	745	3e07fc	{color3}ダイ{color0}{n}「おっ！{n}　何か踏んだっス！{n}{end}	
+m31_0512	MESS.MPD	3e229a	mess	745	3e0800	{color3}キク{color0}{n}「まいったなあ。{n}　一体何だこりゃ。{n}　ハシ、そっちで分からないか？{end}	
+m31_0513	MESS.MPD	3e22ea	mess	745	3e0804	{color3}ハシ{color0}{n}「ん…、少し待ってくれ。{page}　…………{page}　………{page}　……{page}　…キク。{n}{end}	
+m31_0514	MESS.MPD	3e233a	mess	745	3e0808	{color3}キク{color0}{n}「何だ分かったのか？{n}　俺も見てみたんだが{n}　ただのいた切れにしか見えん。{end}	
+m31_0515	MESS.MPD	3e2390	mess	745	3e080c	{color3}ハシ{color0}{n}「キク、そのいた切れの状態は！{n}{end}	
+m31_0516	MESS.MPD	3e23bc	mess	745	3e0810	{color3}キク{color0}{n}「ああ、真ん中から真っ二つだ。{n}　何だ？そんな重要な物なのか？{n}{end}	
+m31_0517	MESS.MPD	3e2408	mess	745	3e0814	{color3}ハシ{color0}{n}「なんてこった！{page}　いいか、キク。そのいた切れは{n}　第一次大戦中に突然行方不明にな{n}　った{color3}うねび{color0}の、ただ一つ残っ{n}　た部品だ。{page}　時価で二千万はくだらん。{n}　まあ、処理はこちらの方でして{n}　おくが、どうなる事やら…{n}{end}	
+m31_0518	MESS.MPD	3e24f0	mess	745	3e0818	{color3}キク{color0}{n}「そんな物だったのか…{n}　スマン。注意不足だった。{n}{end}	
+m31_0519	MESS.MPD	3e2530	mess	745	3e081c	{color3}ハシ{color0}{n}「まあ仕方が無いさ。{n}　でも、減給は覚悟しとけよ。{n}{end}	
+m31_0520	MESS.MPD	3e2570	mess	745	3e0820	{color3}キク{color0}{n}「うっ…{n}　覚悟しとくよ。{n}{end}	
+m31_0001	MESS.MPD	3e2598	mess	745	3e0004	{color3}キク{color0}{n}「今回は、土砂崩れにより{n}　{color3}生き埋めとなった住人の{n}　救助{color0}に向かう。{page}　新都市開発計画に併せて{n}　捨てられた新興住宅地{n}　ゆとりタウンが{n}　そのターゲットだ。{end}	
+m31_0002	MESS.MPD	3e2646	mess	745	3e0008	{color3}リュウ{color0}{n}「今回の大雨の影響で{n}　各地の被害も{n}　相当なものらしいな。{end}	
+m31_0003	MESS.MPD	3e2690	mess	745	3e000c	{color3}タカ{color0}{n}「やっぱり{n}　災害が発生しましたか……{n}　イヤな予感がしてたんですけど。{end}	
+m31_0004	MESS.MPD	3e26e4	mess	745	3e0010	{color3}クロ{color0}{n}「ゆとりタウンですか……{n}　新しくできたばかりなのに{n}　災難ですね。{end}	
+m31_0005	MESS.MPD	3e2734	mess	745	3e0014	{color3}ダイ{color0}{n}「オレの実家も大変らしいんだが…{n}　こっちは{n}　もっと大変な事になってるなぁ。{end}	
+m31_0006	MESS.MPD	3e278e	mess	745	3e0018	{color3}キク{color0}{n}「土砂崩れによる被害により{n}　{color3}住宅4棟が倒壊。{n}　住人は土砂の下{color0}だ。{page}　現在、確認されているだけで{n}　少なくとも{color3}住民3名{color0}が{n}　行方不明になっている。{n}　実際はもっと多いだろうな。{end}	
+m31_0007	MESS.MPD	3e2854	mess	745	3e001c	{color3}ハルカ{color0}{n}「少なくとも？{n}　では、行方不明者の{n}　確かな人数はわからないと？{end}	
+m31_0008	MESS.MPD	3e28a4	mess	745	3e0020	{color3}ミキ{color0}{n}「少なくとも、か。{n}　あとは現場で{n}　根気よく探せってことね？{end}	
+m31_0009	MESS.MPD	3e28ee	mess	745	3e0024	{color3}ジーナ{color0}{n}「被害者の捜索は{n}　困難になりそうですネ。{page}　全員、見つけられると{n}　良いのですが……{n}{end}	
+m31_0010	MESS.MPD	3e2954	mess	745	3e0028	{color3}アオイ{color0}{n}「少なくとも5人ですか。{n}　全員、見つけられると{n}　いいのですが……{end}	
+m31_0011	MESS.MPD	3e29a6	mess	745	3e002c	{color3}クミコ{color0}{n}「何だか、聞いただけでも{n}　全身、泥まみれになりそう……{page}　ま、仕方ないけどね。{n}　わたしが助けてあげなきゃ{n}　みんな生き埋めなんだから。{n}{end}	
+m31_0012	MESS.MPD	3e2a40	mess	745	3e0030	{color3}ユカリ{color0}{n}「なんか、対応策はないのかよ？{page}　掘り起こすまで{n}　何もわからないんじゃ{n}　手遅れになるぜ！{n}{end}	
+m31_0013	MESS.MPD	3e2aac	mess	745	3e0034	{color3}ミチル{color0}{n}「……この人数で効率的な{n}　救助活動は無理ね。{page}　どこに埋もれてるか{n}　わからない人を{n}　助けるんでしょ？{n}{end}	
+m31_0014	MESS.MPD	3e2b26	mess	745	3e0038	{color3}キク{color0}{n}「現状では、倒壊した捨物や{n}　ぬかるみなどの障害によって{n}　作業が進行しないだろう。{page}　ともかく{n}　現場に急行して救助活動を{n}　行うのが先決だ。{n}{end}	
+m31_0015	MESS.MPD	3e2bc4	mess	745	3e003c	{color3}リュウ{color0}{n}「だな{n}　急ごうか。{n}{end}	
+m31_0016	MESS.MPD	3e2be8	mess	745	3e0040	{color3}タカ{color0}{n}「とにかく一刻を争うワケですな？{n}　早く救出に向かいましょう！{n}{end}	
+m31_0017	MESS.MPD	3e2c34	mess	745	3e0044	{color3}クロ{color0}{n}「では{n}　僕たちも現場に{n}　急行しましょう。{end}	
+m31_0018	MESS.MPD	3e2c6c	mess	745	3e0048	{color3}ダイ{color0}{n}「最近の土地事情もわかるけど{n}　でも、山の斜面に捨てなくたって{n}　良かったんじゃないっスか？{end}	
+m31_0019	MESS.MPD	3e2cd4	mess	745	3e004c	{color3}ハルカ{color0}{n}「では{n}　私たちも急ぎましょう。{n}{end}	
+m31_0020	MESS.MPD	3e2d04	mess	745	3e0050	{color3}ミキ{color0}{n}「あの辺は、坂が多いのよね。{n}　土砂崩れの可能性は{n}　考えられたはずなのに……{end}	
+m31_0021	MESS.MPD	3e2d5e	mess	745	3e0054	{color3}ジーナ{color0}{n}「今は、一刻を争いマス。{n}　早速、現地に向かいましょう。{n}{end}	
+m31_0022	MESS.MPD	3e2da6	mess	745	3e0058	{color3}アオイ{color0}{n}「ここで何を言っても{n}　始まりません。{n}　すぐ現地に向かいましょう。{end}	
+m31_0023	MESS.MPD	3e2df8	mess	745	3e005c	{color3}クミコ{color0}{n}「何にせよ、泥まみれになって{n}　救助するわけね。{n}　やだやだ……{end}	
+m31_0024	MESS.MPD	3e2e46	mess	745	3e0060	{color3}ユカリ{color0}{n}「とにかく、現地に向かうしか{n}　ないって事か。{n}　頑張ろうぜ！！{end}	
+m31_0025	MESS.MPD	3e2e94	mess	745	3e0064	{color3}ミチル{color0}{n}「現地に向かいましょう。{n}　ここにいても時間のムダよ……{n}{end}	
+m31_0026	MESS.MPD	3e2edc	mess	745	3e0068	{color3}キク{color0}{n}「よし{n}　第1部隊は大型輸送ヘリで{n}　先行して現場に急行。{end}	
+m31_0027	MESS.MPD	3e2f22	mess	745	3e006c	　第2部隊は{n}　通常通り一般道で{n}　現場へ直行する。{n}{end}	
+m31_0028	MESS.MPD	3e2f5a	mess	745	3e0070	{color3}キク{color0}{n}「ただ、陸路を進む場合{n}　十分に注意してくれ。{page}　一部、山道を通過するため{n}　この付近の道路状況は{n}　あまり期待できない。{page}　最悪の場合{n}　土砂崩れなどにより{n}　県道が寸断されていることも{n}　予測される。{end}	
+m31_0029	MESS.MPD	3e3032	mess	745	3e0074	{color3}リュウ{color0}{n}「問題は、土砂で埋もれた人を{n}　どうやって捜し出すかだな。{n}{end}	
+m31_0030	MESS.MPD	3e307c	mess	745	3e0078	{color3}タカ{color0}{n}「どうやって土砂で埋もれた人を{n}　捜し出すのかが問題ですな。{n}{end}	
+m31_0031	MESS.MPD	3e30c6	mess	745	3e007c	{color3}クロ{color0}{n}「土に埋もれた人を見つけるのは{n}　困難ですね。{n}{end}	
+m31_0032	MESS.MPD	3e3102	mess	745	3e0080	{color3}ダイ{color0}{n}「当てもなく土砂の下を{n}　捜し回るのは効率悪いっスね？{n}　何かいい方法は……{end}	
+m31_0033	MESS.MPD	3e315a	mess	745	3e0084	{color3}ハルカ{color0}{n}「土砂に埋もれた人を捜すのが{n}　一番大変ですね？{n}　間に合うといいんですけど……{end}	
+m31_0034	MESS.MPD	3e31b8	mess	745	3e0088	{color3}ミキ{color0}{n}「やみくもに土砂をさらっても{n}　なかなか人は見つからないよ。{n}　何か効率のいい方法はないかな？{end}	
+m31_0035	MESS.MPD	3e3222	mess	745	3e008c	{color3}ジーナ{color0}{n}「土砂の中から人を捜し出すのは{n}　並大抵の事ではありません。{n}　間に合うでしょうカ？{end}	
+m31_0036	MESS.MPD	3e3284	mess	745	3e0090	{color3}アオイ{color0}{n}「土砂の中から人を救助するのは{n}　大変ですが{n}　全力を尽くしましょう。{end}	
+m31_0037	MESS.MPD	3e32d8	mess	745	3e0094	{color3}クミコ{color0}{n}「あの土砂の中から{n}　人を捜すだけでも大変よ。{n}　何とかならないの？{end}	
+m31_0038	MESS.MPD	3e332a	mess	745	3e0098	{color3}ユカリ{color0}{n}「とにかく、土砂をさらって{n}　人を捜すしかないんだよな？{n}　がんばらなきゃ……{end}	
+m31_0039	MESS.MPD	3e3386	mess	745	3e009c	{color3}ミチル{color0}{n}「……非効率だけど{n}　土砂をさらって捜すしか{n}　救助する方法はないのね。{end}	
+m31_0040	MESS.MPD	3e33dc	mess	745	3e00a0	{color3}ヤベ{color0}{n}「コラコラ{n}　ワシを忘れたらあかんで！{page}　そないなことで{n}　怖い顔せんなって！{n}　なんのタメにワシがおるんや？{n}{end}	
+m31_0041	MESS.MPD	3e3458	mess	745	3e00a4	{color3}キク{color0}{n}「何か、役に立つものでも？{n}{end}	
+m31_0042	MESS.MPD	3e3480	mess	745	3e00a8	{color3}ヤベ{color0}{n}「前から探索用の装備の開発{n}　進めとったんや。{n}　名付けて……{page}「釣り竿式マルチセンサー」！{page}　どないや？{n}{end}	
+m31_0043	MESS.MPD	3e34f8	mess	745	3e00ac	{color3}キク{color0}{n}「釣り竿式？{n}{end}	
+m31_0044	MESS.MPD	3e3512	mess	745+3413	3e00b0	{color3}ヤベ{color0}{n}「要は、金属や熱、超音波{n}　あらゆるモンを検知する{n}　オールマイティな電子機器やな。{page}　釣り竿で探知機を吊って{n}　怪しいモンがないか{n}　調べられるワケや。{page}　1つしかあれへんから{n}　ロボ専用の装備にしたわ。{n}　車両に装備するより{n}　ロボで使うた方が効率ええしな。{page}　とりあえず試してみ。{n}　ソンさせへんで。{n}{end}	
+m31_0045	MESS.MPD	3e3652	mess	745	3e00b4	{color3}モトコ{color0}{n}「菊内さん{n}　被災地はリゾート土地開発を含む{n}　新興住宅地です。{page}　地域のイメージダウンに{n}　つながらないよう{n}　{color3}被害は最小限{color0}に抑え{n}　{color3}人命第一{color0}でお願いします。{page}　また、{color3}二次災害{color0}には{n}　特に気をつけて。{n}{end}	
+m31_0046	MESS.MPD	3e3738	mess	745	3e00b8	{color3}キク{color0}{n}「了解。{n}　直ちに出動します。{n}{end}	
+m31_0047	MESS.MPD	3e3764	mess	745	3e00bc	{color3}キク{color0}{n}「第2部隊に二号機が{n}　配属されているようだな。{page}　二号機には先行してもらい{n}　土砂で埋もれた人の捜索を{n}　行ってもらいたいのだが……{page}　……やはり{n}　二号機は第1部隊で{n}　先行させよう。{n}{end}	
+m31_0048	MESS.MPD	3e382e	mess	745	3e00c0	{color3}キク{color0}{n}「二号機、現場に急行する。{n}{end}	
+m31_0049	MESS.MPD	3e3856	mess	745	3e00c4	{color3}リュウ{color0}{n}「わかった。{n}　第1部隊として現場に急行する。{n}{end}	
+m31_0050	MESS.MPD	3e3894	mess	745	3e00c8	{color3}タカ{color0}{n}「了解しました。{n}　第1部隊として出動します。{n}{end}	
+m31_0051	MESS.MPD	3e38d0	mess	745	3e00cc	{color3}クロ{color0}{n}「了解です。{n}　第1部隊として出動します。{n}{end}	
+m31_0052	MESS.MPD	3e3908	mess	745	3e00d0	{color3}ダイ{color0}{n}「了解！{n}　第1部隊として出動するっス。{n}{end}	
+m31_0053	MESS.MPD	3e393e	mess	745	3e00d4	{color3}ハルカ{color0}{n}「了解しました。{n}　第1部隊として出動します。{n}{end}	
+m31_0054	MESS.MPD	3e397c	mess	745	3e00d8	{color3}ミキ{color0}{n}「りょ～かい！{n}　第1部隊として出動します。{n}{end}	
+m31_0055	MESS.MPD	3e39b6	mess	745	3e00dc	{color3}ジーナ{color0}{n}「了解です。{n}　第1部隊として{n}　現場に急行しマス。{end}	
+m31_0190	MESS.MPD	3e39f8	mess	745	3e02f8	{color3}アオイ{color0}{n}「了解！{n}　第1部隊として出動します。{n}{end}	
+m31_0056	MESS.MPD	3e3a2e	mess	745	3e00e0	{color3}クミコ{color0}{n}「了解。{n}　第1部隊として出動するわ。{n}{end}	
+m31_0057	MESS.MPD	3e3a64	mess	745	3e00e4	{color3}ユカリ{color0}{n}「OK！{n}　第1部隊で出動するんだね？{n}{end}	
+m31_0058	MESS.MPD	3e3a9a	mess	745	3e00e8	{color3}ミチル{color0}{n}「了解。{n}　先行するわ。{n}{end}	
+m31_0059	MESS.MPD	3e3ac2	mess	745	3e00ec	{color3}キク{color0}{n}「雨の方は{n}　ずいぶん小降りになったな{n}{end}	
+m31_0060	MESS.MPD	3e3af6	mess	745	3e00f0	{color3}チカ{color0}{n}「気象情報によると{n}　もうすぐ晴れてくるよ。{n}{end}	
+m31_0061	MESS.MPD	3e3b30	mess	745	3e00f4	{color3}ハシ{color0}{n}「キク、わかってると思うが{n}　大雨による地盤のゆるみが{n}　{color3}二次災害{color0}につながる。{page}　十分に注意しろよ。{n}{end}	
+m31_0062	MESS.MPD	3e3ba6	mess	745	3e00f8	{color3}キク{color0}{n}「了解だ。{n}{end}	
+m31_0063	MESS.MPD	3e3bbe	mess	745	3e00fc	{color3}チカ{color0}{n}「菊内班長！{n}　そこから約1km前方の道路が{n}　{color3}土砂で遮断{color0}されてますぅ！{end}	
+m31_0064	MESS.MPD	3e3c16	mess	745	3e0100	{color3}キク{color0}{n}「なんだって⁉{page}　……そうだな{n}　{color3}土砂を撤去{color0}して進むか{n}　{color3}迂回{color0}するか……{n}{end}	
+m31_0065	MESS.MPD	3e3c74	mess	745	3e0104	{color3}チカ{color0}{n}「ジェットドリルを使えば{n}　土砂の撤去には大した時間{n}　かからないと思うよ。{end}	
+m31_0066	MESS.MPD	3e3ccc	mess	745	3e0108	{color3}チカ{color0}{n}「工兵トラクターを使えば{n}　土砂の撤去にはそれほど時間{n}　かからないと思うよ。{end}	
+m31_0067	MESS.MPD	3e3d26	mess	745	3e010c	{color3}チカ{color0}{n}「土砂の撤去には{n}　ちょっと時間かかるね。{n}　5、6時間じゃ済まないよ。{end}	
+m31_0068	MESS.MPD	3e3d7a	mess	745	3e0110	土砂を撤去する{n}迂回して、他の道を探す{n}{keep}	
+m31_0069	MESS.MPD	3e3da4	mess	745	3e0114	{color3}キク{color0}{n}「では{n}　{color3}土砂を撤去{color0}して前進する！{n}　みんなも頑張ってくれ。{end}	
+m31_0070	MESS.MPD	3e3df0	mess	745	3e0118	{color3}キク{color0}{n}「{color3}迂回{color0}して別の道を探そう{n}　急がば回れだ。{n}{end}	
+m31_0071	MESS.MPD	3e3e2c	mess	745	3e011c	{color3}キク{color0}{n}「こいつはホネが折れるな。{n}{end}	
+m31_0072	MESS.MPD	3e3e54	mess	745	3e0120	{color3}リュウ{color0}{n}「やれやれ、こんなトコで{n}　時間を食うとはな……{n}{end}	
+m31_0073	MESS.MPD	3e3e94	mess	745	3e0124	{color3}タカ{color0}{n}「こんな所で足止めとは……{n}　早く土砂を撤去しなくては{n}　なりませんな。{end}	
+m31_0074	MESS.MPD	3e3ee8	mess	745	3e0128	{color3}クロ{color0}{n}「なかなか作業が{n}　はかどらないですね。{n}　早くしないと……{end}	
+m31_0075	MESS.MPD	3e3f30	mess	745	3e012c	{color3}ダイ{color0}{n}「こんな所で足止めか……{n}　早く撤去しないと。{n}{end}	
+m31_0076	MESS.MPD	3e3f6c	mess	745	3e0130	{color3}ハルカ{color0}{n}「早く土砂を撤去しないと💧{n}　現場で{n}　救助を待っている人がいるわ。{end}	
+m31_0077	MESS.MPD	3e3fbe	mess	745	3e0134	{color3}ミキ{color0}{n}「現場でも土砂の撤去しなくちゃ{n}　いけないんでしょう？{n}　こんなトコで体力使ってもねぇ…{end}	
+m31_0078	MESS.MPD	3e4022	mess	745	3e0138	{color3}ジーナ{color0}{n}「早く土砂を撤去しないと{n}　先に進めないですネ。{n}{end}	
+m31_0079	MESS.MPD	3e4062	mess	745	3e013c	{color3}アオイ{color0}{n}「早く、現場に行かなくては{n}　ならないのに……{n}　ここで足止めはつらいですね。{end}	
+m31_0080	MESS.MPD	3e40be	mess	745	3e0140	{color3}クミコ{color0}{n}「現場に着く前から{n}　こんな所で泥まみれなんて{n}　サイテーよ💧{end}	
+m31_0081	MESS.MPD	3e410a	mess	745	3e0144	{color3}ユカリ{color0}{n}「これじゃあ、キリがないぜ。{n}　何とか先に進めねぇもんかな？{n}{end}	
+m31_0191	MESS.MPD	3e4156	mess	745	3e02fc	{color3}ミチル{color0}{n}「最悪……{n}　キリが無いわ。{n}{end}	
+m31_0082	MESS.MPD	3e4182	mess	745	3e0148	{color3}キク{color0}{n}「第1部隊、到着した。{n}　みんな、用意はいいな？{n}　行くぞ！{end}	
+m31_0083	MESS.MPD	3e41ca	mess	745	3e014c	{color3}リュウ{color0}{n}「第1部隊、到着だ。{page}　にしても、こりゃヒドイな。{n}　どこをどう進んでいいのか……{n}{end}	
+m31_0084	MESS.MPD	3e422c	mess	745	3e0150	{color3}タカ{color0}{n}「第1部隊、到着しました。{page}　思ったよりヒドイですね。{n}　ここに行方不明者が？{n}{end}	
+m31_0085	MESS.MPD	3e4288	mess	745	3e0154	{color3}クロ{color0}{n}「第1部隊、到着しました。{page}　これはヒドイですね……{n}　どこから手をつけましょう？{n}{end}	
+m31_0086	MESS.MPD	3e42e8	mess	745	3e0158	{color3}ダイ{color0}{n}「第1部隊、到着っス。{n}　さてと……{page}　……{page}　どこから{n}　手をつけりゃいいんだ💧{n}{end}	
+m31_0087	MESS.MPD	3e4348	mess	745	3e015c	{color3}ハルカ{color0}{n}「第1部隊、到着しました。{page}　それにしてもひどいわ………{n}　ここのどこかに{n}　行方不明者がいるんですね？{n}{end}	
+m31_0088	MESS.MPD	3e43c0	mess	745	3e0160	{color3}ミキ{color0}{n}「第1部隊、到着。{page}　さてと………{n}　ウデのみせどころだね。{n}{end}	
+m31_0089	MESS.MPD	3e440a	mess	745	3e0164	{color3}ジーナ{color0}{n}「第1部隊、到着です。{page}　早く探しましょう。{n}　みんな急いで！{n}{end}	
+m31_0090	MESS.MPD	3e4458	mess	745	3e0168	{color3}アオイ{color0}{n}「第1部隊、到着。{page}　作業を開始します。{n}{end}	
+m31_0091	MESS.MPD	3e4490	mess	745	3e016c	{color3}クミコ{color0}{n}「第1部隊、到着で～す。{page}　……っていうか{n}　到着したと思うけど{n}　本当にここなの？{n}{end}	
+m31_0092	MESS.MPD	3e44f4	mess	745	3e0170	{color3}ユカリ{color0}{n}「第1部隊、到着。{page}　にしても、ひでぇな💧{n}　どこをどう進むんだよ。{n}{end}	
+m31_0093	MESS.MPD	3e4548	mess	745	3e0174	{color3}ミチル{color0}{n}「第1部隊、到着。{page}　どうしろって言うの、これ……{n}{end}	
+m31_0094	MESS.MPD	3e458a	mess	745	3e0178	{color3}キク{color0}{n}「いいか、地面に目をこらすんだ！{n}　もし生存者がいるならば{n}　必ず何らかの反応があるはずだ！{page}　反応の見られる近辺を{n}　重点的に{color3}マルチセンサーで{n}　捜索{color0}しろ！{page}　また、反応が無くても土砂に飲{n}　まれた生存者がいる可能性もあ{n}　る！{page}　とにかく時間の許す限り、マル{n}　チセンサーで捜索をするんだ！{page}　自衛隊の到着にはまだ15分程度{n}　かかる予定だ。{n}　それまで全力で救助に当たれ！{n}{end}	
+m31_0095	MESS.MPD	3e4716	mess	745	3e017c	{color3}キク{color0}{n}「第2部隊、到着だ。{page}　俺たちも救助作業に入るぞ{n}{end}	
+m31_0096	MESS.MPD	3e4754	mess	745	3e0180	{color3}リュウ{color0}{n}「第2部隊、到着した。{page}　こりゃヒドイな。{n}　まぁ、とにかく救助活動だ{n}{end}	
+m31_0097	MESS.MPD	3e47aa	mess	745	3e0184	{color3}タカ{color0}{n}「第2部隊、到着しました。{page}　すぐに、行方不明者を{n}　捜索しましょう。{n}{end}	
+m31_0098	MESS.MPD	3e47fe	mess	745	3e0188	{color3}クロ{color0}{n}「第2部隊、到着しました。{page}　よし、救助活動だ！{n}{end}	
+m31_0099	MESS.MPD	3e483c	mess	745	3e018c	{color3}ダイ{color0}{n}「第2部隊、到着したっス。{page}　救助を急ぐっスよ！{n}{end}	
+m31_0100	MESS.MPD	3e487a	mess	745	3e0190	{color3}ハルカ{color0}{n}「第2部隊、到着しました。{page}　早く救助活動を行いましょう。{n}{end}	
+m31_0101	MESS.MPD	3e48c4	mess	745	3e0194	{color3}ミキ{color0}{n}「第2部隊、到着で～す。{page}　……大変な状況ね？{n}　頑張らなきゃ。{n}{end}	
+m31_0102	MESS.MPD	3e4912	mess	745	3e0198	{color3}ジーナ{color0}{n}「第2部隊、到着です。{page}　急いで捜索しましょう！{n}{end}	
+m31_0103	MESS.MPD	3e4952	mess	745	3e019c	{color3}アオイ{color0}{n}「第2部隊、到着。{page}　ただちに救助活動に移ります。{n}{end}	
+m31_0104	MESS.MPD	3e4994	mess	745	3e01a0	{color3}クミコ{color0}{n}「第2部隊、到着です。{page}　これからが本番ね？{n}　大変そう……{n}{end}	
+m31_0105	MESS.MPD	3e49e0	mess	745	3e01a4	{color3}ユカリ{color0}{n}「第2部隊、やっと到着！{page}　さぁ、ガンガン救助するぜ！{n}{end}	
+m31_0106	MESS.MPD	3e4a26	mess	745	3e01a8	{color3}ミチル{color0}{n}「第2部隊、到着……{page}　救助活動を始めます。{n}{end}	
+m31_0107	MESS.MPD	3e4a62	mess	745	3e01ac	{color3}キク{color0}{n}「よし、見つかった！！{n}{end}	
+m31_0108	MESS.MPD	3e4a86	mess	745	3e01b0	{color3}リュウ{color0}{n}「発見した！　この下だ！{n}{end}	
+m31_0109	MESS.MPD	3e4aae	mess	745	3e01b4	{color3}タカ{color0}{n}「やりましたぞ！{n}　発見しました！{n}{end}	
+m31_0110	MESS.MPD	3e4ade	mess	745	3e01b8	{color3}クロ{color0}{n}「見つかりました！{n}{end}	
+m31_0111	MESS.MPD	3e4afe	mess	745	3e01bc	{color3}ダイ{color0}{n}「見つけたっス！{n}{end}	
+m31_0112	MESS.MPD	3e4b1c	mess	745	3e01c0	{color3}ハルカ{color0}{n}「やった！{n}　見つかったわ！{n}{end}	
+m31_0113	MESS.MPD	3e4b48	mess	745	3e01c4	{color3}ミキ{color0}{n}「やった！{n}　発見よ！！{n}{end}	
+m31_0114	MESS.MPD	3e4b6e	mess	745	3e01c8	{color3}ジーナ{color0}{n}「Hit！！{n}　見つけたワ！{n}{end}	
+m31_0115	MESS.MPD	3e4b9a	mess	745	3e01cc	{color3}アオイ{color0}{n}「発見しました！！{n}{end}	
+m31_0116	MESS.MPD	3e4bbc	mess	745	3e01d0	{color3}クミコ{color0}{n}「み～つけた！！{n}{end}	
+m31_0117	MESS.MPD	3e4bdc	mess	745	3e01d4	{color3}ユカリ{color0}{n}「よっしゃ！！{n}　見つけたぜ！！{n}{end}	
+m31_0118	MESS.MPD	3e4c0c	mess	745	3e01d8	{color3}ミチル{color0}{n}「……反応でました。{n}{end}	
+m31_0119	MESS.MPD	3e4c30	mess	745	3e01dc	{color3}チカ{color0}{n}「確かに人の反応だよ。{n}　当たりだね？{end}	
+m31_0120	MESS.MPD	3e4c62	mess	745	3e01e0	{color3}チカ{color0}{n}「すいぶんと小さい反応だね？{n}　いったい何がいるんだろう。{n}{end}	
+m31_0121	MESS.MPD	3e4caa	mess	745	3e01e4	{color3}キク{color0}{n}「ここは、違うようだ……{n}{end}	
+m31_0122	MESS.MPD	3e4cd0	mess	745	3e01e8	{color3}リュウ{color0}{n}「ここじゃないな。{n}{end}	
+m31_0123	MESS.MPD	3e4cf2	mess	745	3e01ec	{color3}タカ{color0}{n}「違うようです。{n}　他を当たります。{n}{end}	
+m31_0124	MESS.MPD	3e4d24	mess	745	3e01f0	{color3}クロ{color0}{n}「ここじゃない。{n}　他を当たろう。{n}{end}	
+m31_0125	MESS.MPD	3e4d54	mess	745	3e01f4	{color3}ダイ{color0}{n}「ここは違うっスね。{n}{end}	
+m31_0126	MESS.MPD	3e4d76	mess	745	3e01f8	{color3}ハルカ{color0}{n}「ここは違うようね……{n}　他を当たります{n}{end}	
+m31_0127	MESS.MPD	3e4dae	mess	745	3e01fc	{color3}ミキ{color0}{n}「ここじゃないみたいね。{n}　他を探そっか。{n}{end}	
+m31_0128	MESS.MPD	3e4de6	mess	745	3e0200	{color3}ジーナ{color0}{n}「ここでは、ないみたいですね？{n}　他を探しましょう。{n}{end}	
+m31_0129	MESS.MPD	3e4e2a	mess	745	3e0204	{color3}アオイ{color0}{n}「ここには、いないようです。{n}　他を探しましょう{n}{end}	
+m31_0130	MESS.MPD	3e4e6a	mess	745	3e0208	{color3}クミコ{color0}{n}「ここには、いないみたいね……{n}　他を探そっと。{n}{end}	
+m31_0131	MESS.MPD	3e4eaa	mess	745	3e020c	{color3}ユカリ{color0}{n}「ここじゃねぇのか……{n}　他を当たるか？{n}{end}	
+m31_0132	MESS.MPD	3e4ee2	mess	745	3e0210	{color3}ミチル{color0}{n}「……反応なし。{n}　他を探しましょう……{n}{end}	
+m31_0133	MESS.MPD	3e4f1a	mess	745	3e0214	{color3}埋もれている人{color0}{n}「う……く……{n}{end}	
+m31_0134	MESS.MPD	3e4f40	mess	745	3e0218	{color3}埋もれている人{color0}{n}「……た、助かった……{n}{end}	
+m31_0135	MESS.MPD	3e4f6e	mess	745	3e021c	{color3}埋もれている人{color0}{n}「助けてくれ……{n}{end}	
+m31_0136	MESS.MPD	3e4f96	mess	745	3e0220	{color3}キク{color0}{n}「大丈夫か？{n}　今、助ける！！{n}{end}	
+m31_0137	MESS.MPD	3e4fc2	mess	745	3e0224	{color3}リュウ{color0}{n}「もう大丈夫だ。{n}　今、助けるからな。{n}{end}	
+m31_0138	MESS.MPD	3e4ff8	mess	745	3e0228	{color3}タカ{color0}{n}「もう大丈夫です。{n}　安心して下さい。{n}{end}	
+m31_0139	MESS.MPD	3e502c	mess	745	3e022c	{color3}クロ{color0}{n}「もう安心ですよ。{n}　今、助けます。{n}{end}	
+m31_0600	MESS.MPD	3e505e	mess	745	3e0960	{color3}ダイ{color0}{n}「大丈夫っスか？{n}　今、助けるっス！{n}{end}	
+m31_0140	MESS.MPD	3e5090	mess	745	3e0230	{color3}ハルカ{color0}{n}「大丈夫ですか？{n}　今すぐ助けます。{n}{end}	
+m31_0141	MESS.MPD	3e50c4	mess	745	3e0234	{color3}ミキ{color0}{n}「大丈夫？{n}　今、助けるからね？{n}{end}	
+m31_0142	MESS.MPD	3e50f2	mess	745	3e0238	{color3}ジーナ{color0}{n}「大丈夫ですカ？{n}　今、助けます。安心して下さい。{n}{end}	
+m31_0143	MESS.MPD	3e5134	mess	745	3e023c	{color3}アオイ{color0}{n}「大丈夫ですか？{n}　今、助けます。{n}{end}	
+m31_0144	MESS.MPD	3e5166	mess	745	3e0240	{color3}クミコ{color0}{n}「だいじょうぶ？{n}　よく生きててくれたわ。{n}　今、助けるから安心して。{end}	
+m31_0145	MESS.MPD	3e51ba	mess	745	3e0244	{color3}ユカリ{color0}{n}「大丈夫か？{n}　もう、安心だぜ！{n}{end}	
+m31_0146	MESS.MPD	3e51ea	mess	745	3e0248	{color3}ミチル{color0}{n}「しっかりして。{n}　もう安心よ……{n}{end}	
+m31_0147	MESS.MPD	3e521c	mess	745	3e024c	{color3}キク{color0}{n}「？{n}　これは……{n}{end}	
+m31_0148	MESS.MPD	3e523c	mess	745	3e0250	{color3}リュウ{color0}{n}「なんだ？{n}　これは……{n}{end}	
+m31_0149	MESS.MPD	3e5264	mess	745	3e0254	{color3}タカ{color0}{n}「なんですか？{n}　これは……{n}{end}	
+m31_0150	MESS.MPD	3e528e	mess	745	3e0258	{color3}クロ{color0}{n}「いったいなんだ？{n}　これは……{n}{end}	
+m31_0151	MESS.MPD	3e52bc	mess	745	3e025c	{color3}ダイ{color0}{n}「なんだこりゃ？{n}{end}	
+m31_0152	MESS.MPD	3e52da	mess	745	3e0260	{color3}ハルカ{color0}{n}「なんでしょう？{n}　これは……{n}{end}	
+m31_0153	MESS.MPD	3e5308	mess	745	3e0264	{color3}ミキ{color0}{n}「なに？{n}　いったい……{n}{end}	
+m31_0154	MESS.MPD	3e532e	mess	745	3e0268	{color3}ジーナ{color0}{n}「なんでしょう？{n}　これは……{n}{end}	
+m31_0155	MESS.MPD	3e535c	mess	745	3e026c	{color3}アオイ{color0}{n}「？{n}　なんですか？{n}{end}	
+m31_0156	MESS.MPD	3e5380	mess	745	3e0270	{color3}クミコ{color0}{n}「なに？{n}　なんなの？{n}{end}	
+m31_0157	MESS.MPD	3e53a6	mess	745	3e0274	{color3}ユカリ{color0}{n}「なんだこりゃ？{n}{end}	
+m31_0158	MESS.MPD	3e53c6	mess	745	3e0278	{color3}ミチル{color0}{n}「……？{n}{end}	
+m31_0159	MESS.MPD	3e53de	mess	745	3e027c	{color3}チカ{color0}{n}「犬ですか？{n}　それ……{n}{end}	
+m31_0160	MESS.MPD	3e5404	mess	745	3e0280	{color3}チカ{color0}{n}「ペンギンですか？{n}　それ……{n}{end}	
+m31_0161	MESS.MPD	3e5430	mess	745	3e0284	{color3}キク{color0}{n}「そうみたいだ{n}　救助しておこう。{n}{end}	
+m31_0162	MESS.MPD	3e5460	mess	745	3e0288	{color3}リュウ{color0}{n}「そうだな{n}　こいつも寂しかったんだろ。{n}　救助するか……{end}	
+m31_0163	MESS.MPD	3e54a8	mess	745	3e028c	{color3}タカ{color0}{n}「こいつも救助して{n}　行きますか？{n}{end}	
+m31_0164	MESS.MPD	3e54d8	mess	745	3e0290	{color3}クロ{color0}{n}「救助していきましょう。{n}{end}	
+m31_0165	MESS.MPD	3e54fe	mess	745	3e0294	{color3}ダイ{color0}{n}「じゃ、コイツも{n}　救助してしまおう。{n}{end}	
+m31_0166	MESS.MPD	3e5532	mess	745	3e0298	{color3}ハルカ{color0}{n}「かわいい……{n}　この子も助けましょう{n}{end}	
+m31_0167	MESS.MPD	3e5568	mess	745	3e029c	{color3}ミキ{color0}{n}「ほっとく訳にもいかないし{n}　助けましょう。{n}{end}	
+m31_0168	MESS.MPD	3e55a2	mess	745	3e02a0	{color3}ジーナ{color0}{n}「そうみたいですネ。{n}　救助しましょう。{n}{end}	
+m31_0169	MESS.MPD	3e55da	mess	745	3e02a4	{color3}アオイ{color0}{n}「じゃあ、この子も救助して{n}　行きましょう。{n}{end}	
+m31_0170	MESS.MPD	3e5616	mess	745	3e02a8	{color3}クミコ{color0}{n}「かわいい……{n}　もちろん、この子も助けて{n}　いくわよ。{end}	
+m31_0171	MESS.MPD	3e565c	mess	745	3e02ac	{color3}ユカリ{color0}{n}「そうだね。{n}　じゃあ、こいつも救助だな。{n}{end}	
+m31_0172	MESS.MPD	3e5696	mess	745	3e02b0	{color3}ミチル{color0}{n}「……{n}　この子も助けるね。{n}{end}	
+m31_0173	MESS.MPD	3e56c2	mess	745	3e02b4	{color3}チカ{color0}{n}「ペンギンいいな～{n}　誰が額ってたんだろ？{page}　チカちゃんが{n}　もらってもいい？{n}{end}	
+m31_0174	MESS.MPD	3e571e	mess	745	3e02b8	{color3}ハシ{color0}{n}「そういうのを{n}　火事場ドロボウって言うんだ。{page}　だいたい{n}　そんなもの何になるんだ？{n}{end}	
+m31_0175	MESS.MPD	3e5782	mess	745	3e02bc	{color3}チカ{color0}{n}「甘くて美味しいらしいよ～♥{n}　チカちゃん{n}　ペンギン食べたい～♪{end}	
+m31_0176	MESS.MPD	3e57d0	mess	745	3e02c0	{color3}ハシ{color0}{n}「食うな！！{page}　額い主が見つかり次第{n}　アレは返す！！{n}{end}	
+m31_0177	MESS.MPD	3e5814	mess	745	3e02c4	{color3}チカ{color0}{n}「……ちぇ💧{n}{end}	
+m31_0700	MESS.MPD	3e582e	mess	745	3e0af0	{color3}ハシ{color0}{n}「ロボでの救出作業は{n}　二次災害を誘発する恐れがある。{page}　救出作業は{n}　他の車両に任せるんだ。{n}{end}	
+m31_0178	MESS.MPD	3e589a	mess	745	3e02c8	{color3}キク{color0}{n}「もうすぐ日も暮れる{n}　そろそろ限界だな。{n}{end}	
+m31_0179	MESS.MPD	3e58d2	mess	745	3e02cc	{color3}チカ{color0}{n}「報告～{n}　ようやく自衛隊が{n}　そっちに着くよ。{page}　あとは任せて{n}　撤収して欲しいって。{n}　ま、いつもの事だね？{n}{end}	
+m31_0180	MESS.MPD	3e5950	mess	745	3e02d0	{color3}キク{color0}{n}「了解{n}{end}	
+m31_0181	MESS.MPD	3e5964	mess	745	3e02d4	{color3}チカ{color0}{n}「はんちょ、おつかれさま！{n}　しゃちょから通信が来てるよ。{n}{end}	
+m31_0182	MESS.MPD	3e59ac	mess	745	3e02d8	{color3}モトコ{color0}{n}「おつかれさま。{page}　たった今{n}　捨設会社から連絡があったわ。{n}　ごくろうさまって。{page}　これでまた{n}　私たちの評判もあがるわ。{n}　本当にご苦労さま。{n}　気をつけて戻ってちょうだい。{end}	
+m31_0183	MESS.MPD	3e5a6c	mess	745	3e02dc	{color3}チカ{color0}{n}「良かったね、キクはんちょ。{n}{end}	
+m31_0184	MESS.MPD	3e5a96	mess	745	3e02e0	{color3}キク{color0}{n}「よし、みんな本部に戻るぞ。{n}{end}	
+m31_0200	MESS.MPD	3e5ac0	mess	745	3e0320	『マルチセンサーを使って{n}　土砂に飲まれた人を探せ！{page}　発見したら、サンドブラストや{n}　ドリルを使って土砂を除去。{n}　被災者を救助するんだ！{n}{end}	
+m31_1999	MESS.MPD	3e5b50	mess	745	3e1f3c	{page}　降り続く大雨の影響で土砂崩れ{n}が発生。{n}　我々は、{color3}土砂の中に埋もれた{n}住人の救助{color0}を行わなくてはなら{n}ない。{n}　第1部隊は先行して現地へ。{n}　第2部隊が後に続く。{n}{end}	

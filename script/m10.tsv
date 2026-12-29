@@ -1,0 +1,621 @@
+id	file	offset	kind	font	pointers	jp	en
+m10_0000	MESS.MPD	141f34	mess	744	140000,140004,140068,140348,14034c,140350,140354,140358,14035c,140360,140364,140368,14036c,140370,140374,140424,140724,140728,14072c,140730,140734,140738,14073c,140740,140744,140748,14074c,140750,140754,140758,14075c,140760,140764,140768,14076c,140770,140774,140778,14077c,140780,140784,140788,14078c,140790,140794,140798,14079c,1407a0,1407a4,1407a8,1407ac,1407b0,1407b4,1407b8,1407bc,1407c0,1407c4,1407c8,1407cc,1407d0,1407d4,1407d8,1407dc,1407e0,1407e4,1407e8,1407ec,1407f0,1407f4,1407f8,1407fc,140800,140804,140808,14080c,140810,140814,140818,14081c,140820,140824,140828,14082c,140830,140834,140838,14083c,140840,140844,140848,14084c,140850,140854,140858,14085c,140860,140864,140868,14086c,140870,140874,140878,14087c,140880,140884,140888,14088c,140890,140894,140898,14089c,1408a0,1408a4,1408a8,1408ac,1408b0,1408b4,1408b8,1408bc,1408c0,1408c4,1408c8,1408cc,1408d0,1408d4,1408d8,1408dc,1408e0,1408e4,1408e8,1408ec,1408f0,1408f4,1408f8,1408fc,140900,140904,140908,14090c,140910,140914,140918,14091c,140920,140924,140928,14092c,140930,140934,140938,14093c,140940,140944,140948,14094c,140950,140954,140958,14095c,140960,140964,140968,14096c,140970,140974,140978,14097c,140980,140984,140988,14098c,140990,140994,140998,14099c,1409a0,1409a4,1409a8,1409ac,1409b0,1409b4,1409b8,1409bc,1409c0,1409c4,1409c8,1409cc,1409d0,1409d4,1409d8,1409dc,1409e0,1409e4,1409e8,1409ec,1409f0,1409f4,1409f8,1409fc,140a00,140a04,140a08,140a0c,140a10,140a14,140a18,140a1c,140a20,140a24,140a28,140a2c,140a30,140a34,140a38,140a3c,140a40,140a44,140a48,140a4c,140a50,140a54,140a58,140a5c,140a60,140a64,140a68,140a6c,140a70,140a74,140a78,140a7c,140a80,140a84,140a88,140a8c,140a90,140a94,140a98,140a9c,140aa0,140aa4,140aa8,140aac,140ab0,140ab4,140ab8,140abc,140ac0,140ac4,140ac8,140acc,140ad0,140ad4,140ad8,140adc,140ae0,140ae4,140ae8,140aec,140c1c,140c20,140c24,140c28,140c2c,140c30,140c34,140c38,140c3c,140c40,140c44,140c48,140c4c,140c50,140c54,140c58,140c5c,140c60,140c64,140c68,140c6c,140c70,140c74,140c78,140c7c,140e18,140e1c,140e20,140e24,140e28,140e2c,140e30,140e34,140e38,140e3c,140e40,140e44,140e48,140e4c,140e50,140e54,140e58,140e5c,140e60,140e64,140e68,140e6c,140e70,140e74,140e78,140e7c,140e80,140e84,140e88,140e8c,140e90,140e94,140e98,140e9c,140ea0,140ea4,140ea8,140eac,140eb0,140eb4,140eb8,140ebc,140ec0,140ec4,140ec8,140ecc,140ed0,140ed4,140ed8,140edc,140ee0,140ee4,140ee8,140eec,140ef0,140ef4,140ef8,140efc,140f00,140f04,140f08,140f0c,140f10,140f14,140f18,140f1c,140f20,140f24,140f28,140f2c,140f30,140f34,140f38,140f3c,140f40,140f44,140f48,140f4c,140f50,140f54,140f58,140f5c,140f60,140f64,140f68,140f6c,140f70,140f74,140f78,140f7c,140f80,140f84,140f88,140f8c,140f90,140f94,140f98,140f9c,140fa0,140fa4,140fa8,140fac,140fb0,140fb4,140fb8,140fbc,140fc0,140fc4,140fc8,140fcc,140fd0,140fd4,140fd8,140fdc,140fe0,140fe4,140fe8,140fec,140ff0,140ff4,140ff8,140ffc,141000,141004,141008,14100c,141010,141014,141018,14101c,141020,141024,141028,14102c,141030,141034,141038,14103c,141040,141044,141048,14104c,141050,141054,141058,14105c,141060,141064,141068,14106c,141070,141074,141078,14107c,141080,141084,141088,14108c,141090,141094,141098,14109c,1410a0,1410a4,1410a8,1410ac,1410b0,1410b4,1410b8,1410bc,1410c0,1410c4,1410c8,1410cc,1410d0,1410d4,1410d8,1410dc,1410e0,1410e4,1410e8,1410ec,1410f0,1410f4,1410f8,1410fc,141100,141104,141108,14110c,141110,141114,141118,14111c,141120,141124,141128,14112c,141130,141134,141138,14113c,141140,141144,141148,14114c,141150,141154,141158,14115c,141160,141164,141168,14116c,141170,141174,141178,14117c,141180,141184,141188,14118c,141190,141194,141198,14119c,1411a0,1411a4,1411a8,1411ac,1411b0,1411b4,1411b8,1411bc,1411c0,1411c4,1411c8,1411cc,1411d0,1411d4,1411d8,1411dc,1411e0,1411e4,1411e8,1411ec,1411f0,1411f4,1411f8,1411fc,141200,141204,141208,14120c,141210,141214,141218,14121c,141220,141224,141228,14122c,141230,141234,141238,14123c,141240,141244,141248,14124c,141250,141254,141258,14125c,141260,141264,141268,14126c,141270,141274,141278,14127c,141280,141284,141288,14128c,141290,141294,141298,14129c,1412a0,1412a4,1412a8,1412ac,1412b0,1412b4,1412b8,1412bc,1412c0,1412c4,1412c8,1412cc,1412d0,1412d4,1412d8,1412dc,1412e0,1412e4,1412e8,1412ec,1412f0,1412f4,1412f8,1412fc,141300,141304,141308,14130c,141310,141314,141318,14131c,141320,141324,141328,14132c,141330,141334,141338,14133c,141340,141344,141348,14134c,141350,141354,141358,14135c,141360,141364,141368,14136c,141370,141374,141378,14137c,141380,141384,141388,14138c,141390,141394,141398,14139c,1413a0,1413a4,1413a8,1413ac,1413b0,1413b4,1413b8,1413bc,1413c0,1413c4,1413c8,1413cc,1413d0,1413d4,1413d8,1413dc,1413e0,1413e4,1413e8,1413ec,1413f0,1413f4,1413f8,1413fc,141400,141404,141408,14140c,141410,141414,141418,14141c,141420,141424,141428,14142c,141430,141434,141438,14143c,141440,141444,141448,14144c,141450,141454,141458,14145c,141460,141464,141468,14146c,141470,141474,141478,14147c,141480,141484,141488,14148c,141490,141494,141498,14149c,1414a0,1414a4,1414a8,1414ac,1414b0,1414b4,1414b8,1414bc,1414c0,1414c4,1414c8,1414cc,1414d0,1414d4,1414d8,1414dc,1414e0,1414e4,1414e8,1414ec,1414f0,1414f4,1414f8,1414fc,141500,141504,141508,14150c,141510,141514,141518,14151c,141520,141524,141528,14152c,141530,141534,141538,14153c,141540,141544,141548,14154c,141550,141554,141558,14155c,141560,141564,141568,14156c,141570,141574,141578,14157c,141580,141584,141588,14158c,141590,141594,141598,14159c,1415a0,1415a4,1415a8,1415ac,1415b0,1415b4,1415b8,1415bc,1415c0,1415c4,1415c8,1415cc,1415d0,1415d4,1415d8,1415dc,1415e0,1415e4,1415e8,1415ec,1415f0,1415f4,1415f8,1415fc,141600,141604,141608,14160c,141610,141614,141618,14161c,141620,141624,141628,14162c,141630,141634,141638,14163c,141640,141644,141648,14164c,141650,141654,141658,14165c,141660,141664,141668,14166c,141670,141674,141678,14167c,141680,141684,141688,14168c,141690,141694,141698,14169c,1416a0,1416a4,1416a8,1416ac,1416b0,1416b4,1416b8,1416bc,1416c0,1416c4,1416c8,1416cc,1416d0,1416d4,1416d8,1416dc,1416e0,1416e4,1416e8,1416ec,1416f0,1416f4,1416f8,1416fc,141700,141704,141708,14170c,141710,141714,141718,14171c,141720,141724,141728,14172c,141730,141734,141738,14173c,141740,141744,141748,14174c,141750,141754,141758,14175c,141760,141764,141768,14176c,141770,141774,141778,14177c,141780,141784,141788,14178c,141790,141794,141798,14179c,1417a0,1417a4,1417a8,1417ac,1417b0,1417b4,1417b8,1417bc,1417c0,1417c4,1417c8,1417cc,1417d0,1417d4,1417d8,1417dc,1417e0,1417e4,1417e8,1417ec,1417f0,1417f4,1417f8,1417fc,141800,141804,141808,14180c,141810,141814,141818,14181c,141820,141824,141828,14182c,141830,141834,141838,14183c,141840,141844,141848,14184c,141850,141854,141858,14185c,141860,141864,141868,14186c,141870,141874,141878,14187c,141880,141884,141888,14188c,141890,141894,141898,14189c,1418a0,1418a4,1418a8,1418ac,1418b0,1418b4,1418b8,1418bc,1418c0,1418c4,1418c8,1418cc,1418d0,1418d4,1418d8,1418dc,1418e0,1418e4,1418e8,1418ec,1418f0,1418f4,1418f8,1418fc,141900,141904,141908,14190c,141910,141914,141918,14191c,141920,141924,141928,14192c,141930,141934,141938,14193c,141940,141944,141948,14194c,141950,141954,141958,14195c,141960,141964,141968,14196c,141970,141974,141978,14197c,141980,141984,141988,14198c,141990,141994,141998,14199c,1419a0,1419a4,1419a8,1419ac,1419b0,1419b4,1419b8,1419bc,1419c0,1419c4,1419c8,1419cc,1419d0,1419d4,1419d8,1419dc,1419e0,1419e4,1419e8,1419ec,1419f0,1419f4,1419f8,1419fc,141a00,141a04,141a08,141a0c,141a10,141a14,141a18,141a1c,141a20,141a24,141a28,141a2c,141a30,141a34,141a38,141a3c,141a40,141a44,141a48,141a4c,141a50,141a54,141a58,141a5c,141a60,141a64,141a68,141a6c,141a70,141a74,141a78,141a7c,141a80,141a84,141a88,141a8c,141a90,141a94,141a98,141a9c,141aa0,141aa4,141aa8,141aac,141ab0,141ab4,141ab8,141abc,141ac0,141ac4,141ac8,141acc,141ad0,141ad4,141ad8,141adc,141ae0,141ae4,141ae8,141aec,141af0,141af4,141af8,141afc,141b00,141b04,141b08,141b0c,141b10,141b14,141b18,141b1c,141b20,141b24,141b28,141b2c,141b30,141b34,141b38,141b3c,141b40,141b44,141b48,141b4c,141b50,141b54,141b58,141b5c,141b60,141b64,141b68,141b6c,141b70,141b74,141b78,141b7c,141b80,141b84,141b88,141b8c,141b90,141b94,141b98,141b9c,141ba0,141ba4,141ba8,141bac,141bb0,141bb4,141bb8,141bbc,141bc0,141bc4,141bc8,141bcc,141bd0,141bd4,141bd8,141bdc,141be0,141be4,141be8,141bec,141bf0,141bf4,141bf8,141bfc,141c00,141c04,141c08,141c0c,141c10,141c14,141c18,141c1c,141c20,141c24,141c28,141c2c,141c30,141c34,141c38,141c3c,141c40,141c44,141c48,141c4c,141c50,141c54,141c58,141c5c,141c60,141c64,141c68,141c6c,141c70,141c74,141c78,141c7c,141c80,141c84,141c88,141c8c,141c90,141c94,141c98,141c9c,141ca0,141ca4,141ca8,141cac,141cb0,141cb4,141cb8,141cbc,141cc0,141cc4,141cc8,141ccc,141cd0,141cd4,141cd8,141cdc,141ce0,141ce4,141ce8,141cec,141cf0,141cf4,141cf8,141cfc,141d00,141d04,141d08,141d0c,141d10,141d14,141d18,141d1c,141d20,141d24,141d28,141d2c,141d30,141d34,141d38,141d3c,141d40,141d44,141d48,141d4c,141d50,141d54,141d58,141d5c,141d60,141d64,141d68,141d6c,141d70,141d74,141d78,141d7c,141d80,141d84,141d88,141d8c,141d90,141d94,141d98,141d9c,141da0,141da4,141da8,141dac,141db0,141db4,141db8,141dbc,141dc0,141dc4,141dc8,141dcc,141dd0,141dd4,141dd8,141ddc,141de0,141de4,141de8,141dec,141df0,141df4,141df8,141dfc,141e00,141e04,141e08,141e0c,141e10,141e14,141e18,141e1c,141e20,141e24,141e28,141e2c,141e30,141e34,141e38,141e3c,141e40,141e44,141e48,141e4c,141e50,141e54,141e58,141e5c,141e60,141e64,141e68,141e6c,141e70,141e74,141e78,141e7c,141e80,141e84,141e88,141e8c,141e90,141e94,141e98,141e9c,141ea0,141ea4,141ea8,141eac,141eb0,141eb4,141eb8,141ebc,141ec0,141ec4,141ec8,141ecc,141ed0,141ed4,141ed8,141edc,141ee0,141ee4,141ee8,141eec,141ef0,141ef4,141ef8,141efc,141f00,141f04,141f08,141f0c,141f10,141f14,141f18,141f1c,141f20,141f24,141f28,141f2c	「どう…よ…？{n}　イヤじゃ……かな……{n}{n}{n}{wait}{scroll}　何…言え……い……ろう？{scroll}　もし断ら……ら……{scroll}{scroll}{end}	
+m10_0002	MESS.MPD	141f9a	mess	744	140008	あれは、ハルカの声だ。{n}どこか様子がおかしい……{n}{end}	
+m10_0003	MESS.MPD	141fce	mess	744	14000c	近づいて声をかけてみる{n}少し離れて、しばらく見てる{keep}	
+m10_0004	MESS.MPD	142002	mess	744	140010	{color3}ハルカ{color0}{n}「はい？{n}　えっ……………{n}{n}{wait}{scroll}　………………………………………{scroll}{scroll}{scroll}{end}	
+m10_0005	MESS.MPD	142058	mess	744	140014	{color3}ハルカ{color0}{n}「なっ、{NAME}班長っ⁉{n}{n}{n}{wait}{scroll}　ど、どうして……じゃなくって{scroll}　あの、えっと……{scroll}　その……{scroll}{end}	
+m10_0006	MESS.MPD	1420c2	mess	744	140018	少し落ち着いて……{n}どうしたんだ？　何か言ってたけど{n}{keep}	
+m10_0007	MESS.MPD	1420fa	mess	744	14001c	{color3}ハルカ{color0}{n}「落ち着け、って……{n}　そ、そうですよね……{n}　…ハァ……フゥ……{end}	
+m10_0008	MESS.MPD	14214a	mess	744	140020	{color3}ハルカ{color0}{n}「すみません。{n}　変なところ見せちゃって。{n}{end}	
+m10_0009	MESS.MPD	142184	mess	744	140024	{color3}ハルカ{color0}{n}「今…ら……な…じゃ……よね。{n}　うん。あ…は、………{n}{n}{wait}{scroll}　…？{scroll}　……⁉{scroll}　………！！{scroll}{end}	
+m10_0010	MESS.MPD	1421f0	mess	744	140028	ハルカと目が合った……{n}{end}	
+m10_0011	MESS.MPD	14220a	mess	744	14002c	{color3}ハルカ{color0}{n}「あ、ああ、あの、もしかして{n}　見ていたんですか？　私のこと…{n}{n}{wait}{scroll}　………………………………………{scroll}{scroll}{scroll}{end}	
+m10_0012	MESS.MPD	142284	mess	744	140030	{color3}ハルカ{color0}{n}「！！　な、どうして{n}　声をかけてくれなかったんです⁉{n}{end}	
+m10_0013	MESS.MPD	1422ca	mess	744	140034	{color3}ハルカ{color0}{n}「もう、ひどいですよ……{n}{end}	
+m10_0014	MESS.MPD	1422f2	mess	744	140038	{color3}ハルカ{color0}{n}「ま、まあ、それはそれとして……{n}{end}	
+m10_0015	MESS.MPD	142322	mess	744	14003c	{color3}ハルカ{color0}{n}「…あ、えっと……{n}{n}{n}{wait}{scroll}　{NAME}班長。{scroll}　次の非番の日は、お暇ですか？{scroll}　もし良かったら、その……{scroll}{n}{wait}{scroll}　買い物に{scroll}　付き合ってもらえません？{scroll}{scroll}{end}	
+m10_0016	MESS.MPD	1423c4	mess	744	140040	いいよ。喜んで……{n}ごめん、予定が入ってるんだ{n}{keep}	
+m10_0017	MESS.MPD	1423f6	mess	744	140044	{color3}ハルカ{color0}{n}「本当ですか？{n}　よかったぁ…{n}　それじゃ、楽しみにしてますね。{end}	
+m10_0018	MESS.MPD	142444	mess	744	140048	{color3}ハルカ{color0}{n}「そう、ですか…{n}　じゃあ、仕方がないですね。{n}{n}{wait}{scroll}　ごめんなさい。急にこんな話…{scroll}　じゃあ、また暇なときにでも……{scroll}{scroll}{end}	
+m10_0019	MESS.MPD	1424cc	mess	744	14004c	{color3}ハルカ{color0}{n}「こんにちは、{NAME}班長。{n}　それじゃ、さっそくですけど{n}　お店の方に行きましょうか？{end}	
+m10_0020	MESS.MPD	14252c	mess	744	140050	{color3}ハルカ{color0}{n}「あっ、この服いいなぁ……{n}{n}{n}{wait}{scroll}　ねえ、{NAME}班長は{scroll}　どう思いますか？{scroll}{scroll}{end}	
+m10_0021	MESS.MPD	142586	mess	744	140054	うん、可愛いと思うけど……{n}似合ってるよ、大人っぽく見える{n}値段の方もずいぶんとまあ…{n}{keep}	
+m10_0022	MESS.MPD	1425e0	mess	744	140058	{color3}ハルカ{color0}{n}「可愛い、って……{n}{end}	
+m10_0023	MESS.MPD	142602	mess	744	14005c	{color3}ハルカ{color0}{n}「やだ…{n}　私、何歳だと思ってるんです？{n}　ふふっ、おかしな人。{end}	
+m10_0700	MESS.MPD	142650	mess	744	140af0	　でも、そう言って{n}　くれるんだったら{n}　これにしようかなぁ……{n}{end}	
+m10_0024	MESS.MPD	142694	mess	744	140060	{color3}ハルカ{color0}{n}「あの、もう少し見てきても{n}　いいですか？{n}{end}	
+m10_0025	MESS.MPD	1426ce	mess	744	140064	{color3}ハルカ{color0}{n}「え、そうですか？{n}{end}	
+m10_0701	MESS.MPD	1426f0	mess	744	140af4	　あ、ありがとうございます💧{n}　お世辞でも、嬉しい……{n}{end}	
+m10_0702	MESS.MPD	14272a	mess	744	140af8	　でも、そう言って{n}　くれるんだったら{n}　これにしようかなぁ……{n}{end}	
+m10_0027	MESS.MPD	14276e	mess	744	14006c	さて、今の内に{n}何かプレゼントでも……{n}{end}	
+m10_0028	MESS.MPD	142798	mess	744	140070	ペンダントなんかどうかな？{n}ここは一つ、ルージュでも…{n}{keep}	
+m10_0029	MESS.MPD	1427d2	mess	744	140074	{color3}ハルカ{color0}{n}「本当に？　どれどれ……{n}{n}{n}{wait}{scroll}　えっと……{scroll}{scroll}{scroll}{end}	
+m10_0030	MESS.MPD	142814	mess	744	140078	{color3}ハルカ{color0}{n}「！！{n}{n}{n}{wait}{scroll}　………………………………………{scroll}{scroll}{scroll}{n}{wait}{scroll}　これはさすがに{scroll}　気に入ったから買っちゃえ！{scroll}　というわけにも{scroll}　いかない値段ですね。{end}	
+m10_0031	MESS.MPD	1428b6	mess	744	14007c	{color3}ハルカ{color0}{n}「うーん、やっぱり良いものは{n}　値段も高いのかなぁ。{n}{end}	
+m10_0032	MESS.MPD	1428fa	mess	744	140080	{color3}ハルカ{color0}{n}「もったいないけど、他の服を{n}　選んだ方がよさそうですね。{n}{n}{wait}{scroll}　すみませんけど、もう少しだけ{scroll}　付き合ってください。{scroll}{scroll}{end}	
+m10_0033	MESS.MPD	142984	mess	744	140084	{color3}ハルカ{color0}{n}「よかった、いい服が見つかって。{n}{n}{n}{wait}{scroll}　ありがとうございました。{scroll}　付き合ってくれて。{scroll}{scroll}{end}	
+m10_0034	MESS.MPD	1429f0	mess	744	140088	気にしなくてもいいよ{n}それより、これ……{n}{keep}	
+m10_0035	MESS.MPD	142a1c	mess	744	14008c	{color3}ハルカ{color0}{n}「あら？　いいんですか？{n}　そういうこと言っちゃって。{n}{n}{wait}{scroll}　またいつか、{NAME}班長の{scroll}　時間をいただいてしまうかも{scroll}　知れませんよ？{scroll}{end}	
+m10_0036	MESS.MPD	142ab0	mess	744	140090	{color3}ハルカ{color0}{n}「？　何ですか、これ？{n}{n}{n}{wait}{scroll}　ここで開けちゃって{scroll}　いいんですか？{scroll}　じゃあ……{scroll}{end}	
+m10_0037	MESS.MPD	142b14	mess	744	140094	{color3}ハルカ{color0}{n}「あっ、これは……{n}{n}{n}{wait}{scroll}　ペンダント？{scroll}　私に、ですか？{scroll}{scroll}{end}	
+m10_0038	MESS.MPD	142b62	mess	744	140098	{color3}ハルカ{color0}{n}「嬉しい…ありがとうございます。{n}{n}{n}{wait}{scroll}　でも、これずいぶん{scroll}　高かったんじゃないですか？{scroll}{scroll}{n}{wait}{scroll}　…もう、無理しちゃって……{scroll}　大切にします。絶対、離さない…{scroll}{scroll}{end}	
+m10_0039	MESS.MPD	142c18	mess	744	14009c	{color3}ハルカ{color0}{n}「？　何ですか、これ？{n}　ずいぶん可愛い包みですけど……{n}{n}{wait}{scroll}　私が？　{scroll}　ここで開けちゃって{scroll}　いいんですか？{scroll}　じゃあ……{end}	
+m10_0040	MESS.MPD	142ca6	mess	744	1400a0	{color3}ハルカ{color0}{n}「これ、ルージュじゃないですか…{n}{n}{n}{wait}{scroll}　私に、ですか？{scroll}{scroll}{scroll}{end}	
+m10_0041	MESS.MPD	142cf4	mess	744	1400a4	{color3}ハルカ{color0}{n}「嬉しい…ありがとうございます。{n}　でも、なんだかもったいなくて{n}　使えないかも知れない……{n}{wait}{scroll}　宝物にします。{scroll}　私だけの、大切な宝物。{scroll}{scroll}{end}	
+m10_0042	MESS.MPD	142d92	mess	744	1400a8	{color3}ハルカ{color0}{n}「ありがとうございました。{n}　付き合ってもらって。{n}　何か、お礼したいけど……{end}	
+m10_0043	MESS.MPD	142dee	mess	744	1400ac	気にしなくてもいいよ{n}貸しにしておいても、いいかな？{n}{keep}	
+m10_0044	MESS.MPD	142e26	mess	744	1400b0	{color3}ハルカ{color0}{n}「え？　貸し、ですか？{n}{end}	
+m10_0045	MESS.MPD	142e4c	mess	744	1400b4	{color3}ハルカ{color0}{n}「…ふふっ、いいですよ。{n}　それじゃあ、いつかちゃんと{n}　お返ししますね。{end}	
+m10_0046	MESS.MPD	142ea4	mess	744	1400b8	{color3}ハルカ{color0}{n}「あら？　{NAME}班長。{n}　私に、何か用ですか？{n}{end}	
+m10_0047	MESS.MPD	142ede	mess	744	1400bc	仕事してるか監視、ってとこかな？{n}ん？　何となく足が向いてね{n}{keep}	
+m10_0048	MESS.MPD	142f1e	mess	744	1400c0	{color3}ハルカ{color0}{n}「そうですか。{n}{n}{n}{wait}{scroll}　あ、そういえば、昨日テレビで{scroll}　見たんですけど、新しく美術館が{scroll}　オープンしたそうですよ。{scroll}{n}{wait}{scroll}　新都市開発も、順調に進んでいる{scroll}　みたいですね。{scroll}　だって、余裕がなければ{scroll}　美術館なんて作れないですし。{end}	
+m10_0049	MESS.MPD	143014	mess	744	1400c4	{color3}ハルカ{color0}{n}「ふふっ、相変わらずというか{n}　{NAME}班長らしいというか。{n}{n}{wait}{scroll}　でも、今日の「何となく」は{scroll}　当たりですよ。{scroll}　実は、{NAME}班長に{scroll}　お話があったんです。{end}	
+m10_0050	MESS.MPD	1430b8	mess	744	1400c8	{color3}ハルカ{color0}{n}「{NAME}班長は、次の非番は{n}　お暇ですか？{n}{end}	
+m10_0051	MESS.MPD	1430ee	mess	744	1400cc	これといった予定はないけど？{n}いや、ちょっと忙しいんだ{n}{keep}	
+m10_0052	MESS.MPD	143128	mess	744	1400d0	{color3}ハルカ{color0}{n}「よかった…それじゃあ……{n}{end}	
+m10_0053	MESS.MPD	143152	mess	744	1400d4	{color3}ハルカ{color0}{n}「デートのお誘い{n}　受けていただけますか？{n}{end}	
+m10_0054	MESS.MPD	14318c	mess	744	1400d8	もちろん、喜んで{n}ごめん。また今度……{n}{keep}	
+m10_0055	MESS.MPD	1431b6	mess	744	1400dc	{color3}ハルカ{color0}{n}「あ、本当ですか？{n}　よかった。それじゃ{n}　待ち合わせなんですけど……{end}	
+m10_0056	MESS.MPD	14320a	mess	744	1400e0	{color3}ハルカ{color0}{n}「そう、ですか……{n}　それじゃあ、またの機会に……{n}{end}	
+m10_0057	MESS.MPD	14324c	mess	744	1400e4	　{n}待ち合わせの時間は過ぎたが…{n}{end}	
+m10_0058	MESS.MPD	143270	mess	744	1400e8	{color3}ハルカ{color0}{n}「ごめんなさい、遅くなって。{n}　私から誘ったのに……{end}	
+m10_0059	MESS.MPD	1432b2	mess	744	1400ec	まあ、気にしなくてもいいよ{n}何かあったの？{keep}	
+m10_0060	MESS.MPD	1432de	mess	744	1400f0	{color3}ハルカ{color0}{n}「そうですか？{n}{n}{n}{wait}{scroll}　何だか、私っていつも{scroll}　大切なときに限って{scroll}　こんな調子なんです。{scroll}{n}{wait}{scroll}　直さなきゃいけないなぁ{scroll}　とは思うんですけど……{scroll}{scroll}{end}	
+m10_0061	MESS.MPD	143386	mess	744	1400f4	何でだろうね？{n}そこがハルカらしいというか……{n}{keep}	
+m10_0062	MESS.MPD	1433b8	mess	744	1400f8	{color3}ハルカ{color0}{n}「ホント、どうしてでしょう？{n}{end}	
+m10_0063	MESS.MPD	1433e4	mess	744	1400fc	{color3}ハルカ{color0}{n}「……って、そんなこと{n}　ここで話しても仕方ないですよ。{n}　ほら、行きましょう。{end}	
+m10_0064	MESS.MPD	143442	mess	744	140100	{color3}ハルカ{color0}{n}「そうですか？{n}　でもこれって、本人にしてみれば{n}　深刻な悩みなんですよ。{n}{wait}{scroll}　……って、そんなこと{scroll}　ここで話しても仕方ないですよ。{scroll}　ほら、行きましょう。{scroll}{end}	
+m10_0065	MESS.MPD	1434f2	mess	744	140104	{color3}ハルカ{color0}{n}「えっ、えっと…その……{n}　ちょっと、捜し物をしていたら{n}　時間がかかり過ぎちゃって💧{end}	
+m10_0066	MESS.MPD	143556	mess	744	140108	{color3}ハルカ{color0}{n}「もう、そんなことより{n}　早く入りましょう。ね？{n}{end}	
+m10_0067	MESS.MPD	143596	mess	744	14010c	{color3}ハルカ{color0}{n}「あ、そんなことないんです。{n}　単に、出かける支度に{n}　時間がかかっちゃっただけで。{n}{wait}{scroll}　それより、早く入りましょう。{scroll}{scroll}{scroll}{end}	
+m10_0068	MESS.MPD	143622	mess	744	140110	{color3}ハルカ{color0}{n}「いいですね。この、親子の絵。{n}　とても幸せそう……{end}	
+m10_0069	MESS.MPD	143664	mess	744	140114	独り身にはわからないなぁ{n}悪くないよね、ああいうのも……{n}{keep}	
+m10_0070	MESS.MPD	1436a0	mess	744	140118	{color3}ハルカ{color0}{n}「そんなこと言っても、いつかは{n}　{NAME}班長も、お父さんに{n}　なるわけですし……{n}{wait}{scroll}　言ってみれば、未来の自分の姿{scroll}　かも知れないじゃないですか。{scroll}{scroll}{end}	
+m10_0071	MESS.MPD	143742	mess	744	14011c	その前に、結婚しなきゃね{n}結婚とか考えたこともないしなぁ{n}{keep}	
+m10_0072	MESS.MPD	14377e	mess	744	140120	{color3}ハルカ{color0}{n}「ま、まあ、それはそうですけど…{n}{end}	
+m10_0073	MESS.MPD	1437ae	mess	744	140124	{color3}ハルカ{color0}{n}「じゃあ、{NAME}班長はどんな{n}　人と結婚したいですか？{n}{end}	
+m10_0074	MESS.MPD	1437f0	mess	744	140128	大人の女性、かな……{n}かわいい子がいいな{n}ハルカにはいないの？{n}{keep}	
+m10_0075	MESS.MPD	143832	mess	744	14012c	{color3}ハルカ{color0}{n}「大人の女性、ですか……{n}　と言うと、社長みたいな人が{n}　好みなんですか？{end}	
+m10_0076	MESS.MPD	14388a	mess	744	140130	{color3}ハルカ{color0}{n}「また、ずいぶんと幅のある{n}　答え方ですね。{n}{n}{wait}{scroll}　子供っぽい人が好み、って{scroll}　いうことなのかな？{scroll}{scroll}{end}	
+m10_0077	MESS.MPD	143900	mess	744	140134	{color3}ハルカ{color0}{n}「わ、私ですか⁉{n}{end}	
+m10_0078	MESS.MPD	143920	mess	744	140138	{color3}ハルカ{color0}{n}「私は、その……{n}　いるような、いないような……{n}{n}{wait}{scroll}　いえ、いるにはいるんですけど{scroll}　その、何て言うか……ちょっと{scroll}　鈍い人なので……{scroll}{end}	
+m10_0079	MESS.MPD	1439ba	mess	744	14013c	へぇ…幸せな奴もいたもんだ{n}他の人に取られないようにね{n}{keep}	
+m10_0080	MESS.MPD	1439f4	mess	744	140140	{color3}ハルカ{color0}{n}「幸せかぁ……{n}　本当にそんな風に思って{n}　もらえればいいんですけどね。{n}{wait}{scroll}(ほら、やっぱり鈍い……){scroll}{scroll}{scroll}{end}	
+m10_0081	MESS.MPD	143a70	mess	744	140144	{color3}ハルカ{color0}{n}「そ、そんなこと……{n}{end}	
+m10_0082	MESS.MPD	143a94	mess	744	140148	{color3}ハルカ{color0}{n}「多分大丈夫です。{n}　何となくですけど、大丈夫な気が{n}　するんですよ。{end}	
+m10_0083	MESS.MPD	143ae8	mess	744	14014c	{color3}ハルカ{color0}{n}「{NAME}班長もですか？{n}　私もそう思います。家族って{n}　いいですよね。{n}{wait}{scroll}　今は無理かも知れないけど{scroll}　もう少ししたら、私も自分の{scroll}　家庭が欲しいなぁ……{scroll}{n}{wait}{scroll}　もし、今{NAME}班長が{scroll}　結婚するとしたら、どんな{scroll}　女性が良いですか？{scroll}{end}	
+m10_0084	MESS.MPD	143bdc	mess	744	140150	{color3}ハルカ{color0}{n}「じゃあ、一生独身ですか？{n}　やっぱり、男性と女性じゃ違う{n}　のかな？{end}	
+m10_0085	MESS.MPD	143c30	mess	744	140154	{color3}ハルカ{color0}{n}「私は、今は無理ですけど{n}　もう少ししたら自分の家庭が{n}　欲しい、って思うんですけどね。{end}	
+m10_0086	MESS.MPD	143c96	mess	744	140158	結婚したい相手、いるの？{n}相手がいれば、話は別だけどね{n}{keep}	
+m10_0087	MESS.MPD	143cd0	mess	744	14015c	{color3}ハルカ{color0}{n}「えっ💧　あ、その……{n}　いるような、いないような……{n}{end}	
+m10_0088	MESS.MPD	143d16	mess	744	140160	{color3}ハルカ{color0}{n}「いや、いるにはいるんですけど{n}　その、何て言うか……ちょっと{n}　鈍い人なので……{end}	
+m10_0089	MESS.MPD	143d76	mess	744	140164	{color3}ハルカ{color0}{n}「相手が、いれば？{n}{n}{n}{wait}{scroll}　じゃあ、{NAME}班長が{scroll}　結婚したいような相手って{scroll}　どんな女性ですか？{scroll}{end}	
+m10_0090	MESS.MPD	143de6	mess	744	140168	{color3}ハルカ{color0}{n}「………{n}{n}{n}{wait}{scroll}　あの、{NAME}班長。{scroll}　気を悪くなさるかも{scroll}　知れないんですけど{scroll}　少し、話を聞いてください。{n}{wait}{scroll}　私、今まで{NAME}班長を{scroll}　心のどこかでお兄ちゃん的な{scroll}　人として見ていたと思うんです。{scroll}{n}{wait}{scroll}　自分でも気づいてなかったけど{scroll}　会社でも、こうして外で会って{scroll}　いるときでも……{scroll}{end}	
+m10_0091	MESS.MPD	143f16	mess	744	14016c	{color3}ハルカ{color0}{n}「でも、今日は違ってた。{n}{n}{n}{wait}{scroll}　自分でハッキリ分かったんです。{scroll}　私は、この人を兄のイメージで{scroll}　見ていたんだ、って。{scroll}{n}{wait}{scroll}　そして、それが分かった時点で{scroll}　もう一つ気が付いたんです。{scroll}　今の私は、間違いなく、この人に{scroll}　別の感情を持っている、って。{n}{wait}{scroll}　もしかしたら、ずっとこの先も{scroll}　気づかなかったかも知れないし{scroll}　その方がよかったかも知れない。{scroll}{n}{wait}{scroll}　でも、私は今の自分の気持ちに{scroll}　気づくことが出来てよかった。{scroll}　そう思います。{scroll}{end}	
+m10_0092	MESS.MPD	1440e4	mess	744	140170	{color3}ハルカ{color0}{n}「全部、{NAME}班長…あなたの{n}　おかげなんですよ。{n}{n}{wait}{scroll}　あなたがいたから{scroll}　こうやって気持ちを{scroll}　整理させることが出来たんです。{scroll}{end}	
+m10_0093	MESS.MPD	144174	mess	744	140174	そうなのか？{n}よかったな……{n}{keep}	
+m10_0094	MESS.MPD	144194	mess	744	140178	{color3}ハルカ{color0}{n}「…そう言うと思ってました。{n}　自分で意識していたことじゃ{n}　ないんだろうな、って。{n}{wait}{scroll}　あなたは、自然のままで{scroll}　側にいる人を支えてくれる人。{scroll}　だから……だから、私は……{scroll}{end}	
+m10_0095	MESS.MPD	144254	mess	744	14017c	{color3}ハルカ{color0}{n}「……{n}{end}	
+m10_0096	MESS.MPD	14426a	mess	744	140180	{color3}ハルカ{color0}{n}「あ…{n}{end}	
+m10_0097	MESS.MPD	144280	mess	744	140184	{color3}ハルカ{color0}{n}「はい。{n}　明日からは、妹気分じゃない{n}　私になります。{n}{wait}{scroll}　これって、私が少しは大人に{scroll}　なれたってことなのかな……{scroll}{scroll}{end}	
+m10_0098	MESS.MPD	14430a	mess	744	140188	{color3}ハルカ{color0}{n}「……{n}{end}	
+m10_0703	MESS.MPD	144320	mess	744	140afc	　信じても、いいんですか？{n}　これが、あなたの気持ちだと……{n}{end}	
+m10_0099	MESS.MPD	144360	mess	744	14018c	{color3}ハルカ{color0}{n}「このペンダントのおかげかな？{n}　想いが、あなたに届いたのは……{n}{end}	
+m10_0706	MESS.MPD	1443b0	mess	744	140b08	　…あ、ダメ……{n}{end}	
+m10_0707	MESS.MPD	1443c4	mess	744	140b0c	　お願い、もう少し、このまま…{n}{end}	
+m10_0708	MESS.MPD	1443e6	mess	744	140b10	　私を、離さないで……{n}{end}	
+m10_0100	MESS.MPD	144400	mess	744	140190	{color3}ハルカ{color0}{n}「信じても、いいんですか？{n}　これが、あなたの気持ちだと……{n}{end}	
+m10_0704	MESS.MPD	14444c	mess	744	140b00	　お願い、もう少し、このまま…{n}{end}	
+m10_0705	MESS.MPD	14446e	mess	744	140b04	　私を、離さないで……{n}{end}	
+m10_0101	MESS.MPD	144488	mess	744	140194	{color3}ハルカ{color0}{n}「そろそろ、本社が提示してきた{n}　期限なんですね。{n}{n}{wait}{scroll}　二年なんて、あっと言う間です。{scroll}　最初は、あと二年もあるんだ{scroll}　なんて思ったけど。{scroll}{n}{wait}{scroll}　あと一息だし、頑張らないと。{scroll}　会社がなくなったら、もう一緒に{scroll}　いられないし。それに……{scroll}{end}	
+m10_0102	MESS.MPD	14458a	mess	744	140198	{color3}ハルカ{color0}{n}「こうやって、{NAME}班長と{n}　一緒にいたこと、ただの思い出に{n}　したくないから。{n}{wait}{scroll}　これからも、たくさんの思い出を{scroll}　作っていきたいから。{scroll}　{NAME}班長と、一緒に……{scroll}{end}	
+m10_0103	MESS.MPD	14463c	mess	744	14019c	{color3}ミキ{color0}{n}「{NAME}班長、強いねぇ。{n}　何かスポーツとかやってた……{n}　って話は聞いたことないなぁ。{n}{wait}{scroll}　ふぅん……、何もしなくても{scroll}　それなりの身体にはなるんだね。{scroll}{scroll}{end}	
+m10_0104	MESS.MPD	1446e4	mess	744	1401a0	……{n}どういう意味だ？{keep}	
+m10_0105	MESS.MPD	1446fc	mess	744	1401a4	{color3}ミキ{color0}{n}「あれ？　もしかして怒った？{n}　やだなあ、もう。{n}{n}{wait}{scroll}　まあ、それはさておいて……{scroll}{scroll}{scroll}{n}{wait}{scroll}　もしよかったら{scroll}　今度、買い物に付き合って{scroll}　ほしいんですけど、いいです？{scroll}　あたし一人だと、結構大変で💧{end}	
+m10_0106	MESS.MPD	1447d4	mess	744	1401a8	{color3}ミキ{color0}{n}「えっ？{n}　いやあ、特に深い意味なんて{n}　何にもないですって{n}{wait}{scroll}　まあ、あれですよ。{scroll}　えっと……言葉のアヤってやつ。{scroll}　気にしない気にしない{scroll}{n}{wait}{scroll}　それより……{scroll}　{NAME}班長は{scroll}　次の休みってヒマかな？{scroll}{n}{wait}{scroll}　もしよかったらさ{scroll}　買い物つき合ってくれない？{scroll}　あたし一人だと結構大変なんだ。{scroll}{end}	
+m10_0107	MESS.MPD	144908	mess	744	1401ac	別に良いけど{n}また今度な{keep}	
+m10_0108	MESS.MPD	144922	mess	744	1401b0	{color3}ミキ{color0}{n}「ほんと？　ありがとう。{n}　じゃあ、お願いするよ。{n}{n}{wait}{scroll}　あ、そうそう。{scroll}　動きやすい服を着てきてね。{scroll}{scroll}{end}	
+m10_0109	MESS.MPD	14499a	mess	744	1401b4	{color3}ミキ{color0}{n}「え～っ、ケチだなぁ…{n}{n}{n}{wait}{scroll}　仕方ない、一人で頑張るか。{scroll}{scroll}{scroll}{end}	
+m10_0110	MESS.MPD	1449e8	mess	744	1401b8	{color3}ミキ{color0}{n}「ちゃんと動きやすそうな格好で{n}　来たね。これなら安心だ。{n}{end}	
+m10_0111	MESS.MPD	144a30	mess	744	1401bc	何で動きやすい格好なんだ？{n}手伝いが必要な買い物って？{keep}	
+m10_0112	MESS.MPD	144a68	mess	744	1401c0	{color3}ミキ{color0}{n}「ん？{n}　そんなこと、今さら聞くまでも{n}　ないじゃない。{n}{wait}{scroll}　買い物といえばバーゲンよ？{scroll}　この場合、ポイントになるのは{scroll}　体力とスピードなの。わかる？{scroll}{n}{wait}{scroll}　チャラチャラした服なんか{scroll}　着てられないって。{scroll}　邪魔になるだけだもん。{scroll}{end}	
+m10_0113	MESS.MPD	144b62	mess	744	1401c4	{color3}ミキ{color0}{n}「そんなことより、ほら行くよ。{n}{end}	
+m10_0114	MESS.MPD	144b8e	mess	744	1401c8	{color3}ミキ{color0}{n}「もちろんバーゲンセール。{n}　そんなの決まってるでしょ？{n}{n}{wait}{scroll}　ほら、{NAME}班長。{scroll}　時間がもったいないんだから{scroll}　早く行くよ。{scroll}{end}	
+m10_0115	MESS.MPD	144c1a	mess	744	1401cc	{color3}ミキ{color0}{n}「班長、その白いの確保！{n}　違うぅっ！　その隣のキュロット！{n}{end}	
+m10_0116	MESS.MPD	144c64	mess	744	1401d0	{color3}ミキ{color0}{n}「あ～っ、そのデニムはあたしが{n}　先に目を付けたのにぃ！{n}{end}	
+m10_0117	MESS.MPD	144caa	mess	744	1401d4	{color3}ミキ{color0}{n}「んっ？{n}　そのサマーセーター{n}　あたしがもらったぁっ！{end}	
+m10_0118	MESS.MPD	144cee	mess	744	1401d8	……………{n}{end}	
+m10_0119	MESS.MPD	144cfc	mess	744	1401dc	{color3}ミキ{color0}{n}「あれ、何ボーゼンとしてるの？{n}　早く出て。会計するから。{n}{end}	
+m10_0120	MESS.MPD	144d44	mess	744	1401e0	今日帰る前に時間作れますか？{n}もし都合が付いたら{n}玄関前で待っていてください。{n}　　　　　　　　　　　　　ミキ{end}	
+m10_0121	MESS.MPD	144db4	mess	744	1401e4	待っている{n}無視する{n}{keep}	
+m10_0122	MESS.MPD	144dcc	mess	744	1401e8	{color3}ミキ{color0}{n}「すいません。{n}　急に呼び出したりして。{n}{n}{wait}{scroll}　時間も遅いし、とりあえず{scroll}　帰りながら話しますよ。{scroll}{scroll}{end}	
+m10_0123	MESS.MPD	144e40	mess	744	1401ec	{color3}ミキ{color0}{n}「{NAME}班長は{n}　下町ってどう思いますか？{n}{n}{wait}{scroll}　……ズバリ言って{scroll}　好きか嫌いかってことで。{scroll}{scroll}{end}	
+m10_0124	MESS.MPD	144eac	mess	744	1401f0	好きな方、かな？{n}あまり好きじゃないなぁ{n}{keep}	
+m10_0125	MESS.MPD	144ed8	mess	744	1401f4	{color3}ミキ{color0}{n}「本当に？{n}　本当にそう思います？{n}{n}{wait}{scroll}　だったら、その……{scroll}{scroll}{scroll}{n}{wait}{scroll}　次の非番に行ってみませんか？{scroll}　あたしが案内しますから。{scroll}{scroll}{end}	
+m10_0126	MESS.MPD	144f6c	mess	744	1401f8	面白そうだな、行くよ{n}ごめん、予定が入ってるんだ{n}{keep}	
+m10_0127	MESS.MPD	144fa0	mess	744	1401fc	{color3}ミキ{color0}{n}「ホント？{n}{n}{n}{wait}{scroll}(やったねっ！){scroll}{scroll}{scroll}{end}	
+m10_0128	MESS.MPD	144fd6	mess	744	140200	{color3}ミキ{color0}{n}「そうなんだ……{n}　はぁ、残念だなぁ……{n}{n}{wait}{scroll}　それじゃあ……{scroll}　また、次の機会にでも。{scroll}　あたしはこの辺で…{scroll}{end}	
+m10_0129	MESS.MPD	145054	mess	744	140204	{color3}ミキ{color0}{n}「普段はずっと基地の中にいるから{n}　かも知れないけど……{n}{n}{wait}{scroll}　なんだか、別の世界に来たような{scroll}　気がしません？{scroll}{scroll}{n}{wait}{scroll}　確か、一度どこかの業者が開発に{scroll}　入ったんだけど、地域住民が{scroll}　ものすごい反対運動を{scroll}　したりして……{n}{wait}{scroll}　だから、この辺りは十年以上も{scroll}　ずっと変わらないんです。{scroll}{scroll}{end}	
+m10_0130	MESS.MPD	145188	mess	744	140208	{color3}ミキ{color0}{n}「でも、それっていいことだよね。{n}　古くなったからって、作り替える{n}　だけが能じゃないし。{n}{wait}{scroll}　古かろうと何だろうと{scroll}　良いものは残していかないと。{scroll}　それに、どんなものだって{scroll}　いずれ古くなるんだし……{end}	
+m10_0131	MESS.MPD	145262	mess	744	14020c	様子がおかしい。{n}変に改まったりして{n}いつものミキじゃないみたいだ{n}{n}{wait}{scroll}思い切ってストレートに{scroll}聞いてみるか？　それとも{scroll}何気なく聞いてみる？{scroll}{end}	
+m10_0132	MESS.MPD	1452f6	mess	744	140210	何かあったのか？{n}ミキは、下町育ちだったな{n}{keep}	
+m10_0133	MESS.MPD	145324	mess	744	140214	{color3}ミキ{color0}{n}「……急に、どうしたんです？{n}　……変、って……あたしが？{n}{n}{wait}{scroll}　……別に、どうもしませんよ。{scroll}　いつものあたしと{scroll}　変わらないじゃないですか……{scroll}{end}	
+m10_0134	MESS.MPD	1453c6	mess	744	140218	{color3}ミキ{color0}{n}「……あの、{NAME}班長？{n}　もしも…もしもですよ？{n}{n}{wait}{scroll}　本社が出している条件。{scroll}　あれを満たせなかったら……{scroll}　そしたら……{scroll}{n}{wait}{scroll}　会社…無くなっちゃいますよね？{scroll}　みんな、離ればなれですよね？{scroll}{scroll}{n}{wait}{scroll}　もしかしたらそれは{scroll}　本社が決めることかも知れない。{scroll}　でも、でも……{scroll}{n}{wait}{scroll}　普通に考えれば{scroll}　またみんな揃って同じ職場には{scroll}　なれないでしょう？{scroll}{n}{wait}{scroll}　……だから、{NAME}班長に{scroll}　ここへ来てもらったの。{scroll}{scroll}{n}{wait}{scroll}　案内するなんて、ただの口実。{scroll}　バラバラになる前に{scroll}　どうしても見てもらいたかった。{scroll}{n}{wait}{scroll}　あたしが生まれ育った、この町を{scroll}　一緒に、歩きたかったの。{scroll}　一緒にいられる間に……{scroll}{end}	
+m10_0135	MESS.MPD	14562e	mess	744	14021c	それで、態度がおかしかったのか{n}まだ、あきらめるのは早いよ{n}{keep}	
+m10_0136	MESS.MPD	14566c	mess	744	140220	{color3}ミキ{color0}{n}「態度が、おかしかった？{n}{n}{n}{wait}{scroll}　あはっ…ダメだなぁ、やっぱり。{scroll}　これでも、普通にしていたつもり{scroll}　だったんだけどね……{scroll}{n}{wait}{scroll}　昔からそうだった。すぐに顔に{scroll}　出ちゃうんだよね。{scroll}{scroll}{end}	
+m10_0137	MESS.MPD	145734	mess	744	140224	まだ、あきらめるのは早いよ{n}ノルマ達成、無理だと思ってる？{keep}	
+m10_0138	MESS.MPD	145770	mess	744	140228	{color3}ミキ{color0}{n}「まさか、本社のノルマを？{n}{n}{n}{wait}{scroll}　確かに、まだ日数はあるし{scroll}　可能性だってゼロじゃない。{scroll}　けど……{scroll}{n}{wait}{scroll}　ゼロじゃないって言っても{scroll}　それは理論上の話だよ。現実は{scroll}　殆どゼロ同然じゃない⁉{scroll}{end}	
+m10_0139	MESS.MPD	145842	mess	744	14022c	ゼロじゃないなら、できるよ{n}無理だと、思ってるのか？{n}{keep}	
+m10_0140	MESS.MPD	14587a	mess	744	140230	{color3}ミキ{color0}{n}「でも、でも……{n}{n}{n}{wait}{scroll}　……………{scroll}{scroll}{scroll}{n}{wait}{scroll}　そうだね……ごめんなさい。{scroll}　何、弱気になってたんだろう？{scroll}　そうだよね。まだ、終わりじゃ{scroll}　ないよね……{end}	
+m10_0141	MESS.MPD	145924	mess	744	140234	{color3}ミキ{color0}{n}「えっ？{n}　あたし、あたし……{n}　そんなつもりで言ったんじゃ……{end}	
+m10_0142	MESS.MPD	145970	mess	744	140238	{color3}ミキ{color0}{n}「{NAME}班長は{n}　ここがどんな所か、わかる？{n}{n}{wait}{scroll}　ここは{scroll}　あたしが住んでいた町。{scroll}　もっとも、ずっと昔の{scroll}　子供の頃のことだけどね。{n}{wait}{scroll}　……あの、{NAME}班長？{scroll}　あたし……本当は{scroll}　下町を案内するつもりで誘った{scroll}　わけじゃない。{n}{wait}{scroll}　この町を、見てほしかった。{scroll}　{NAME}班長と一緒に{scroll}　ここを歩きたかっただけなの。{scroll}{end}	
+m10_0143	MESS.MPD	145ab8	mess	744+450a	14023c	{color3}ミキ{color0}{n}「はい？　……そうですよ。{n}　あたしも下町っ子です。{n}　ちょうど、この辺に住んでました。{n}{wait}{scroll}　だから、この辺は良く知ってます。{scroll}　昔、良く遊び回っていましたから。{scroll}{scroll}{n}{wait}{scroll}　{NAME}班長。{scroll}　今日ここに来た、本当の理由{scroll}　分かりますか？{scroll}{n}{wait}{scroll}　下町を案内するなんて{scroll}　いくら何でも、それだけの理由で{scroll}　ここまで来たりしませんよ。{scroll}{n}{wait}{scroll}　…って言っても、本当の理由は{scroll}　もっと単純なんです。{scroll}　何て言えばいいのかなぁ……{scroll}　この町を見て欲しかった、かな？{n}{wait}{scroll}　色々あるんですよ、これでも。{scroll}　……そろそろ、帰りましょうか。{scroll}{scroll}{end}	
+m10_0144	MESS.MPD	145cd2	mess	744	140240	{color3}ミキ{color0}{n}「ありがとう…こんな所まで{n}　付き合ってくれて。{n}　それから……{n}{wait}{scroll}　キャッ！{scroll}{scroll}{scroll}{end}	
+m10_0145	MESS.MPD	145d34	mess	744	140244	{color3}ミキ{color0}{n}「イタタ……{n}　ドジだなぁ、何もないところで{n}　転ぶなんて……{n}{wait}{scroll}　すみません、{NAME}班長。{scroll}　手、いいですか？{scroll}{scroll}{n}{wait}{scroll}　……っと{scroll}{scroll}{scroll}{n}{wait}{scroll}　で、さっき言いかけたこと{scroll}　なんだけど……{scroll}{scroll}{end}	
+m10_0146	MESS.MPD	145dfe	mess	744	140248	{color3}ミキ{color0}{n}「ごめんなさい、変なこと言って…{n}　あたしより、{NAME}班長や{n}　社長たちの方が大変なのに……{end}	
+m10_0709	MESS.MPD	145e62	mess	744	140b14	　もう、あんなこと言わない。{n}　いつものあたしでいるよ。{n}　そんなヒマもないしね。{n}{end}	
+m10_0710	MESS.MPD	145eb8	mess	744	140b18	　大変なのは事実だけど{n}　{NAME}班長となら…{n}　あたし、最後まで{n}　がんばれる気がする。{end}	
+m10_0711	MESS.MPD	145f0e	mess	744	140b1c	　ホントだよ。{n}{end}	
+m10_0147	MESS.MPD	145f20	mess	744	14024c	{color3}ミキ{color0}{n}「ありがとうございました。{n}　一日付き合っていただいて……{n}{n}{wait}{scroll}　嬉しかったです。この町を{scroll}　{NAME}班長に知ってもらえて。{scroll}{scroll}{n}{wait}{scroll}　…………できれば……{scroll}{scroll}{scroll}{n}{wait}{scroll}　キャッ！{scroll}{scroll}{scroll}{end}	
+m10_0148	MESS.MPD	145fe0	mess	744	140250	{color3}ミキ{color0}{n}「イタタ……{n}　ドジだなぁ、何もないところで{n}　転ぶなんて……{n}{wait}{scroll}　すみません、手、いいですか？{scroll}　……っと{scroll}{scroll}{n}{wait}{scroll}　よし。{scroll}　ありがと、{NAME}班長。{scroll}{scroll}{end}	
+m10_0149	MESS.MPD	146086	mess	744	140254	{color3}ミキ{color0}{n}「ふぅ……{n}　慣れない話し方したから{n}　疲れちゃったのかな？{end}	
+m10_0712	MESS.MPD	1460ce	mess	744	140b20	　ねぇ、まだ帰りたくないよ。{n}　もう少しだけでいいから{n}　一緒にいてくれないかな？{n}{end}	
+m10_0150	MESS.MPD	146124	mess	744	140258	{color3}ミキ{color0}{n}「今日は一日{n}　ありがとうございました。{n}{n}{wait}{scroll}　疲れちゃいましたか？{scroll}　散々引っ張り回しちゃったし…{scroll}{scroll}{n}{wait}{scroll}　あたしは、楽しかったなぁ……{scroll}　この町を、一緒に歩けて……{scroll}　さあ、早く帰りましょう。{scroll}{n}{wait}{scroll}　ほらあ、急がないと、このまま{scroll}　置いてっちゃいますよ。{scroll}{scroll}{end}	
+m10_0151	MESS.MPD	14623c	mess	744	14025c	{color3}ジーナ{color0}{n}「あっ、{NAME}班長……{n}{n}{n}{wait}{scroll}　ダメですヨ……{scroll}　あまりの暑さで何もする気に{scroll}　なれなくて……{scroll}{n}{wait}{scroll}　ワタシ暑いの苦手だし、これは{scroll}　ツライです……{scroll}{scroll}{end}	
+m10_0152	MESS.MPD	1462e2	mess	744	140260	給料とファンが減っちゃうよ？{n}プールにでも行くか？{n}{keep}	
+m10_0153	MESS.MPD	146318	mess	744	140264	{color3}ジーナ{color0}{n}「それは、困りマス……{n}　訓練に行ってきマス……💧{n}{end}	
+m10_0154	MESS.MPD	14635a	mess	744	140268	{color3}ジーナ{color0}{n}「ホントですカッ⁉　{n}{n}{n}{wait}{scroll}　約束ですヨ、{NAME}班長！{scroll}　うん、何だかやる気が出まシタ。{scroll}　訓練行って来マス！{scroll}{end}	
+m10_0155	MESS.MPD	1463d6	mess	744	14026c	{color3}ジーナ{color0}{n}「今日も暑いですネ{n}　{NAME}班長。{n}{n}{wait}{scroll}　でも、もう少ししたら泳げるし{scroll}　そう思えば、少しは我慢できるよ{scroll}　うな気がしますヨ。{scroll}{end}	
+m10_0156	MESS.MPD	146462	mess	744	140270	{color3}ジーナ{color0}{n}「あら？　{NAME}班長は{n}　泳がないのですカ？{n}{end}	
+m10_0157	MESS.MPD	14649a	mess	744	140274	{color3}ジーナ{color0}{n}「それじゃあ、ワタシも{n}　{NAME}班長に付き合いますヨ。{n}{end}	
+m10_0158	MESS.MPD	1464dc	mess	744	140278	{color3}ジーナ{color0}{n}「珍しいコトじゃないですカ？{n}　こんな、休みらしい休みが{n}　取れたのって。{n}{wait}{scroll}　ホラ、{NAME}班長って{scroll}　いつも忙しそうですし……{scroll}{scroll}{end}	
+m10_0159	MESS.MPD	14656c	mess	744	14027c	まあ、確かに忙しいな……{n}そうでもない。意外に楽だよ{n}{keep}	
+m10_0160	MESS.MPD	1465a4	mess	744	140280	{color3}ジーナ{color0}{n}「そうですよネ。世界的に見ても{n}　GEOのような組織自体{n}　珍しいのに……{end}	
+m10_0718	MESS.MPD	1465fc	mess	744	140b38	　ましてアイドル班なんて{n}　だれも思いもしなかったことを{n}　やっているんですカラ。{n}{end}	
+m10_0161	MESS.MPD	146652	mess	744	140284	{color3}ジーナ{color0}{n}「でも、{NAME}班長にしか{n}　できないコトだと思ってマス。{n}{end}	
+m10_0162	MESS.MPD	146696	mess	744	140288	{color3}ジーナ{color0}{n}「それに、{NAME}班長以外の{n}　人では……ワタシもこの先{n}　付いていく気になれませんから…{end}	
+m10_0163	MESS.MPD	1466f8	mess	744	14028c	{color3}ジーナ{color0}{n}「あれ？　{NAME}班長の{n}　ポケベルじゃないですカ？{end}	
+m10_0164	MESS.MPD	146734	mess	744	140290	{color3}ジーナ{color0}{n}「………急ぎの呼び出しですネ。{n}　これは…全員共通の呼び出し⁉{n}{n}{wait}{scroll}　あっ、ワタシのポケベルですか？💧{scroll}　ありますケド……{scroll}　スイッチをオフにしてあって……{scroll}{end}	
+m10_0165	MESS.MPD	1467e2	mess	744	140294	{color3}ジーナ{color0}{n}「その……今だけは{n}　誰かに、邪魔されたくなくて……{n}　軽率でした。スミマセン。{end}	
+m10_0166	MESS.MPD	146840	mess	744	140298	気にしなくてもいいさ{n}話はあとだ。行こうか？{n}{keep}	
+m10_0167	MESS.MPD	146870	mess	744	14029c	{color3}ジーナ{color0}{n}「気に……{n}{n}{n}{wait}{scroll}　そんなことできまセン。{scroll}　これは、明らかにワタシの{scroll}　ミスです。{scroll}{end}	
+m10_0168	MESS.MPD	1468d6	mess	744	1402a0	{color3}ジーナ{color0}{n}「落ち込むのはあとデス。{n}　とりあえず{n}　会社に行きましょう。{end}	
+m10_0169	MESS.MPD	146922	mess	744	1402a4	{color3}ジーナ{color0}{n}「そう、ですネ。{n}　今はそれどころじゃないですし。{n}{n}{wait}{scroll}　分かりました。{scroll}　すぐに着替えてきマス。{scroll}{scroll}{end}	
+m10_0170	MESS.MPD	146998	mess	744	1402a8	{color3}ジーナ{color0}{n}「あっ……{n}{end}	
+m10_0171	MESS.MPD	1469b2	mess	744	1402ac	{color3}ジーナ{color0}{n}「あの、スミマセンでした。{n}　今は、それだけ{n}　言っておきたくて。{end}	
+m10_0172	MESS.MPD	146a02	mess	744	1402b0	{color3}ジーナ{color0}{n}「ずいぶん余裕がありますネ？{n}　でも、その方が頼りになるし{n}　ワタシも安心デス。{end}	
+m10_0173	MESS.MPD	146a60	mess	744	1402b4	{color3}ジーナ{color0}{n}「でも……{n}{end}	
+m10_0713	MESS.MPD	146a7a	mess	744	140b24	　その分、{NAME}班長は{n}　一人で頑張りすぎているように{n}　見えてしまいマス。{n}{end}	
+m10_0714	MESS.MPD	146ac6	mess	744	140b28	　それを、表に出そうと{n}　しないケド、ワタシには{n}　わかる……{n}{end}	
+m10_0715	MESS.MPD	146b08	mess	744	140b2c	　すごく疲れた顔を{n}　見せることがありますカラ。{n}{end}	
+m10_0716	MESS.MPD	146b3c	mess	744	140b30	　あまり無理しちゃダメですヨ？{n}{end}	
+m10_0174	MESS.MPD	146b5e	mess	744	1402b8	{color3}ジーナ{color0}{n}「そんな時は…{n}{end}	
+m10_0717	MESS.MPD	146b7c	mess	744	140b34	　一人でどうにかしようなんて{n}　思わないで、ワタシにだけは{n}　言ってほしい……{n}{end}	
+m10_0175	MESS.MPD	146bce	mess	744	1402bc	{color3}ジーナ{color0}{n}「仕事のお手伝いはできなくても{n}　側にいてあげることくらいなら{n}　ワタシにもできますカラ……{end}	
+m10_0176	MESS.MPD	146c38	mess	744	1402c0	{color3}ジーナ{color0}{n}「スミマセンでした、気を使って{n}　もらって…{n}{end}	
+m10_0177	MESS.MPD	146c74	mess	744	1402c4	{color3}ジーナ{color0}{n}「誘ってくれて、嬉しかった……{n}　いつかまた、一緒に……{n}{end}	
+m10_0178	MESS.MPD	146cbc	mess	744	1402c8	{color3}ジーナ{color0}{n}「エッ⁉{n}{end}	
+m10_0179	MESS.MPD	146cd4	mess	744	1402cc	{color3}ジーナ{color0}{n}「いえ、何も言っていませんヨ。{n}　空耳じゃないですカ？{n}{end}	
+m10_0180	MESS.MPD	146d1a	mess	744	1402d0	{color3}ジーナ{color0}{n}「それにしても、さすがにお腹が{n}　空いたなぁ…{NAME}班長{n}　食事して帰りませんカ？{end}	
+m10_0181	MESS.MPD	146d76	mess	744	1402d4	{color3}ジーナ{color0}{n}「あっ、{NAME}班長。{n}　今、時間ありますカ？{n}{n}{wait}{scroll}　花壇の手入れをしたいの{scroll}　ですが、一人では大変で……{scroll}{scroll}{end}	
+m10_0182	MESS.MPD	146dee	mess	744	1402d8	役に立つなら、手伝うよ{n}ごめん。ちょっと急いでるから…{n}{keep}	
+m10_0183	MESS.MPD	146e28	mess	744	1402dc	{color3}ジーナ{color0}{n}「もう{NAME}班長も{n}　自分でハーブと雑草の区別が{n}　付くみたいですネ。{n}{wait}{scroll}　毎回手伝ってもらっていたから{scroll}　なのカナ？{scroll}{scroll}{end}	
+m10_0184	MESS.MPD	146eae	mess	744	1402e0	先生の教え方が良いからね{n}まあ、もともと興味もあったし{n}{keep}	
+m10_0185	MESS.MPD	146ee8	mess	744	1402e4	{color3}ジーナ{color0}{n}「あら、お上手。{n}　それじゃあ、今日も授業を{n}　しますカ？{end}	
+m10_0186	MESS.MPD	146f30	mess	744	1402e8	{color3}ジーナ{color0}{n}「ふう、だいたい片づいたかナ？{n}　この辺にしておきましょうか{n}　{NAME}班長。{end}	
+m10_0187	MESS.MPD	146f86	mess	744	1402ec	{color3}ジーナ{color0}{n}「スミマセン、いつも手伝って{n}　いただいて。{n}{n}{wait}{scroll}　これもいつも通りですけど{scroll}　帰りに食事でもどうですカ？{scroll}{scroll}{end}	
+m10_0188	MESS.MPD	147004	mess	744	1402f0	{color3}ジーナ{color0}{n}「へぇ…そうだったんですカ？{n}　初耳デス。{n}{n}{wait}{scroll}　でも、それだったら{scroll}　納得ができますヨ。{scroll}　いつも手伝ってくれたのも。{scroll}{end}	
+m10_0189	MESS.MPD	14708e	mess	744	1402f4	{color3}ジーナ{color0}{n}「ふう、だいたい片づいたかナ？{n}　この辺にしておきましょうか{n}　{NAME}班長。{end}	
+m10_0190	MESS.MPD	1470e4	mess	744	1402f8	{color3}ジーナ{color0}{n}「そうだ、{NAME}班長。{n}　ハーブに興味があるのなら{n}　おもしろい所がありますヨ。{n}{wait}{scroll}　もし良かったら{scroll}　次の非番に行ってみませんカ？{scroll}{scroll}{n}{wait}{scroll}　今日手伝ってくれたお礼……{scroll}　というほどでもないですケド{scroll}　ワタシが案内しますヨ？{scroll}{end}	
+m10_0191	MESS.MPD	1471d4	mess	744	1402fc	それはいいね。ぜひお願いするよ{n}ゴメン、今回は遠慮しておくよ{n}{keep}	
+m10_0192	MESS.MPD	147214	mess	744	140300	{color3}ジーナ{color0}{n}「じゃあ、決まりですネ。{n}　忘れないで下さいヨ。{n}{end}	
+m10_0193	MESS.MPD	147254	mess	744	140304	{color3}ジーナ{color0}{n}「あ、そうですカ💧{n}　それじゃ、残念ですケド{n}　次の機会にしましょう。{n}{wait}{scroll}　では、私はこの辺で……{scroll}{scroll}{scroll}{end}	
+m10_0194	MESS.MPD	1472cc	mess	744	140308	{color3}ジーナ{color0}{n}「あ、そうですカ……{n}　スミマセン、引き留めちゃって。{n}　それじゃあ……{end}	
+m10_0195	MESS.MPD	147322	mess	744	14030c	{color3}ジーナ{color0}{n}「すごいでしょう？{n}　ワタシも初めて来たときは{n}　もうビックリしましたヨ。{n}{wait}{scroll}　これだけの数のハーブが{scroll}　栽培されている場所なんて{scroll}　そうはありませんからネ。{scroll}{end}	
+m10_0196	MESS.MPD	1473d2	mess	744	140310	ほんと、スゴイな……{n}このハーブは、何？{n}{keep}	
+m10_0197	MESS.MPD	1473fe	mess	744	140314	{color3}ジーナ{color0}{n}「そう思いますカ？　{n}　よかった。{NAME}班長に{n}　そう言ってもらえて。{n}{wait}{scroll}　ここは、ワタシのお気に入りの{scroll}　場所ですし。{scroll}{scroll}{n}{wait}{scroll}　でも、ここにはもっとステキな{scroll}　所があるんですヨ？{scroll}　こっちデス。{scroll}{end}	
+m10_0198	MESS.MPD	1474d2	mess	744	140318	{color3}ジーナ{color0}{n}「これですカ？{n}{n}{n}{wait}{scroll}　これは{scroll}「コンフリー」{scroll}　といいマス。{scroll}{n}{wait}{scroll}　ハーブというよりも{scroll}　薬草と言うべきですネ。{scroll}{scroll}{n}{wait}{scroll}　一言で言えば{scroll}「健康栄養食」{scroll}　といったところカナ？{scroll}{n}{wait}{scroll}　それより、{NAME}班長。{scroll}　ここで一番いい所に、案内して{scroll}　あげます。{scroll}　付いてきてくだサイ。{end}	
+m10_0199	MESS.MPD	1475f8	mess	744	14031c	{color3}ジーナ{color0}{n}「日本で見つけた、貴重な{n}　場所ですヨ。ここは。{n}　休みの日は、よく来るんデス。{n}{wait}{scroll}　ここのハーブティーは{scroll}　絶品なんですヨ。{scroll}{scroll}{end}	
+m10_0200	MESS.MPD	14768a	mess	744	140320	{color3}ジーナ{color0}{n}「ここに来ると、アイルランドの{n}　家を思い出しマス。{n}　近くにこんな感じの店があって…{end}	
+m10_0201	MESS.MPD	1476ee	mess	744	140324	{color3}ジーナ{color0}{n}「イヴリーとも……{n}　よく一緒に行ってました……{n}{n}{wait}{scroll}　……………{scroll}{scroll}{scroll}{n}{wait}{scroll}　ねえ、{NAME}班長。{scroll}　どうして、イヴリーは{scroll}　分かってくれないのでしょう？{scroll}{n}{wait}{scroll}　あんなコトを続けていては{scroll}　いつか自分が被害者に{scroll}　なってしまうかも知れないのに…{scroll}{n}{wait}{scroll}　誰も救われたりしないし{scroll}　喜びもしないのに……{scroll}{scroll}{end}	
+m10_0202	MESS.MPD	14782c	mess	744	140328	{color3}ジーナ{color0}{n}「イヴリーを止められるのは{n}　ワタシだけです。{n}　でも……{end}	
+m10_0719	MESS.MPD	147874	mess	744	140b3c	　もう、彼女にワタシの声は{n}　届かない。分かっては{n}　もらえないかも、知れません……{n}{end}	
+m10_0203	MESS.MPD	1478cc	mess	744	14032c	だったら、届くまで続けようよ{n}じゃあ、諦めるか？{n}{keep}	
+m10_0204	MESS.MPD	147900	mess	744	140330	{color3}ジーナ{color0}{n}「届く、まで…？{n}{n}{n}{wait}{scroll}　……………{scroll}{scroll}{scroll}{end}	
+m10_0205	MESS.MPD	14793a	mess	744	140334	{color3}ジーナ{color0}{n}「そう、ですネ。{n}　{NAME}班長の{n}　言うとおりかも知れない……{end}	
+m10_0720	MESS.MPD	147982	mess	744	140b40	　ワタシ、続けます。{n}　イヴリーがワタシの声に{n}　応えてくれるまで…{n}{end}	
+m10_0206	MESS.MPD	1479ca	mess	744	140338	{color3}ジーナ{color0}{n}「ありがとう、{NAME}班長。{n}{end}	
+m10_0207	MESS.MPD	1479f0	mess	744	14033c	{color3}ジーナ{color0}{n}「それは……できませン。{n}　イヴリーとは、また会うことに{n}　なるハズです。{end}	
+m10_0721	MESS.MPD	147a48	mess	744	140b44	　その時に、もう一度だけ……{n}{end}	
+m10_0722	MESS.MPD	147a68	mess	744	140b48	　いえ、分かってくれるまで{n}　何度でも話をするつもりデス。{n}　彼女は、ワタシの親友ですから…{n}{end}	
+m10_0208	MESS.MPD	147ac8	mess	744	140340	{color3}ジーナ{color0}{n}「せっかく{NAME}班長と{n}　一緒だったのに、変な話を{n}　して、スミマセンでした。{n}{wait}{scroll}　それじゃ、ワタシはこの辺で{scroll}　帰りマス。{scroll}{scroll}{end}	
+m10_0209	MESS.MPD	147b54	mess	744	140344	{color3}ジーナ{color0}{n}「大丈夫。{n}　明日からは、いつも通りに{n}　頑張りますから。{end}	
+m10_0222	MESS.MPD	147b9c	mess	744	140378	{color3}アオイ{color0}{n}「あの、{NAME}班長。{n}　ちょっと、いいですか？{n}{end}	
+m10_0223	MESS.MPD	147bd6	mess	744	14037c	{color3}アオイ{color0}{n}「この前は{n}　申し訳ありませんでした。{n}　勝手に訓練を抜けたりして。{n}{wait}{scroll}　それで、その……{scroll}{scroll}{scroll}{n}{wait}{scroll}　お詫び、と言うわけでも{scroll}　ないのですが{scroll}　よろしかったら、食事に{scroll}　招待させてもらえますか？{end}	
+m10_0224	MESS.MPD	147caa	mess	744	140380	喜んで、受けさせてもらうよ。{n}そんなに気を使わないでくれ。{n}{keep}	
+m10_0225	MESS.MPD	147ce8	mess	744	140384	{color3}アオイ{color0}{n}「よかった……{n}　断られたら、どうしようかと……{n}{n}{wait}{scroll}　では、日時なのですが{scroll}　10日の金曜日の夜に{scroll}　予約してあるんです。{scroll}　忘れないでくださいね。{end}	
+m10_0226	MESS.MPD	147d8e	mess	744	140388	{color3}アオイ{color0}{n}「そんな、気を使ってるとか{n}　そう言うわけでは……{n}　もしかして、ご迷惑ですか？{end}	
+m10_0227	MESS.MPD	147dec	mess	744	14038c	…わかった。その招待、受けるよ。{n}そうじゃないけど、やっぱり……{n}{keep}	
+m10_0228	MESS.MPD	147e30	mess	744	140390	{color3}アオイ{color0}{n}「ありがとうございます。{n}{n}{n}{wait}{scroll}　では、日時なのですが{scroll}　10日の金曜日の夜に{scroll}　予約してあるんです。{scroll}　忘れないでくださいね。{end}	
+m10_0229	MESS.MPD	147ec0	mess	744	140394	{color3}アオイ{color0}{n}「……そう、ですか。{n}{n}{n}{wait}{scroll}　わかりました。{scroll}　この話は、忘れてください。{scroll}　失礼します。{scroll}{end}	
+m10_0230	MESS.MPD	147f2c	mess	744	140398	{color3}アオイ{color0}{n}「お疲れ様でした。{n}{n}{n}{wait}{scroll}　あの、今夜の食事の件ですけど{scroll}　先に行っていてくださいますか？{scroll}　私も、すぐに行きます。{scroll}{end}	
+m10_0231	MESS.MPD	147fb2	mess	744	14039c	{color3}ユーリ{color0}{n}「{NAME}さん、電話です。{n}　外線の3番。{n}{end}	
+m10_0232	MESS.MPD	147fe6	mess	744	1403a0	{color3}アオイ{color0}{n}「お疲れ様でした。{n}{n}{n}{wait}{scroll}　あの、今夜の食事の件ですけど{scroll}　直接向こうに行っていて{scroll}　くださいますか？{scroll}{n}{wait}{scroll}　お願いします。{scroll}　私も、直接行きますので。{scroll}{scroll}{end}	
+m10_0233	MESS.MPD	148094	mess	744	1403a4	そろそろ待ち合わせの時間だ……{n}{end}	
+m10_0234	MESS.MPD	1480b6	mess	744	1403a8	{color3}アオイ{color0}{n}「あ、あの……{n}　お待たせしました。{n}{end}	
+m10_0235	MESS.MPD	1480ea	mess	744	1403ac	{color3}アオイ{color0}{n}「すみません。{n}　遅くなってしまって。{n}{end}	
+m10_0236	MESS.MPD	148120	mess	744	1403b0	いや、時間通りだから。{n}その服、似合ってるよ。{n}{keep}	
+m10_0237	MESS.MPD	148152	mess	744	1403b4	{color3}アオイ{color0}{n}「そうですか。{n}　ありがとうございます。{n}{end}	
+m10_0238	MESS.MPD	14818a	mess	744	1403b8	{color3}アオイ{color0}{n}「そ、そんな……{n}　からかわないでください。{n}　いきなり、そんな……{n}{wait}{scroll}　でも、嬉しいです。{scroll}　そう言ってもらえて……{scroll}{scroll}{end}	
+m10_0239	MESS.MPD	148214	mess	744	1403bc	{color3}アオイ{color0}{n}「……今までだったら{n}　こんなことなかったでしょうね。{n}{n}{wait}{scroll}　誰かと一緒に{scroll}　こうしているなんて……{scroll}　仕事のことばかり考えて{scroll}　それに……{n}{wait}{scroll}　どうして、人は好きになる人を{scroll}　選べないんでしょう？{scroll}　自分の心が、自分では{scroll}　どうにもならないなんて……{n}{wait}{scroll}　でも…私は……{scroll}{scroll}{scroll}{end}	
+m10_0240	MESS.MPD	14833e	mess	744	1403c0	キクのこと、まだ……{n}俺じゃ、力にはなれないのかな？{n}{keep}	
+m10_0241	MESS.MPD	148376	mess	744	1403c4	{color3}アオイ{color0}{n}「！{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{end}	
+m10_0723	MESS.MPD	14839e	mess	744	140b4c	{color3}アオイ{color0}{n}「どうして、そんなこと……{n}{end}	
+m10_0242	MESS.MPD	1483c8	mess	744	1403c8	{color3}アオイ{color0}{n}「あなたは{n}　分かっていません。私の気持ち。{n}{end}	
+m10_0724	MESS.MPD	148404	mess	744	140b50	　私の鐘に……{n}　今、誰が映っていますか？{n}{end}	
+m10_0243	MESS.MPD	148432	mess	744	1403cc	{color3}アオイ{color0}{n}「一緒に、いてくれますか？{n}　このまま、朝になるまで……{n}{end}	
+m10_0725	MESS.MPD	14847a	mess	744	140b54	　いえ、一緒にいてください。{n}　今日の夜を、忘れたくないから…{n}{end}	
+m10_0244	MESS.MPD	1484bc	mess	744	1403d0	{color3}アオイ{color0}{n}「分かってないんですね。{n}　自分のことは……{n}{n}{wait}{scroll}　もう十分すぎるくらい{scroll}　私を助けてくれているのに……{scroll}{scroll}{end}	
+m10_0245	MESS.MPD	148538	mess	744	1403d4	{color3}ミチル{color0}{n}「……………{n}{end}	
+m10_0246	MESS.MPD	148554	mess	744	1403d8	呼んでみたが返事がない。{n}気づいていないのか？{n}{end}	
+m10_0247	MESS.MPD	148586	mess	744	1403dc	もう一度声をかけてみるか？{n}そっとしておこう……{n}{keep}	
+m10_0248	MESS.MPD	1485ba	mess	744	1403e0	{color3}ミチル{color0}{n}「……海って好き？{n}{end}	
+m10_0249	MESS.MPD	1485dc	mess	744	1403e4	嫌いじゃないけど？{n}どうして、そんなことを？{n}{keep}	
+m10_0250	MESS.MPD	14860c	mess	744	1403e8	{color3}ミチル{color0}{n}「そう……{n}　海、見に行かない？　一緒に。{n}　今度の休みに。{end}	
+m10_0251	MESS.MPD	148656	mess	744	1403ec	{color3}ミチル{color0}{n}「……特に、意味はない。{n}　ちょっと聞いてみたかっただけ。{n}{end}	
+m10_0252	MESS.MPD	1486a0	mess	744	1403f0	{color3}ミチル{color0}{n}「まだ、乗ったことがなくて……{n}　一度乗ってみたかったの{n}{end}	
+m10_0253	MESS.MPD	1486e8	mess	744	1403f4	まもなく、出航の時間です。{n}乗船なさる方は、お急ぎ下さい。{n}まもなく、出航の時間です。{n}{end}	
+m10_0254	MESS.MPD	148742	mess	744	1403f8	{color3}ミチル{color0}{n}「いけない……急がないと。{n}{end}	
+m10_0255	MESS.MPD	14876c	mess	744	1403fc	{color3}ミチル{color0}{n}「風が、気持ちいい……{n}{n}{n}{wait}{scroll}　海って、いいね。{scroll}　こうやって眺めているだけで{scroll}　十分。{scroll}{n}{wait}{scroll}　海が、教えてくれる。{scroll}　いろんなことを。{scroll}{scroll}{end}	
+m10_0256	MESS.MPD	14880a	mess	744	140400	聞こえないけど……{n}何て、言ってるんだ？{keep}	
+m10_0257	MESS.MPD	148834	mess	744	140404	{color3}ミチル{color0}{n}「そう……{n}　わたしには、聞こえる。{n}{n}{wait}{scroll}　伝わる、っていうべきかも{scroll}　知れない。{scroll}　何となくだけど、わかるの。{scroll}{end}	
+m10_0258	MESS.MPD	1488b6	mess	744	140408	{color3}ミチル{color0}{n}「明確な声とかが聞こえる{n}　わけじゃないけど……{n}{n}{wait}{scroll}　感じるの。海を見ていると。{scroll}　何となく、だけど……{scroll}{scroll}{n}{wait}{scroll}　理屈とか常識だけじゃ{scroll}　割り切れない。{scroll}　そういうことよ……{scroll}{end}	
+m10_0259	MESS.MPD	14897a	mess	744	14040c	{color3}ミチル{color0}{n}「……変かも知れない。{n}　海が何かを伝える、だなんて。{n}{n}{wait}{scroll}　でも、本当なの。{scroll}　誰も信じてくれなかったけど{scroll}　わたしには聞こえる。{scroll}{n}{wait}{scroll}　わたしが信じられる{scroll}　たった一つの声だった。{scroll}　……{scroll}{end}	
+m10_0260	MESS.MPD	148a4e	mess	744	140410	{color3}ミチル{color0}{n}「ねえ、人のことも{n}　海みたいに信じること{n}　出来るようになるかな？{end}	
+m10_0261	MESS.MPD	148aa0	mess	744	140414	きっと、できると思うな{n}それは、自分の心次第だよ{keep}	
+m10_0262	MESS.MPD	148ad2	mess	744	140418	{color3}ミチル{color0}{n}「そう……{n}　わたしには、まだ無理だよ。{n}　でも……{end}	
+m10_0263	MESS.MPD	148b14	mess	744	14041c	{color3}ミチル{color0}{n}「今の…今の{NAME}班長の{n}　言葉は、少し信じてみたい。{n}{end}	
+m10_0264	MESS.MPD	148b56	mess	744	140420	{color3}ミチル{color0}{n}「心、次第……？{n}　そう……そうかも知れないね。{n}{end}	
+m10_0726	MESS.MPD	148b96	mess	744	140b58	　だとしたら、まだ今のわたしに{n}　人を信じることは出来ない。{n}{end}	
+m10_0727	MESS.MPD	148bd6	mess	744	140b5c	　{NAME}班長のことも{n}　全てを信じることは出来ないよ。{n}　まだ、怖いから……{n}{end}	
+m10_0728	MESS.MPD	148c22	mess	744	140b60	　だから……待っててくれる？{n}　もう少しだけ、わたしの心が{n}　変わるまで。{n}{end}	
+m10_0729	MESS.MPD	148c70	mess	744	140b64	　もう少し、だけ……{n}{end}	
+m10_0266	MESS.MPD	148c88	mess	744	140428	大丈夫だ、とメールする{n}返事は出さない{keep}	
+m10_0267	MESS.MPD	148cb0	mess	744	14042c	「{NAME}班長{n}{end}	
+m10_0268	MESS.MPD	148cbc	mess	744	140430	{color3}ミチル{color0}{n}「さっき、返信見ました。{n}　ありがとうございます。{n}{end}	
+m10_0269	MESS.MPD	148cfe	mess	744	140434	何で、休みが欲しかったんだ？{n}たまには羽根を伸ばすのもいいさ{n}{keep}	
+m10_0270	MESS.MPD	148d3e	mess	744	140438	{color3}ミチル{color0}{n}「そのことで、話があって……{n}{n}{n}{wait}{scroll}　もし良かったら{scroll}　休みの日、わたしに付き合って{scroll}　くれませんか？{scroll}{end}	
+m10_0271	MESS.MPD	148db6	mess	744	14043c	……わかった、覚えておくよ{n}急に言われても困るよ{n}{keep}	
+m10_0272	MESS.MPD	148dea	mess	744	140440	{color3}ミチル{color0}{n}「ありがとう……{n}　それじゃ。{n}{end}	
+m10_0273	MESS.MPD	148e18	mess	744	140444	{color3}ミチル{color0}{n}「そう……{n}{n}{n}{wait}{scroll}　なら、いいです。{scroll}{scroll}{scroll}{end}	
+m10_0274	MESS.MPD	148e52	mess	744	140448	{color3}ミチル{color0}{n}「羽根休め、ですか……{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　あの……もしよかったら{scroll}　休みの時、わたしに{scroll}　付き合ってもらえますか？{scroll}{end}	
+m10_0275	MESS.MPD	148ede	mess	744	14044c	{color3}ミチル{color0}{n}「{NAME}班長。{n}　明日、時間を早めにして欲しいの。{n}{n}{wait}{scroll}　できれば、目的地に着くのが{scroll}　朝の……三時くらい。{scroll}　ちゃんと、理由はあるの。{scroll}{end}	
+m10_0276	MESS.MPD	148f74	mess	744	140450	いくら何でも……{n}仕方がないな{n}{keep}	
+m10_0277	MESS.MPD	148f96	mess	744	140454	{color3}ミチル{color0}{n}「そう……{n}　そう、だよね。{n}{n}{wait}{scroll}　ごめん。{scroll}　この話、なかったことにして。{scroll}{scroll}{end}	
+m10_0278	MESS.MPD	148ff6	mess	744	140458	{color3}ミチル{color0}{n}「ありがとう…{n}{end}	
+m10_0279	MESS.MPD	149014	mess	744	14045c	{color3}ミチル{color0}{n}「間に合った……{n}　よかった。まだ、大丈夫。{n}　……もう少しで、見られる。{end}	
+m10_0280	MESS.MPD	14906c	mess	744	140460	20分ほど経っただろうか…{n}{end}	
+m10_0281	MESS.MPD	14908a	mess	744	140464	{color3}ミチル{color0}{n}「……⁉{n}　あ……{n}{end}	
+m10_0282	MESS.MPD	1490ac	mess	744	140468	{color3}ミチル{color0}{n}「きれいでしょ？{n}　この時期の、晴れた朝だけだよ。{n}　こんな風に見れるの。{end}	
+m10_0283	MESS.MPD	149104	mess	744	14046c	知らなかった。初めて見たよ{n}……(何も、言えないな){n}{keep}	
+m10_0284	MESS.MPD	14913c	mess	744	140470	{color3}ミチル{color0}{n}「晴れるかどうか、畑けだった。{n}　でも、わたしは信じてたよ。{n}　きっと大丈夫だ、って。{end}	
+m10_0730	MESS.MPD	1491a0	mess	744	140b68	　……変だな？{n}　一緒にこの海を見たかっただけ{n}　なのに、何言ってんだろ？{n}{end}	
+m10_0731	MESS.MPD	1491ee	mess	744	140b6c	　何か、変だね……{n}　どうしたの、かな……？{n}{end}	
+m10_0285	MESS.MPD	14921e	mess	744	140474	{color3}ミチル{color0}{n}「一緒に、これを見たかった……{n}　ただ、それだけ……{n}{end}	
+m10_0732	MESS.MPD	149262	mess	744	140b70	{color3}ミチル{color0}{n}「………{n}{end}	
+m10_0286	MESS.MPD	14927a	mess	744	140478	{color3}ミチル{color0}{n}「ごめんね……{n}　でも、怒られてもいい。{n}　一緒に、見られたから……{end}	
+m10_0287	MESS.MPD	1492cc	mess	744	14047c	{color3}ユカリ{color0}{n}「な～んか、今一つ調子が{n}　出ないんだよなぁ。{n}{n}{wait}{scroll}　本調子だったら{scroll}　ピンホールショットだって{scroll}　無理じゃないのに。{scroll}{end}	
+m10_0288	MESS.MPD	149354	mess	744	140480	何、それ？{n}また調子のいいことを……{n}{keep}	
+m10_0289	MESS.MPD	14937c	mess	744	140484	{color3}ユカリ{color0}{n}「へ？{n}　{NAME}班長、知らないの？{n}{end}	
+m10_0290	MESS.MPD	1493aa	mess	744	140488	{color3}ユカリ{color0}{n}「ピンホールショット。{n}　初弾の着弾位置と{n}　ピッタリ同じとこを狙うんだ。{n}{wait}{scroll}　これをやろうと思ったら{scroll}　針の穴を通すような正確な狙いが{scroll}　必要になる。{scroll}{n}{wait}{scroll}　だから、ピンホールショット。{scroll}　名前通りのテクニックさ。{scroll}{scroll}{end}	
+m10_0291	MESS.MPD	149498	mess	744	14048c	{color3}ユカリ{color0}{n}「もっとも、今はとても{n}　できそうにないけど。{n}{n}{wait}{scroll}　微かな差なんだけど{scroll}　狙ったところからずれてるんだ。{scroll}　これじゃ、無理だよ。{scroll}{end}	
+m10_0292	MESS.MPD	14952c	mess	744	140490	{color3}ユカリ{color0}{n}「まあ、調子が戻ってきたら{n}　{NAME}班長に見せてやるよ。{n}　それじゃ、お疲れ。{end}	
+m10_0293	MESS.MPD	149584	mess	744	140494	{color3}ユカリ{color0}{n}「あっ、そういう事言うんだ。{n}　あたいがでまかせ{n}　言ってるとでも？{end}	
+m10_0294	MESS.MPD	1495d6	mess	744	140498	そういうわけじゃないけどさ……{n}アニメやゲームじゃあるまいし…{n}{keep}	
+m10_0295	MESS.MPD	149618	mess	744	14049c	{color3}ユカリ{color0}{n}「いや、その目は絶対信じてない！{n}　こうなったら、あたいの腕前を{n}　その目で確かめてもらうぞ！{end}	
+m10_0296	MESS.MPD	149684	mess	744	1404a0	{color3}ユカリ{color0}{n}「次の非番の日{n}　あたいに付き合ってよ。{n}{n}{wait}{scroll}　待ち合わせは{scroll}　アミューズメントパークの前。{scroll}　絶対に来てよ？{scroll}{end}	
+m10_0297	MESS.MPD	149704	mess	744	1404a4	{color3}ユカリ{color0}{n}「なっ⁉　{n}　言うにことかいて……{n}{n}{wait}{scroll}　もう、こうなったら現実に{scroll}　見せてやろうじゃないか！{scroll}{scroll}{n}{wait}{scroll}　次の非番の日{scroll}　アミューズメントパークの前で{scroll}　待ち合わせね。{scroll}　絶対来てよ？{end}	
+m10_0298	MESS.MPD	1497cc	mess	744	1404a8	{color3}ユカリ{color0}{n}「よっ、遅いぞ。{n}　ほらほら、早く行こうぜ。{n}{end}	
+m10_0299	MESS.MPD	149808	mess	744	1404ac	{color3}ユカリ{color0}{n}「しばらくあそこには{n}　行ってなかったからなぁ……{n}　結構変わっちゃってるかも。{n}{wait}{scroll}　確か……って、ありゃ？{scroll}{scroll}{scroll}{end}	
+m10_0300	MESS.MPD	14988a	mess	744	1404b0	{color3}ユカリ{color0}{n}「うわあぁぁっ、ないぃっ！{n}　シューティングレンジが{n}　消えちゃってるうぅ！{end}	
+m10_0301	MESS.MPD	1498e4	mess	744	1404b4	{color3}ユカリ{color0}{n}「あれがあるから、ここに来る{n}　意味があったのに……{n}{n}{wait}{scroll}　……………{scroll}{scroll}{scroll}{end}	
+m10_0302	MESS.MPD	149940	mess	744	1404b8	{color3}ユカリ{color0}{n}「こうなったらヤケだ！{n}　ピンホールは見せられないけど{n}　あれがある！{n}{wait}{scroll}　ほら、行くよ！{scroll}　もう、あたいにだって意地が{scroll}　あるんだから！{scroll}{end}	
+m10_0303	MESS.MPD	1499dc	mess	744	1404bc	{color3}ユカリ{color0}{n}「遅い遅い！　{n}　そんなんじゃ話になんないよ！{n}{end}	
+m10_0304	MESS.MPD	149a1a	mess	744	1404c0	{color3}ユカリ{color0}{n}「へへっ、ピンホールショットは{n}　見せられないけど……{n}{n}{wait}{scroll}　よっ、と{scroll}{scroll}{scroll}{end}	
+m10_0305	MESS.MPD	149a76	mess	744	1404c4	{color3}ユカリ{color0}{n}「こんなゲームでも{n}　射撃の腕は披露できるもんな。{n}　正確さもそうだけど……{end}	
+m10_0306	MESS.MPD	149ad0	mess	744	1404c8	{color3}ユカリ{color0}{n}「狙いを付けるまでの速さも{n}　証明できるわけだ。{n}{end}	
+m10_0307	MESS.MPD	149b10	mess	744	1404cc	{color3}ヤベ{color0}{n}「まあ、ワシに付いてきただけで{n}　大したもんやで。{n}　正直、驚きや。{n}{wait}{scroll}　ほんま……{scroll}{scroll}{scroll}{end}	
+m10_0308	MESS.MPD	149b78	mess	744	1404d0	{color3}ユカリ{color0}{n}「アイドル班に置いとくのが{n}　もったいない、だろ？{n}{n}{wait}{scroll}　残念ながら、あたいはまだ{scroll}　アイドルをやめる気はないぜ？{scroll}{scroll}{end}	
+m10_0309	MESS.MPD	149bfe	mess	744	1404d4	{color3}ヤベ{color0}{n}「そっか……{n}{n}{n}{wait}{scroll}　聞いたか？　{NAME}。{scroll}　班長冥利につきるやろ？{scroll}{scroll}{end}	
+m10_0310	MESS.MPD	149c50	mess	744	1404d8	{color3}ユカリ{color0}{n}「え⁉　{NAME}班長？{n}　……………{n}{n}{wait}{scroll}　ちょっ⁉　{scroll}　いつからそこにいたんだよ！{scroll}　いたならいたで……{scroll}{end}	
+m10_0311	MESS.MPD	149cc6	mess	744	1404dc	{color3}ヤベ{color0}{n}「声くらいかけて欲しかった、と。{n}　ま、邪魔もんは消えるわ。{n}{n}{wait}{scroll}　ほな、ユカリちゃん。{scroll}　しっかりやりや。{scroll}{scroll}{end}	
+m10_0312	MESS.MPD	149d44	mess	744	1404e0	{color3}ユカリ{color0}{n}「ヤ、ヤベさん！！{n}{end}	
+m10_0313	MESS.MPD	149d66	mess	744	1404e4	{color3}ユカリ{color0}{n}「まったく、あの人は……{n}{n}{n}{wait}{scroll}　気にしないでくれよ。{scroll}　いつものことなんだから。{scroll}{scroll}{end}	
+m10_0314	MESS.MPD	149dcc	mess	744	1404e8	いつも、あんな調子なわけ？{n}ところで、何の話をしてたの？{n}{keep}	
+m10_0315	MESS.MPD	149e08	mess	744	1404ec	{color3}ユカリ{color0}{n}「ん、まあね。{n}　人のこととやかく言う前に{n}　自分が落ち着きゃいいのに。{n}{wait}{scroll}　ヤベさんもああいう人だから{scroll}　奥さんになる人は大変だぜ。{scroll}　まあ、あたいだったら、絶対に{scroll}　結婚したくないタイプだな。{n}{wait}{scroll}　さて、と……{scroll}{scroll}{scroll}{end}	
+m10_0316	MESS.MPD	149ef6	mess	744	1404f0	{color3}ユカリ{color0}{n}「{NAME}班長。ちょっと……{n}{end}	
+m10_0317	MESS.MPD	149f1c	mess	744	1404f4	{color3}チカ{color0}{n}「ユカリちゃ～ん♥{n}{end}	
+m10_0318	MESS.MPD	149f3c	mess	744	1404f8	{color3}ユカリ{color0}{n}「だあっ⁉　チ、チカぁ？{n}{end}	
+m10_0319	MESS.MPD	149f64	mess	744	1404fc	{color3}チカ{color0}{n}「ちがーう！{n}{n}{n}{wait}{scroll}　ダメだよ、ユカリちゃん！{scroll}『チカ』じゃなくて{scroll}『チカちゃん』！{scroll}{end}	
+m10_0320	MESS.MPD	149fc8	mess	744	140500	{color3}チカ{color0}{n}「ありゃ、{NAME}はんちょも{n}　いたんだ。{n}　まあ、いいや。{n}{wait}{scroll}　あのね、しゃちょがユカリちゃん{scroll}　呼んでるよ。{scroll}　すぐに来なさい、って。{scroll}{end}	
+m10_0321	MESS.MPD	14a05c	mess	744	140504	{color3}ユカリ{color0}{n}「社長が？　何だろ？{n}{end}	
+m10_0322	MESS.MPD	14a080	mess	744	140508	{color3}チカ{color0}{n}「さあ？　知らない。{n}{n}{n}{wait}{scroll}　とりあえず、チカちゃん{scroll}　ちゃんと伝えたからね。{scroll}　んじゃ。{scroll}{end}	
+m10_0323	MESS.MPD	14a0ea	mess	744	14050c	{color3}ユカリ{color0}{n}「何だかなぁ……ま、いいや。{n}　とりあえず、行って来るか。{n}{end}	
+m10_0324	MESS.MPD	14a134	mess	744	140510	{color3}ユカリ{color0}{n}「ちょっと話もあったんだけど{n}　また今度ってことで。{n}　じゃあな。{end}	
+m10_0325	MESS.MPD	14a184	mess	744	140514	{color3}ユカリ{color0}{n}「ん？{n}{n}{n}{wait}{scroll}　この前、ヤベさんとツーリングに{scroll}　行ってさ。その話。{scroll}　また暇な時間がとれたら、どこか{scroll}　行ってみようか、って。{n}{wait}{scroll}　それだけ。{scroll}{scroll}{scroll}{end}	
+m10_0326	MESS.MPD	14a22c	mess	744	140518	{color3}ユカリ{color0}{n}「なになに？　{n}　もしかして気になる？{n}{n}{wait}{scroll}　へへ、まあいいや。{scroll}　それはまたあとで{scroll}　ゆっくり聞かせてもらうとして。{scroll}{end}	
+m10_0327	MESS.MPD	14a2b4	mess	744	14051c	{color3}ユカリ{color0}{n}「ツーリング中にさ{n}　良い場所見つけたんだ。{n}{n}{wait}{scroll}　風が気持ちよくて{scroll}　まさに穴場だった。{scroll}{scroll}{n}{wait}{scroll}　で、ものは相談なんだけど{scroll}　{NAME}班長も、一緒に{scroll}　行ってみないか？{scroll}{n}{wait}{scroll}　そんなに遠くじゃないから{scroll}　バイクじゃなくても行けるし。{scroll}{scroll}{end}	
+m10_0328	MESS.MPD	14a3b0	mess	744	140520	いいね。連れてってもらおうかな{n}今回は遠慮しとくよ。また今度ね{n}{keep}	
+m10_0329	MESS.MPD	14a3f2	mess	744	140524	{color3}ユカリ{color0}{n}「よし、決まり。{n}　次の休みは、ちゃんと{n}　予定空けといてくれよ？{end}	
+m10_0330	MESS.MPD	14a442	mess	744	140528	{color3}ユカリ{color0}{n}「そう？{n}{n}{n}{wait}{scroll}　まあ、{NAME}班長にも{scroll}　色々あるんだろうし{scroll}　無理にとは言わないけど……{scroll}{n}{wait}{scroll}　まあ、いいや。{scroll}　それじゃ。{scroll}{scroll}{end}	
+m10_0331	MESS.MPD	14a4d2	mess	744	14052c	{color3}ユカリ{color0}{n}「よっ、来た…ね、って……{n}{end}	
+m10_0332	MESS.MPD	14a4fc	mess	744	140530	{color3}ユカリ{color0}{n}「ええっ！{n}　スーツで来ちゃったのぉ⁉{n}　あちゃぁ、まいったなぁ……{end}	
+m10_0333	MESS.MPD	14a54e	mess	744	140534	{color3}ユカリ{color0}{n}「いや、言わなかったあたいも{n}　悪いんだけど…実は、自転車で{n}　行くつもりだったんだ。{n}{wait}{scroll}　ちょっとしたサイクリング{scroll}　みたいな感じでさ。{scroll}{scroll}{n}{wait}{scroll}　けど……まあ、いいか。{scroll}　世の中、スーツ着て{scroll}　マウンテンバイク乗ってる{scroll}　サラリーマンとかいるしな。{n}{wait}{scroll}　それじゃあ、行こうか？{scroll}{scroll}{scroll}{end}	
+m10_0334	MESS.MPD	14a67e	mess	744	140538	{color3}ユカリ{color0}{n}「ほら、もう少しなんだから{n}　しっかり付いてきなよ。{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　…{scroll}{scroll}{scroll}{n}{wait}{scroll}　えっと、ここを曲がって……{scroll}{scroll}{scroll}{end}	
+m10_0335	MESS.MPD	14a70c	mess	744	14053c	{color3}ユカリ{color0}{n}「ここだよ。{n}{n}{n}{wait}{scroll}　……………って、あらら……{scroll}　そんなに疲れちゃった？{scroll}　まったく、だらしないぞ！{scroll}　ほら、シャキッとする！{end}	
+m10_0336	MESS.MPD	14a79c	mess	744	140540	{color3}ユカリ{color0}{n}「おいおい、大丈夫か？{n}{end}	
+m10_0337	MESS.MPD	14a7c2	mess	744	140544	{color3}ユカリ{color0}{n}「ちょ、マジかよ⁉　オイ！{n}{n}{n}{wait}{scroll}　……まいったなぁ、とりあえず{scroll}　休ませないと……{scroll}{scroll}{n}{wait}{scroll}　よし、あのベンチでいいか……{scroll}{scroll}{scroll}{end}	
+m10_0338	MESS.MPD	14a854	mess	744	140548	{color3}ユカリ{color0}{n}「けど、まさか倒れるとはね。{n}　まったく、情けないったら…{n}{n}{wait}{scroll}　……せっかく、二人きりで色々と{scroll}　話ができると思って{scroll}　あれこれ考えてきたんだぞ。{scroll}{n}{wait}{scroll}　……つっても{scroll}　どうせ聞こえてない、か……{scroll}{scroll}{n}{wait}{scroll}　………{scroll}{scroll}{scroll}{n}{wait}{scroll}　まったく、なんだって{scroll}　こんな情けないヤツのこと……{scroll}{scroll}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　好き、なんだよな……{scroll}　やっぱり……{scroll}{scroll}{n}{wait}{scroll}　………{scroll}{scroll}{scroll}{n}{wait}{scroll}　ん？　起きるかな？{scroll}{scroll}{scroll}{end}	
+m10_0339	MESS.MPD	14a9fa	mess	744	14054c	{color3}ユカリ{color0}{n}「ようやくお目覚め？{n}{n}{n}{wait}{scroll}　まったく、普通はこういう状況に{scroll}　なったとしたら、女の方が{scroll}　倒れる方だろ？{scroll}{n}{wait}{scroll}　もう少し{scroll}　体力付けた方がいいぞ。{scroll}　ホント、情けないっていうか……{scroll}{end}	
+m10_0340	MESS.MPD	14aac4	mess	744	140550	迷惑かけたね。悪かった……{n}そこまで言わなくても……{n}{keep}	
+m10_0341	MESS.MPD	14aafc	mess	744	140554	{color3}ユカリ{color0}{n}「別に、迷惑だなんて{n}　思っちゃいないけどさ。{n}{n}{wait}{scroll}　あ、じゃあ……{scroll}　ホントに、悪かった{scroll}　なんて思ってるんだったら……{scroll}{end}	
+m10_0342	MESS.MPD	14ab88	mess	744	140558	{color3}ユカリ{color0}{n}「お礼、もらおうかな……{n}{end}	
+m10_0343	MESS.MPD	14abb0	mess	744	14055c	{color3}ユカリ{color0}{n}「ん……{n}{end}	
+m10_0344	MESS.MPD	14abc8	mess	744	140560	{color3}ユカリ{color0}{n}「これで、許してあげる……{n}{end}	
+m10_0345	MESS.MPD	14abf2	mess	744	140564	{color3}ユカリ{color0}{n}「あ、悪い……{n}　別に、怒ってるわけじゃ{n}　ないからさ。{n}{wait}{scroll}　あたいも{scroll}　ちょっと言い過ぎたよ…{scroll}{scroll}{n}{wait}{scroll}　……………{scroll}{scroll}{scroll}{n}{wait}{scroll}　あ、あのさ、ちょっと歩こっか？{scroll}　ジッとしてるだけより{scroll}　よっぽどいいかも知れないだろ？{scroll}　なっ？{end}	
+m10_0346	MESS.MPD	14ace8	mess	744	140568	{color3}クミコ{color0}{n}「あ、{NAME}さん。{n}　ちょうどよかった。ちょっと{n}　聞きたいことがあるんだけど……{end}	
+m10_0347	MESS.MPD	14ad44	mess	744	14056c	今はダメ{n}手短にしてくれよ？{n}{keep}	
+m10_0348	MESS.MPD	14ad64	mess	744	140570	{color3}クミコ{color0}{n}「そうなの？{n}　じゃあ、いいや。どうせ{n}　大した用でもなかったしね。{end}	
+m10_0349	MESS.MPD	14adb6	mess	744	140574	{color3}クミコ{color0}{n}「分かってるってば。{n}　えっと、今度の土、日って{n}　空いてる？　5日と6日。{n}{wait}{scroll}　まあ、2連休っていうのは{scroll}　無理だから、どっちか1日だけで{scroll}　いいんだけど……{scroll}{end}	
+m10_0350	MESS.MPD	14ae68	mess	744	140578	大丈夫。空いてるよ{n}いや、予定が入ってる{n}{keep}	
+m10_0351	MESS.MPD	14ae94	mess	744	14057c	{color3}クミコ{color0}{n}「ホントに⁉　やったねっ！{n}　じゃあさ、朝の9時に{n}　わたしの学校まで来てくれる？{n}{wait}{scroll}　あ、そうそう。忘れないうちに{scroll}　渡しとかないとね。{scroll}　はい、チケット。{scroll}{n}{wait}{scroll}　「双葉祭」っていうんだけど{scroll}　うちの文化祭なんだ。{scroll}{scroll}{n}{wait}{scroll}　ちょっと変わってるんだけど{scroll}　文化祭と体育祭を{scroll}　毎年交互にやるの。{scroll}{n}{wait}{scroll}　で、今年は文化祭なんだけど{scroll}　文化祭の時は{scroll}　入るのにチケットがいるんだ。{scroll}{n}{wait}{scroll}　そう簡単には手に入らない{scroll}　って有名なんだよ。{scroll}{scroll}{n}{wait}{scroll}　大歓迎してあげるから、絶対に{scroll}　来てよね。忘れたりしたら{scroll}　タダじゃおかないんだから。{scroll}{n}{wait}{scroll}　それと、社長さんに頼んで{scroll}　休暇にしてもらったから{scroll}　この二日間はここには来ないわ。{scroll}　よろしくね。{n}{wait}{scroll}　じゃあ、わたし帰るね。{scroll}　お疲れさま。{scroll}{scroll}{end}	
+m10_0352	MESS.MPD	14b15c	mess	744	140580	{color3}クミコ{color0}{n}「予定、か……{n}　それじゃあ、仕方ないね。{n}{n}{wait}{scroll}　実は、5日と6日って{scroll}　学校の文化祭なの。{scroll}{scroll}{n}{wait}{scroll}　社長さんに頼んで{scroll}　休暇にしてもらったから{scroll}　この2日間はここには来ないわ。{scroll}　よろしくね。{n}{wait}{scroll}　それじゃ、お疲れ様。{scroll}{scroll}{scroll}{end}	
+m10_0353	MESS.MPD	14b252	mess	744	140584	{color3}ユーリ{color0}{n}「おはようございます。{n}　今日と明日、クミコちゃんが{n}　休みを取るそうです。{n}{wait}{scroll}　なんでも、学校の文化祭が{scroll}　あるとかで。{scroll}　スケジュール管理の方{scroll}　おねがいしますね。{end}	
+m10_0354	MESS.MPD	14b30a	mess	744	140588	{color3}ユーリ{color0}{n}「おはようございます。{n}{n}{n}{wait}{scroll}　昨日も言いましたけど{scroll}　クミコちゃん{scroll}　今日も学校の文化祭で{scroll}　休みになっていますので。{end}	
+m10_0355	MESS.MPD	14b392	mess	744	14058c	{color3}クミコ{color0}{n}「あ、いたいた。おはよう。{n}{n}{n}{wait}{scroll}　それにしても、少しは余裕を{scroll}　持って来てくれると{scroll}　思ってたのに、9時ジャストに{scroll}　来るとはねぇ……{n}{wait}{scroll}　ま、遅刻しなかっただけ{scroll}　マシだけど。{scroll}{scroll}{end}	
+m10_0356	MESS.MPD	14b45c	mess	744	140590	{color3}クミコ{color0}{n}「でね、せっかく来てくれたのに{n}　悪いんだけど……{n}{n}{wait}{scroll}　わたし、今から自分のクラスに{scroll}　行かなきゃいけないの。{scroll}　ごめんね、案内できなくて。{scroll}{n}{wait}{scroll}　そのかわり、そうだなぁ……{scroll}{scroll}{scroll}{n}{wait}{scroll}　20分位、かな？{scroll}　それくらいしたら{scroll}　1－Cの教室に来てよ。{scroll}　じゃあ、急ぐから。またね。{end}	
+m10_0357	MESS.MPD	14b588	mess	744	140594	20分程度では{n}校内を見て歩くこともできない…{n}{n}{n}{wait}{scroll}……………{scroll}{scroll}{scroll}{n}{wait}{scroll}で……{scroll}{scroll}{scroll}{end}	
+m10_0358	MESS.MPD	14b5e4	mess	744	140598	……17分ほど経過。{n}{n}{n}{n}{wait}{scroll}1－Cは、この辺りだが……{scroll}{scroll}{scroll}{end}	
+m10_0359	MESS.MPD	14b626	mess	744	14059c	{color3}クミコ{color0}{n}「いらっしゃーい。{n}　ほら、こっちこっち。{n}{end}	
+m10_0360	MESS.MPD	14b660	mess	744	1405a0	{color3}クミコ{color0}{n}「喫茶「Wish」へようこそ。{n}{end}	
+m10_0733	MESS.MPD	14b68e	mess	744	140b74	{color3}クミコ{color0}{n}「どう？　似合うかな？{n}　なかなか好評なんだよ、この衣装。{n}{end}	
+m10_0734	MESS.MPD	14b6d8	mess	744	140b78	{color3}クミコ{color0}{n}「まあ、カメラ小僧の的になるのが{n}　悩みの種なんだけどね。{n}{end}	
+m10_0361	MESS.MPD	14b722	mess	744	1405a4	これはまた、思い切ったことを…{n}驚いたけど……うん、可愛いよ{keep}	
+m10_0362	MESS.MPD	14b760	mess	744	1405a8	{color3}クミコ{color0}{n}「そうかな？{n}{end}	
+m10_0735	MESS.MPD	14b77c	mess	744	140b7c	{color3}クミコ{color0}{n}「やっぱり、やるんだったら{n}　とことんこだわりたいじゃない？{n}　年に一度のお祭りなんだし。{end}	
+m10_0736	MESS.MPD	14b7e4	mess	744	140b80	{color3}クミコ{color0}{n}「それよりほら、入って入って。{n}　こだわったのは外見だけじゃない{n}　こと、見せてあげるから。{end}	
+m10_0737	MESS.MPD	14b84e	mess	744	140b84	{color3}クミコ{color0}{n}「紅茶は、さすがに買ってきたけど{n}　お菓子は全部手作りだからね♥{n}{end}	
+m10_0363	MESS.MPD	14b89e	mess	744	1405ac	{color3}クミコ{color0}{n}「ホント⁉　ありがと♥{n}　実はね、これってわたしたちの{n}　お手製なんだよ。{end}	
+m10_0738	MESS.MPD	14b8f6	mess	744	140b88	{color3}クミコ{color0}{n}「大変だったんだから。{n}　毎日、夜おそくまで残ってさ。{n}{end}	
+m10_0739	MESS.MPD	14b93c	mess	744	140b8c	{color3}クミコ{color0}{n}「でもよかった。ほめてもらえて。{n}　頑張った甲斐があったよ。{n}{end}	
+m10_0740	MESS.MPD	14b988	mess	744	140b90	{color3}クミコ{color0}{n}「さ、入って入って。{n}　特別に、わたしのオゴリにして{n}　あげちゃうから。{end}	
+m10_0741	MESS.MPD	14b9de	mess	744	140b94	{color3}クミコ{color0}{n}「こんなこと滅多にないんだし{n}　ゆっくりしてってよね♥{n}{end}	
+m10_0364	MESS.MPD	14ba24	mess	744	1405b0	{color3}クミコ{color0}{n}「来てくれてありがとね。{n}　ホント、嬉しかったよ。{n}{n}{wait}{scroll}　急に仕事が入ったとか{scroll}　そういうことがあっても{scroll}　おかしくない仕事だし。{scroll}{n}{wait}{scroll}　それなのに……{scroll}{scroll}{scroll}{end}	
+m10_0365	MESS.MPD	14bad4	mess	744	1405b4	{color3}クミコ{color0}{n}「ほんと、ゴメンね。{n}　せっかく招待したのに{n}　一緒にいられなくて。{end}	
+m10_0366	MESS.MPD	14bb26	mess	744	1405b8	{color3}クミコ{color0}{n}「その代わり、っていうわけでも{n}　ないんだけど……{n}{end}	
+m10_0367	MESS.MPD	14bb68	mess	744	1405bc	{color3}クミコ{color0}{n}「一緒に、帰ってくれる？{n}{end}	
+m10_0368	MESS.MPD	14bb90	mess	744	1405c0	{color3}クミコ{color0}{n}「さて、ここで問題です。{n}　唐突だけど、来週の火曜日って{n}　何の日？{end}	
+m10_0369	MESS.MPD	14bbe2	mess	744	1405c4	何の日だっけ？{n}休日だろ？　世間一般はな。{n}{keep}	
+m10_0370	MESS.MPD	14bc10	mess	744	1405c8	{color3}クミコ{color0}{n}「ちょっと、ホントに日本人？{n}　あんなメジャーな国民の休日を{n}　忘れたわけ？{end}	
+m10_0371	MESS.MPD	14bc6a	mess	744	1405cc	{color3}クミコ{color0}{n}「しっかりしてよね！{n}　来週の火曜は10／10よ？{n}{n}{wait}{scroll}　体育の日でしょ{scroll}　た・い・い・く・の・ひ！{scroll}{scroll}{end}	
+m10_0372	MESS.MPD	14bce2	mess	744	1405d0	{color3}クミコ{color0}{n}「まったく……{n}　ボケるのもほどほどに{n}　しておいて欲しいわ。{end}	
+m10_0373	MESS.MPD	14bd2e	mess	744	1405d4	{color3}クミコ{color0}{n}「そんな……💧{n}{end}	
+m10_0374	MESS.MPD	14bd4c	mess	744	1405d8	{color3}クミコ{color0}{n}「そんな当たり前のこと、なんで{n}　改めて聞かなきゃいけないのよ！{n}{n}{wait}{scroll}　そもそも、わたしがホントに{scroll}　そんなことを聞きたかったとでも{scroll}　思ってるわけ⁉{scroll}{end}	
+m10_0375	MESS.MPD	14bdf4	mess	744	1405dc	{color3}クミコ{color0}{n}「休日ってことが分かってて{n}　何でわからないのよ？{n}{n}{wait}{scroll}　体育の日でしょ？{scroll}　た・い・い・く・の・ひ。{scroll}{scroll}{end}	
+m10_0376	MESS.MPD	14be6e	mess	744	1405e0	{color3}クミコ{color0}{n}「もう、まともに付き合ってたら{n}　疲れちゃったよ💧{n}{n}{wait}{scroll}　最初から用件だけ言えば{scroll}　良かったんだよね。{scroll}　失敗した……{scroll}{end}	
+m10_0377	MESS.MPD	14bef6	mess	744	1405e4	{color3}クミコ{color0}{n}「さて、気を取り直して……{n}{n}{n}{wait}{scroll}　来週の火曜日。{scroll}　何度も言うようだけど体育の日。{scroll}{scroll}{n}{wait}{scroll}　お祭りがあるのよ。年に一度の{scroll}　大イベント、双葉祭！{scroll}{scroll}{n}{wait}{scroll}　今年は体育祭なのよ。{scroll}　これがなかなか盛り上がるんだ。{scroll}　で、ここからが重要なんだけど…{scroll}{n}{wait}{scroll}　まあ、仕事とかあるだろうし{scroll}　無理にとは言わない。{scroll}　言わない、けど……{scroll}{end}	
+m10_0378	MESS.MPD	14c052	mess	744	1405e8	{color3}クミコ{color0}{n}「もし、何の予定もなかったら{n}　見に来てくれると……{n}{n}{wait}{scroll}　その、まあ…嬉しいな、なんて。{scroll}{scroll}{scroll}{end}	
+m10_0379	MESS.MPD	14c0c2	mess	744	1405ec	大丈夫。ちゃんと行くから……{n}まあ、何も予定がなければね{n}{keep}	
+m10_0380	MESS.MPD	14c0fe	mess	744	1405f0	{color3}クミコ{color0}{n}「あれ、いいの？{n}　そんな約束しちゃって、{n}{n}{wait}{scroll}　あとから、仕事が入った、なんて{scroll}　言っても知らないから。{scroll}{scroll}{n}{wait}{scroll}　でも、ありがと。{scroll}　わたし、頑張るからね。{scroll}{scroll}{end}	
+m10_0381	MESS.MPD	14c1b2	mess	744	1405f4	{color3}クミコ{color0}{n}「うん。それでいい。{n}{n}{n}{wait}{scroll}　けど、ちょっとは期待して{scroll}　待っててもいいよね。{scroll}　それと、社長さんに頼んで{scroll}　その日は休みもらったから。{n}{wait}{scroll}　それじゃ、お疲れ。{scroll}{scroll}{scroll}{end}	
+m10_0382	MESS.MPD	14c26a	mess	744	1405f8	{color3}モトコ{color0}{n}「おはよう、{NAME}君。{n}　クミコちゃんなんだけど{n}　今日は休みにしたわ。{n}{wait}{scroll}　学校で体育祭があるそうよ。{scroll}　面接の時にも言ったけど{scroll}　学校のことは出来る限り{scroll}　優先させたいからね。{n}{wait}{scroll}　そう言うわけだから{scroll}　スケジュール管理の方{scroll}　よろしくね。{scroll}{end}	
+m10_0383	MESS.MPD	14c36e	mess	744	1405fc	そういえば{n}今日はクミコの学校で体育祭を{n}やっていたはずだが……{n}{end}	
+m10_0384	MESS.MPD	14c3b2	mess	744	140600	行ってみる{n}行かない{keep}	
+m10_0385	MESS.MPD	14c3c8	mess	744	140604	{color3}クミコ{color0}{n}「やっぱり来てくれてたんだ♥{n}　何だかんだ言っても優しいから。{n}{n}{wait}{scroll}　でも、ちょっと遅かったね。{scroll}　もう少し早く来れば、わたしの{scroll}　勇姿が見られたのに。{scroll}{end}	
+m10_0386	MESS.MPD	14c472	mess	744	140608	勇姿ねぇ…本当かなぁ……{n}何の競技に出たんだ？{n}{keep}	
+m10_0387	MESS.MPD	14c4a4	mess	744	14060c	{color3}クミコ{color0}{n}「あっ、何よその言い方は？{n}　信じてないでしょ？{n}{n}{wait}{scroll}　まがりなりにも自分の部下が{scroll}　一生懸命やったのよ？{scroll}　もう少し労いの言葉ってものが{scroll}　欲しいわ。{end}	
+m10_0388	MESS.MPD	14c54c	mess	744	140610	ごめん、悪かったよ{n}何か、得意なものあったっけ？{keep}	
+m10_0389	MESS.MPD	14c57e	mess	744	140614	{color3}クミコ{color0}{n}「な、やけに素直ね。{n}{end}	
+m10_0390	MESS.MPD	14c5a2	mess	744	140618	{color3}クミコ{color0}{n}「いいよ。{n}　本気で怒ってるワケじゃ{n}　ないから。{end}	
+m10_0391	MESS.MPD	14c5e2	mess	744	14061c	{color3}アナウンス{color0}{n}『クラス対抗リレーに出場する{n}　生徒は、第2ゲートへ集合』{n}{end}	
+m10_0392	MESS.MPD	14c630	mess	744	140620	{color3}クミコ{color0}{n}「えっ⁉　{n}　もうそんなに進んじゃったの？{n}{n}{wait}{scroll}　まったく、少しくらい休むヒマ{scroll}　用意してくれてもいいじゃない！{scroll}{scroll}{end}	
+m10_0393	MESS.MPD	14c6b4	mess	744	140624	{color3}クミコ{color0}{n}「……っても、仕方ないか。{n}　ゴメン、わたし行かなきゃ。{n}{n}{wait}{scroll}　今度は見逃さないでよね{scroll}　わたしの勇姿。{scroll}{scroll}{end}	
+m10_0394	MESS.MPD	14c730	mess	744	140628	{color3}クミコ{color0}{n}「体が軽いからかも知れないけど{n}　こう見えても足は速いのよ。{n}{n}{wait}{scroll}　そういうワケだから{scroll}　リレーとか、短距離走。{scroll}　走るだけの種目がほとんどね。{scroll}{n}{wait}{scroll}　別に、体を動かすのが{scroll}　好きってわけじゃないけど{scroll}　わたしの才能が活かされる{scroll}　場面ではあるわけだし……{n}{wait}{scroll}　まあ、なんにしても気合いが{scroll}　入るってことだけは確かね。{scroll}{scroll}{end}	
+m10_0395	MESS.MPD	14c886	mess	744	14062c	{color3}アナウンス{color0}{n}『クラス対抗リレーに出場する{n}　生徒は、第2ゲートへ集合』{n}{end}	
+m10_0396	MESS.MPD	14c8d4	mess	744	140630	{color3}クミコ{color0}{n}「えっ⁉　{n}　もうそんなに進んじゃったの？{n}{n}{wait}{scroll}　まったく、少しくらい休むヒマ{scroll}　用意してくれてもいいじゃない！{scroll}{scroll}{end}	
+m10_0397	MESS.MPD	14c958	mess	744	140634	{color3}クミコ{color0}{n}「……っても、仕方ないか。{n}{n}{n}{wait}{scroll}　ゴメン、わたし行かなきゃ。{scroll}　今度は見逃さないでよね{scroll}　わたしの勇姿。{scroll}{end}	
+m10_0398	MESS.MPD	14c9d4	mess	744	140638	{color3}クミコ{color0}{n}「さすが、アイドル班の班長。{n}　女の子との約束は{n}　ちゃんと覚えてるね♥{end}	
+m10_0399	MESS.MPD	14ca2a	mess	744	14063c	{color3}クミコ{color0}{n}「それにしても、ちょうどいい{n}　タイミングだね。{n}{n}{wait}{scroll}　わたしの出る競技、たった今{scroll}　終わったとこだったんだ。{scroll}　しばらくヒマだから、ちょっと{scroll}　休憩しようかなって思ってたの。{end}	
+m10_0400	MESS.MPD	14caea	mess	744	140640	冷たいものでも買ってこようか？{n}じゃあ、少しは一緒にいられるな{keep}	
+m10_0401	MESS.MPD	14cb2a	mess	744	140644	{color3}クミコ{color0}{n}「あ、ホントに？{n}　じゃあ、わたし向こうにある{n}　芝生のとこにいるから。{end}	
+m10_0402	MESS.MPD	14cb80	mess	744	140648	{color3}クミコ{color0}{n}「あ、アリガト♥{n}{end}	
+m10_0742	MESS.MPD	14cba0	mess	744	140b98	{color3}クミコ{color0}{n}「でも、そういうとこから来る？{n}　まさかとは思うけど{n}　何か変なこと考えてたりした？{end}	
+m10_0743	MESS.MPD	14cc02	mess	744	140b9c	{color3}クミコ{color0}{n}「例えば{n}　「後ろから襲っちゃおうかなぁ」{n}　とか……{end}	
+m10_0403	MESS.MPD	14cc46	mess	744	14064c	バカなこと言うなって{n}さあ、どうだろう？{n}{keep}	
+m10_0404	MESS.MPD	14cc72	mess	744	140650	{color3}クミコ{color0}{n}「えへへ、ごめんごめん。{n}　そういう人じゃないもんね♥{n}{end}	
+m10_0744	MESS.MPD	14ccb8	mess	744	140ba0	　ほら、座って。{n}　時間もあるんだし{n}　少し話そうよ。{n}　色々と、聞きたいこともあるしね♥{end}	
+m10_0405	MESS.MPD	14cd14	mess	744	140654	{color3}クミコ{color0}{n}「こらこら、冗談でもそれは{n}　言っちゃダメよ。{n}{end}	
+m10_0745	MESS.MPD	14cd52	mess	744	140ba4	　そんなこと言ってると{n}　わたし、あなたのこと{n}　信じられなくなっちゃうでしょ？{n}{end}	
+m10_0746	MESS.MPD	14cda6	mess	744	140ba8	　ほら、座って。{n}　時間もあるんだし{n}　少し話そうよ。{n}　色々と、聞きたいこともあるしね♥{end}	
+m10_0406	MESS.MPD	14ce02	mess	744	140658	{color3}クミコ{color0}{n}「そうだね。{n}{end}	
+m10_0407	MESS.MPD	14ce1e	mess	744	14065c	{color3}クミコ{color0}{n}「でも、あまり長く一緒にいると{n}　大変だよ？{n}{n}{wait}{scroll}　去年の文化祭の時にもいたけど{scroll}　ここ、カメラ小僧が多いから。{scroll}　ホント、こりないのよね。{scroll}{n}{wait}{scroll}　学校側にしてもほとんど{scroll}　野放し状態って言うか、何にも{scroll}　対策とか考えてないみたいだし。{scroll}{n}{wait}{scroll}　特に今日なんて{scroll}　女の子はみんなこの格好だもん。{scroll}　いつもより多く感じるわよ。{scroll}{n}{wait}{scroll}　だから、撮影妨害すると大変だよ。{scroll}　怒ると怖いしね、あの人たちも。{scroll}{scroll}{end}	
+m10_0408	MESS.MPD	14cfc4	mess	744	140660	なおさら邪魔したくなってきたよ{n}それじゃ、早めに帰ろうかな{n}{keep}	
+m10_0409	MESS.MPD	14d002	mess	744	140664	{color3}クミコ{color0}{n}「あら……{n}{end}	
+m10_0410	MESS.MPD	14d01c	mess	744	140668	{color3}クミコ{color0}{n}「そんな真面目に言われちゃうと{n}　なんだか……{n}　でも、アリガトね♥{end}	
+m10_0411	MESS.MPD	14d06e	mess	744	14066c	{color3}クミコ{color0}{n}「ふぅん、そういうこと言うんだ…{n}{end}	
+m10_0412	MESS.MPD	14d09e	mess	744	140670	{color3}クミコ{color0}{n}「でも、絶対に帰らないんだよね？{n}{n}{n}{wait}{scroll}　何だかんだ言っても{scroll}　いつもわたし達のこと、ちゃんと{scroll}　気にかけててくれるから。{scroll}{end}	
+m10_0413	MESS.MPD	14d12a	mess	744	140674	{color3}クミコ{color0}{n}(あくまでも「わたし達」で{n}　「わたし」じゃないところが{n}　ちょっとシャクだけどね){end}	
+m10_0414	MESS.MPD	14d18c	mess	744	140678	{color3}クミコ{color0}{n}「ん？{n}{n}{n}{wait}{scroll}　え、ああ、何でもないよ💧{scroll}　ホントに💧{scroll}　気にしない気にしない。ねっ♥{scroll}{end}	
+m10_0415	MESS.MPD	14d1f4	mess	744	14067c	{color3}クミコ{color0}{n}「さてと、そろそろ行こっかな。{n}　それじゃね、{NAME}さん{n}{end}	
+m10_0416	MESS.MPD	14d238	mess	744	140680	{color3}クミコ{color0}{n}「あっ……{n}{end}	
+m10_0417	MESS.MPD	14d252	mess	744	140684	{color3}クミコ{color0}{n}「来てくれてアリガトね。{n}　それじゃ、最後まで見てってよ。{n}{end}	
+m10_0747	MESS.MPD	14d29c	mess	744	140bac	{color3}モトコ{color0}{n}「{NAME}君{n}　ちょっといいかしら？{n}{n}{wait}{scroll}　アイドル班は{scroll}　会議室に集まってちょうだい。{scroll}　全員、今すぐに。{scroll}{end}	
+m10_0748	MESS.MPD	14d314	mess	744	140bb0	{color3}ヤベ{color0}{n}「何や？{n}　アイドル班は{n}　全員呼ばれたんか？{n}{wait}{scroll}　まあ、ええか。{scroll}　実際に乗るんは、アイドルやし。{scroll}　ほな、行こか。{scroll}{end}	
+m10_0749	MESS.MPD	14d39a	mess	744	140bb4	{color3}モトコ{color0}{n}「集まったわね。{n}　それじゃ、始めましょうか。{n}{n}{wait}{scroll}　急な話で悪いんだけど{scroll}　ロボットが完成したでしょう？{scroll}　それで、実際に乗るあなた達に{scroll}　名前を付けてほしいの。{end}	
+m10_0750	MESS.MPD	14d44e	mess	744	140bb8	{color3}ヤベ{color0}{n}「苦労したさかい{n}　カッコええ名前にしたってや。{n}{end}	
+m10_0751	MESS.MPD	14d48c	mess	744	140bbc	{color3}ハルカ{color0}{n}「いきなり名前といわれても……{n}{end}	
+m10_0752	MESS.MPD	14d4ba	mess	744	140bc0	{color3}ジーナ{color0}{n}「そうカンタンには……{n}{end}	
+m10_0753	MESS.MPD	14d4e0	mess	744	140bc4	{color3}ミキ{color0}{n}「ん～……💧{n}{n}{n}{wait}{scroll}　えっと……{scroll}{scroll}{scroll}{n}{wait}{scroll}　あ～、う～……{scroll}{scroll}{scroll}{end}	
+m10_0754	MESS.MPD	14d530	mess	744	140bc8	{color3}モトコ{color0}{n}「ミ、ミキちゃん💧{n}　もっと気楽に考えていいのよ？{n}{end}	
+m10_0755	MESS.MPD	14d572	mess	744	140bcc	{color3}ミキ{color0}{n}「ダメです！{n}{n}{n}{wait}{scroll}　正義の巨大ロボットに{scroll}　ふさわしい名前ですよ？{scroll}『これだぁっ！』{scroll}　っていう名前じゃないと！{end}	
+m10_0756	MESS.MPD	14d5f2	mess	744	140bd0	{color3}モトコ{color0}{n}「そ、そう……💧{n}{n}{n}{wait}{scroll}(こ、この子{scroll}　こういう子だったっけ……？){scroll}{scroll}{end}	
+m10_0757	MESS.MPD	14d64a	mess	744	140bd4	　{n}　　　　　………………　　　　　{n}　{n}　{end}	
+m10_0758	MESS.MPD	14d678	mess	744	140bd8	{color3}ヤベ{color0}{n}「いざとなると{n}　なかなか決まらんモンやな。{n}{end}	
+m10_0759	MESS.MPD	14d6b2	mess	744	140bdc	{color3}ミキ{color0}{n}「ん～……{n}{n}{n}{wait}{scroll}(やっぱり{scroll}　堅そうな名前じゃないと{scroll}　ロボットっぽくないよね……){scroll}{end}	
+m10_0760	MESS.MPD	14d718	mess	744	140be0	{color3}ジーナ{color0}{n}「何といっても{n}　社のシンボルになる{n}　ロボットですからネ……{end}	
+m10_0761	MESS.MPD	14d764	mess	744	140be4	{color3}ミキ{color0}{n}(んっと……💧{n}　何か出てきそうなんだけど……){n}{end}	
+m10_0762	MESS.MPD	14d7a2	mess	744	140be8	{color3}モトコ{color0}{n}「いきなりは無茶だったかしらね。{n}　仕方ないわ。{n}　明日までに……{end}	
+m10_0763	MESS.MPD	14d7f2	mess	744	140bec	{color3}ミキ{color0}{n}「あ……{n}{n}{n}{wait}{scroll}(マズイッ！{scroll}　今出てこなかったら{scroll}　もう出てこない気がするっ！){scroll}　…あ、えっと……{n}{wait}{scroll}　…！{scroll}(これだっ！){scroll}{scroll}{n}{wait}{scroll}　はいはいっ！{scroll}　思いついた！{scroll}　{color3}ディダクティ{color0}ってのはどう？{scroll}{end}	
+m10_0764	MESS.MPD	14d8ce	mess	744	140bf0	{color3}ハルカ{color0}{n}「ディダクティ？{n}{end}	
+m10_0765	MESS.MPD	14d8ee	mess	744	140bf4	{color3}ジーナ{color0}{n}「何かイミがある名前なのですカ？{n}{end}	
+m10_0766	MESS.MPD	14d91e	mess	744	140bf8	{color3}ミキ{color0}{n}「ううん、全然。{n}　ただ、カッコ良さそうな名前が{n}　いいなぁ、って……{n}{wait}{scroll}　だって、正義のロボットだよ？{scroll}　カッコ悪いのはダメだし。{scroll}{scroll}{end}	
+m10_0767	MESS.MPD	14d9b4	mess	744	140bfc	{color3}ヤベ{color0}{n}「おいおい💧{n}　いくらカッコええ名前や{n}　言うたかて……{end}	
+m10_0768	MESS.MPD	14d9f8	mess	744	140c00	{color3}モトコ{color0}{n}「クッ……{n}　アハハハハッ！{n}{n}{wait}{scroll}　カッコ良いだけ、ね。{scroll}　フフッ、OK！{scroll}　いいわ、それにしましょう。{scroll}{end}	
+m10_0769	MESS.MPD	14da72	mess	744	140c04	{color3}ヤベ{color0}{n}「なっ⁉{n}　ホンマかいな⁉{n}{end}	
+m10_0770	MESS.MPD	14da9a	mess	744	140c08	{color3}モトコ{color0}{n}「ええ、もちろん。{n}　いいじゃない{n}　カッコ良さ優先で決めても。{n}{wait}{scroll}　ジーナちゃんの言うとおり{scroll}　あのロボットはウチの{scroll}　シンボルになるのよ？{scroll}　カッコ良くないと困るわ。{n}{wait}{scroll}　それに{scroll}　他の案は何もないでしょう？{scroll}{scroll}{end}	
+m10_0771	MESS.MPD	14db84	mess	744	140c0c	{color3}ハルカ{color0}{n}「……{n}{end}	
+m10_0772	MESS.MPD	14db9a	mess	744	140c10	{color3}ジーナ{color0}{n}「……{n}{end}	
+m10_0773	MESS.MPD	14dbb0	mess	744	140c14	{color3}ヤベ{color0}{n}「……{n}{end}	
+m10_0774	MESS.MPD	14dbc4	mess	744	140c18	{color3}モトコ{color0}{n}「はい、決まりね！{n}　あのロボットの名前は{n}　{color3}ディダクティ{color0}よ！{end}	
+m10_0800	MESS.MPD	14dc14	mess	744	140c80	「うにゅ～……{n}{end}	
+m10_0801	MESS.MPD	14dc26	mess	744	140c84	{color3}チカ{color0}{n}「えへへ……{n}　もしチカちゃんが{n}　アイドルだったらぁ……{end}	
+m10_0802	MESS.MPD	14dc6c	mess	744	140c88	{color3}チカ{color0}{n}「うにゅ～……{n}　アイドルですぅ～♥{n}{end}	
+m10_0803	MESS.MPD	14dc9e	mess	744	140c8c	{color3}ハルカ{color0}{n}「お疲れ様でした。{n}　私、ちょっと用事があるので{n}　お先に失礼します。{end}	
+m10_0804	MESS.MPD	14dcf2	mess	744	140c90	{color3}ハルカ{color0}{n}「ジーナさん、お待たせ！{n}　ごめんなさい、遅くなって。{n}{end}	
+m10_0805	MESS.MPD	14dd38	mess	744	140c94	{color3}ジーナ{color0}{n}「そんなことないですヨ。{n}　それより……{n}{end}	
+m10_0806	MESS.MPD	14dd70	mess	744	140c98	{color3}ハルカ{color0}{n}「？{n}{end}	
+m10_0807	MESS.MPD	14dd84	mess	744	140c9c	{color3}ジーナ{color0}{n}「どういう風の吹き回しですカ？{n}　いきなり、料理を教えてなんて。{n}{end}	
+m10_0808	MESS.MPD	14ddd4	mess	744	140ca0	{color3}ハルカ{color0}{n}「ん……何となく、かな？{n}{end}	
+m10_0809	MESS.MPD	14ddfc	mess	744	140ca4	{color3}ジーナ{color0}{n}(そんな顔して{n}　何となくだなんて{n}　誰も信じませんヨ){n}{wait}{scroll}「そうなんですカ？{scroll}　ワタシはてっきり{scroll}　誰かにごちそうして{scroll}　あげたいからかと……{end}	
+m10_0810	MESS.MPD	14de9c	mess	744	140ca8	{color3}ハルカ{color0}{n}「……そ、そういうワケじゃ{n}　ないんですけど……{n}{end}	
+m10_0811	MESS.MPD	14dedc	mess	744	140cac	{color3}ジーナ{color0}{n}「あら？{n}　ワタシの思い違いですカ？{n}{n}{wait}{scroll}　まあ、いいです。{scroll}　何となく、なんですよネ？{scroll}　何となく。{scroll}{end}	
+m10_0812	MESS.MPD	14df54	mess	744	140cb0	{color3}ハルカ{color0}{n}「も、もう……{n}　からかわないで下さい！{n}　早く行きましょう！{end}	
+m10_0813	MESS.MPD	14dfa0	mess	744	140cb4	{color3}ジーナ{color0}{n}(素直すぎますネ{n}　ハルカさんは){n}{n}{wait}{scroll}「待ってくだサイ！{scroll}　ハルカさん！{scroll}{scroll}{end}	
+m10_0814	MESS.MPD	14dffe	mess	744	140cb8	{color3}モトコ{color0}{n}「お疲れ様。{n}　大変なことだったけど{n}　良く対処してくれたわね。{end}	
+m10_0815	MESS.MPD	14e04c	mess	744	140cbc	{color3}ミキ{color0}{n}「失礼しますっ！」{n}{end}	
+m10_0816	MESS.MPD	14e06c	mess	744	140cc0	{color3}モトコ{color0}{n}「ミキちゃん⁉{n}　どうしたの？{n}　そんなに慌てて……{end}	
+m10_0817	MESS.MPD	14e0ae	mess	744	140cc4	{color3}ミキ{color0}{n}「あ、あの……{n}{n}{n}{wait}{scroll}　さっきの停電で{scroll}　新都市の医療施設には{scroll}　何か影響は出なかったんですか？{scroll}{end}	
+m10_0818	MESS.MPD	14e11e	mess	744	140cc8	{color3}モトコ{color0}{n}「医療……{n}　そうか、お母さんのことね？{n}{n}{wait}{scroll}　大丈夫よ。{scroll}　そのことなら、もう確認したわ。{scroll}　非常用電源で切り抜けたから{scroll}　心配ないそうよ。{end}	
+m10_0819	MESS.MPD	14e1bc	mess	744	140ccc	{color3}ミキ{color0}{n}「ホントですか⁉{n}　よかったぁ……{n}{end}	
+m10_0820	MESS.MPD	14e1ec	mess	744	140cd0	{color3}モトコ{color0}{n}「ミキちゃん⁉{n}{end}	
+m10_0821	MESS.MPD	14e20a	mess	744	140cd4	{color3}モエギ{color0}{n}「心配ないわ。{n}　極度の緊張状態から解放されて{n}　張りつめてた糸が切れただけよ。{n}{wait}{scroll}　それにしても{scroll}　もう少し気楽に考えることを{scroll}　覚えた方がいいわね。{scroll}{n}{wait}{scroll}　……そうね、{NAME}さんには{scroll}　話しておこうかしら。{scroll}　たしか、この辺に資料が……{scroll}{end}	
+m10_0822	MESS.MPD	14e30a	mess	744	140cd8	{color3}モエギ{color0}{n}「医療施設への影響を{n}　気にしていたらしいけど{n}　無理もないわ。{n}{wait}{scroll}　ミキちゃんのお母さん{scroll}　今は新都市にある病院で{scroll}　寝たきりになっているのよ。{scroll}{n}{wait}{scroll}　身体が弱かった上に{scroll}　ミキちゃんが{scroll}　働けるようになるまでは{scroll}　かなり無理して働いたみたいで。{n}{wait}{scroll}　私も一度だけ診たけど{scroll}　正直に言ってボロボロだったわ。{scroll}　思わず、叱っちゃったもの。{scroll}{n}{wait}{scroll}『なんで、こんなになるまで{scroll}　無理をしたんですか！{scroll}　命に関わりますよ！』{scroll}　って……{n}{wait}{scroll}　後から知ったことだけど{scroll}　ミキちゃんが小学生だったとき{scroll}　お父さんが事故で{scroll}　亡くなっていたの。{n}{wait}{scroll}　当然、お母さんが働かなくては{scroll}　ならなくなって……{scroll}{scroll}{n}{wait}{scroll}　ミキちゃんも{scroll}　弟の面倒を見ながら{scroll}　お母さんを手伝っていたそうよ。{scroll}{n}{wait}{scroll}　お母さんの心配をするのも{scroll}　そのため。{scroll}　何だかんだ言っても{scroll}　弟と仲がいいのも当然のこと。{n}{wait}{scroll}　だから……{scroll}{scroll}{scroll}{end}	
+m10_0823	MESS.MPD	14e63e	mess	744	140cdc	{color3}ミキ{color0}{n}「だから、あたしはこの仕事を{n}　選んだんです。{n}{n}{wait}{scroll}　お母さんは、あたしの理想だから。{scroll}　自分のことよりも{scroll}　周りの人のために、っていう……{scroll}{end}	
+m10_0824	MESS.MPD	14e6da	mess	744	140ce0	{color3}モエギ{color0}{n}「もう、いいの？{n}　いくら身体の方は平気でも……{n}{end}	
+m10_0825	MESS.MPD	14e71a	mess	744	140ce4	{color3}ミキ{color0}{n}「大丈夫です。{n}　すみません、騒がせちゃって。{n}{end}	
+m10_0826	MESS.MPD	14e756	mess	744	140ce8	{color3}モエギ{color0}{n}「そう……{n}{n}{n}{wait}{scroll}　それじゃ、もうこれ以上{scroll}　話すことはないわね。{scroll}{scroll}{end}	
+m10_0827	MESS.MPD	14e7ac	mess	744	140cec	{color3}ミキ{color0}{n}「はい。{n}　あんまり聞かれると{n}　恥ずかしいですからね💧{n}{wait}{scroll}　それじゃ、仕事に戻ります。{scroll}　とりあえず{scroll}　さっきの出動の報告書{scroll}　書かないと。{end}	
+m10_0828	MESS.MPD	14e848	mess	744	140cf0	{color3}モエギ{color0}{n}「お母さんに似たのね、きっと。{n}　自分よりも{n}　周りの誰かのために、って…{n}{wait}{scroll}　さて、私もお仕事お仕事。{scroll}{scroll}{scroll}{end}	
+m10_0829	MESS.MPD	14e8c6	mess	744	140cf4	{color3}モエギ{color0}{n}「あ、{NAME}さん。{n}{end}	
+m10_0830	MESS.MPD	14e8e4	mess	744	140cf8	{color3}モエギ{color0}{n}「彼女のこと、よろしくね。{n}{end}	
+m10_0831	MESS.MPD	14e90e	mess	744	140cfc	{color3}ミキ{color0}{n}「…で、その時に……{n}{end}	
+m10_0832	MESS.MPD	14e930	mess	744	140d00	「あれぇ？{n}{end}	
+m10_0833	MESS.MPD	14e93e	mess	744	140d04	{color3}大介{color0}{n}「へぇ……姉ちゃん{n}　もしかしてデート？{n}{end}	
+m10_0834	MESS.MPD	14e974	mess	744	140d08	{color3}ミキ{color0}{n}「…あんたはぁ……{n}{n}{n}{wait}{scroll}　で、そういう大介は{scroll}　こんなとこで何してんのよ。{scroll}{scroll}{end}	
+m10_0835	MESS.MPD	14e9d2	mess	744	140d0c	{color3}大介{color0}{n}「散歩。{n}{end}	
+m10_0836	MESS.MPD	14e9e8	mess	744	140d10	{color3}ミキ{color0}{n}「散歩ぉ⁉{n}{n}{n}{wait}{scroll}　もう、何考えてんのよ{scroll}　子供のクセに！{scroll}　もうちょっとマシな答えは{scroll}　返せないの？{end}	
+m10_0837	MESS.MPD	14ea5c	mess	744	140d14	{color3}大介{color0}{n}「年寄りっぽかったり{n}　所帯じみてたりするのは{n}　ウチの家系だろ？{n}{wait}{scroll}　姉ちゃんだって{scroll}　家政婦のバイトはするわ{scroll}　保育園でバイトするわ…{scroll}{n}{wait}{scroll}　そういや{scroll}　老人ホームにも……{scroll}{scroll}{end}	
+m10_0838	MESS.MPD	14eb20	mess	744	140d18	{color3}ミキ{color0}{n}「わーっ！{n}　あんた、何言ってんの⁉{n}　ちょっと、こっち来て！{end}	
+m10_0839	MESS.MPD	14eb6a	mess	744	140d1c	{color3}ミキ{color0}{n}(あんまり変な事言わないでよ！{n}　恥ずかしいじゃない💧){n}{end}	
+m10_0840	MESS.MPD	14ebb0	mess	744	140d20	{color3}大介{color0}{n}(何でだよ？){n}{end}	
+m10_0841	MESS.MPD	14ebcc	mess	744	140d24	{color3}ミキ{color0}{n}(う…い、いや、だから💧){n}{end}	
+m10_0842	MESS.MPD	14ebf4	mess	744	140d28	{color3}大介{color0}{n}(……わぁったよ。{n}{n}{n}{wait}{scroll}　けど、あの兄ちゃんだったら{scroll}　そういうの気にしそうに{scroll}　ないと思うけど？{scroll}　んじゃ、邪魔者は消えるわ){end}	
+m10_0843	MESS.MPD	14ec84	mess	744	140d2c	{color3}ミキ{color0}{n}(そう、かな……){n}{end}	
+m10_0844	MESS.MPD	14eca4	mess	744	140d30	{color3}ミキ{color0}{n}「ホントにもう！{n}　生意気なんだから……{n}{n}{wait}{scroll}　さて{scroll}　また誰かの邪魔が入る前に{scroll}　どこか行こうよ。{scroll}{end}	
+m10_0845	MESS.MPD	14ed18	mess	744	140d34	{color3}大介{color0}{n}(姉ちゃんが{n}　あの程度のことで{n}　恥ずかしいだなんて……{n}{wait}{scroll}　こりゃ、本気で惚れたな。{scroll}　逃がすなよ、姉ちゃん){scroll}{scroll}{end}	
+m10_0846	MESS.MPD	14ed9c	mess	744	140d38	{color3}ユカリ{color0}{n}「お疲れっ！{n}　んじゃっ！{n}{end}	
+m10_0847	MESS.MPD	14edc6	mess	744	140d3c	{color3}ユカリ{color0}{n}「……と、よしよし。{n}　誰もいないな。{n}{end}	
+m10_0848	MESS.MPD	14edfc	mess	744	140d40	{color3}ユカリ{color0}{n}「お前の中に{n}　一号機のエンジンが{n}　入ってるんだよなぁ……{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　結局あたいの手では{scroll}　直せなかったけど{scroll}　また一緒に頑張ろうぜ。{scroll}{n}{wait}{scroll}　あと一年しかないんだ。{scroll}　お前「達」と一緒なら{scroll}　最後までやれる気がするよ。{scroll}　頼むぜ……{end}	
+m10_0849	MESS.MPD	14ef04	mess	744	140d44	{color3}ユカリ{color0}{n}「ん～、今日これから{n}　やらなきゃいけないことが{n}　あるんだ。{n}{wait}{scroll}　でも、すぐ終わるからさ。{scroll}　どっか行くのは無理だけど{scroll}　一緒に帰るくらいなら……{scroll}{end}	
+m10_0850	MESS.MPD	14efaa	mess	744	140d48	　{n}　　　　　　……………　　　　　{n}　{n}　{end}	
+m10_0851	MESS.MPD	14efd8	mess	744	140d4c	「あれ？{n}　何だよ、こんな所にいなくても{n}　総務室まで迎えに行ったのに。{n}{end}	
+m10_0852	MESS.MPD	14f024	mess	744	140d50	{color3}ユカリ{color0}{n}「んじゃ、帰ろっか？{n}{end}	
+m10_0853	MESS.MPD	14f048	mess	744	140d54	{color3}ユカリ{color0}{n}「覚えてる？　この服。{n}　成人式の帰りに{n}　たまたま忘れ物取りに戻って……{n}{wait}{scroll}　見られちゃったんだよな。{scroll}　{NAME}班長に。{scroll}　ガレージから入れば{scroll}　誰にも見られないと思ったのに。{end}	
+m10_0854	MESS.MPD	14f106	mess	744	140d58	{color3}ユカリ{color0}{n}「あの時は{n}　社長もいたし{n}　何だか照れくさかったけど……{n}{wait}{scroll}　嬉しかったよ{scroll}　{NAME}班長の一言が。{scroll}{scroll}{n}{wait}{scroll}　今まで、あたいの周りにいた{scroll}　男って言うと{scroll}　親父と、兄ちゃん達だけだし…{scroll}{n}{wait}{scroll}　だから、あんな風に{scroll}　言ってもらったこと{scroll}　なかったんだ。{scroll}{n}{wait}{scroll}　ガキ……💧{scroll}　子供の時から{scroll}　ずっと兄ちゃん達と一緒に{scroll}　メカをいじってたから。{end}	
+m10_0855	MESS.MPD	14f26a	mess	744	140d5c	{color3}ユカリ{color0}{n}「いままではさ、その……{n}{n}{n}{wait}{scroll}　女だからって目で{scroll}　見られないように背伸びして{scroll}　やってきたけど……{scroll}{n}{wait}{scroll}　ちょっとは{scroll}　それをやめてもいいかなって{scroll}　思ったよ。うん。{scroll}{n}{wait}{scroll}　……それだけ。{scroll}　もう少し話しててもいいけど{scroll}　いつまでもこんなコトじゃ{scroll}　帰れなくなっちゃう。{n}{wait}{scroll}　それじゃあ、お休み。{scroll}{scroll}{scroll}{end}	
+m10_0856	MESS.MPD	14f3b2	mess	744	140d60	{color3}クミコ{color0}{n}「{NAME}さん……{n}　……じゃ、ないね。{n}　あたしのS－PHSか。{n}{wait}{scroll}　ちょっと、ゴメンね。{scroll}{scroll}{scroll}{end}	
+m10_0857	MESS.MPD	14f41e	mess	744	140d64	{color3}クミコ{color0}{n}「もしもし……{n}　何だ、琴音ちゃんかぁ💧{n}{n}{wait}{scroll}　何か用？{scroll}　わたし、忙しいんだけど……{scroll}　……うん、うん…{scroll}　………！{n}{wait}{scroll}　ホント⁉{scroll}　ラッキー！　行く行く！{scroll}　絶対に行くよぉ！{scroll}{n}{wait}{scroll}　…で……うん、それでいい。{scroll}　それじゃ、アリガトね！{scroll}{scroll}{end}	
+m10_0858	MESS.MPD	14f524	mess	744	140d68	{color3}クミコ{color0}{n}「えっと……{n}{n}{n}{wait}{scroll}　ゴメンッ！{scroll}　急な用事が出来ちゃったの！{scroll}　悪いんだけど、これで帰るね。{scroll}　それじゃっ！{end}	
+m10_0859	MESS.MPD	14f5a2	mess	744	140d6c	{color3}クミコ{color0}{n}「ホント、ゴメンねーっ！{n}{end}	
+m10_0860	MESS.MPD	14f5ca	mess	744	140d70	{color3}クミコ{color0}{n}「ん…えっと、だから……{n}{end}	
+m10_0861	MESS.MPD	14f5f2	mess	744	140d74	　{n}クミコの声だ。{n}休憩室から聞こえる……{n}{end}	
+m10_0862	MESS.MPD	14f620	mess	744	140d78	{color3}チカ{color0}{n}「自分で呼び止めたのに{n}　何で黙ってんの？{n}{n}{wait}{scroll}　チカちゃん{scroll}　まだ仕事あるから、戻るね。{scroll}{scroll}{end}	
+m10_0863	MESS.MPD	14f68c	mess	744	140d7c	{color3}クミコ{color0}{n}「あ、その……{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　ごめんっ！{scroll}{scroll}{scroll}{end}	
+m10_0864	MESS.MPD	14f6d6	mess	744	140d80	{color3}チカ{color0}{n}「うにゅ？　{n}　何で？{n}{end}	
+m10_0865	MESS.MPD	14f6fa	mess	744	140d84	{color3}クミコ{color0}{n}「いや、もうずっと前だけど{n}　子供だ、って……{n}{end}	
+m10_0866	MESS.MPD	14f738	mess	744	140d88	{color3}チカ{color0}{n}「ほえ？{n}{end}	
+m10_0867	MESS.MPD	14f74e	mess	744	140d8c	{color3}クミコ{color0}{n}「あれから、すぐに思い直して{n}　謝らないといけないかな、って{n}　思ったのよ。{n}{wait}{scroll}　わたしも、子供扱いされるの{scroll}　好きじゃないし……{scroll}{scroll}{end}	
+m10_0868	MESS.MPD	14f7e4	mess	744	140d90	{color3}チカ{color0}{n}「んっと……{n}{n}{n}{wait}{scroll}　！　もしかして{scroll}　入社した日ですかぁ⁉{scroll}{scroll}{end}	
+m10_0869	MESS.MPD	14f832	mess	744	140d94	{color3}クミコ{color0}{n}……(コクン){n}{end}	
+m10_0870	MESS.MPD	14f850	mess	744	140d98	{color3}チカ{color0}{n}「ほえぇ……{n}　何か変な物でも食べた？{n}{end}	
+m10_0871	MESS.MPD	14f884	mess	744	140d9c	{color3}クミコ{color0}{n}「ちょっ⁉{n}{n}{n}{wait}{scroll}　そりゃあ{scroll}　今さら一年近く前のこと{scroll}　謝るのも変だって思うけど{scroll}　その反応は何よ！{n}{wait}{scroll}　悪いと思ってたけど{scroll}　全然きっかけ掴めなくて{scroll}　やっと言ったのに！{scroll}{end}	
+m10_0872	MESS.MPD	14f946	mess	744	140da0	{color3}チカ{color0}{n}「……だって、おあいこじゃん。{n}　チカちゃんも言ったよ。{n}{n}{wait}{scroll}　でも、ありがと。{scroll}{scroll}{scroll}{end}	
+m10_0873	MESS.MPD	14f9aa	mess	744	140da4	{color3}クミコ{color0}{n}「うん。{n}{end}	
+m10_0874	MESS.MPD	14f9c2	mess	744	140da8	{color3}チカ{color0}{n}「あ、チカちゃん戻らないと。{n}　ハシちゃんに怒られちゃうし。{n}{end}	
+m10_0875	MESS.MPD	14fa0c	mess	744	140dac	{color3}クミコ{color0}{n}「そだね。用件もすんだし{n}　わたしも戻らなきゃ。{n}　じゃあね。{end}	
+m10_0876	MESS.MPD	14fa58	mess	744	140db0	{color3}チカ{color0}{n}「……{n}{n}{n}{wait}{scroll}　クミコちゃん！{scroll}　帰りにケーキ屋さんに行こっ！{scroll}　とっときのお店{scroll}　教えてあげますぅ！{end}	
+m10_0877	MESS.MPD	14facc	mess	744	140db4	{color3}クミコ{color0}{n}「うん、行く！{n}{end}	
+m10_0878	MESS.MPD	14faea	mess	744	140db8	　{n}　　　　　　……………　　　　　{n}{end}	
+m10_0879	MESS.MPD	14fb12	mess	744	140dbc	{color3}クミコ{color0}{n}「すっかり遅くなっちゃったぁ💧。{n}　門限にも間に合わないし{n}　マズイよねぇ……{n}{wait}{scroll}　こんなことなら{scroll}　{NAME}さんに{scroll}　送ってもらえば良かったなぁ💧{scroll}{end}	
+m10_0880	MESS.MPD	14fbb2	mess	744	140dc0	「ちょっと、いいかな？{n}{end}	
+m10_0881	MESS.MPD	14fbcc	mess	744	140dc4	{color3}クミコ{color0}{n}「わたし？{n}{end}	
+m10_0882	MESS.MPD	14fbe6	mess	744	140dc8	「そう、君だ。{n}　私は、M&Mプロダクションの{n}　多田という者だが。{n}{end}	
+m10_0883	MESS.MPD	14fc2e	mess	744	140dcc	{color3}クミコ{color0}{n}「はぁ……{n}{n}{n}{wait}{scroll}　で、そのプロダクションの人が{scroll}　私に何の用ですか？{scroll}{scroll}{end}	
+m10_0884	MESS.MPD	14fc88	mess	744	140dd0	{color3}多田{color0}{n}「単刀直入に言おう。{n}　ズバリ、ウチから{n}　デビューしてみる気はないか？{n}{wait}{scroll}　君には十分な素質を感じる！{scroll}　冗談抜きで{scroll}　トップアイドルの座も{scroll}　夢じゃない！{end}	
+m10_0885	MESS.MPD	14fd34	mess	744	140dd4	{color3}クミコ{color0}{n}「デビュー……{n}{end}	
+m10_0886	MESS.MPD	14fd52	mess	744	140dd8	{color3}クミコ{color0}{n}「くっ…{n}{n}{n}{wait}{scroll}　あははははっ！{scroll}　オジサン、冗談やめてよ！{scroll}　シャレになってないわ！{scroll}{end}	
+m10_0887	MESS.MPD	14fdba	mess	744	140ddc	{color3}多田{color0}{n}「冗談なんかじゃない！{n}　私は本気で君を……{n}{end}	
+m10_0888	MESS.MPD	14fdf4	mess	744	140de0	{color3}クミコ{color0}{n}「そうじゃないって！{n}　まったく、今さらその言葉を{n}　聞くことになるなんてね。{n}{wait}{scroll}　まあ、普通のプロダクションに{scroll}　所属しているわけじゃないから{scroll}　知らないのも{scroll}　無理ないかも知れないけど……{end}	
+m10_0889	MESS.MPD	14fec4	mess	744	140de4	{color3}多田{color0}{n}「？{n}{end}	
+m10_0890	MESS.MPD	14fed6	mess	744	140de8	{color3}クミコ{color0}{n}「少しは{n}　視野を広げた方がいいよ。{n}{n}{wait}{scroll}　世の中のアイドル全てが{scroll}　必ずしも芸能プロダクションに{scroll}　所属しているとは限らないわ。{scroll}{n}{wait}{scroll}　それにしても……{scroll}{scroll}{scroll}{end}	
+m10_0891	MESS.MPD	14ff88	mess	744	140dec	{color3}クミコ{color0}{n}「…あははははっ！{n}　ダメ！　やっぱり笑っちゃう！{n}{n}{wait}{scroll}　引き抜きならともかく{scroll}　現役のアイドルをスカウトする{scroll}　プロダクションなんて{scroll}　初めて見たわ！{end}	
+m10_0892	MESS.MPD	150030	mess	744	140df0	{color3}多田{color0}{n}「現役……？{n}　それじゃ、君は……{n}{end}	
+m10_0893	MESS.MPD	150060	mess	744	140df4	{color3}クミコ{color0}{n}「……あー、おかしい。{n}{n}{n}{wait}{scroll}　そうよ、もうデビューしてるの。{scroll}　歌も歌うし踊りもするし{scroll}　その上、救難救助まで{scroll}　しちゃうんだから！{end}	
+m10_0894	MESS.MPD	1500f6	mess	744	140df8	{color3}多田{color0}{n}「救難……そうか、GEO！{n}{end}	
+m10_0895	MESS.MPD	15011e	mess	744	140dfc	{color3}クミコ{color0}{n}「そういうこと。{n}　だから、ごめんね。{n}　オジサンの話は聞けないの。{n}{wait}{scroll}　それに{scroll}　GEOにいるままで{scroll}　トップアイドルにならないと{scroll}　何の意味もないのよ。{end}	
+m10_0896	MESS.MPD	1501ca	mess	744	140e00	{color3}多田{color0}{n}「……こいつは参ったな。{n}　そこまで言われちゃ{n}　何も言えないよ。{n}{wait}{scroll}　仕方ない。{scroll}　運が悪かったと思って{scroll}　あきらめよう。{scroll}{n}{wait}{scroll}　その代わりと言っちゃ何だが{scroll}　どうしてGEOにそこまで{scroll}　こだわるのか{scroll}　教えてくれないか？{end}	
+m10_0897	MESS.MPD	1502ba	mess	744	140e04	{color3}クミコ{color0}{n}「……恩返しと…夢、かな？{n}{n}{n}{wait}{scroll}　一緒に…一緒に{scroll}　夢を叶えたい人がいるから。{scroll}　だから、あそこじゃないと{scroll}　何の意味もないのよ。{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{end}	
+m10_0898	MESS.MPD	150360	mess	744	140e08	{color3}クミコ{color0}{n}「…ああっ⁉　忘れてたぁっ！{n}　こんなコトしてる場合じゃない！{n}　門限過ぎてるのに！{end}	
+m10_0899	MESS.MPD	1503c2	mess	744	140e0c	{color3}多田{color0}{n}「あ、ちょっと！{n}{end}	
+m10_0900	MESS.MPD	1503e0	mess	744	140e10	{color3}クミコ{color0}{n}「ごめんねーっ！{n}　良かったら、今度コンサートに{n}　遊びに来て！　歓迎するわーっ！{end}	
+m10_0901	MESS.MPD	150440	mess	744	140e14	{color3}多田{color0}{n}「…行っちまった……{n}{n}{n}{wait}{scroll}　GEO、か……{scroll}　いい子を育てるヤツが{scroll}　いるんだな。{scroll}{end}	
+m10_0418	MESS.MPD	1504a4	mess	744	140688	　　　～喫茶店マチス～{n}{end}	
+m10_0419	MESS.MPD	1504be	mess	744	14068c	　　　　～休憩室～{n}{end}	
+m10_0420	MESS.MPD	1504d4	mess	744	140690	　～地球防衛隊　正面入口～{n}{end}	
+m10_0421	MESS.MPD	1504f2	mess	744	140694	　　　　～社長室～{n}{end}	
+m10_0422	MESS.MPD	150508	mess	744	140698	　　　　～総務室～{n}{end}	
+m10_0423	MESS.MPD	15051e	mess	744	14069c	　　　　～会議室～{n}{end}	
+m10_0424	MESS.MPD	150534	mess	744	1406a0	　　～地球防衛隊　廊下～{n}{end}	
+m10_0425	MESS.MPD	150550	mess	744	1406a4	　　　～整備ガレージ～{n}{end}	
+m10_0426	MESS.MPD	15056a	mess	744	1406a8	　　～地球防衛隊　屋上～{n}{end}	
+m10_0427	MESS.MPD	150586	mess	744	1406ac	　　～ロボット格納庫～{n}{end}	
+m10_0428	MESS.MPD	1505a0	mess	744	1406b0	　　～カリヨンドーム～{n}{end}	
+m10_0429	MESS.MPD	1505ba	mess	744	1406b4	　　　　～電算室～{n}{end}	
+m10_0430	MESS.MPD	1505d0	mess	744	1406b8	　　　～実働班控え室～{n}{end}	
+m10_0431	MESS.MPD	1505ea	mess	744	1406bc	　　　　～医務室～{n}{end}	
+m10_0432	MESS.MPD	150600	mess	744	1406c0	　　　　～食堂～{n}{end}	
+m10_0433	MESS.MPD	150614	mess	744	1406c4	　　　　　～海～{n}{end}	
+m10_0434	MESS.MPD	150628	mess	744	1406c8	　　　　　～山～{n}{end}	
+m10_0435	MESS.MPD	15063c	mess	744	1406cc	　　　　～神社～{n}{end}	
+m10_0436	MESS.MPD	150650	mess	744	1406d0	　　～フラワーパーク外～{n}{end}	
+m10_0437	MESS.MPD	15066c	mess	744	1406d4	　～地球防衛隊　正面入口～{n}{end}	
+m10_0438	MESS.MPD	15068a	mess	744	1406d8	　　　　～休憩室～{n}{end}	
+m10_0439	MESS.MPD	1506a0	mess	744	1406dc	　　～ショッピングモール～{n}{end}	
+m10_0440	MESS.MPD	1506be	mess	744	1406e0	　　　　～映画館～{n}{end}	
+m10_0441	MESS.MPD	1506d4	mess	744	1406e4	～アミューズメントパーク外～{n}{end}	
+m10_0442	MESS.MPD	1506f4	mess	744	1406e8	　　～フラワーパーク内～{n}{end}	
+m10_0443	MESS.MPD	150710	mess	744	1406ec	　　　　～自然公園～{n}{end}	
+m10_0444	MESS.MPD	150728	mess	744	1406f0	　～パーク内　室内プール～{n}{end}	
+m10_0445	MESS.MPD	150746	mess	744	1406f4	　　　　　～海～{n}{end}	
+m10_0446	MESS.MPD	15075a	mess	744	1406f8	　　　　　～港～{n}{end}	
+m10_0447	MESS.MPD	15076e	mess	744	1406fc	　　　　～映画館内～{n}{end}	
+m10_0448	MESS.MPD	150786	mess	744	140700	～アミューズメントパーク内～{n}{end}	
+m10_0449	MESS.MPD	1507a6	mess	744	140704	　　　～ブティック～{n}{end}	
+m10_0450	MESS.MPD	1507be	mess	744	140708	　　　～大貫美術館～{n}{end}	
+m10_0451	MESS.MPD	1507d6	mess	744	14070c	　　　　～下町～{n}{end}	
+m10_0452	MESS.MPD	1507ea	mess	744	140710	　　　　～ハーブ園～{n}{end}	
+m10_0453	MESS.MPD	150802	mess	744	140714	　　～ホテルのラウンジ～{n}{end}	
+m10_0454	MESS.MPD	15081e	mess	744	140718	　　　～遊覧船の船内～{n}{end}	
+m10_0455	MESS.MPD	150838	mess	744	14071c	　　　　～高台～{n}{end}	
+m10_0456	MESS.MPD	15084c	mess	744	140720	　　　～クミコの学校～{n}{end}	
+m10_1996	MESS.MPD	150866	mess	744	141f30	　{n}{end}	

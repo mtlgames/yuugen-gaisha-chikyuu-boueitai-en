@@ -1,0 +1,508 @@
+id	file	offset	kind	font	pointers	jp	en
+m05_0000	MESS.MPD	a1f34	mess	736	a0000,a01ec,a01f0,a020c,a0334,a03a8,a04cc,a04d0,a04d4,a04d8,a0584,a06e4,a06e8,a06ec,a06f0,a06f4,a06f8,a06fc,a0700,a0704,a0708,a070c,a0710,a0714,a0718,a071c,a0720,a0724,a0728,a072c,a0730,a0734,a0738,a073c,a0740,a0744,a0748,a074c,a0750,a0754,a0758,a075c,a0760,a0764,a0768,a076c,a0770,a0774,a0778,a077c,a0780,a0784,a0788,a078c,a0790,a0794,a0798,a079c,a07a0,a07a4,a07a8,a07ac,a07b0,a07b4,a07b8,a07bc,a07c0,a07c4,a07c8,a07cc,a07d0,a07d4,a07d8,a07dc,a07e0,a07e4,a07e8,a07ec,a07f0,a07f4,a07f8,a07fc,a0800,a0804,a0808,a080c,a0810,a0814,a0818,a081c,a0820,a0824,a0828,a082c,a0830,a0834,a0838,a083c,a0840,a0844,a0848,a084c,a0850,a0854,a0858,a085c,a0860,a0864,a0868,a086c,a0870,a0874,a0878,a087c,a0880,a0884,a0888,a088c,a0890,a0894,a0898,a089c,a08a0,a08a4,a08a8,a08ac,a08b0,a08b4,a08b8,a08bc,a08c0,a08c4,a08c8,a08cc,a08d0,a08d4,a08d8,a08dc,a08e0,a08e4,a08e8,a08ec,a08f0,a08f4,a08f8,a08fc,a0900,a0904,a0908,a090c,a0910,a0914,a0918,a091c,a0920,a0924,a0928,a092c,a0930,a0934,a0938,a093c,a0940,a0944,a0948,a094c,a0950,a0954,a0958,a095c,a0960,a0964,a0968,a096c,a0970,a0974,a0978,a097c,a0980,a0984,a0988,a098c,a0990,a0994,a0998,a099c,a09a0,a09a4,a09a8,a09ac,a09b0,a09b4,a09b8,a09bc,a09c0,a09c4,a09c8,a09cc,a09d0,a09d4,a09d8,a09dc,a09e0,a09e4,a09e8,a09ec,a09f0,a09f4,a09f8,a09fc,a0a00,a0a04,a0a08,a0a0c,a0a10,a0a14,a0a18,a0a1c,a0a20,a0a24,a0a28,a0a2c,a0a30,a0a34,a0a38,a0a3c,a0a40,a0a44,a0a48,a0a4c,a0a50,a0a54,a0a58,a0a5c,a0a60,a0a64,a0a68,a0a6c,a0a70,a0a74,a0a78,a0a7c,a0a80,a0a84,a0a88,a0a8c,a0a90,a0a94,a0a98,a0a9c,a0aa0,a0aa4,a0aa8,a0aac,a0ab0,a0ab4,a0ab8,a0abc,a0ac0,a0ac4,a0ac8,a0acc,a0ad0,a0ad4,a0ad8,a0adc,a0ae0,a0ae4,a0ae8,a0aec,a0af0,a0af4,a0af8,a0afc,a0b00,a0b04,a0b08,a0b0c,a0b10,a0b14,a0b18,a0b1c,a0b20,a0b24,a0b28,a0b2c,a0b30,a0b34,a0b38,a0b3c,a0b40,a0b44,a0b48,a0b4c,a0b50,a0b54,a0b58,a0b5c,a0b60,a0b64,a0b68,a0b6c,a0b70,a0b74,a0b78,a0b7c,a0b80,a0b84,a0b88,a0b8c,a0b90,a0b94,a0b98,a0b9c,a0ba0,a0ba4,a0ba8,a0bac,a0bb0,a0bb4,a0bb8,a0bbc,a0bc0,a0bc4,a0bc8,a0bcc,a0bd0,a0bd4,a0bd8,a0bdc,a0be0,a0be4,a0be8,a0bec,a0bf0,a0bf4,a0bf8,a0bfc,a0c00,a0c04,a0c08,a0c0c,a0c10,a0c14,a0c18,a0c1c,a0c20,a0c24,a0c28,a0c2c,a0c30,a0c34,a0c38,a0c3c,a0c40,a0c44,a0c48,a0c4c,a0c50,a0c54,a0c58,a0c5c,a0c60,a0c64,a0c68,a0c6c,a0c70,a0c74,a0c78,a0c7c,a0c80,a0c84,a0c88,a0c8c,a0c90,a0c94,a0c98,a0c9c,a0ca0,a0ca4,a0ca8,a0cac,a0cb0,a0cb4,a0cb8,a0cbc,a0cc0,a0cc4,a0cc8,a0ccc,a0cd0,a0cd4,a0cd8,a0cdc,a0ce0,a0ce4,a0ce8,a0cec,a0cf0,a0cf4,a0cf8,a0cfc,a0d00,a0d04,a0d08,a0d0c,a0d10,a0d14,a0d18,a0d1c,a0d20,a0d24,a0d28,a0d2c,a0d30,a0d34,a0d38,a0d3c,a0d40,a0d44,a0d48,a0d4c,a0d50,a0d54,a0d58,a0d5c,a0d60,a0d64,a0d68,a0d6c,a0d70,a0d74,a0d78,a0d7c,a0d80,a0d84,a0d88,a0d8c,a0d90,a0d94,a0d98,a0d9c,a0da0,a0da4,a0da8,a0dac,a0db0,a0db4,a0db8,a0dbc,a0dc0,a0dc4,a0dc8,a0dcc,a0dd0,a0dd4,a0dd8,a0ddc,a0de0,a0de4,a0de8,a0dec,a0df0,a0df4,a0df8,a0dfc,a0e00,a0e04,a0e08,a0e0c,a0e10,a0e14,a0e18,a0e1c,a0e20,a0e24,a0e28,a0e2c,a0e30,a0e34,a0e38,a0e3c,a0e40,a0e44,a0e48,a0e4c,a0e50,a0e54,a0e58,a0e5c,a0e60,a0e64,a0e68,a0e6c,a0e70,a0e74,a0e78,a0e7c,a0e80,a0e84,a0e88,a0e8c,a0e90,a0e94,a0e98,a0e9c,a0ea0,a0ea4,a0ea8,a0eac,a0eb0,a0eb4,a0eb8,a0ebc,a0ec0,a0ec4,a0ec8,a0ecc,a0ed0,a0ed4,a0ed8,a0edc,a0ee0,a0ee4,a0ee8,a0eec,a0ef0,a0ef4,a0ef8,a0efc,a0f00,a0f04,a0f08,a0f0c,a0f10,a0f14,a0f18,a0f1c,a0f20,a0f24,a0f28,a0f2c,a0f30,a0f34,a0f38,a0f3c,a0f40,a0f44,a0f48,a0f4c,a0f50,a0f54,a0f58,a0f5c,a0f60,a0f64,a0f68,a0f6c,a0f70,a0f74,a0f78,a0f7c,a0f80,a0f84,a0f88,a0f8c,a0f90,a0f94,a0f98,a0f9c,a0fa0,a0fa4,a0fa8,a0fac,a0fb0,a0fb4,a0fb8,a0fbc,a0fc0,a0fc4,a0fc8,a0fcc,a0fd0,a0fd4,a0fd8,a0fdc,a0fe0,a0fe4,a0fe8,a0fec,a0ff0,a0ff4,a0ff8,a0ffc,a1000,a1004,a1008,a100c,a1010,a1014,a1018,a101c,a1020,a1024,a1028,a102c,a1030,a1034,a1038,a103c,a1040,a1044,a1048,a104c,a1050,a1054,a1058,a105c,a1060,a1064,a1068,a106c,a1070,a1074,a1078,a107c,a1080,a1084,a1088,a108c,a1090,a1094,a1098,a109c,a10a0,a10a4,a10a8,a10ac,a10b0,a10b4,a10b8,a10bc,a10c0,a10c4,a10c8,a10cc,a10d0,a10d4,a10d8,a10dc,a10e0,a10e4,a10e8,a10ec,a10f0,a10f4,a10f8,a10fc,a1100,a1104,a1108,a110c,a1110,a1114,a1118,a111c,a1120,a1124,a1128,a112c,a1130,a1134,a1138,a113c,a1140,a1144,a1148,a114c,a1150,a1154,a1158,a115c,a1160,a1164,a1168,a116c,a1170,a1174,a1178,a117c,a1180,a1184,a1188,a118c,a1190,a1194,a1198,a119c,a11a0,a11a4,a11a8,a11ac,a11b0,a11b4,a11b8,a11bc,a11c0,a11c4,a11c8,a11cc,a11d0,a11d4,a11d8,a11dc,a11e0,a11e4,a11e8,a11ec,a12f4,a12f8,a12fc,a1300,a1304,a1308,a130c,a1310,a1314,a1318,a131c,a1320,a1324,a1328,a132c,a1330,a1334,a1338,a133c,a1340,a1344,a1348,a134c,a1350,a1354,a1358,a135c,a1360,a1364,a1368,a136c,a1370,a1374,a1378,a137c,a1380,a1384,a1388,a138c,a1390,a1394,a1398,a139c,a13a0,a13a4,a13a8,a13ac,a13b0,a13b4,a13b8,a13bc,a13c0,a13c4,a13c8,a13cc,a13d0,a13d4,a13d8,a13dc,a13e0,a13e4,a13e8,a13ec,a13f0,a13f4,a13f8,a13fc,a1400,a1404,a1408,a140c,a1410,a1414,a1418,a141c,a1420,a1424,a1428,a142c,a1430,a1434,a1438,a143c,a1440,a1444,a1448,a144c,a1478,a147c,a1480,a1484,a1488,a148c,a1490,a1494,a1498,a149c,a14a0,a14a4,a14a8,a14ac,a14b0,a14b4,a14b8,a14bc,a14c0,a14c4,a14c8,a14cc,a14d0,a14d4,a14d8,a14dc,a14e0,a14e4,a14e8,a14ec,a14f0,a14f4,a14f8,a14fc,a1500,a1504,a1508,a150c,a1510,a1514,a1518,a151c,a1520,a1524,a1528,a152c,a1530,a1534,a1538,a153c,a1540,a1544,a1548,a154c,a1550,a1554,a1558,a155c,a1560,a1564,a1568,a156c,a1570,a1574,a1578,a157c,a1580,a1584,a1588,a158c,a1590,a1594,a1598,a159c,a15a0,a15a4,a15a8,a15ac,a15b0,a15b4,a15b8,a15bc,a15c0,a15c4,a15c8,a15cc,a15d0,a15d4,a15d8,a15dc,a15e0,a15e4,a15e8,a15ec,a15f0,a15f4,a15f8,a15fc,a1600,a1604,a1608,a160c,a1610,a1614,a1618,a161c,a1620,a1624,a1628,a162c,a1630,a1634,a1638,a163c,a1640,a1644,a1648,a164c,a1650,a1654,a1658,a165c,a1660,a1664,a1668,a166c,a1670,a1674,a1678,a167c,a1680,a1684,a1688,a168c,a1690,a1694,a1698,a169c,a16a0,a16a4,a16a8,a16ac,a16b0,a16b4,a16b8,a16bc,a16c0,a16c4,a16c8,a16cc,a16d0,a16d4,a16d8,a16dc,a16e0,a16e4,a16e8,a16ec,a16f0,a16f4,a16f8,a16fc,a1700,a1704,a1708,a170c,a1710,a1714,a1718,a171c,a1720,a1724,a1728,a172c,a1730,a1734,a1738,a173c,a1740,a1744,a1748,a174c,a1750,a1754,a1758,a175c,a1760,a1764,a1768,a176c,a1770,a1774,a1778,a177c,a1780,a1784,a1788,a178c,a1790,a1794,a1798,a179c,a17a0,a17a4,a17a8,a17ac,a17b0,a17b4,a17b8,a17bc,a17c0,a17c4,a17c8,a17cc,a17d0,a17d4,a17d8,a17dc,a17e0,a17e4,a17e8,a17ec,a17f0,a17f4,a17f8,a17fc,a1800,a1804,a1808,a180c,a1810,a1814,a1818,a181c,a1820,a1824,a1828,a182c,a1830,a1834,a1838,a183c,a1840,a1844,a1848,a184c,a1850,a1854,a1858,a185c,a1860,a1864,a1868,a186c,a1870,a1874,a1878,a187c,a1880,a1884,a1888,a188c,a1890,a1894,a1898,a189c,a18a0,a18a4,a18a8,a18ac,a18b0,a18b4,a18b8,a18bc,a18c0,a18c4,a18c8,a18cc,a18d0,a18d4,a18d8,a18dc,a18e0,a18e4,a18e8,a18ec,a18f0,a18f4,a18f8,a18fc,a1900,a1904,a1908,a190c,a1910,a1914,a1918,a191c,a1920,a1924,a1928,a192c,a1930,a1934,a1938,a193c,a1940,a1944,a1948,a194c,a1950,a1954,a1958,a195c,a1960,a1964,a1968,a196c,a1970,a1974,a1978,a197c,a1980,a1984,a1988,a198c,a1990,a1994,a1998,a199c,a19a0,a19a4,a19a8,a19ac,a19b0,a19b4,a19b8,a19bc,a19c0,a19c4,a19c8,a19cc,a19d0,a19d4,a19d8,a19dc,a19e0,a19e4,a19e8,a19ec,a19f0,a19f4,a19f8,a19fc,a1a00,a1a04,a1a08,a1a0c,a1a10,a1a14,a1a18,a1a1c,a1a20,a1a24,a1a28,a1a2c,a1a30,a1a34,a1a38,a1a3c,a1a40,a1a44,a1a48,a1a4c,a1a50,a1a54,a1a58,a1a5c,a1a60,a1a64,a1a68,a1a6c,a1a70,a1a74,a1a78,a1a7c,a1a80,a1a84,a1a88,a1a8c,a1a90,a1a94,a1a98,a1a9c,a1aa0,a1aa4,a1aa8,a1aac,a1ab0,a1ab4,a1ab8,a1abc,a1ac0,a1ac4,a1ac8,a1acc,a1ad0,a1ad4,a1ad8,a1adc,a1ae0,a1ae4,a1ae8,a1aec,a1af0,a1af4,a1af8,a1afc,a1b00,a1b04,a1b08,a1b0c,a1b10,a1b14,a1b18,a1b1c,a1b20,a1b24,a1b28,a1b2c,a1b30,a1b34,a1b38,a1b3c,a1b40,a1b44,a1b48,a1b4c,a1b50,a1b54,a1b58,a1b5c,a1b60,a1b64,a1b68,a1b6c,a1b70,a1b74,a1b78,a1b7c,a1b80,a1b84,a1b88,a1b8c,a1b90,a1b94,a1b98,a1b9c,a1ba0,a1ba4,a1ba8,a1bac,a1bb0,a1bb4,a1bb8,a1bbc,a1bc0,a1bc4,a1bc8,a1bcc,a1bd0,a1bd4,a1bd8,a1bdc,a1be0,a1be4,a1be8,a1bec,a1bf0,a1bf4,a1bf8,a1bfc,a1c00,a1c04,a1c08,a1c0c,a1c10,a1c14,a1c18,a1c1c,a1c20,a1c24,a1c28,a1c2c,a1c30,a1c34,a1c38,a1c3c,a1c40,a1c44,a1c48,a1c4c,a1c50,a1c54,a1c58,a1c5c,a1c60,a1c64,a1c68,a1c6c,a1c70,a1c74,a1c78,a1c7c,a1c80,a1c84,a1c88,a1c8c,a1c90,a1c94,a1c98,a1c9c,a1ca0,a1ca4,a1ca8,a1cac,a1cb0,a1cb4,a1cb8,a1cbc,a1cc0,a1cc4,a1cc8,a1ccc,a1cd0,a1cd4,a1cd8,a1cdc,a1ce0,a1ce4,a1ce8,a1cec,a1cf0,a1cf4,a1cf8,a1cfc,a1d00,a1d04,a1d08,a1d0c,a1d10,a1d14,a1d18,a1d1c,a1d20,a1d24,a1d28,a1d2c,a1d30,a1d34,a1d38,a1d3c,a1d40,a1d44,a1d48,a1d4c,a1d50,a1d54,a1d58,a1d5c,a1d60,a1d64,a1d68,a1d6c,a1d70,a1d74,a1d78,a1d7c,a1d80,a1d84,a1d88,a1d8c,a1d90,a1d94,a1d98,a1d9c,a1da0,a1da4,a1da8,a1dac,a1db0,a1db4,a1db8,a1dbc,a1dc0,a1dc4,a1dc8,a1dcc,a1dd0,a1dd4,a1dd8,a1ddc,a1de0,a1de4,a1de8,a1dec,a1df0,a1df4,a1df8,a1dfc,a1e00,a1e04,a1e08,a1e0c,a1e10,a1e14,a1e18,a1e1c,a1e20,a1e24,a1e28,a1e2c,a1e30,a1e34,a1e38,a1e3c,a1e40,a1e44,a1e48,a1e4c,a1e50,a1e54,a1e58,a1e5c,a1e60,a1e64,a1e68,a1e6c,a1e70,a1e74,a1e78,a1e7c,a1e80,a1e84,a1e88,a1e8c,a1e90,a1e94,a1e98,a1e9c,a1ea0,a1ea4,a1ea8,a1eac,a1eb0,a1eb4,a1eb8,a1ebc,a1ec0,a1ec4,a1ec8,a1ecc,a1ed0,a1ed4,a1ed8,a1edc,a1ee0,a1ee4,a1ee8,a1eec,a1ef0,a1ef4,a1ef8,a1efc,a1f00,a1f04,a1f08,a1f0c,a1f10,a1f14,a1f18,a1f1c,a1f20,a1f24,a1f28,a1f2c	　　　～整備ガレージ～{n}{end}	
+m05_1148	MESS.MPD	a1f4e	mess	736	a11f0	　　　　～休憩室～{n}{end}	
+m05_1149	MESS.MPD	a1f64	mess	736	a11f4	　　～ロボット格納庫～{n}{end}	
+m05_0396	MESS.MPD	a1f7e	mess	736	a0630	　　　～喫茶店マチス～{n}{end}	
+m05_0397	MESS.MPD	a1f98	mess	736	a0634	　～地球防衛隊　正面入口～{n}{end}	
+m05_0398	MESS.MPD	a1fb6	mess	736	a0638	　　　　～社長室～{n}{end}	
+m05_0399	MESS.MPD	a1fcc	mess	736	a063c	　　　　～総務室～{n}{end}	
+m05_0400	MESS.MPD	a1fe2	mess	736	a0640	　　　　～会議室～{n}{end}	
+m05_0401	MESS.MPD	a1ff8	mess	736	a0644	　　～地球防衛隊　廊下～{n}{end}	
+m05_0402	MESS.MPD	a2014	mess	736	a0648	　　～地球防衛隊　屋上～{n}{end}	
+m05_0403	MESS.MPD	a2030	mess	736	a064c	　　～カリヨンドーム～{n}{end}	
+m05_0404	MESS.MPD	a204a	mess	736	a0650	　　　　～電算室～{n}{end}	
+m05_0405	MESS.MPD	a2060	mess	736	a0654	　　　～実働班控え室～{n}{end}	
+m05_0406	MESS.MPD	a207a	mess	736	a0658	　　　　～医務室～{n}{end}	
+m05_0407	MESS.MPD	a2090	mess	736	a065c	　　　　～食堂～{n}{end}	
+m05_0408	MESS.MPD	a20a4	mess	736	a0660	　　　　　～海～{n}{end}	
+m05_0409	MESS.MPD	a20b8	mess	736	a0664	　　　　　～山～{n}{end}	
+m05_0410	MESS.MPD	a20cc	mess	736	a0668	　　　　～神社～{n}{end}	
+m05_0306	MESS.MPD	a20e0	mess	736	a04c8	　～ウェルズ社　正面入口～{n}{end}	
+m05_0001	MESS.MPD	a20fe	mess	736	a0004	{color3}モトコ{color0}{n}「あっ、{NAME}君。{n}　いい所に来てくれたわ。{n}{n}{wait}{scroll}　まだ会社が始まって{scroll}　半年と経ってないんだけど{scroll}　ずいぶん備品が{scroll}　たまってきてるのよ。{n}{wait}{scroll}　この辺で{scroll}　備品整理をしておきたいの。{scroll}　年末になると、忙しくなるから。{scroll}{end}	
+m05_0002	MESS.MPD	a21e8	mess	736	a0008	{color3}ユーリ{color0}{n}「総務は女所帯だから{n}　{NAME}さんがいて{n}　助かったわ。{end}	
+m05_0003	MESS.MPD	a222a	mess	736	a000c	{color3}モトコ{color0}{n}「私は、コンピューターで{n}　今までの備品リストを{n}　洗い出しているの。{n}{wait}{scroll}　{NAME}君は{scroll}　その備品リストの在庫確認と{scroll}　所在をチェックしてきて。{scroll}　会社中、走り回ってもらうわよ。{end}	
+m05_0004	MESS.MPD	a22e8	mess	736	a0010	{color3}ユーリ{color0}{n}「あら⁉{end}	
+m05_0005	MESS.MPD	a22fe	mess	736	a0014	{color3}ユーリ{color0}{n}「コンピュータの電源が{n}　入らないわ。{n}　どうしたのかしら？{end}	
+m05_0006	MESS.MPD	a2348	mess	736	a0018	{color3}ハシ{color0}{n}「迷惑をかける。{n}　先ほど定期点検のために{n}　システムダウンしたんだ。{end}	
+m05_0007	MESS.MPD	a239a	mess	736	a001c	{color3}モトコ{color0}{n}「そんな話、聞いてないわよ。{n}　せめて、業務時間外にやって{n}　くれてもいいのに。{end}	
+m05_0008	MESS.MPD	a23f8	mess	736	a0020	{color3}ハシ{color0}{n}「事は緊急を要するので{n}　独断で止めたんです。{n}{n}{wait}{scroll}　明日中に復帰させますので{scroll}　少々、時間をください。{scroll}{scroll}{end}	
+m05_0009	MESS.MPD	a2472	mess	736	a0024	{color3}ユーリ{color0}{n}「備品整理は延期ね…{n}{end}	
+m05_0010	MESS.MPD	a2496	mess	736	a0028	{color3}モトコ{color0}{n}「あっ、橋口君？{n}　昨日は、何があったの？{n}{end}	
+m05_0011	MESS.MPD	a24d0	mess	736	a002c	{color3}ハシ{color0}{n}「昨日の午後2時頃に、保安器が{n}　メインシステムの異常を{n}　警告してきたんです。{n}{wait}{scroll}　異常と言うより{scroll}　システムエラーですね。{scroll}　とりあえずサブシステムに{scroll}　切り替えています。{n}{wait}{scroll}　完全な復旧には{scroll}　しばらくかかるでしょう。{scroll}{scroll}{end}	
+m05_0012	MESS.MPD	a25c4	mess	736	a0030	{color3}モトコ{color0}{n}「そう……{n}　橋口君にしては珍しいわね{n}　ミスなんて。{end}	
+m05_0013	MESS.MPD	a2608	mess	736	a0034	{color3}ハシ{color0}{n}「ミスじゃないですよ。{n}{n}{n}{wait}{scroll}　コンピューターは手間のかかる{scroll}　生き物ですからね。{scroll}　定期点検の日が少し早まった{scroll}　だけです。{end}	
+m05_0014	MESS.MPD	a2694	mess	736	a0038	{color3}モトコ{color0}{n}「なら、いいんだけど……{n}{end}	
+m05_0015	MESS.MPD	a26bc	mess	736	a003c	{color3}ハシ{color0}{n}「{NAME}。{n}　明日、手を貸してくれないか？{n}　システムの修復に協力してくれ。{end}	
+m05_1308	MESS.MPD	a2710	mess	736	a1470	{color3}モトコ{color0}{n}「仕事にも支障が出るし{n}　私からもお願いするわ。{n}{end}	
+m05_1309	MESS.MPD	a2750	mess	736	a1474	{color3}ハシ{color0}{n}「社長に頼まれちゃ{n}　断れないよなぁ、{NAME}。{n}{n}{wait}{scroll}　これで決まりだ。{scroll}　そうだな……{scroll}　午後にでも、電算室に来てくれ。{scroll}{end}	
+m05_0016	MESS.MPD	a27d4	mess	736	a0040	協力するよ{n}明日は都合が悪いんだ{n}{keep}	
+m05_0017	MESS.MPD	a27f8	mess	736	a0044	{color3}ハシ{color0}{n}「よし、決まった。{n}　午後にでも電算室に来てくれ。{n}{end}	
+m05_0018	MESS.MPD	a2838	mess	736	a0048	{color3}ハシ{color0}{n}「……そうか、なら仕方ないな。{n}　まあ、手が空くようなら{n}　寄ってくれ。{end}	
+m05_0019	MESS.MPD	a288c	mess	736	a004c	{color3}チカ{color0}{n}「あ⁉{n}　{NAME}はんちょだ～！{n}{end}	
+m05_0020	MESS.MPD	a28b4	mess	736	a0050	{color3}ハシ{color0}{n}「チカ、少し席を外してくれ。{n}　用があるときは連絡する。{n}{end}	
+m05_0021	MESS.MPD	a28fa	mess	736	a0054	{color3}チカ{color0}{n}「あ～い！{n}{end}	
+m05_0022	MESS.MPD	a2912	mess	736	a0058	{color3}ハシ{color0}{n}「{NAME}、これから{n}　サブシステムを調べる。{n}　一緒に来てくれ。{end}	
+m05_0023	MESS.MPD	a295a	mess	736	a005c	どういう問題が起きたんだ？{n}何を手伝えばいいんだ？{n}{keep}	
+m05_0024	MESS.MPD	a2990	mess	736	a0060	{color3}ハシ{color0}{n}「……メインシステムの方で{n}　制御が効かなくなっているんだ。{n}{n}{wait}{scroll}　端末からの操作が{scroll}　できなくなっている以上{scroll}　サブシステムから復旧作業を{scroll}　行わなくてはならない。{n}{wait}{scroll}　最大の問題は{scroll}　メインシステムがオンラインで{scroll}　ネットワークに繋がった状態だと{scroll}　いうこと。{n}{wait}{scroll}　つまり{scroll}　外部からハッキングされると{scroll}　防ぎようがない状態だ。{scroll}{n}{wait}{scroll}　実際にはサブシステムが{scroll}　稼働しているから{scroll}　問題ないように見える。{scroll}{n}{wait}{scroll}　だが、それも大したものじゃない。{scroll}　ある程度の腕を持っていれば{scroll}　セキュリティがないのと{scroll}　同じようなものだ。{end}	
+m05_0025	MESS.MPD	a2bb4	mess	736	a0064	{color3}ハシ{color0}{n}「今から整備用通路を通って{n}　サブシステムのあるクリーン{n}　ルームに向かう。{end}	
+m05_0305	MESS.MPD	a2c0c	mess	736	a04c4	{color3}ハシ{color0}{n}「これからサブシステムのある{n}　クリーンルームに向かう。{n}{n}{wait}{scroll}　もしかすると、そこで悪意のある{scroll}　連中と遭遇するかも知れん。{scroll}　{NAME}は、そのときの為の{scroll}　保険だ。{end}	
+m05_0026	MESS.MPD	a2cba	mess	736	a0068	{color3}ハシ{color0}{n}「ちょっと暗いが、心配ない。{n}　すぐに目が慣れてくるさ。{n}{end}	
+m05_0027	MESS.MPD	a2d00	mess	736	a006c	{color3}ハシ{color0}{n}「……足音？{n}　妙だな、行ってみるか。{n}{end}	
+m05_0028	MESS.MPD	a2d34	mess	736	a0070	{color3}ハシ{color0}{n}「なるほど、ネズミが掛かって{n}　いたのか……{n}{end}	
+m05_0029	MESS.MPD	a2d6e	mess	736	a0074	「ヘヘッ！{n}　待ってたよ。{n}{end}	
+m05_0030	MESS.MPD	a2d8c	mess	736	a0078	{color3}ハシ{color0}{n}「ここで何をしてた？{n}　コンピュータに細工をしたのは{n}　お前だろう？{end}	
+m05_0031	MESS.MPD	a2ddc	mess	736	a007c	「さぁ……{n}　お前も技術者なら{n}　自分で調べてみな！{n}{end}	
+m05_0032	MESS.MPD	a2e14	mess	736	a0080	{color3}ハシ{color0}{n}「強がりを言うのは{n}　その辺にしておいたらどうだ？{n}{n}{wait}{scroll}　侵入できた事は誉めてやるが{scroll}　ここから出るには{scroll}　メインシステムを操作しないと{scroll}　無理だ。{n}{wait}{scroll}　当然、俺たちも出られん。{scroll}　システムを復旧させるまではな。{scroll}　わかったら、早く元に戻せ。{scroll}{n}{wait}{scroll}　お前が止めたんだろ？{scroll}　だったら、俺たちがやるよりも{scroll}　お前にやってもらった方が早いし{scroll}　余計な手間もかからない。{end}	
+m05_0033	MESS.MPD	a2f92	mess	736	a0084	「……チクショウ！！{n}{end}	
+m05_0034	MESS.MPD	a2faa	mess	736	a0088	{color3}ハシ{color0}{n}「2度は言わん。{n}　システムを元に戻せ。{n}　ここから出たいならな。{end}	
+m05_0035	MESS.MPD	a2ff8	mess	736	a008c	見逃すのか？{n}警察に突き出そう！{n}{keep}	
+m05_0036	MESS.MPD	a301c	mess	736	a0090	{color3}ハシ{color0}{n}「腕は、まあまあだな。{n}　この程度の小悪党ならほって{n}　おいても害は無い。{n}{wait}{scroll}　どのみち、警察に突き出しても{scroll}　証拠が無いからな。{scroll}　不法侵入程度の問題でマスコミを{scroll}　喜ばせる気もない。{end}	
+m05_0037	MESS.MPD	a30e4	mess	736	a0094	{color3}ハシ{color0}{n}「ムダだよ。{n}　どのみち、警察に突き出しても{n}　証拠が無い。{n}{wait}{scroll}　不法侵入程度の問題で{scroll}　マスコミを喜ばせるつもりか？{scroll}{scroll}{end}	
+m05_0038	MESS.MPD	a316c	mess	736	a0098	「わかってるじゃねぇか。{n}　好きだぜぇ、頭のいいヤツはよ。{n}{end}	
+m05_0039	MESS.MPD	a31aa	mess	736	a009c	{color3}ハシ{color0}{n}「能書きはいい！{n}　さっさと元に戻せ！！{n}{end}	
+m05_0040	MESS.MPD	a31e0	mess	736	a00a0	{color3}ユーリ{color0}{n}「あら？{n}　コンピューターは直ったの？{n}{end}	
+m05_0041	MESS.MPD	a3216	mess	736	a00a4	{color3}ハシ{color0}{n}「ええ{n}　修復しました。{n}{n}{wait}{scroll}　まだ、若干いじらなければ{scroll}　なりませんが{scroll}　実作業に問題はありません。{scroll}{end}	
+m05_0042	MESS.MPD	a328c	mess	736	a00a8	{color3}ユーリ{color0}{n}「そうなの？　良かった……{n}{end}	
+m05_0043	MESS.MPD	a32b6	mess	736	a00ac	({NAME}{n}　さっき調べたんだが{n}　面白いことになってたぞ。{n}{n}{wait}{scroll}　GEOの口座に100億円ほど{scroll}　振り込まれている。{scroll}　都市銀行から違法にな。{scroll}{n}{wait}{scroll}　あの男はGEOの信用を{scroll}　落としたがっているみたいだが{scroll}　あくまでコンピュータ上の金だ。{scroll}　こんなもの、どうにでもなる。{n}{wait}{scroll}　とりあえず、あとで俺が{scroll}　何もなかったように戻しておく。{scroll}{scroll}{n}{wait}{scroll}　桜木女史が発見して{scroll}　目を回す前にな){scroll}{scroll}{end}	
+m05_0044	MESS.MPD	a343c	mess	736	a00b0	{color3}ユーリ{color0}{n}「どうしたの？{n}　私の顔に何か？{n}{end}	
+m05_0045	MESS.MPD	a346c	mess	736	a00b4	{color3}ハシ{color0}{n}「いや、何でもない。{n}{end}	
+m05_0046	MESS.MPD	a348e	mess	736	a00b8	{color3}ハルカ{color0}{n}「⁉{n}　{NAME}…班長？{n}{end}	
+m05_0047	MESS.MPD	a34b0	mess	736	a00bc	{color3}ハルカ{color0}{n}「あ、あの……{n}　お兄ちゃんは席をはずしてる{n}　みたいですよ。{n}{wait}{scroll}　……失礼します。{scroll}{scroll}{scroll}{end}	
+m05_0048	MESS.MPD	a351a	mess	736	a00c0	{color3}モトコ{color0}{n}「今日も終わったようね。{n}　通常業務は、って意味だけど。{n}{end}	
+m05_0049	MESS.MPD	a3562	mess	736	a00c4	{color3}ハシ{color0}{n}「社長、端末を調整しますから{n}　開いているシステムがあれば{n}　電源を落として下さい。{end}	
+m05_0050	MESS.MPD	a35c2	mess	736	a00c8	{color3}モトコ{color0}{n}「あら、何かあったの？{n}{end}	
+m05_0051	MESS.MPD	a35e8	mess	736	a00cc	{color3}ハシ{color0}{n}「いいユニットが手に入ったので{n}　バージョンアップですよ。{n}　ついでにセキュリティも強化。{n}{wait}{scroll}　前回のような事がないように{scroll}　念には念を入れておかないと{scroll}　いけませんから。{scroll}{end}	
+m05_0052	MESS.MPD	a36a4	mess	736	a00d0	{color3}モトコ{color0}{n}「じゃ、{NAME}君のマシンから{n}　先にお願いするわ。{n}{n}{wait}{scroll}　私のは、パワーアップしても{scroll}　使いこなせるかどうか。{scroll}{scroll}{end}	
+m05_0053	MESS.MPD	a3722	mess	736	a00d4	{color3}ハシ{color0}{n}「同じスペックに統一するのが{n}　俺のやり方です。{n}　慣れてもらいますよ。{n}{wait}{scroll}　あと、パーソナルカードは{scroll}　所持していますか？{scroll}　机の上に放置したり{scroll}　しないようにしてください。{end}	
+m05_0054	MESS.MPD	a37e0	mess	736	a00d8	{color3}モトコ{color0}{n}「どうかしたの？{n}{end}	
+m05_0055	MESS.MPD	a3800	mess	736	a00dc	{color3}ハシ{color0}{n}「業務時間外にメインシステムへ{n}　不法アクセスがあるんです。{n}{end}	
+m05_0056	MESS.MPD	a384a	mess	736	a00e0	{color3}モトコ{color0}{n}「……わかったわ。{n}　何か事故が起こってからでは{n}　遅いもの。{end}	
+m05_0057	MESS.MPD	a3896	mess	736	a00e4	{color3}ハシ{color0}{n}「今日中に終わらせておきます。{n}{end}	
+m05_0058	MESS.MPD	a38c2	mess	736	a00e8	{color3}モトコ{color0}{n}「だそうよ、{NAME}君。{n}　今日はもう帰っていいわ。{n}　ごくろうさま。{end}	
+m05_0059	MESS.MPD	a3910	mess	736	a00ec	{color3}モトコ{color0}{n}「……どうしたのかしら？{n}{n}{n}{wait}{scroll}　……{NAME}君{scroll}　そっちのコンピューターは{scroll}　なんともない？{scroll}{end}	
+m05_0060	MESS.MPD	a397a	mess	736	a00f0	　{n}{color1}保安のため、ネットワーク及び{n}全システムが閉鎖中です。{color0}{n}{end}	
+m05_0061	MESS.MPD	a39bc	mess	736	a00f4	{color3}モトコ{color0}{n}「あら？　ここも同じなのね。{n}{n}{n}{wait}{scroll}　いったい何があったのかしら？{scroll}　橋口君は？{scroll}{scroll}{end}	
+m05_0062	MESS.MPD	a3a20	mess	736	a00f8	{color3}ユーリ{color0}{n}「あ…、橋口さんなら{n}　席をはずしているわ。{end}	
+m05_0063	MESS.MPD	a3a5a	mess	736	a00fc	どこに行ったか、わかりますか？{n}こんなとこで何を？{n}そうですか、それじゃ{n}{keep}	
+m05_0064	MESS.MPD	a3aa6	mess	736	a0100	{color3}ユーリ{color0}{n}「さぁ……{n}{n}{n}{wait}{scroll}　…そうね、チカさんなら{scroll}　休憩室にいたと思うわ。{scroll}　じゃ、失礼するわね。{scroll}{end}	
+m05_0065	MESS.MPD	a3b14	mess	736	a0104	{color3}モエギ{color0}{n}「あら、{NAME}さん。{n}　おつかれさま。{n}{end}	
+m05_0066	MESS.MPD	a3b46	mess	736	a0108	{color3}チカ{color0}{n}「{NAME}はんちょだ♪{n}　どうかしましたかぁ？{n}{end}	
+m05_0067	MESS.MPD	a3b7c	mess	736	a010c	コンピューターの調子が変なんだ{n}ハシはいないのか？{n}{keep}	
+m05_0068	MESS.MPD	a3bb2	mess	736	a0110	{color3}チカ{color0}{n}「え～？　ヘンだねぇ。{n}　ちょっと、チカちゃんが見て{n}　あげるョ。{end}	
+m05_0069	MESS.MPD	a3c00	mess	736	a0114	{color3}モトコ{color0}{n}「あら？　チカちゃんなの？{n}{n}{n}{wait}{scroll}　私たちじゃ{scroll}　手の付けようがないのよ。{scroll}　何とかしてもらえるかしら？{scroll}{end}	
+m05_0070	MESS.MPD	a3c7a	mess	736	a0118	{color3}チカ{color0}{n}「はいは～い♪{n}　チカちゃんにおまかせですぅ～♪{n}{end}	
+m05_0071	MESS.MPD	a3cb8	mess	736	a011c	{color3}チカ{color0}{n}「うにゅ⁉{n}　これかぁ♪{n}{end}	
+m05_0072	MESS.MPD	a3cde	mess	736	a0120	{color3}チカ{color0}{n}「これ、ハシちゃんの{n}　セキュリティですぅ。{n}{n}{wait}{scroll}　…たぶん、誰かが機密ファイルに{scroll}　アクセスしたんだと思いますョ。{scroll}{scroll}{n}{wait}{scroll}　チカちゃんも{scroll}　よく覚えてないんだけど{scroll}　暗号コードを変更するって{scroll}　言ってた。{end}	
+m05_0073	MESS.MPD	a3dbc	mess	736	a0124	{color3}モトコ{color0}{n}「セキュリティはいいけれど{n}　業務に支障が出るのは問題だわ。{n}{n}{wait}{scroll}　外部回線だけ閉鎖するとか{scroll}　もう少しまともにできないの？{scroll}{scroll}{end}	
+m05_0074	MESS.MPD	a3e4c	mess	736	a0128	{color3}ハシ{color0}{n}「社長、すみませんでした。{n}　もう大丈夫です。{n}　普通に起動して下さい。{end}	
+m05_0075	MESS.MPD	a3ea0	mess	736	a012c	{color3}チカ{color0}{n}「ハシちゃん、これって？{n}{end}	
+m05_0076	MESS.MPD	a3ec6	mess	736	a0130	{color3}ハシ{color0}{n}「チカ、ちょっと手伝ってくれ。{n}　では調整がありますので。{n}{end}	
+m05_0077	MESS.MPD	a3f0e	mess	736	a0134	{color3}モトコ{color0}{n}「橋口君、この件の報告書{n}　提出してちょうだい。{n}{end}	
+m05_0078	MESS.MPD	a3f4e	mess	736	a0138	{color3}ハシ{color0}{n}「ええ、わかっています。{n}{end}	
+m05_0079	MESS.MPD	a3f74	mess	736	a013c	{color3}モトコ{color0}{n}「…さてと、仕事片づけなきゃ。{n}{end}	
+m05_0080	MESS.MPD	a3fa2	mess	736	a0140	{color3}チカ{color0}{n}「ハシちゃんなら、実働班{n}　控え室にいるはずですよぉ。{n}　キクはんちょと、お話し中なの。{end}	
+m05_0081	MESS.MPD	a4006	mess	736	a0144	{color3}ハシ{color0}{n}「どうした？　{NAME}。{n}{n}{n}{wait}{scroll}　察するにエラーでも出たか。{scroll}　まさか、こんなに早く{scroll}　引っかかるとはな……{scroll}{n}{wait}{scroll}　わかった。{scroll}　すぐに使えるようにする。{scroll}{scroll}{end}	
+m05_0082	MESS.MPD	a40ae	mess	736	a0148	{color3}キク{color0}{n}「お前も忙しいヤツだな。{n}　がんばれよ。{n}{end}	
+m05_0083	MESS.MPD	a40e4	mess	736	a014c	{color3}チカ{color0}{n}「あっ！{n}　ハシちゃん帰ってきた！{n}{end}	
+m05_0084	MESS.MPD	a4114	mess	736	a0150	{color3}ハシ{color0}{n}「少し待ってくれ。{n}　すぐに終わらせるから。{n}{end}	
+m05_0085	MESS.MPD	a414e	mess	736	a0154	{color3}ハシ{color0}{n}「よし、これで大丈夫だ。{n}{n}{n}{wait}{scroll}　総務の端末も、電源を入れ直せば{scroll}　問題なく動く。{scroll}　手間を取らせたな。{scroll}{end}	
+m05_0086	MESS.MPD	a41c6	mess	736	a0158	{color3}モトコ{color0}{n}「橋口君は？{n}{n}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　そう、問題は解決したのね。{scroll}　再起動してみるわ。{scroll}{scroll}{end}	
+m05_0087	MESS.MPD	a4232	mess	736	a015c	{color3}モトコ{color0}{n}「うん。大丈夫そうね。{n}　急いで、仕事を片づけなきゃ。{n}　ごくろうさま、{NAME}君。{end}	
+m05_0088	MESS.MPD	a428e	mess	736	a0160	{color3}ユーリ{color0}{n}「いえ……{n}　最新の顧客データを{n}　まとめてもらおうと思ったの。{n}{wait}{scroll}　だけど……仕方ないわね。{scroll}　各部署をまわって、自分で{scroll}　かき集める事にするわ。{scroll}{end}	
+m05_0089	MESS.MPD	a4334	mess	736	a0164	{color1}保安のため、ネットワーク及び{n}全システムが閉鎖中です。{color0}{end}	
+m05_0090	MESS.MPD	a4370	mess	736	a0168	{color3}モトコ{color0}{n}「橋口君、いなかったの？{n}{end}	
+m05_0091	MESS.MPD	a4398	mess	736	a016c	{color3}チカ{color0}{n}「たぶん、実働班控え室だと{n}　思いますけどぉ……{n}{n}{wait}{scroll}　ここはチカちゃんに、ド～ンと{scroll}　おまかせですぅ～♪{scroll}{scroll}{end}	
+m05_0092	MESS.MPD	a4414	mess	736	a0170	{color3}チカ{color0}{n}「うにゅ⁉{n}　これかぁ♪{end}	
+m05_0093	MESS.MPD	a4438	mess	736	a0174	{color3}チカ{color0}{n}「これ、ハシちゃんの{n}　セキュリティですぅ。{n}{n}{wait}{scroll}　…たぶん、誰かが機密ファイルに{scroll}　アクセスしたんだと思いますョ。{scroll}{scroll}{n}{wait}{scroll}　チカちゃんも{scroll}　よく覚えてないんだけど{scroll}　暗号コードを変更するって{scroll}　言ってた。{end}	
+m05_0094	MESS.MPD	a4516	mess	736	a0178	{color3}モトコ{color0}{n}「セキュリティはいいけれど{n}　業務に支障が出るのは問題だわ。{n}{n}{wait}{scroll}　外部回線だけ閉鎖するとか{scroll}　もう少しまともにできないの？{scroll}{scroll}{end}	
+m05_0095	MESS.MPD	a45a6	mess	736	a017c	{color3}ハシ{color0}{n}「社長、すみませんでした。{n}　もう大丈夫です。{n}　普通に起動して下さい。{end}	
+m05_0096	MESS.MPD	a45fa	mess	736	a0180	{color3}チカ{color0}{n}「ハシちゃん、これって？{n}{end}	
+m05_0097	MESS.MPD	a4620	mess	736	a0184	{color3}ハシ{color0}{n}「チカ、ちょっと手伝ってくれ。{n}　では調整がありますので。{n}{end}	
+m05_0098	MESS.MPD	a4668	mess	736	a0188	{color3}モトコ{color0}{n}「橋口君、この件の報告書{n}　提出してちょうだい。{n}{end}	
+m05_0099	MESS.MPD	a46a8	mess	736	a018c	{color3}ハシ{color0}{n}「ええ、わかっています。{n}{end}	
+m05_0100	MESS.MPD	a46ce	mess	736	a0190	{color3}モトコ{color0}{n}「…さてと、仕事片づけなきゃ。{n}{end}	
+m05_0101	MESS.MPD	a46fc	mess	736	a0194	{color3}モトコ{color0}{n}「いなかった、って……{n}　今は業務時間中よ？{n}{end}	
+m05_0102	MESS.MPD	a4738	mess	736	a0198	{color3}モトコ{color0}{n}「……はぁ、もういいわ。{n}　ユーリのマシンを借りて{n}　何とかするしかなさそうね。{end}	
+m05_0103	MESS.MPD	a4796	mess	736	a019c	{color3}ハルカ{color0}{n}「{NAME}班長…{n}　お話があるのですが…{n}　よろしいでしょうか？{end}	
+m05_0104	MESS.MPD	a47de	mess	736	a01a0	相談に乗ろう{n}今、手が離せないんだ{n}{keep}	
+m05_0105	MESS.MPD	a4804	mess	736	a01a4	{color3}ハルカ{color0}{n}「…………{n}{n}{n}{wait}{scroll}　私…お兄ちゃんに{scroll}　あやまらなくては{scroll}　いけないことがあるんです。{scroll}{n}{wait}{scroll}　重大なことで{scroll}　急いで話さなくては{scroll}　いけないんです。{scroll}　でも、勇気が出なくって……{end}	
+m05_0106	MESS.MPD	a48c8	mess	736	a01a8	{color3}ハルカ{color0}{n}「{NAME}班長……{n}　私と一緒に来てもらえませんか？{n}{end}	
+m05_0107	MESS.MPD	a4906	mess	736	a01ac	1人で行くべきなんじゃないか？{n}……一緒に行こうか{n}{keep}	
+m05_0108	MESS.MPD	a493c	mess	736	a01b0	{color3}ハルカ{color0}{n}「……わかりました。{n}{end}	
+m05_0109	MESS.MPD	a4960	mess	736	a01b4	{color3}ハルカ{color0}{n}「……はい。{n}{end}	
+m05_0110	MESS.MPD	a497c	mess	736	a01b8	{color3}チカ{color0}{n}「どうしたの？{n}　二人そろって何のご用かなァ？{n}{end}	
+m05_0111	MESS.MPD	a49b8	mess	736	a01bc	{color3}ハシ{color0}{n}「…………{n}　チカ、今日はもういい。{n}{end}	
+m05_0112	MESS.MPD	a49ea	mess	736	a01c0	{color3}チカ{color0}{n}「そうなの？{n}　じゃあ、お先なのだぁ。{n}{end}	
+m05_0113	MESS.MPD	a4a1e	mess	736	a01c4	{color3}ハルカ{color0}{n}「…お兄ちゃん……{n}　私……会社のパスワードを{n}　持ち出したの。{end}	
+m05_0114	MESS.MPD	a4a6c	mess	736	a01c8	{color3}ハルカ{color0}{n}「ここの、データバンクの{n}　セキュリティコードよ！{n}{n}{wait}{scroll}　早く設定を変更して！{scroll}　そうしないと……！{scroll}{scroll}{end}	
+m05_0115	MESS.MPD	a4ae4	mess	736	a01cc	{color3}ハシ{color0}{n}「……知っているさ。{n}　今は、ダミーデータを流して{n}　泳がせている。{end}	
+m05_0116	MESS.MPD	a4b34	mess	736	a01d0	{color3}ハルカ{color0}{n}「どうして……{n}{end}	
+m05_0117	MESS.MPD	a4b52	mess	736	a01d4	{color3}ハシ{color0}{n}「お前が社内のセキュリティ{n}　コードを盗んでも{n}　仕方がないだろう？{n}{wait}{scroll}　それを欲しがったヤツは{scroll}　誰なんだ？{scroll}　お前にコードを盗ませたヤツだ。{scroll}{end}	
+m05_0118	MESS.MPD	a4bf2	mess	736	a01d8	{color3}ハシ{color0}{n}「誰なんだ！！{n}{end}	
+m05_0119	MESS.MPD	a4c0e	mess	736	a01dc	{color3}ハルカ{color0}{n}「…………………{n}{end}	
+m05_0120	MESS.MPD	a4c2e	mess	736	a01e0	{color3}ハシ{color0}{n}「ハルカ{n}　話してくれないのか？{n}{end}	
+m05_0121	MESS.MPD	a4c5c	mess	736	a01e4	{color3}ハルカ{color0}{n}「…………ごめんなさい。{n}{end}	
+m05_0122	MESS.MPD	a4c84	mess	736	a01e8	どうしてこんな事を？{n}落ち着いてから話を聞かせてくれ{n}被害がないなら、もういいだろ？{n}{keep}	
+m05_0125	MESS.MPD	a4cdc	mess	736	a01f4	{color3}ハルカ{color0}{n}「ごめんなさい{n}　本当に、ごめんなさい！{page}　落ち着いたら……{n}　いえ、きっと話しますから……{n}{end}	
+m05_0126	MESS.MPD	a4d48	mess	736	a01f8	{color3}ハルカ{color0}{n}「……すみません。{n}　{NAME}班長。{n}{n}{wait}{scroll}　私、必ず……{scroll}{scroll}{scroll}{end}	
+m05_0127	MESS.MPD	a4d90	mess	736	a01fc	{color3}ハシ{color0}{n}「まぁ、事前にセキュリティを{n}　強化しておいたから、いいような{n}　ものだが……{n}{wait}{scroll}　しかし内部の者は自由にアクセス{scroll}　できるようになっているんだぞ。{scroll}　今後も、同じような事が起きる{scroll}　ようなら、次の保証はない。{end}	
+m05_0128	MESS.MPD	a4e70	mess	736	a0200	{color3}ハルカ{color0}{n}「本当に、ごめんなさい。{n}　きっと話しますから{n}　今は……{end}	
+m05_0129	MESS.MPD	a4eb8	mess	736	a0204	{color3}ハシ{color0}{n}「……{NAME}{n}　ハルカの事を頼むぞ。{n}{n}{wait}{scroll}　今回の事件の裏にいるヤツは{scroll}　おおよそ見当が付いている。{scroll}　今は、まだ言えんがな……{scroll}{end}	
+m05_0130	MESS.MPD	a4f44	mess	736	a0208	{color3}ハシ{color0}{n}「必ず謝罪させてやる！！{n}{end}	
+m05_0132	MESS.MPD	a4f6a	mess	736	a0210	{color3}ハルカ{color0}{n}「……来てくれたんですね。{n}　{NAME}班長。{n}{end}	
+m05_0133	MESS.MPD	a4fa0	mess	736	a0214	話って？{n}どうしたんだ？　こんな所で……{n}{keep}	
+m05_0134	MESS.MPD	a4fcc	mess	736	a0218	{color3}ハルカ{color0}{n}「前に言いましたよね……{n}　落ち着いたら話をするって。{n}{end}	
+m05_0135	MESS.MPD	a5012	mess	736	a021c	{color3}ハルカ{color0}{n}「ごめんなさい{n}　私、{NAME}班長にだけ{n}　お話したくて……{end}	
+m05_0136	MESS.MPD	a5056	mess	736	a0220	{color3}ハルカ{color0}{n}「そんなつもりじゃなかったの。{n}　ただ、ディックさんに……{n}{end}	
+m05_0137	MESS.MPD	a50a0	mess	736	a0224	ディック？　ウェルズ社がなんで…{n}ディックがパスワードを何に？{n}もう、何も言わなくていい……{n}{keep}	
+m05_0138	MESS.MPD	a5100	mess	736	a0228	{color3}ハルカ{color0}{n}「信用しちゃった私が悪いの……{n}　そんな事するような人じゃない{n}　と思ってた。{n}{wait}{scroll}　でも、これだけは信じて……{scroll}　私、ディックさんがGEOの{scroll}　パスワードで何をしようとして{scroll}　いたのか知らないの。{n}{wait}{scroll}　騙されてたのよ、私……{scroll}{scroll}{scroll}{end}	
+m05_0139	MESS.MPD	a51f8	mess	736	a022c	{color3}ハルカ{color0}{n}「ディックさんは{n}　社長が不正を働いてるって{n}　言ってたの。{n}{wait}{scroll}　社内の人間は、それを知ってて{scroll}　隠しているだろうから{scroll}　外部の者が調べた方がいいって…{scroll}{n}{wait}{scroll}　それで、ディックさんの{scroll}　紹介してくれた探偵の方に{scroll}　パスワードを……{scroll}{n}{wait}{scroll}　……ごめんなさい。{scroll}　私、何にもわかってなかった。{scroll}{scroll}{end}	
+m05_0140	MESS.MPD	a5330	mess	736	a0230	{color3}ハルカ{color0}{n}「ありがとう……{n}　{NAME}班長。{n}{end}	
+m05_0141	MESS.MPD	a535c	mess	736	a0234	{color3}ハルカ{color0}{n}「本当に迷惑をかけました。{n}　もう大丈夫です……{n}{end}	
+m05_0142	MESS.MPD	a539c	mess	736	a0238	{color3}ハルカ{color0}{n}「優しいんですね。{n}　私、こんな事をしでかしたのに{n}　誰も責めないなんて……{n}{wait}{scroll}　{NAME}班長{scroll}　ありがとうございました。{scroll}　話をしたら、胸のつかえが{scroll}　取れたみたいです。{n}{wait}{scroll}　……ディックさんとは{scroll}　もう会いません。{scroll}　本当に済みませんでした。{scroll}{end}	
+m05_0143	MESS.MPD	a54a0	mess	736	a023c	{color3}ユーリ{color0}{n}「最近、ハルカさん元気ないわね。{n}　あんな事があったんじゃ無理も{n}　ないけど。{end}	
+m05_0144	MESS.MPD	a54fc	mess	736	a0240	{color3}モトコ{color0}{n}「今が一番つらい時ね。{n}　ハルカちゃんの為にも、犯人を{n}　早いトコ突き止めないと……{n}{wait}{scroll}　橋口君が頑張って犯人を{scroll}　割り出しているみたいだけど{scroll}　{NAME}君も手伝えることが{scroll}　あったら協力してあげてね？{end}	
+m05_1300	MESS.MPD	a55d0	mess	736	a1450	{color3}モトコ{color0}{n}「……そんな！{n}　いくらハルカちゃんを{n}　利用されたからって！{end}	
+m05_1301	MESS.MPD	a561c	mess	736	a1454	{color3}ユーリ{color0}{n}「あなたが何か手を打たないと{n}　彼は自分で手を打つわ！{n}{n}{wait}{scroll}　ウェルズがハルカちゃんに{scroll}　接触してコードを盗ませたのは{scroll}　紛れもない事実よ？{scroll}{n}{wait}{scroll}　ハルカちゃんの言葉を、{scroll}　彼が疑うことは有り得ないし{scroll}　大人しくしているはずないわ！{scroll}{end}	
+m05_1302	MESS.MPD	a5718	mess	736	a1458	{color3}モトコ{color0}{n}「そんな勝手は、させない！{n}{end}	
+m05_1303	MESS.MPD	a5742	mess	736	a145c	{color3}ユーリ{color0}{n}「だったら話し合いなさい。{n}　黙っていたら、まちがいなく{n}　彼は動くわ。それでもいいの？{end}	
+m05_1304	MESS.MPD	a57a8	mess	736	a1460	{color3}モトコ{color0}{n}「……わかったわ。{n}　ユーリ、一緒に来てもらえる？{n}{end}	
+m05_1305	MESS.MPD	a57ea	mess	736	a1464	{color3}ユーリ{color0}{n}「今の私じゃ、{n}　冷静に付き合えるとは思えない。{n}{n}{wait}{scroll}　{NAME}さんには{scroll}　話さないでつもりだったけど{scroll}　メインシステムが{scroll}　変になったこと、覚えてますか？{n}{wait}{scroll}　あれ、セキュリティコードが{scroll}　社外に持ち出されて{scroll}　誰かがそのコードで侵入したから{scroll}　起きた事故だったの。{n}{wait}{scroll}　そのこと自体はともかく{scroll}　問題はセキュリティコードを{scroll}　持ち出した人物が……{scroll}{n}{wait}{scroll}　ハルカちゃんだったこと。{scroll}　本人から聞いた話では{scroll}　ウェルズのディックさんに{scroll}　言われたそうよ。{n}{wait}{scroll}　橋口君が言うには、{scroll}　今回の事件、コンピューターに{scroll}　不法アクセスした犯人も{scroll}　ディックさんだと。{end}	
+m05_1306	MESS.MPD	a5a2a	mess	736	a1468	{color3}モトコ{color0}{n}「{NAME}君、電算室まで{n}　お願いできる？{n}{end}	
+m05_1307	MESS.MPD	a5a5e	mess	736	a146c	ええ、わかりました{n}いえ、まだ仕事が残っているので…{n}{keep}	
+m05_0145	MESS.MPD	a5a96	mess	736	a0244	{color3}モトコ{color0}{n}「……だからって{n}　橋口君の言い分をうのみには{n}　できないわ。{end}	
+m05_0146	MESS.MPD	a5ae2	mess	736	a0248	{color3}ユーリ{color0}{n}「あなたが何か手を打たないと{n}　彼は自分で手を打つわ。{n}　その方がいいの？{end}	
+m05_0147	MESS.MPD	a5b3a	mess	736	a024c	{color3}モトコ{color0}{n}「そんな勝手は、させない。{n}{end}	
+m05_0148	MESS.MPD	a5b64	mess	736	a0250	{color3}ユーリ{color0}{n}「話し合った方がいいわ。{n}　黙っていると{n}　容認と取られるわよ。{end}	
+m05_0149	MESS.MPD	a5bb2	mess	736	a0254	{color3}モトコ{color0}{n}「……わかったわ。{n}　ユーリ、一緒に来てもらえる？{n}{end}	
+m05_0150	MESS.MPD	a5bf4	mess	736	a0258	{color3}ユーリ{color0}{n}「私より、{NAME}さんの方が{n}　適任よ。{n}　この件について私より詳しいわ。{end}	
+m05_0151	MESS.MPD	a5c46	mess	736	a025c	{color3}モトコ{color0}{n}「{NAME}君、お願いできる？{n}{end}	
+m05_0152	MESS.MPD	a5c6c	mess	736	a0260	ええ、わかりました{n}いったい、何の話ですか？{n}いえ、まだ仕事が残っているので…{n}{keep}	
+m05_0153	MESS.MPD	a5cbe	mess	736	a0264	{color3}モトコ{color0}{n}「突然だけど、少し付き合って。{n}　ハルカちゃんの一件について{n}　わかった事があるの。{end}	
+m05_0154	MESS.MPD	a5d20	mess	736	a0268	{color3}モトコ{color0}{n}「橋口君から報告があったの。{n}　私、自分の目を疑ったわ。{n}{n}{wait}{scroll}　ウェルズ社のディックさんが{scroll}　今回の事件……{scroll}{scroll}{n}{wait}{scroll}　GEOのコンピュータに{scroll}　不法アクセスした{scroll}　犯人だって言ってるの！{scroll}{end}	
+m05_0155	MESS.MPD	a5dee	mess	736	a026c	{color3}モトコ{color0}{n}「そう……{n}{end}	
+m05_0156	MESS.MPD	a5e08	mess	736	a0270	{color3}ユーリ{color0}{n}「……あきらめて、1人で{n}　対決してらっしゃいな。{n}　社長のつとめよ。{end}	
+m05_0157	MESS.MPD	a5e5c	mess	736	a0274	{color3}モトコ{color0}{n}「……わかったわ。{n}{end}	
+m05_0158	MESS.MPD	a5e7e	mess	736	a0278	{color3}チカ{color0}{n}「いらっしゃい♪{n}{n}{n}{wait}{scroll}　しゃちょ～も{scroll}　{NAME}はんちょも{scroll}　どうしたの？{scroll}{end}	
+m05_0159	MESS.MPD	a5ed4	mess	736	a027c	{color3}ハシ{color0}{n}「チカ、席をはずしてくれ。{n}{end}	
+m05_0160	MESS.MPD	a5efc	mess	736	a0280	{color3}チカ{color0}{n}「ん……ハイですぅ。{n}{end}	
+m05_0161	MESS.MPD	a5f1e	mess	736	a0284	{color3}ハシ{color0}{n}「さぁ、用件をどうぞ。{n}{end}	
+m05_0162	MESS.MPD	a5f42	mess	736	a0288	{color3}モトコ{color0}{n}「報告書を見たわ。{n}　本当にウェルズ社からの{n}　侵入があったの？{end}	
+m05_0163	MESS.MPD	a5f90	mess	736	a028c	{color3}ハシ{color0}{n}「当然、ダイレクトではなく{n}　ダミーを介してです。{n}{n}{wait}{scroll}　さすがに、相手を特定するのに{scroll}　骨が折れましたがね。{scroll}{scroll}{end}	
+m05_0164	MESS.MPD	a6010	mess	736	a0290	{color3}モトコ{color0}{n}「ウェルズ社とGEOは{n}　業務提携を結んでいるのよ？{n}　そんなこと……{end}	
+m05_0165	MESS.MPD	a6064	mess	736	a0294	{color3}ハシ{color0}{n}「社長のそういう態度を相手は{n}　良く知っている。{n}{n}{wait}{scroll}　ウェルズはこちらを甘く{scroll}　見ているんですよ。{scroll}　そうでなければ、こんなマネは{scroll}　しないでしょう。{n}{wait}{scroll}　情報管理の責任者として{scroll}　この決着はつけます。{scroll}{scroll}{end}	
+m05_0166	MESS.MPD	a6144	mess	736	a0298	{color3}モトコ{color0}{n}「何をするの⁉{n}　交渉なら私に任せてちょうだい。{n}{end}	
+m05_0167	MESS.MPD	a6184	mess	736	a029c	{color3}ハシ{color0}{n}「交渉は、こちらからの{n}　反撃が終わってからです。{n}{end}	
+m05_0168	MESS.MPD	a61c4	mess	736	a02a0	そこまでする必要はないだろう{n}ハルカの事であせるのはわかる{n}バレたら大変な事になるぞ{n}{keep}	
+m05_0169	MESS.MPD	a621c	mess	736	a02a4	{color3}モトコ{color0}{n}「そうよ！{n}　警告すれば、2度とこんなことは{n}　しないわ。それで十分じゃない。{end}	
+m05_0170	MESS.MPD	a6278	mess	736	a02a8	{color3}ハシ{color0}{n}「俺は、それじゃ{n}　おさまらないんですよ！{n}{end}	
+m05_0171	MESS.MPD	a62b0	mess	736	a02ac	{color3}モトコ{color0}{n}「個人的な感情で{n}　会社を危険にさらさないで！{end}	
+m05_0172	MESS.MPD	a62ec	mess	736	a02b0	{color3}モトコ{color0}{n}「お願い……{n}　あとの事は私たちに任せて。{n}{end}	
+m05_0173	MESS.MPD	a6326	mess	736	a02b4	{color3}ハシ{color0}{n}「…………{n}{n}{n}{wait}{scroll}　失礼、言いすぎました。{scroll}　社長に一任します。{scroll}{scroll}{end}	
+m05_0174	MESS.MPD	a6378	mess	736	a02b8	{color3}モトコ{color0}{n}「ありがとう。{n}　信用してくれていいわ。{n}{n}{wait}{scroll}　今日は帰って、ハルカちゃんと{scroll}　ゆっくりしてらっしゃい。{scroll}{scroll}{end}	
+m05_0175	MESS.MPD	a63f4	mess	736	a02bc	{color3}モトコ{color0}{n}「{NAME}君。{n}　明日、業務が終わったら{n}　すぐウェルズへ行きましょう。{n}{wait}{scroll}　早く片づけないとね。{scroll}　よろしくたのむわ。{scroll}{scroll}{end}	
+m05_0176	MESS.MPD	a647a	mess	736	a02c0	{color3}ハシ{color0}{n}「そうさ。{n}　ハルカを利用したんだアイツは。{n}　俺は絶対に許さない！{n}{wait}{scroll}　相応の報いを受けさせなくては{scroll}　気がすまない。{scroll}{scroll}{end}	
+m05_0177	MESS.MPD	a6504	mess	736	a02c4	{color3}モトコ{color0}{n}「個人的な感情で{n}　会社を危険にさらすつもり⁉{n}{end}	
+m05_0178	MESS.MPD	a6542	mess	736	a02c8	{color3}ハシ{color0}{n}「会社の思惑で傷つけられた{n}　個人は泣き寝入りしろと？{n}{n}{wait}{scroll}　残念ですが{scroll}　それは受け入れられない。{scroll}{scroll}{n}{wait}{scroll}　万が一、会社の立場が{scroll}　危うくなったら{scroll}　俺を訴えればいい。{scroll}{end}	
+m05_0179	MESS.MPD	a65fe	mess	736	a02cc	{color3}モトコ{color0}{n}「そういう問題じゃないわ{n}　もしもの事があったら{n}　ハルカちゃんはどうなるの？{end}	
+m05_0180	MESS.MPD	a665a	mess	736	a02d0	{color3}ハシ{color0}{n}「……………{n}{n}{n}{wait}{scroll}　ウェルズに知らせるなんて{scroll}　バカなマネは止めて下さい。{scroll}　圧力を掛けられるだけです。{scroll}{n}{wait}{scroll}　それに、もう全ては始まって{scroll}　いるんです。{scroll}{scroll}{end}	
+m05_0181	MESS.MPD	a670a	mess	736	a02d4	{color3}モトコ{color0}{n}「橋口君………{n}{end}	
+m05_0182	MESS.MPD	a6728	mess	736	a02d8	{color3}ハシ{color0}{n}「今日はこれで失礼します。{n}　ハルカが待っているので。{n}{end}	
+m05_0183	MESS.MPD	a676c	mess	736	a02dc	{color3}モトコ{color0}{n}「なんて事を……{n}{n}{n}{wait}{scroll}　{NAME}君。{scroll}　明日、業務が終わったら{scroll}　すぐウェルズへ行きましょう。{scroll}{n}{wait}{scroll}　早く片づけないとね。{scroll}　よろしくたのむわ。{scroll}{scroll}{end}	
+m05_0184	MESS.MPD	a680e	mess	736	a02e0	{color3}モトコ{color0}{n}「{NAME}君⁉{n}{end}	
+m05_0185	MESS.MPD	a6826	mess	736	a02e4	{color3}ハシ{color0}{n}「俺の腕を信用しろ。{n}{n}{n}{wait}{scroll}　それに、ハルカの事もあるから{scroll}　適当にちょっかいを出すだけだ。{scroll}　無茶はしないよ。{scroll}{end}	
+m05_0186	MESS.MPD	a68a6	mess	736	a02e8	{color3}モトコ{color0}{n}「…………{n}{n}{n}{wait}{scroll}　不本意だけれど、橋口君に{scroll}　任せるしかなさそうね。{scroll}{scroll}{n}{wait}{scroll}　ホントにみんな{scroll}　きかん坊なんだから……{scroll}{scroll}{end}	
+m05_0187	MESS.MPD	a6934	mess	736	a02ec	{color3}ハシ{color0}{n}「{NAME}、話が{n}　あるんだが来てくれるか？。{end}	
+m05_0188	MESS.MPD	a6968	mess	736	a02f0	わかった{n}すまない、手が放せないんだ{n}{keep}	
+m05_0189	MESS.MPD	a6990	mess	736	a02f4	{color3}ハシ{color0}{n}「ああ、待ってるよ。{n}{end}	
+m05_0190	MESS.MPD	a69b2	mess	736	a02f8	{color3}ハシ{color0}{n}「……なら仕方ないな。{n}　ジャマをした。{n}{end}	
+m05_0191	MESS.MPD	a69e8	mess	736	a02fc	{color3}ハシ{color0}{n}「来たか{n}　チカ、少し席を外してくれ。{n}{end}	
+m05_0192	MESS.MPD	a6a1c	mess	736	a0300	{color3}チカ{color0}{n}「あ～い♪{n}{end}	
+m05_0193	MESS.MPD	a6a34	mess	736	a0304	{color3}ハシ{color0}{n}「{NAME}、{n}{n}{n}{wait}{scroll}　ハルカが盗んだセキュリティ{scroll}　コードを使って、アクセスしてきた{scroll}　ヤツがわかった。{scroll}{n}{wait}{scroll}　少しばかり骨が折れたがね。{scroll}{scroll}{scroll}{end}	
+m05_0194	MESS.MPD	a6ace	mess	736	a0308	{color3}ハシ{color0}{n}「犯人は、ウェルズ社だよ。{n}　ウェルズ社のディックが{n}　ハルカをそそのかしたんだ。{end}	
+m05_0195	MESS.MPD	a6b2c	mess	736	a030c	そうだったのか……{n}どうする気なんだ？{n}{keep}	
+m05_0196	MESS.MPD	a6b56	mess	736	a0310	{color3}ハシ{color0}{n}「まぁな、だからと言って{n}　容易に手出しできる{n}　相手じゃないが……{end}	
+m05_0197	MESS.MPD	a6ba6	mess	736	a0314	{color3}ハシ{color0}{n}「もちろん、ふさわしい{n}　代償を払ってもらうのさ。{end}	
+m05_0198	MESS.MPD	a6be4	mess	736	a0318	{color3}モトコ{color0}{n}「橋口君、報告書を見たわ。{n}　どういうことなの？{n}{end}	
+m05_0199	MESS.MPD	a6c24	mess	736	a031c	{color3}ハシ{color0}{n}「どうも何も、見ての通りですよ。{n}{end}	
+m05_0200	MESS.MPD	a6c52	mess	736	a0320	{color3}モトコ{color0}{n}「ウェルズ社が、ここのデータを{n}　秘密裏に盗むなんて……{n}{end}	
+m05_0201	MESS.MPD	a6c9a	mess	736	a0324	{color3}ハシ{color0}{n}「ウェルズはこちらを甘く見て{n}　いるんですよ。{n}{n}{wait}{scroll}　そうでなければ、こんなマネは{scroll}　しないでしょうからね。{scroll}{scroll}{n}{wait}{scroll}　情報管理の責任者として{scroll}　この決着はつけさせてもらいます。{scroll}{scroll}{end}	
+m05_0202	MESS.MPD	a6d5e	mess	736	a0328	{color3}モトコ{color0}{n}「何をするの？　交渉なら{n}　私に任せてちょうだい。{end}	
+m05_0203	MESS.MPD	a6d9e	mess	736	a032c	{color3}ハシ{color0}{n}「交渉は、こちらからの{n}　反撃が終わってからです。{end}	
+m05_0204	MESS.MPD	a6ddc	mess	736	a0330	{color3}モトコ{color0}{n}「反撃？　ダメよ…{n}　{NAME}君も{n}　止めて。{end}	
+m05_0206	MESS.MPD	a6e12	mess	736	a0338	{color3}モトコ{color0}{n}「{NAME}君{n}　ウェルズ社へ行きましょうか？{n}{end}	
+m05_0207	MESS.MPD	a6e48	mess	736	a033c	{color3}ユーリ{color0}{n}「私も一緒に行くわ。{n}{end}	
+m05_0208	MESS.MPD	a6e6c	mess	736	a0340	{color3}ユーリ{color0}{n}「さすがに大きな会社ね……{n}{n}{n}{wait}{scroll}　モトコ、呼び出しには受付の{scroll}　インターホンを使うみたいよ。{scroll}{scroll}{end}	
+m05_0209	MESS.MPD	a6ede	mess	736	a0344	{color3}モトコ{color0}{n}「そうね……{n}{end}	
+m05_0210	MESS.MPD	a6efa	mess	736	a0348	{color3}受付{color0}{n}『ウェルズ日本支社へ{n}　ようこそ。{n}{n}{wait}{scroll}　GEOのスミス様ですね。{scroll}　うけたまわっております。{scroll}　しばらくお待ち下さい。{scroll}{end}	
+m05_0211	MESS.MPD	a6f82	mess	736	a034c	{color3}モトコ{color0}{n}「ほんとに…大きな会社ね。{n}　そんな会社が{n}　なんでGEOに……{end}	
+m05_0212	MESS.MPD	a6fd0	mess	736	a0350	{color3}ディック{color0}{n}「お待たせしました。{n}　ラウンジでゆっくりと{n}　話をしましょうか？{end}	
+m05_0213	MESS.MPD	a7022	mess	736	a0354	{color3}モトコ{color0}{n}「いえ、あまり楽しい話には{n}　なりませんわ。{n}　ここで十分です。{end}	
+m05_0214	MESS.MPD	a7070	mess	736	a0358	{color3}ディック{color0}{n}「そうですか？{n}　で、話と言うのは……{n}{end}	
+m05_0215	MESS.MPD	a70a8	mess	736	a035c	{color3}モトコ{color0}{n}「これを…{n}　見ていただけますか？{n}{end}	
+m05_0216	MESS.MPD	a70da	mess	736	a0360	{color3}ディック{color0}{n}「…………{n}　ネットの接続記録ですね？{n}　これが何か？{end}	
+m05_0217	MESS.MPD	a7120	mess	736	a0364	{color3}モトコ{color0}{n}「おはずかしいことに{n}　外部からの不法侵入を{n}　ゆるしてしまいました。{n}{wait}{scroll}　開発援助をいただいている{scroll}　貴社に関係する機密も{scroll}　保持しているのに……{scroll}{n}{wait}{scroll}　このようなことがあったと{scroll}　なると……{scroll}{scroll}{end}	
+m05_0218	MESS.MPD	a71f8	mess	736	a0368	{color3}ディック{color0}{n}「手短にどうぞ。{n}{end}	
+m05_0219	MESS.MPD	a721a	mess	736	a036c	{color3}モトコ{color0}{n}「……提携の解消が{n}　ふさわしいのではないかと{n}　考えているのです。{end}	
+m05_0220	MESS.MPD	a726c	mess	736	a0370	{color3}ディック{color0}{n}「……なるほど。{n}　しかし、データの漏涙は{n}　無かったのではないですか？{n}{wait}{scroll}　正直な所{scroll}　私があなたがたの立場なら{scroll}　このように、公に報告する{scroll}　ことはしませんね。{n}{wait}{scroll}　実直さは、ほめられるべき{scroll}　美徳ですが……{scroll}{scroll}{end}	
+m05_0221	MESS.MPD	a7358	mess	736	a0374	{color3}モトコ{color0}{n}「…まだ確定されていませんが{n}　侵入を指示した企業が{n}　あることがわかっています。{end}	
+m05_0222	MESS.MPD	a73b8	mess	736	a0378	{color3}ディック{color0}{n}「ほう？{n}　……それはどこです？{n}{end}	
+m05_0223	MESS.MPD	a73ea	mess	736	a037c	{color3}モトコ{color0}{n}「まだ、確定されてない情報です。{n}　お教えできません。{n}{n}{wait}{scroll}　ただ、今後も続くようでしたら{scroll}　防衛のため、相応の手段を{scroll}　とらねばなりません。{scroll}{end}	
+m05_0224	MESS.MPD	a748a	mess	736	a0380	{color3}ディック{color0}{n}「…当然のことだと思います。{n}　どうやら、表面に見えるより{n}　深刻な事態だということですね？{end}	
+m05_0225	MESS.MPD	a74f6	mess	736	a0384	{color3}モトコ{color0}{n}「理解いただいて助かります。{n}{end}	
+m05_0226	MESS.MPD	a7522	mess	736	a0388	{color3}ディック{color0}{n}「……ですが、これは私の一存で{n}　決められる事ではありません。{n}{n}{wait}{scroll}　しばらく{scroll}　時間をいただけますか？{scroll}　追って正式に、ご連絡します。{scroll}{end}	
+m05_0227	MESS.MPD	a75be	mess	736	a038c	{color3}モトコ{color0}{n}「はい。お願いします。{n}　その書類は資料として{n}　お持ち下さい。{end}	
+m05_0228	MESS.MPD	a760c	mess	736	a0390	{color3}ディック{color0}{n}「わかりました。近日中に{n}　返答させていただきますよ。{n}{end}	
+m05_0229	MESS.MPD	a7654	mess	736	a0394	{color3}モトコ{color0}{n}「実は、私どもの専用回線に{n}　御社からのアクセスがある{n}　ようなのです。{end}	
+m05_0230	MESS.MPD	a76aa	mess	736	a0398	{color3}ディック{color0}{n}「なるほど、そのような事が……{n}{n}{n}{wait}{scroll}　さっそく、社内で取り上げて{scroll}　調査しようと思います。{scroll}{scroll}{n}{wait}{scroll}　ですが、ご存じの通り{scroll}　この手の事件では犯人の特定が{scroll}　難しく、見つかるかどうか……{scroll}{end}	
+m05_0231	MESS.MPD	a777a	mess	736	a039c	{color3}モトコ{color0}{n}「ええ、わかっています。{n}　セキュリティ問題に関しては{n}　こちらも善処しています。{n}{wait}{scroll}　ただ、私共が気にしているのは{scroll}　社内のネットに掛けられている{scroll}　セキュリティが{scroll}　御社に危害を加えないか？{n}{wait}{scroll}　ということなのですが……{scroll}{scroll}{scroll}{end}	
+m05_0232	MESS.MPD	a7872	mess	736	a03a0	{color3}ディック{color0}{n}「……わかりました。{n}　ご忠告ありがとうございます。{n}{n}{wait}{scroll}　さっそく、この件の対応について{scroll}　検討しますので、近日中には{scroll}　報告させていただきます。{scroll}{end}	
+m05_0233	MESS.MPD	a791a	mess	736	a03a4	{color3}ユーリ{color0}{n}「モトコ、明らかに挑戦状を{n}　叩きつけてしまったみたいよ。{n}　横で聞いててヒヤヒヤしたわ。{end}	
+m05_0235	MESS.MPD	a7982	mess	736	a03ac	{color3}モトコ{color0}{n}「会社の利益を守るためには{n}　ああ言うしか……{n}{end}	
+m05_0236	MESS.MPD	a79c0	mess	736	a03b0	{color3}モトコ{color0}{n}「あとは、結果を待つだけね。{n}　同行してくれてありがとう。{n}　助かったわ。今日は……{end}	
+m05_0237	MESS.MPD	a7a22	mess	736	a03b4	{color3}モトコ{color0}{n}「ごくろうさま、また会社でね？{n}{end}	
+m05_0238	MESS.MPD	a7a50	mess	736	a03b8	{color3}モエギ{color0}{n}「気になるニュースが{n}　発表されてますよ。{n}{n}{wait}{scroll}　ウェルズ社のコンピュータが{scroll}　ハッキングされて、データの{scroll}　一部が破壊されたそうです。{scroll}{end}	
+m05_0239	MESS.MPD	a7aea	mess	736	a03bc	{color3}ミキ{color0}{n}「社長～！！{n}　大変なニュースが流れてるよ！！{n}{end}	
+m05_0240	MESS.MPD	a7b26	mess	736	a03c0	{color3}モトコ{color0}{n}「何？{n}　大変な事件って？{n}{end}	
+m05_0241	MESS.MPD	a7b50	mess	736	a03c4	{color3}ミキ{color0}{n}「ウェルズ社のコンピューターが{n}　ハッキングされたんだって。{n}{n}{wait}{scroll}　何でも、データの一部が{scroll}　破壊されたとかって{scroll}　騒ぎになってるよ。{scroll}{end}	
+m05_0242	MESS.MPD	a7be6	mess	736	a03c8	{color3}ジーナ{color0}{n}「モトコ社長{n}　ウェルズ社の方でイヤな{n}　事件が起こってますヨ。{n}{wait}{scroll}　ハッキングによって、社内{scroll}　データに被害が出たそうデス。{scroll}{scroll}{end}	
+m05_0243	MESS.MPD	a7c78	mess	736	a03cc	{color3}アオイ{color0}{n}「社長、ウェルズ社が{n}　データハッキングされて{n}　被害を受けたそうです。{end}	
+m05_0244	MESS.MPD	a7cce	mess	736	a03d0	{color3}ミチル{color0}{n}「社長、気になるニュースが{n}　流れていたので{n}　データを持ってきました。{end}	
+m05_0245	MESS.MPD	a7d24	mess	736	a03d4	{color3}モトコ{color0}{n}「ありがとう。{n}　で、どんなニュースなの？{n}{end}	
+m05_0246	MESS.MPD	a7d5e	mess	736	a03d8	{color3}ミチル{color0}{n}「ウェルズ社のコンピュータが{n}　ハッキングを受け、データの{n}　一部に被害を受けたそうです。{end}	
+m05_0247	MESS.MPD	a7dc6	mess	736	a03dc	{color3}ユカリ{color0}{n}「社長ォ～、なんだかさ{n}　ウェルズの方でなんか{n}　事件が起こったみたいだよ。{end}	
+m05_0248	MESS.MPD	a7e20	mess	736	a03e0	{color3}モトコ{color0}{n}「ウェルズ？　{n}　いったい何があったの？{n}{end}	
+m05_0249	MESS.MPD	a7e58	mess	736	a03e4	{color3}ユカリ{color0}{n}「ハッカーに重要な{n}　データを壊されたらしくて{n}　大騒ぎしてるみたい。{n}{wait}{scroll}　メディアのデータコピー{scroll}　持ってきといたよ。{scroll}　班長に、渡して来いって{scroll}　言われてきたんだ。{end}	
+m05_0250	MESS.MPD	a7f10	mess	736	a03e8	{color3}クミコ{color0}{n}「社長。{n}　今、大変なニュースやってる{n}　わよ。{end}	
+m05_0251	MESS.MPD	a7f4e	mess	736	a03ec	{color3}モトコ{color0}{n}「えっ⁉{n}　大変なニュースって？{n}{end}	
+m05_0252	MESS.MPD	a7f7e	mess	736	a03f0	{color3}クミコ{color0}{n}「あのウェルズ社が{n}　コンピューターハッキング{n}　されたんだって。{n}{wait}{scroll}　データの一部に重大な損傷を{scroll}　受けたって。{scroll}{scroll}{end}	
+m05_0253	MESS.MPD	a8004	mess	736	a03f4	{color3}モトコ{color0}{n}「えっ？{n}　あ……それで、犯人は？{n}{end}	
+m05_0254	MESS.MPD	a8036	mess	736	a03f8	{color3}モエギ{color0}{n}「今の所、調査中って言う事に{n}　なってるわね。{n}{n}{wait}{scroll}　犯行声明を出した{scroll}　ネットスイーパーと言う{scroll}　犯罪グループが有力視{scroll}　されているみたいですが。{end}	
+m05_0255	MESS.MPD	a80da	mess	736	a03fc	{color3}ミキ{color0}{n}「まだ、詳しくは調査中……{n}　って事になってるみたいね。{n}{n}{wait}{scroll}　でも、ネット内で徒党を組む{scroll}　ネットスイーパーの一派が{scroll}　犯行声明を出してるんだって。{scroll}{end}	
+m05_0256	MESS.MPD	a8180	mess	736	a0400	{color3}ジーナ{color0}{n}「まだ、あまり詳しい報道は{n}　されてませんネ。{n}{n}{wait}{scroll}　今の所、わかっているのは{scroll}　ネット内で問題になってる{scroll}　ネットスイーパーの一派が{scroll}　犯人らしいと言う事だけデス。{end}	
+m05_0257	MESS.MPD	a8236	mess	736	a0404	{color3}アオイ{color0}{n}「詳しい事はわかってませんが、{n}{n}{n}{wait}{scroll}　ネット内で徒党を組む{scroll}　ネットスイーパーの一派が{scroll}　犯行声明を出しているようです。{scroll}{end}	
+m05_0258	MESS.MPD	a82c2	mess	736	a0408	{color3}ミチル{color0}{n}「今の所、調査中のようです。{n}　詳しいことは、まだ何も……{n}{n}{wait}{scroll}　ともあれ、ネット内で徒党を組む{scroll}　ネットスイーパーの一派が{scroll}　犯行声明を出しているみたい……{scroll}{end}	
+m05_0259	MESS.MPD	a8372	mess	736	a040c	{color3}ユカリ{color0}{n}「現在、調査中……{n}　って言ってたぜ。{n}{n}{wait}{scroll}　いちおう{scroll}　ネットスイーパーとか言う{scroll}　悪党グループが、犯行声明を{scroll}　出してるって話だけどさ。{end}	
+m05_0260	MESS.MPD	a840e	mess	736	a0410	{color3}クミコ{color0}{n}「う～ん……{n}　一応、調査中って事になってる{n}　ケド、当たりは付いてるみたい。{n}{wait}{scroll}　ネット内で徒党を組んでる{scroll}　ネットスイーパーの一派が{scroll}　犯行声明を出したって。{scroll}　大胆不敵よね。{end}	
+m05_0261	MESS.MPD	a84d2	mess	736	a0414	{color3}ユーリ{color0}{n}「ネットワークテロリストね？{n}　うちも気をつけなくちゃ。{n}　ね？　モトコ。{end}	
+m05_0262	MESS.MPD	a852a	mess	736	a0418	{color3}モトコ{color0}{n}「え⁉{n}　……あぁ、そうね。{n}{n}{wait}{scroll}　ありがとう{scroll}　今、手が放せないから{scroll}　あとでゆっくり見ておくわ。{scroll}{end}	
+m05_0263	MESS.MPD	a85a0	mess	736	a041c	{color3}モエギ{color0}{n}「ウェルズ社は、ウチとも関係が{n}　深い会社ですし、今後も注目して{n}　おいた方が良さそうね。{n}{wait}{scroll}　では、失礼します。{scroll}{scroll}{scroll}{end}	
+m05_0264	MESS.MPD	a8628	mess	736	a0420	{color3}ミキ{color0}{n}「あたし{n}　とても気になったんだ。{n}{n}{wait}{scroll}　ウェルズ社って、いろいろと{scroll}　うちに協力してくれてるし{scroll}　何かあったら大変だな～って{scroll}　思って。{n}{wait}{scroll}　じゃあ、これで失礼します。{scroll}{scroll}{scroll}{end}	
+m05_0265	MESS.MPD	a86e8	mess	736	a0424	{color3}ジーナ{color0}{n}「ウェルズのコンピューターに{n}　入り込むなんて{n}　スゴイ腕ですネ……{n}{wait}{scroll}　ハッキングなんてしないで{scroll}　普通に{scroll}　その力を活かせばいいのに……{scroll}{end}	
+m05_0266	MESS.MPD	a8786	mess	736	a0428	{color3}アオイ{color0}{n}「それでは{n}　失礼させていただきます。{n}{end}	
+m05_0267	MESS.MPD	a87bc	mess	736	a042c	{color3}ミチル{color0}{n}「はい、それでは失礼します。{n}{end}	
+m05_0268	MESS.MPD	a87e8	mess	736	a0430	{color3}ユカリ{color0}{n}「ちょっと気になってたんだ。{n}　それじゃあ、失礼します。{n}{end}	
+m05_0269	MESS.MPD	a8830	mess	736	a0434	{color3}クミコ{color0}{n}「ウェルズ社って、うちと関係が{n}　深いみたいだから、ちょっと{n}　気になったの。{n}{wait}{scroll}　じゃ、失礼します。{scroll}{scroll}{scroll}{end}	
+m05_0270	MESS.MPD	a88ac	mess	736	a0438	{color3}ユーリ{color0}{n}「ウェルズ社のような大企業は{n}　テロの対象にされやすいわ。{n}{n}{wait}{scroll}　誰に狙われてもおかしくないし{scroll}　そんな工作を代行する人物も{scroll}　多いんじゃないかしら？{scroll}{end}	
+m05_0271	MESS.MPD	a8954	mess	736	a043c	{color3}モトコ{color0}{n}「つまり、犯人の特定は{n}　難しいと言うこと？{n}{end}	
+m05_0272	MESS.MPD	a8990	mess	736	a0440	{color3}ユーリ{color0}{n}「すべて、立案者の{n}　計算通りというわけね。{n}{end}	
+m05_0273	MESS.MPD	a89cc	mess	736	a0444	{color3}モトコ{color0}{n}「……………{n}{end}	
+m05_0274	MESS.MPD	a89e8	mess	736	a0448	{color3}ユーリ{color0}{n}「どちらにせよ{n}　この事件はネットスイーパーが{n}　やった事……{n}{wait}{scroll}　うちも気を付けておかないとね。{scroll}　ハッキングされないように……{scroll}{scroll}{end}	
+m05_0275	MESS.MPD	a8a7e	mess	736	a044c	{color3}モトコ{color0}{n}「ユーリ……{n}　そう簡単に割り切れる{n}　あなたが、うらやましいわ。{end}	
+m05_0276	MESS.MPD	a8ace	mess	736	a0450	{color3}ハルカ{color0}{n}「{NAME}班長{n}　おつかれさまです。{n}{end}	
+m05_0277	MESS.MPD	a8afc	mess	736	a0454	{color3}ハルカ{color0}{n}「そうだ、{NAME}{n}　おまえも来るといい。{n}{n}{wait}{scroll}　ハルカの新作料理を毒味させ{scroll}　られるんだが、いつも量が{scroll}　多くてね。{scroll}{n}{wait}{scroll}　俺1人だと{scroll}　辛いものがある。{scroll}{scroll}{end}	
+m05_0278	MESS.MPD	a8ba8	mess	736	a0458	喜んで、一緒させてもらうよ{n}すまないが、今日は……{n}{keep}	
+m05_0279	MESS.MPD	a8bde	mess	736	a045c	{color3}ハシ{color0}{n}「そうか、助かった。{n}{end}	
+m05_0280	MESS.MPD	a8c00	mess	736	a0460	{color3}ハルカ{color0}{n}「もう、お兄ちゃんったら！{n}{end}	
+m05_0281	MESS.MPD	a8c2a	mess	736	a0464	{color3}ハシ{color0}{n}「どうでもいい用事だったら{n}　俺に付き合え。{n}　本当は構わないんだろ？{end}	
+m05_0282	MESS.MPD	a8c7c	mess	736	a0468	いや、本当に都合が……{n}……わかった、付き合うよ{n}{keep}	
+m05_0283	MESS.MPD	a8cb0	mess	736	a046c	{color3}ハシ{color0}{n}「……そうか、残念だな。{n}{n}{n}{wait}{scroll}　じゃあ{scroll}　俺1人で頑張るとするか。{scroll}{scroll}{end}	
+m05_0284	MESS.MPD	a8d06	mess	736	a0470	{color3}ハルカ{color0}{n}「もう、お兄ちゃんったら！{n}{end}	
+m05_0285	MESS.MPD	a8d30	mess	736	a0474	{color3}ハシ{color0}{n}「よし、そうでなくちゃな。{n}{end}	
+m05_0286	MESS.MPD	a8d58	mess	736	a0478	{color3}ハルカ{color0}{n}「もう、お兄ちゃんったら！{n}{end}	
+m05_0287	MESS.MPD	a8d82	mess	736	a047c	{color3}ハルカ{color0}{n}「はい、できましたよ。{n}　ジーナさん直伝の{n}　アイルランド料理です。{end}	
+m05_0288	MESS.MPD	a8dd4	mess	736	a0480	{color3}ハシ{color0}{n}「アイルランド料理？{n}{end}	
+m05_0289	MESS.MPD	a8df6	mess	736	a0484	{color3}ハルカ{color0}{n}「ええ、おいしいのよ{n}　身体にも良いし。{n}{end}	
+m05_0290	MESS.MPD	a8e2e	mess	736	a0488	{color3}ハシ{color0}{n}「身体に良い悪いはともかく、。{n}　問題は味だな……{n}{end}	
+m05_0291	MESS.MPD	a8e6e	mess	736	a048c	{color3}ハルカ{color0}{n}「お兄ちゃん！{n}{end}	
+m05_0292	MESS.MPD	a8e8c	mess	736	a0490	{color3}ハシ{color0}{n}「はいはい、食べるよ。{n}　食べさせていただきます。{n}{end}	
+m05_0293	MESS.MPD	a8ecc	mess	736	a0494	{color3}ハルカ{color0}{n}「{NAME}班長も{n}　たくさん、食べてくださいね。{n}{end}	
+m05_0294	MESS.MPD	a8f06	mess	736	a0498	{color3}ハシ{color0}{n}「そうだ{n}　じゃんじゃん行けよ。{n}{end}	
+m05_0295	MESS.MPD	a8f34	mess	736	a049c	{color3}ハルカ{color0}{n}「{NAME}班長。{n}　ありがとうございました。{n}{n}{wait}{scroll}　……いえ、今日に限った事では{scroll}　ないけど……{scroll}　ウェルズ社との、一件では{scroll}　お世話になってしまって。{end}	
+m05_0296	MESS.MPD	a8fd6	mess	736	a04a0	気にするな{n}にしても、いきなり誘われるとは…{n}{keep}	
+m05_0297	MESS.MPD	a9006	mess	736	a04a4	{color3}ハルカ{color0}{n}「本当に済みませんでした。{n}　何だか、謝ってばかりですけど{n}　当然ですね……{end}	
+m05_0298	MESS.MPD	a9060	mess	736	a04a8	{color3}ハルカ{color0}{n}「でも、{NAME}班長や{n}　みんなに支えられて、元気が{n}　出てきたみたい。{n}{wait}{scroll}　{NAME}班長の優しさが{scroll}　嬉しかった……{scroll}{scroll}{n}{wait}{scroll}　あのとき{scroll}　屋上で{NAME}班長に{scroll}　会えなかったら、私……{scroll}{end}	
+m05_0299	MESS.MPD	a911c	mess	736	a04ac	{color3}ハルカ{color0}{n}「お兄ちゃんたら{n}『是が非でも{NAME}を誘え！』{n}　なんて言うんですよ。{n}{wait}{scroll}　ああ見えても、{NAME}班長に{scroll}　感謝してるんです。{scroll}　すぐに意地を張るから{scroll}　そうは見えないですけど。{end}	
+m05_0300	MESS.MPD	a91d4	mess	736	a04b0	{color3}ハルカ{color0}{n}「私、人を信用しすぎる{n}　みたいです。{n}{end}	
+m05_0301	MESS.MPD	a920a	mess	736	a04b4	{color3}ハルカ{color0}{n}「お兄ちゃんにも{n}『信用する相手は間違えるな！』{n}　って怒られてしまいました。{end}	
+m05_0302	MESS.MPD	a9266	mess	736	a04b8	{color3}ハルカ{color0}{n}「でも、{NAME}班長は{n}　信用できますよね？{n}{n}{wait}{scroll}　人を見る目のない私にも{scroll}　それくらいはわかるんです。{scroll}{scroll}{end}	
+m05_0303	MESS.MPD	a92dc	mess	736	a04bc	{color3}ハルカ{color0}{n}「{NAME}班長。{n}　少し、目を閉じてて{n}　もらえますか？{end}	
+m05_0304	MESS.MPD	a931c	mess	736	a04c0	{color3}ハルカ{color0}{n}「おやすみなさい{n}　{NAME}……さん。{n}{end}	
+m05_1150	MESS.MPD	a934c	mess	736	a11f8	{color3}ミキ{color0}{n}「あ、{NAME}班長。{n}　ディダクティの改修が終わった{n}　そうですよ。{end}	
+m05_1151	MESS.MPD	a9396	mess	736	a11fc	{color3}ヤベ{color0}{n}「改修て言うても、ほんの気持ち{n}　ていどのモンやで。{n}{n}{wait}{scroll}　パイロットの安全性を重視して{scroll}　内部構造を変えてみたんや。{scroll}{scroll}{end}	
+m05_1152	MESS.MPD	a941e	mess	736	a1200	{color3}ハルカ{color0}{n}「ヤベさん、ケガしましたからね。{n}　もう大丈夫なんですか？{n}{end}	
+m05_1153	MESS.MPD	a9468	mess	736	a1204	{color3}ヤベ{color0}{n}「大丈夫やって。{n}　あんなのケガした内に入らんわ。{n}{end}	
+m05_1154	MESS.MPD	a94a8	mess	736	a1208	{color3}ジーナ{color0}{n}「そういえば、ケガの具合は{n}　大丈夫なんですか？{n}{end}	
+m05_1155	MESS.MPD	a94e8	mess	736	a120c	{color3}ヤベ{color0}{n}「大丈夫やって。{n}　たいしたケガやないのに{n}　寝かされとっただけや。{end}	
+m05_1156	MESS.MPD	a9538	mess	736	a1210	{color3}ミキ{color0}{n}「ヤベさん？{n}　もっと操縦席から周囲が{n}　見えるようにならないんですか？{end}	
+m05_1157	MESS.MPD	a958c	mess	736	a1214	{color3}ヤベ{color0}{n}「あんまり、モニターを増やすと{n}　ワケわからんようになるで。{n}{n}{wait}{scroll}　光学モニターの{scroll}　ええのを使うたら、視野は格段に{scroll}　広がるんやけどなぁ。{scroll}{n}{wait}{scroll}　いかんせん、資金が足りてへんわ。{scroll}　これに関しては、{NAME}に{scroll}　ゆうずう利かせてもらわんとな。{scroll}{end}	
+m05_1158	MESS.MPD	a968c	mess	736	a1218	{color3}ミキ{color0}{n}「そうなんだ？　じゃあ、私からも{n}　お願いします。{n}{n}{wait}{scroll}　整備班への開発費{scroll}　多目に回して下さいね。{scroll}{scroll}{end}	
+m05_1159	MESS.MPD	a9702	mess	736	a121c	{color3}ヤベ{color0}{n}「よっしゃよっしゃ{n}　もっと言うたってや。{n}{end}	
+m05_1160	MESS.MPD	a973a	mess	736	a1220	{color3}ミキ{color0}{n}「ただし、その分{n}　ちゃぁんと研究と開発を{n}　お願いしますね。ヤベさん。{end}	
+m05_1161	MESS.MPD	a978e	mess	736	a1224	{color3}ヤベ{color0}{n}「なんや、プレッシャーを{n}　増やしてしもたかもな。{n}{end}	
+m05_1162	MESS.MPD	a97ce	mess	736	a1228	{color3}ミキ{color0}{n}「ヤベさんも、{NAME}班長も{n}　頑張ってね？{n}{end}	
+m05_1163	MESS.MPD	a9802	mess	736	a122c	{color3}ミキ{color0}{n}「あ、{NAME}班長。{n}{end}	
+m05_1164	MESS.MPD	a981e	mess	736	a1230	{color3}ハルカ{color0}{n}「お仕事、ごくろうさまです。{n}{end}	
+m05_1165	MESS.MPD	a984a	mess	736	a1234	{color3}ジーナ{color0}{n}「{NAME}班長。{n}　お茶を入れましょうか？{n}{end}	
+m05_1166	MESS.MPD	a987e	mess	736	a1238	{color3}ミキ{color0}{n}「ねえ、ハルカさん{n}　ディダクティの操縦は{n}　面白かった？{end}	
+m05_1167	MESS.MPD	a98c4	mess	736	a123c	{color3}ハルカ{color0}{n}「楽しむなんてムリです。{n}　もう、指示通りに動かすので{n}　精一杯でしたから。{end}	
+m05_1168	MESS.MPD	a991e	mess	736	a1240	{color3}ジーナ{color0}{n}「でも、初めてだったのに{n}　うまく動かしていたじゃ{n}　ないですか。{end}	
+m05_1169	MESS.MPD	a996e	mess	736	a1244	{color3}ハルカ{color0}{n}「キク兄さんが通信で{n}　細かくアドバイスして{n}　くれていたから……{n}{wait}{scroll}　そうでなかったら{scroll}　歩かせる事すらできなかった{scroll}　かも知れないわ。{scroll}{end}	
+m05_1170	MESS.MPD	a9a0a	mess	736	a1248	{color3}ミキ{color0}{n}「あ～あ、あたしもディダクティに{n}　乗りたかったなぁ。{n}{n}{wait}{scroll}　何たって巨大ロボなのよ！{scroll}　巨大ロボ！{scroll}{scroll}{end}	
+m05_1171	MESS.MPD	a9a80	mess	736	a124c	{color3}ジーナ{color0}{n}「私たちも、まだまだ訓練が{n}　必要ですネ。{n}{end}	
+m05_1172	MESS.MPD	a9aba	mess	736	a1250	{color3}ミキ{color0}{n}「ディダクティに乗れるんだったら{n}　頑張るっきゃないよね。{n}{n}{wait}{scroll}　あたし頑張る！！{scroll}{scroll}{scroll}{end}	
+m05_1173	MESS.MPD	a9b20	mess	736	a1254	{color3}ハルカ{color0}{n}「その熱意は、見習わなくちゃ。{n}{end}	
+m05_1174	MESS.MPD	a9b4e	mess	736	a1258	{color3}ミキ{color0}{n}「{NAME}班長{n}　次は乗せて下さいね？{n}　よろしくお願いします！{end}	
+m05_1175	MESS.MPD	a9b94	mess	736	a125c	{color3}ミキ{color0}{n}「ジーナさん{n}　ディダクティに乗った感想は？{n}{end}	
+m05_1176	MESS.MPD	a9bce	mess	736	a1260	{color3}ジーナ{color0}{n}「感想？　そうですネ{n}　何だか不思議な体験でしたネ。{n}{n}{wait}{scroll}　視点が高いですし{scroll}　かなり、ゆれて大変でした。{scroll}{scroll}{end}	
+m05_1177	MESS.MPD	a9c4c	mess	736	a1264	{color3}ハルカ{color0}{n}「音もすごかったでしょう？{n}{end}	
+m05_1178	MESS.MPD	a9c76	mess	736	a1268	{color3}ジーナ{color0}{n}「実は、あの時は夢中で{n}　あまりハッキリとは、覚えて{n}　ないのですヨ。{end}	
+m05_1179	MESS.MPD	a9cca	mess	736	a126c	{color3}ミキ{color0}{n}「うるさくても、ゆれてても{n}　何でもいいから{n}　ディダクティに乗りたいな。{end}	
+m05_1180	MESS.MPD	a9d20	mess	736	a1270	{color3}ハルカ{color0}{n}「ミキさんなら大丈夫よ。{n}　すぐに乗れるようになるわ。{n}{end}	
+m05_1181	MESS.MPD	a9d66	mess	736	a1274	{color3}ジーナ{color0}{n}「とにかく訓練を積まないと{n}　指示通りに動かすのがやっとデス。{n}　車の運転ほど楽じゃないですヨ。{end}	
+m05_1182	MESS.MPD	a9dd4	mess	736	a1278	{color3}ミキ{color0}{n}「ディダクティに乗れるんだったら{n}　頑張るっきゃないよね。{n}{n}{wait}{scroll}　あたし頑張る！！{scroll}{scroll}{scroll}{end}	
+m05_1183	MESS.MPD	a9e3a	mess	736	a127c	{color3}ハルカ{color0}{n}「その熱意は、見習わなくちゃ。{n}{end}	
+m05_1184	MESS.MPD	a9e68	mess	736	a1280	{color3}ミキ{color0}{n}「{NAME}班長{n}　次は乗せて下さいね？{n}　よろしくお願いします！{end}	
+m05_1185	MESS.MPD	a9eae	mess	736	a1284	{color3}ミキ{color0}{n}「あ～あ、ディダクティって{n}　いいわねぇ……{n}{end}	
+m05_1186	MESS.MPD	a9ee8	mess	736	a1288	{color3}ハルカ{color0}{n}「何度目のためいき？{n}{end}	
+m05_1187	MESS.MPD	a9f0c	mess	736	a128c	{color3}ジーナ{color0}{n}「まるで、恋する乙女ネ。{n}　相手がちょっと変わっている{n}　けれド。{end}	
+m05_1188	MESS.MPD	a9f5c	mess	736	a1290	{color3}ミキ{color0}{n}「小さい頃からの夢が{n}　現実になって目の前にいるのよ！{n}{n}{wait}{scroll}　あぁ、この時代に生まれてきて{scroll}　良かった。{scroll}{scroll}{end}	
+m05_1189	MESS.MPD	a9fd6	mess	736	a1294	{color3}ハルカ{color0}{n}「そんなに思い詰めなくても{n}　これからいくらでも乗る{n}　チャンスはあるじゃない。{n}{wait}{scroll}　そうですよね{scroll}　{NAME}班長？{scroll}{scroll}{end}	
+m05_1190	MESS.MPD	aa058	mess	736	a1298	{color3}ジーナ{color0}{n}「とにかく、ちゃんと訓練しないと{n}　いけないですね。{n}　まだまだ、経験不足ですよ。{end}	
+m05_1191	MESS.MPD	aa0b8	mess	736	a129c	{color3}ミキ{color0}{n}「勉強とかは苦手だけど……{n}　でも、ディダクティに乗れるなら{n}　頑張るっきゃないよね。{end}	
+m05_1192	MESS.MPD	aa11a	mess	736	a12a0	{color3}ハルカ{color0}{n}「頑張りましょう。{n}{end}	
+m05_1193	MESS.MPD	aa13c	mess	736	a12a4	{color3}ミキ{color0}{n}「{NAME}班長{n}　これからも、よろしくお願い{n}　しますね。{end}	
+m05_0311	MESS.MPD	aa17c	mess	736	a04dc	{color3}ミキ{color0}{n}「おはようございます。{n}　昨日はお疲れ様でした。{n}{n}{wait}{scroll}　あのウェルズから{scroll}　依頼が来るんだもん。{scroll}　GEOも少しは有名に{scroll}　なったのかな？{end}	
+m05_0312	MESS.MPD	aa214	mess	736	a04e0	{color3}ミキ{color0}{n}「ウェルズって言えば{n}　あたしの知り合いが{n}　勤めてるんですよ。{end}	
+m05_0313	MESS.MPD	aa260	mess	736	a04e4	「ミキさん。{n}{end}	
+m05_0314	MESS.MPD	aa270	mess	736	a04e8	{color3}ミキ{color0}{n}「？{n}{end}	
+m05_0315	MESS.MPD	aa282	mess	736	a04ec	{color3}ミキ{color0}{n}「あ、ディックさん。{n}{n}{n}{wait}{scroll}　この人です。{scroll}　今言ったウェルズの人って。{scroll}{scroll}{n}{wait}{scroll}　ディックさん、この人が{scroll}　{NAME}班長です。{scroll}{scroll}{end}	
+m05_0316	MESS.MPD	aa30e	mess	736	a04f0	{color3}ディック{color0}{n}「へぇ……{n}{n}{n}{wait}{scroll}　あ、これは失礼。{scroll}　こんなに若い方だとは{scroll}　思わなかったのでね。{scroll}{n}{wait}{scroll}　お話はミキさんから{scroll}　伺っていますよ。{scroll}{scroll}{n}{wait}{scroll}　ウェルズ企画第三課の{scroll}　P・ディックです。{scroll}　よろしく。{scroll}{end}	
+m05_0317	MESS.MPD	aa3ea	mess	736	a04f4	{color3}ミキ{color0}{n}「久しぶりですよね。{n}　でも、何でこんな所に{n}　いるんですか？{end}	
+m05_0318	MESS.MPD	aa434	mess	736	a04f8	{color3}ディック{color0}{n}「ちょっとしたビジネスですよ。{n}　社長さんにお話がありましてね。{n}{n}{wait}{scroll}　それに、ウェルズとしても{scroll}　昨日はGEOにお世話に{scroll}　なったわけだし{scroll}　お礼も兼ねて伺ったわけです。{end}	
+m05_0319	MESS.MPD	aa4f2	mess	736	a04fc	{color3}ミキ{color0}{n}「ビジネス？{n}{end}	
+m05_0320	MESS.MPD	aa50c	mess	736	a0500	{color3}ディック{color0}{n}「まあ、そのうち社長さんの方から{n}　話があると思いますよ。{n}　では、私は次の予定があるので。{n}{wait}{scroll}　{NAME}さん{scroll}　また今度、お会いしましょう。{scroll}{scroll}{end}	
+m05_0321	MESS.MPD	aa5aa	mess	736	a0504	{color3}ミキ{color0}{n}「また何か、依頼があるのかな？{n}{end}	
+m05_0322	MESS.MPD	aa5d6	mess	736	a0508	{color3}ユーリ{color0}{n}「{NAME}さん{n}　ミキさん宛の手紙が{n}　きているのだけれど、{n}{wait}{scroll}　渡してきてくれるかしら？{scroll}{scroll}{scroll}{end}	
+m05_0323	MESS.MPD	aa640	mess	736	a050c	{color3}ウェルズ社のロゴが入った{n}手紙を預かった。{color0}{n}{end}	
+m05_0324	MESS.MPD	aa672	mess	736	a0510	{color3}ユーリ{color0}{n}「お願いします。{n}{end}	
+m05_0325	MESS.MPD	aa692	mess	736	a0514	{color3}アオイ{color0}{n}「ミキさんですか？{n}　でしたら、すぐに…{n}{end}	
+m05_0326	MESS.MPD	aa6ca	mess	736	a0518	{color3}ミキ{color0}{n}「何か用ですか？{n}{n}{n}{wait}{scroll}　え、手紙？{scroll}{scroll}{scroll}{end}	
+m05_0327	MESS.MPD	aa702	mess	736	a051c	{color3}アオイ{color0}{n}「ウェルズ社から？{n}{end}	
+m05_0328	MESS.MPD	aa724	mess	736	a0520	{color3}ミキ{color0}{n}「あ、ディックさんだ。{n}　チケットのこと{n}　おぼえていてくれたんだ。{end}	
+m05_0329	MESS.MPD	aa774	mess	736	a0524	{color3}アオイ{color0}{n}「チケット？{n}{end}	
+m05_0330	MESS.MPD	aa790	mess	736	a0528	{color3}ミキ{color0}{n}「カリヨンドームにある{n}　スポーツセンターが{n}　ウェルズの子会社なんだって。{n}{wait}{scroll}　で、割引チケットがあるって{scroll}　聞いたから、わけてもらえないか{scroll}　お願いしてたの。{scroll}{end}	
+m05_0331	MESS.MPD	aa842	mess	736	a052c	{color3}アオイ{color0}{n}「いいんですか？{n}　そういうの……{n}{end}	
+m05_0332	MESS.MPD	aa874	mess	736	a0530	{color3}ミキ{color0}{n}「いいんだって。{n}{n}{n}{wait}{scroll}　使わないで捨てるのは{scroll}　もったいないって話だから{scroll}　ゆずってもらったんだし。{scroll}{end}	
+m05_0333	MESS.MPD	aa8ea	mess	736	a0534	{color3}アオイ{color0}{n}「そうじゃなくて…{n}{n}{n}{wait}{scroll}(ただの割引券だから{scroll}　気にすることはないのかも{scroll}　しれないけど……){scroll}{end}	
+m05_0334	MESS.MPD	aa95c	mess	736	a0538	{color3}ミキ{color0}{n}「何、むずかしい顔してるの？{n}　アオイさんも{n}　今度、一緒に行こうよ。{end}	
+m05_0335	MESS.MPD	aa9ae	mess	736	a053c	{color3}アオイ{color0}{n}「え、ええ……{n}　考えておきます。{n}{end}	
+m05_0336	MESS.MPD	aa9e0	mess	736	a0540	{color3}モエギ{color0}{n}「ミキさん？{n}　彼女なら、飲み物を取りに{n}　休憩室へ行きましたけど…{end}	
+m05_0337	MESS.MPD	aaa32	mess	736	a0544	{color3}ミキ{color0}{n}「あたしに何か用ですか？{n}{n}{n}{wait}{scroll}　え、手紙？{scroll}{scroll}{scroll}{end}	
+m05_0338	MESS.MPD	aaa72	mess	736	a0548	{color3}モエギ{color0}{n}「そのロゴ、見覚えが……{n}{end}	
+m05_0339	MESS.MPD	aaa9a	mess	736	a054c	{color3}ミキ{color0}{n}「あ、ディックさんだ。{n}　ほら、ウェルズ社の人ですよ。{n}{n}{wait}{scroll}　チケットのこと{scroll}　おぼえていてくれたんだ。{scroll}{scroll}{end}	
+m05_0340	MESS.MPD	aab14	mess	736	a0550	{color3}モエギ{color0}{n}「チケット？{end}	
+m05_0341	MESS.MPD	aab2e	mess	736	a0554	{color3}ミキ{color0}{n}「カリヨンドームにある{n}　スポーツセンター{n}　ウェルズ社の子会社らしいんです。{n}{wait}{scroll}　で、割引チケットがあるって{scroll}　聞いてたんで、分けてもらえるか{scroll}　お願いしてたんです。{scroll}{end}	
+m05_0342	MESS.MPD	aabe6	mess	736	a0558	{color3}モエギ{color0}{n}「でも、それって{n}　系列会社の人間にしか{n}　配布されない物でしょう？{end}	
+m05_0343	MESS.MPD	aac38	mess	736	a055c	{color3}ミキ{color0}{n}「ディックさん、いつも使わないで{n}　捨てちゃってるから{n}　もったいない、って……{n}{wait}{scroll}　だから、ゆずってもらった{scroll}　んだけど…{scroll}　マズかったですか？{scroll}{end}	
+m05_0344	MESS.MPD	aacda	mess	736	a0560	{color3}モエギ{color0}{n}「そうね…今度からは{n}　そういうことは{n}　しないようにしてね。{end}	
+m05_0345	MESS.MPD	aad26	mess	736	a0564	{color3}ミキ{color0}{n}「…はい。{n}{n}{n}{wait}{scroll}　でも、これは{scroll}　もらってもいいですよね？{scroll}　送り返しちゃうのも失礼だし。{scroll}{end}	
+m05_0346	MESS.MPD	aad92	mess	736	a0568	{color3}ミキ{color0}{n}「あ、お疲れ様です。{n}{n}{n}{wait}{scroll}　こうやって{scroll}　ディダクティを見ていると{scroll}　元気がわいてくるんですよ。{scroll}{n}{wait}{scroll}　こいつをヒーローに{scroll}　してやるんだ、って。{scroll}{scroll}{end}	
+m05_0347	MESS.MPD	aae3a	mess	736	a056c	{color3}ミキ{color0}{n}「班長、ちょっと相談事が{n}　あるんですけど、休憩室で{n}　お茶でもどうですか？{end}	
+m05_0348	MESS.MPD	aae92	mess	736	a0570	わかった。つき合うよ{n}ごめん。ちょっと忙しいんだ{n}{keep}	
+m05_0349	MESS.MPD	aaec6	mess	736	a0574	{color3}ミキ{color0}{n}「コーヒーでいいですか？{end}	
+m05_0350	MESS.MPD	aaeea	mess	736	a0578	{color3}ミキ{color0}{n}「ウェルズ社が環境保護法違反で{n}　訴えられたって聞いたんですけど{n}　そんな大ごとじゃないですよね？{n}{wait}{scroll}　べつに、GEOに直接影響がある{scroll}　ワケじゃないだろうし…{scroll}{scroll}{n}{wait}{scroll}　ディックさんにも{scroll}　直接、何かあるわけじゃ{scroll}　ないですよね？{scroll}{n}{wait}{scroll}　ウェルズって聞いて{scroll}　ちょっと心配になって…{scroll}{scroll}{end}	
+m05_0351	MESS.MPD	ab01a	mess	736	a057c	{color3}ミキ{color0}{n}「すみません、こんな話……{n}　やっぱり、やめておきます。{n}　でも……{n}{wait}{scroll}　ちょっとだけ、スッキリしたかな。{scroll}　それじゃ。{scroll}{scroll}{end}	
+m05_0352	MESS.MPD	ab0a4	mess	736	a0580	{color3}ミキ{color0}{n}「そうですか…{n}　残念だけど…{n}　じゃあ、また明日。{end}	
+m05_0354	MESS.MPD	ab0e4	mess	736	a0588	{color3}ディック{color0}{n}「{NAME}さんじゃないですか。{n}{n}{n}{wait}{scroll}　……え？　違いますよ。{scroll}　今日は、プライベートです。{scroll}　そういつも、仕事ばかりしている{scroll}　わけじゃありません。{end}	
+m05_0355	MESS.MPD	ab186	mess	736	a058c	{color3}ミキ{color0}{n}「お待たせしました。{n}{n}{n}{wait}{scroll}　あ、{NAME}班長。{scroll}　お疲れさまです。{scroll}{scroll}{end}	
+m05_0356	MESS.MPD	ab1d6	mess	736	a0590	{color3}ディック{color0}{n}「では、行きましょうか？{n}　{NAME}さん、また。{n}{end}	
+m05_0357	MESS.MPD	ab212	mess	736	a0594	{color3}ミキ{color0}{n}「お先に失礼します。{n}{end}	
+m05_0358	MESS.MPD	ab234	mess	736	a0598	{color3}ハルカ{color0}{n}「今のは、ミキさんと…{n}{end}	
+m05_0359	MESS.MPD	ab25a	mess	736	a059c	{color3}ジーナ{color0}{n}「あら？{n}　今のは、ミキさんと…{n}{end}	
+m05_0360	MESS.MPD	ab28a	mess	736	a05a0	{color3}アオイ{color0}{n}「社長。　{n}　今の人、もしかして…{n}{end}	
+m05_0361	MESS.MPD	ab2bc	mess	736	a05a4	{color3}モトコ{color0}{n}「ウェルズのディック氏ね。{n}　意外な組み合わせだわ。{n}{n}{wait}{scroll}　彼、何か言ってた？{scroll}　{NAME}君。{scroll}{scroll}{n}{wait}{scroll}　……{scroll}{scroll}{scroll}{n}{wait}{scroll}　そう。{scroll}　まあ社員のプライベートに{scroll}　口を出すものじゃないし。{scroll}　さあ、もう一仕事よ。{end}	
+m05_0362	MESS.MPD	ab398	mess	736	a05a8	{color3}ミキ{color0}{n}「{NAME}班長{n}　今日の仕事はどうでした？{n}{end}	
+m05_0363	MESS.MPD	ab3ca	mess	736	a05ac	{color3}ユカリ{color0}{n}「ミキ、例の話は昼からで{n}　いいんだよな？{n}{end}	
+m05_0364	MESS.MPD	ab404	mess	736	a05b0	{color3}ミキ{color0}{n}「そう。{n}　1時に向こうへつけばいいから{n}　昼に駅で間に合うよ。{end}	
+m05_0365	MESS.MPD	ab450	mess	736	a05b4	{color3}ユカリ{color0}{n}「ミキは、あのディックって人に{n}　気に入られてるよなぁ。{n}{n}{wait}{scroll}　あの人、独身だっけ？{scroll}　だったら狙い目じゃない？{scroll}{scroll}{end}	
+m05_0366	MESS.MPD	ab4d4	mess	736	a05b8	{color3}ミキ{color0}{n}「やめてよ。{n}　そういう相手じゃないんだから。{n}{n}{wait}{scroll}　茶化したりしたら{scroll}　ディックさんに失礼じゃない。{scroll}　向こうもあたしも、友達として{scroll}　付き合っているだけよ。{end}	
+m05_0367	MESS.MPD	ab582	mess	736	a05bc	{color3}ユカリ{color0}{n}「ふ～ん、ま、ミキには{n}　もっと大事な人がいるって{n}　ことだよね～。{n}{wait}{scroll}　ね、{NAME}班長？{scroll}{scroll}{scroll}{end}	
+m05_0368	MESS.MPD	ab5ee	mess	736	a05c0	{color3}ミキ{color0}{n}「なっ⁉　なな、何言って⁉{n}{end}	
+m05_0369	MESS.MPD	ab616	mess	736	a05c4	{color3}ユカリ{color0}{n}「アハハッ！{n}　やっぱり図星だったね。{n}{n}{wait}{scroll}　それじゃ、あたいは{scroll}　やることがあるから、またな。{scroll}{scroll}{end}	
+m05_0370	MESS.MPD	ab68a	mess	736	a05c8	{color3}ミキ{color0}{n}「あ、その、ディックさんから{n}　会社見学に来ないか{n}　って誘われただけで……{n}{wait}{scroll}　あの、その…えっと……{scroll}{scroll}{scroll}{end}	
+m05_0371	MESS.MPD	ab706	mess	736	a05cc	{color3}ミキ{color0}{n}「し、失礼します💧{n}{end}	
+m05_0372	MESS.MPD	ab726	mess	736	a05d0	{color3}ミキ{color0}{n}「え、あ、そんな…{n}{end}	
+m05_0373	MESS.MPD	ab746	mess	736	a05d4	{color3}ユカリ{color0}{n}「あら～図星ぃ？{n}{end}	
+m05_0374	MESS.MPD	ab766	mess	736	a05d8	{color3}ミキ{color0}{n}「わぁ～っ、ちがうちがう💧{n}　そんなんじゃないってば！{n}{end}	
+m05_0375	MESS.MPD	ab7aa	mess	736	a05dc	{color3}ユカリ{color0}{n}「ムキになるとこが{n}　ますます怪し～い。{n}{n}{wait}{scroll}　けどまあ{scroll}　そういうことにしとくよ。{scroll}{scroll}{end}	
+m05_0376	MESS.MPD	ab812	mess	736	a05e0	{color3}ミキ{color0}{n}「む～、もういいよ。{n}{end}	
+m05_0377	MESS.MPD	ab834	mess	736	a05e4	{color3}ユカリ{color0}{n}「怒るなよぉ～、ゴメンってば。{n}{n}{n}{wait}{scroll}　それじゃ、あたいは{scroll}　やることがあるから、またな。{scroll}　{NAME}班長、お先～。{scroll}{end}	
+m05_0378	MESS.MPD	ab8b4	mess	736	a05e8	{color3}ミキ{color0}{n}「まったくもう……{n}{n}{n}{wait}{scroll}　それじゃ、{NAME}班長。{scroll}　あたしもお先に失礼します。{scroll}{scroll}{end}	
+m05_0379	MESS.MPD	ab912	mess	736	a05ec	{color3}ミキ{color0}{n}「お疲れさまでした。{n}　{NAME}班長{n}　今日の仕事はどうでした？{end}	
+m05_0380	MESS.MPD	ab958	mess	736	a05f0	{color3}チカ{color0}{n}「ミキちゃん{n}　さっきの話は昼からで{n}　いいんでしょ？{end}	
+m05_0381	MESS.MPD	ab99a	mess	736	a05f4	{color3}ミキ{color0}{n}「そう。{n}　1時に向こうへつけばいいから{n}　昼に駅で間に合うよ。{end}	
+m05_0382	MESS.MPD	ab9e6	mess	736	a05f8	{color3}チカ{color0}{n}「それにしてもミキちゃんは{n}　あのディックって人に{n}　気に入られてますねぇ……{n}{wait}{scroll}　あの人、独身だっけ？{scroll}　だったら狙い目じゃない？{scroll}{scroll}{end}	
+m05_0383	MESS.MPD	aba7c	mess	736	a05fc	{color3}ミキ{color0}{n}「やめてよ。{n}　そういう相手じゃないんだから。{n}{n}{wait}{scroll}　茶化したりしたら{scroll}　ディックさんに失礼じゃない。{scroll}　向こうもあたしも、友達として{scroll}　付き合っているだけよ。{end}	
+m05_0384	MESS.MPD	abb2a	mess	736	a0600	{color3}チカ{color0}{n}「うにゅ～、それもそうか。{n}　ミキちゃんには{n}　もっと大事な人がいるもん。{n}{wait}{scroll}　ね、{NAME}班長？{scroll}{scroll}{scroll}{end}	
+m05_0385	MESS.MPD	abb9a	mess	736	a0604	{color3}ミキ{color0}{n}「なっ⁉　なな、何言って⁉{n}{end}	
+m05_0386	MESS.MPD	abbc2	mess	736	a0608	{color3}チカ{color0}{n}「ニャハハッ！{n}　やっぱり図星ぃ♥{n}{n}{wait}{scroll}　んじゃ、チカちゃんは{scroll}　やることがあるから～。{scroll}{scroll}{end}	
+m05_0387	MESS.MPD	abc2c	mess	736	a060c	{color3}ミキ{color0}{n}「あ、その、ディックさんから{n}　会社見学に来ないか{n}　って誘われただけで……{n}{wait}{scroll}　あの、その…えっと……{scroll}{scroll}{scroll}{end}	
+m05_0388	MESS.MPD	abca8	mess	736	a0610	{color3}ミキ{color0}{n}「し、失礼します💧{n}{end}	
+m05_0389	MESS.MPD	abcc8	mess	736	a0614	{color3}ミキ{color0}{n}「え、あ、そんな…{n}{end}	
+m05_0390	MESS.MPD	abce8	mess	736	a0618	{color3}チカ{color0}{n}「あら～図星ぃ？{n}{end}	
+m05_0391	MESS.MPD	abd06	mess	736	a061c	{color3}ミキ{color0}{n}「わぁ～っ、ちがうちがう💧{n}　そんなんじゃないってば！{n}{end}	
+m05_0392	MESS.MPD	abd4a	mess	736	a0620	{color3}チカ{color0}{n}「ムキになるとこが{n}　ますますアヤし～ですぅ～。{n}{end}	
+m05_0393	MESS.MPD	abd88	mess	736	a0624	{color3}ミキ{color0}{n}「む～、もういいよ。{n}{end}	
+m05_0394	MESS.MPD	abdaa	mess	736	a0628	{color3}チカ{color0}{n}「ありゃりゃ、怒んないでよ～。{n}　ゴメンってば。{n}{n}{wait}{scroll}　んじゃ、チカちゃんは{scroll}　やることがあるから。{scroll}　{NAME}班長、お先～。{scroll}{end}	
+m05_0395	MESS.MPD	abe32	mess	736	a062c	{color3}ミキ{color0}{n}「まったくもう……{n}{n}{n}{wait}{scroll}　それじゃ、{NAME}班長。{scroll}　あたしもお先に失礼します。{scroll}{scroll}{end}	
+m05_0411	MESS.MPD	abe90	mess	736	a066c	{color3}ミキ{color0}{n}「ねっ⁉{n}　この通り！{n}　お願いしますよぉ～ヤベさん💧{end}	
+m05_0412	MESS.MPD	abed2	mess	736	a0670	{color3}ヤベ{color0}{n}「そないな事言うたかて{n}　規則は規則やし……{n}{n}{wait}{scroll}　お、{NAME}。{scroll}　お前からも言ってやってくれや💧{scroll}{scroll}{end}	
+m05_0413	MESS.MPD	abf42	mess	736	a0674	{color3}ミキ{color0}{n}「{NAME}班長、お願いします！{n}{n}{n}{wait}{scroll}　一回だけでいいから{scroll}　弟をディダクティの操縦席に{scroll}　座らせてあげてくれませんか？{scroll}{n}{wait}{scroll}　今年のクリスマスプレゼントに{scroll}　したいんです！{scroll}{scroll}{end}	
+m05_0414	MESS.MPD	abffe	mess	736	a0678	{color3}ヤベ{color0}{n}「無茶言うなや💧{n}{n}{n}{wait}{scroll}　その辺の一般車両ならともかく{scroll}　ディダクティはGEOの中でも{scroll}　特別なモンや。{scroll}{n}{wait}{scroll}　いくら身内や言うても{scroll}　一般人を乗せられるワケ{scroll}　あらへんやろ。{scroll}{end}	
+m05_0415	MESS.MPD	ac0c0	mess	736	a067c	{color3}ミキ{color0}{n}「だから、さっきから{n}　言ってるじゃないですか。{n}{n}{wait}{scroll}　座らせてあげるだけで良いって。{scroll}{scroll}{scroll}{end}	
+m05_0416	MESS.MPD	ac12a	mess	736	a0680	それくらい、構わないんじゃない？{n}いくら何でも、それは無理だよ。{n}{keep}	
+m05_0417	MESS.MPD	ac16e	mess	736	a0684	{color3}ヤベ{color0}{n}「なっ⁉{n}　ちょい待てや！{n}　お前までなんて事！{end}	
+m05_0418	MESS.MPD	ac1aa	mess	736	a0688	{color3}ミキ{color0}{n}「ホントですか⁉{n}{end}	
+m05_0419	MESS.MPD	ac1c8	mess	736	a068c	{color3}ヤベ{color0}{n}「ホンマかいな……{n}　ワシは知らへんで……{n}{end}	
+m05_0420	MESS.MPD	ac200	mess	736	a0690	{color3}ヤベ{color0}{n}「当然や。{n}　ほれ、{NAME}も{n}　こう言うとるんや。諦めぇな。{end}	
+m05_0421	MESS.MPD	ac244	mess	736	a0694	{color3}ミキ{color0}{n}「…でも……{n}{end}	
+m05_0422	MESS.MPD	ac25e	mess	736	a0698	{color3}ヤベ{color0}{n}「何かあってからやと遅いんやで？{n}{n}{n}{wait}{scroll}　それだけやない。{scroll}　ワシも、{NAME}も{scroll}　揃って責任とらなあかん。{scroll}{end}	
+m05_0423	MESS.MPD	ac2d4	mess	736	a069c	{color3}ミキ{color0}{n}「……わかり、ました。{n}{end}	
+m05_0424	MESS.MPD	ac2f8	mess	736	a06a0	{color3}ミキ{color0}{n}「あ、おはようございます。{n}{n}{n}{wait}{scroll}　ほら大介、挨拶は？{scroll}{scroll}{scroll}{end}	
+m05_0425	MESS.MPD	ac342	mess	736	a06a4	{color3}大介{color0}{n}「ども。{n}{end}	
+m05_0426	MESS.MPD	ac358	mess	736	a06a8	{color3}ミキ{color0}{n}「こら、『ども』じゃないでしょ？{n}{end}	
+m05_0427	MESS.MPD	ac386	mess	736	a06ac	{color3}大介{color0}{n}「イテッ！{n}　何すんだよ、暴力女！{n}{end}	
+m05_0428	MESS.MPD	ac3b6	mess	736	a06b0	{color3}ミキ{color0}{n}「なんですってぇ！{n}{end}	
+m05_0429	MESS.MPD	ac3d6	mess	736	a06b4	{color3}ミキ{color0}{n}「こら待て、大介！{n}{end}	
+m05_0430	MESS.MPD	ac3f6	mess	736	a06b8	「あれがウワサの弟、か…{n}{end}	
+m05_0431	MESS.MPD	ac412	mess	736	a06bc	{color3}ヤベ{color0}{n}「よっ、おはようさん。{n}{n}{n}{wait}{scroll}　しっかしまあ{scroll}　あんな調子で大丈夫かいな。{scroll}　乗った瞬間、ディダクティ{scroll}　壊されたらかなわんで。{n}{wait}{scroll}　まあ、その場合はお前に{scroll}　責任とってもらうさかいな。{scroll}　覚悟しときや。{scroll}{n}{wait}{scroll}　ほな、またあとでな。{scroll}{scroll}{scroll}{end}	
+m05_0432	MESS.MPD	ac512	mess	736	a06c0	{color3}ミキ{color0}{n}「いい？{n}　変なコトしちゃダメだからね。{n}　乗るだけだよ？{end}	
+m05_0433	MESS.MPD	ac558	mess	736	a06c4	{color3}大介{color0}{n}「スッゲー、本物だぁ！{n}{end}	
+m05_0434	MESS.MPD	ac57c	mess	736	a06c8	{color3}ミキ{color0}{n}「そりゃそうよ。{n}　ニセモノなわけないじゃない。{n}{end}	
+m05_0435	MESS.MPD	ac5ba	mess	736	a06cc	{color3}大介{color0}{n}「ねぇ、これ動かないの？{n}{end}	
+m05_0436	MESS.MPD	ac5e0	mess	736	a06d0	{color3}ミキ{color0}{n}「ゼイタク言わない！{n}　乗せてもらえるだけでも{n}　有り難いと思いなさい。{end}	
+m05_0437	MESS.MPD	ac634	mess	736	a06d4	{color3}大介{color0}{n}「えーっ⁉{n}　これだけぇ⁉{n}{end}	
+m05_0438	MESS.MPD	ac65c	mess	736	a06d8	{color3}ミキ{color0}{n}「これだけ、って…あんたねぇ💧{n}　これで十分でしょ？{n}{n}{wait}{scroll}　乗せてくれたら{scroll}　クリスマスプレゼントは{scroll}　いらない。{scroll}{n}{wait}{scroll}　そう言ったのは大介よ。{scroll}　動かしてみたいとは{scroll}　言ってないでしょ？{scroll}{end}	
+m05_0439	MESS.MPD	ac72a	mess	736	a06dc	{color3}大介{color0}{n}「う～……💧{n}{end}	
+m05_0440	MESS.MPD	ac744	mess	736	a06e0	{color3}ヤベ{color0}{n}「朝見たときは{n}　生意気そうなガキやと{n}　思っとったケド……{n}{wait}{scroll}　やっぱり子供やな。{scroll}　好きなモン目の前にしたら{scroll}　カワイイもんやで。{scroll}{n}{wait}{scroll}　まあ、あのガキに免じて{scroll}　今回だけは何も見んかった{scroll}　ことにしといたるわ。{scroll}　ただし、これっきりやで？{end}	
+m05_1194	MESS.MPD	ac848	mess	736	a12a8	{color3}ヤベ{color0}{n}「{NAME}、今からロボの{n}　仮組みを始めるんやけど{n}　ちょっとええか？{end}	
+m05_1195	MESS.MPD	ac894	mess	736	a12ac	見せてもらいます{n}また、今度お願いします{n}{keep}	
+m05_1196	MESS.MPD	ac8c0	mess	736	a12b0	{color3}ミキ{color0}{n}「あ、いいなぁ～♪{n}　私も見た～い♪{n}{end}	
+m05_1197	MESS.MPD	ac8f2	mess	736	a12b4	{color3}ヤベ{color0}{n}「今日は{NAME}{n}　大切な話があるさかい。{n}　また日を改めてや。{end}	
+m05_1198	MESS.MPD	ac938	mess	736	a12b8	{color3}ミキ{color0}{n}「いいじゃない、別に！{n}　今日は、子供の日なんだよ？{n}　子供には優しくしなくちゃ！{end}	
+m05_1211	MESS.MPD	ac996	mess	736	a12ec	{color3}ヤベ{color0}{n}「アホぬかすな。{n}　お前は大人やろ。{n}　さぁ、行った行った！{end}	
+m05_1212	MESS.MPD	ac9de	mess	736	a12f0	{color3}ミキ{color0}{n}「ちぇっ！{n}　いいもん！　ヤベさんのケチ！{n}{end}	
+m05_1199	MESS.MPD	aca16	mess	736	a12bc	{color3}ヤベ{color0}{n}「こっち来いや。{n}　足下、ケーブル引っかけんように{n}　気ぃつけてな。{end}	
+m05_1200	MESS.MPD	aca66	mess	736	a12c0	{color3}ヤベ{color0}{n}「あんたは、組織管理{n}　部隊編成を統括する人やからな。{n}{n}{wait}{scroll}　どんな性格しとるんか{scroll}　ちょっと質問させてもらうで。{scroll}{scroll}{end}	
+m05_1201	MESS.MPD	acaea	mess	736	a12c4	{color3}ヤベ{color0}{n}「迅速な移動力と装甲{n}　どっちが大事やと思う？{n}{end}	
+m05_1202	MESS.MPD	acb26	mess	736	a12c8	迅速な移動力だな{n}安全性の高い装甲だ{n}どちらも大切だ{n}{keep}	
+m05_1203	MESS.MPD	acb5e	mess	736	a12cc	{color3}ヤベ{color0}{n}「待ち伏せしとる敵には{n}　向かって行って、さっさと{n}　カタつける方か？{n}{wait}{scroll}　それともスキが出来るまで{scroll}　様子をうかがう方か？{scroll}{scroll}{end}	
+m05_1204	MESS.MPD	acbec	mess	736	a12d0	被害が出る前に、先に片付ける{n}慎重に様子をうかがう{n}{keep}	
+m05_1205	MESS.MPD	acc22	mess	736	a12d4	{color3}ヤベ{color0}{n}「恋人との待ち合わせで{n}　2時間、待てる方か？{n}{end}	
+m05_1206	MESS.MPD	acc5e	mess	736	a12d8	……待てる{n}いや、そこまでは待たないな{n}何で、そんな事を聞くんだ？{n}{keep}	
+m05_1207	MESS.MPD	acca4	mess	736	a12dc	{color3}ヤベ{color0}{n}「ま、だいたい、あんたの性格は{n}　わかったわ。{n}{n}{wait}{scroll}　くれぐれも言うとくけど{scroll}　このロボットは“ハリボテ”や。{scroll}{scroll}{n}{wait}{scroll}　できる限りの事はしとくけど{scroll}　そこらへんの自動車ぐらいの{scroll}　強度しかあらへん。{scroll}{end}	
+m05_1208	MESS.MPD	acd7c	mess	736	a12e0	{color3}ヤベ{color0}{n}「おまけにパイロットは{n}　あの女の子たちやろ？{n}{n}{wait}{scroll}　よっぽど気ぃ入れてかからんと{scroll}　思うとおりには動かへんで。{scroll}{scroll}{end}	
+m05_1209	MESS.MPD	acdfe	mess	736	a12e4	{color3}ヤベ{color0}{n}「約束の期日までには{n}　完成させとくさかい。{n}　楽しみに待っとってくれや。{end}	
+m05_1210	MESS.MPD	ace54	mess	736	a12e8	{color3}ヤベ{color0}{n}「そうか、忙しいんやったら{n}　しゃあないな。{n}{end}	
+m05_1996	MESS.MPD	ace8e	mess	736	a1f30	　{n}{end}	

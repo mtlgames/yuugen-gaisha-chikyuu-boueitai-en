@@ -1,0 +1,243 @@
+id	file	offset	kind	font	pointers	jp	en
+m20_0000	MESS.MPD	280fa0	mess	742	280000,280004,280014,28001c,280024,280164,28016c,280170,280174,280178,28017c,280180,280184,280188,28018c,2801a0,2801a4,2801a8,2801ac,2801b0,2801b4,2801b8,2801bc,2801c0,2801c4,2801c8,2801cc,2801d0,2801d4,2801d8,2801dc,2801e0,2801e4,2801e8,2801ec,2801f0,2801f4,2801f8,2801fc,280200,280204,280208,28020c,280210,280214,280218,28021c,280220,280224,280228,28022c,280230,280234,280238,28023c,280240,280244,280248,28024c,280250,280254,280258,28025c,280260,280264,280268,28026c,280270,280274,280278,28027c,280280,280284,280288,28028c,280290,280294,280298,28029c,2802a0,2802a4,2802a8,2802ac,2802b0,2802b4,2802b8,2802bc,2802c0,2802c4,2802c8,2802cc,2802d0,2802d4,2802d8,2802dc,2802e0,2802e4,2802e8,2802ec,2802f0,2802f4,2802f8,2802fc,280300,280304,280308,28030c,280310,280314,280318,28031c,280378,28037c,280380,280384,2803a8,2803ac,2803b0,2803b4,2803b8,2803bc,2803c0,2803c4,2803c8,2803cc,2803d0,2803d4,2803d8,2803dc,2803e0,2803e4,2803e8,2803ec,2803f0,2803f4,2803f8,2803fc,280400,280404,280408,28040c,280410,280414,280418,28041c,280420,280424,280428,28042c,280430,280434,280438,28043c,280440,280444,280448,28044c,280450,280454,280458,28045c,280460,280464,280468,28046c,280470,280474,280478,28047c,280480,280484,280488,28048c,280490,280494,280498,28049c,2804a0,2804a4,2804a8,2804ac,2804e4,2804e8,2804ec,2804f0,2804f4,2804f8,2804fc,280500,280504,280508,28050c,280510,280514,280518,28051c,280520,280524,28053c,280540,280544,280548,28054c,280550,280554,280558,28055c,280560,280564,280568,28056c,280570,280574,280578,28057c,280580,280584,280588,28058c,280590,280594,280598,28059c,2805a0,2805a4,2805a8,2805ac,2805b0,2805b4,2805b8,2805bc,2805c0,2805c4,2805c8,2805cc,2805d0,2805d4,2805d8,2805dc,2805e0,2805e4,2805e8,2805ec,2805f0,2805f4,2805f8,2805fc,280600,280604,280608,28060c,280610,280614,280618,28061c,280620,280624,280628,28062c,280630,280634,280638,28063c,280664,280668,28066c,280670,280674,280678,28067c,280680,280684,280688,28068c,280690,280694,280698,28069c,2806a0,2806a4,2806a8,2806ac,2806b0,2806b4,2806b8,2806bc,2806c0,2806c4,2806c8,2806cc,2806d0,2806d4,2806d8,2806dc,2806e0,2806e4,2806e8,2806ec,2806f0,2806f4,2806f8,2806fc,280700,280704,280708,28070c,280710,280714,280718,28071c,280720,280724,280728,28072c,280730,280734,280738,28073c,280740,280744,280748,28074c,280750,280754,280758,28075c,280760,280764,280768,28076c,280770,280774,280778,28077c,280780,280784,280788,28078c,280790,280794,280798,28079c,2807a0,2807a4,2807a8,2807ac,2807b0,2807b4,2807b8,2807bc,2807c0,2807c4,2807c8,2807cc,2807d4,2807d8,2807dc,2807e0,2807e4,2807e8,2807ec,2807f0,2807f4,2807f8,2807fc,280800,280804,280808,28080c,280810,280814,280818,28081c,280820,280824,280828,28082c,280830,280834,280838,28083c,280840,280844,280848,28084c,280850,280854,280858,28085c,280860,280864,280868,28086c,280870,280874,280878,28087c,280880,280884,280888,28088c,280890,280894,2808bc,2808c0,2808c4,2808c8,2808cc,2808d0,2808d4,2808d8,2808dc,2808e0,2808e4,2808e8,2808ec,2808f0,2808f4,2808f8,2808fc,280900,280904,280908,28090c,280910,280914,280918,28091c,280920,280924,280928,28092c,280930,280934,280938,28093c,280940,280944,280948,28094c,280950,280954,280958,28095c,280990,280994,280998,28099c,2809a0,2809a4,2809a8,2809ac,280a28,280a2c,280a30,280a34,280a38,280a3c,280a40,280a44,280a48,280a4c,280a50,280a54,280a58,280a5c,280a60,280a64,280a68,280a6c,280a70,280a74,280a78,280a7c,280a80,280a84,280a88,280a8c,280a90,280a94,280a98,280a9c,280aa0,280aa4,280aa8,280aac,280ab0,280ab4,280ab8,280abc,280ac0,280ac4,280ac8,280acc,280ad0,280ad4,280ad8,280adc,280ae0,280ae4,280ae8,280aec,280b90,280b94,280b98,280b9c,280ba0,280ba4,280ba8,280bac,280bb0,280bb4,280bb8,280bbc,280bc0,280bc4,280bc8,280bcc,280bd0,280bd4,280bd8,280bdc,280be0,280be4,280be8,280bec,280bf0,280bf4,280bf8,280bfc,280c00,280c04,280c08,280c0c,280c10,280c14,280c18,280c1c,280c20,280c24,280c28,280c2c,280c30,280c34,280c38,280c3c,280c40,280c44,280c48,280c4c,280c50,280c54,280c58,280c5c,280c60,280c64,280c68,280c6c,280c70,280c74,280c78,280c7c,280c84,280c88,280c8c,280c90,280c94,280c98,280c9c,280ca0,280ca4,280ca8,280cac,280cb0,280cb4,280cb8,280cbc,280cc0,280cc4,280cc8,280ccc,280cd0,280cd4,280cd8,280cdc,280ce0,280ce4,280ce8,280cec,280cf0,280cf4,280cf8,280cfc,280d00,280d04,280d08,280d0c,280d10,280d14,280d18,280d1c,280d20,280d24,280d28,280d2c,280d30,280d34,280d38,280d3c,280d40,280d44,280d48,280d4c,280d50,280d54,280d58,280d5c,280d60,280d64,280d68,280d6c,280d70,280d74,280d78,280d7c,280d80,280d84,280d88,280d8c,280d90,280d94,280d98,280d9c,280da0,280da4,280da8,280dac,280db0,280db4,280db8,280dbc,280dc0,280dc4,280dc8,280dcc,280dd0,280dd4,280dd8,280ddc,280de0,280de4,280de8,280dec,280df0,280df4,280df8,280dfc,280e00,280e04,280e08,280e0c,280e14,280e18,280e1c,280e20,280e24,280e28,280e2c,280e30,280e34,280e38,280e3c,280e40,280e44,280e48,280e4c,280e50,280e54,280e58,280e5c,280e60,280e64,280e68,280e6c,280e70,280e74,280e78,280e7c,280e80,280e84,280e88,280e8c,280e90,280e94,280e98,280e9c,280ea0,280ea4,280ea8,280eac,280eb0,280eb4,280eb8,280ebc,280ec0,280ec4,280ec8,280ecc,280ed0,280ed4,280ed8,280edc,280ee0,280ee4,280ee8,280eec,280ef0,280ef4,280ef8,280efc,280f00,280f04,280f08,280f0c,280f10,280f14,280f18,280f1c,280f20,280f24,280f28,280f2c,280f30,280f34,280f38,280f3c,280f40,280f44,280f48,280f4c,280f50,280f54,280f58,280f5c,280f60,280f64,280f68,280f6c,280f70,280f74,280f78,280f7c,280f80,280f84,280f88,280f8c,280f90,280f94,280f98	{color3}キク{color0}{n}「一点だけ{n}　特に注意しておきたい事がある。{page}　目の前に、白線で仕切った道が{n}　できているだろう？{page}　この線の内側が道路だと思って{n}　はみ出さないように{n}　行動してもらいたい。{n}{end}	
+m20_0002	MESS.MPD	28105e	mess	742	280008	「線の……内側ですか？{n}{end}	
+m20_0003	MESS.MPD	281078	mess	742	28000c	{color3}キク{color0}{n}「……そうだな、ガードレール{n}　みたいなものと思ってくれ。{n}　それがGEOのルールだ。{end}	
+m20_0004	MESS.MPD	2810da	mess	742	280010	{color3}リュウ{color0}{n}「そうでもしないと演習に{n}　ならないからな。{n}{end}	
+m20_0006	MESS.MPD	281116	mess	742	280018	{color3}キク{color0}{n}「目標は北西にあるビルだ。{n}　あそこに救助を待っている者が{n}　{color3}3人{color0}いる。{page}　{color3}3人{color0}はビルの高い場所にいるため{n}　{color3}一号機でしか救助できない{color0}。{n}　気を付けてくれ。{n}{end}	
+m20_0008	MESS.MPD	2811cc	mess	742	280020	{color3}リュウ{color0}{n}「演習用に作ったヤツだ。{n}　なかなか良くできてるだろ？{n}{end}	
+m20_0010	MESS.MPD	281212	mess	742	280028	{color3}リュウ{color0}{n}「それは一号機が起動実験中に{n}　コケた跡だよ。{page}　ロボ一号機の初演習だってのに{n}　ヤベさん、見かけないだろ？{n}　その時にケガをしてな。{n}{end}	
+m20_0011	MESS.MPD	2812a8	mess	742	28002c	{color3}ハルカ{color0}{n}「えっ⁉{n}　ヤベさんケガをしたんですか？{n}{end}	
+m20_0012	MESS.MPD	2812e0	mess	742	280030	{color3}ミキ{color0}{n}「えっ⁉{n}　ヤベさんが乗っていたんですか？{n}{end}	
+m20_0013	MESS.MPD	281318	mess	742	280034	{color3}ジーナ{color0}{n}「そんな話、初めて聞きました。{n}　ヤベさん大丈夫なんでしょうカ？{n}{end}	
+m20_0014	MESS.MPD	281368	mess	742	280038	{color3}アオイ{color0}{n}「ケガって、大丈夫なんですか？{n}{end}	
+m20_0015	MESS.MPD	281396	mess	742	28003c	{color3}リュウ{color0}{n}「ケガの方は心配ない。{n}　ちょっとした打ち身だ。{n}　血、流しながら言ってたぜ。{page}『ディダクティの安全性を自ら{n}　証明した！』{page}　……ってな。{page}　おかげでシバなんか{n}　ぶっ壊れた一号機{n}　一人で修理するハメに{n}　なっちまって、大変だったんだ。{end}	
+m20_0016	MESS.MPD	281494	mess	742	280040	{color3}タカ{color0}{n}「ヤベさん{n}　今度、新しいパイロットスーツを{n}　作るって言ってましたよ。{page}　対衝撃用ジェルを封入した{n}　新型スーツを作るって。{n}{end}	
+m20_0017	MESS.MPD	281520	mess	742	280044	{color3}ハルカ{color0}{n}「私たちの知らない所で{n}　いろいろ、やっているのですね？{n}{end}	
+m20_0018	MESS.MPD	281568	mess	742	280048	{color3}ミキ{color0}{n}「いろいろと大変なんだね？{n}　整備班って。{n}{end}	
+m20_0019	MESS.MPD	2815a0	mess	742	28004c	{color3}ジーナ{color0}{n}「大変そうですネ。{n}　ワタシたちの見えない所で……{n}{end}	
+m20_0020	MESS.MPD	2815e2	mess	742	280050	{color3}アオイ{color0}{n}「そういう方たちがバックアップ{n}　してくれるから、安心して{n}　任務に集中できるんですね。{end}	
+m20_0021	MESS.MPD	281648	mess	742	280054	{color3}キク{color0}{n}「わかった……{n}　おしゃべりはその辺にして{n}　今は演習に集中しよう。{end}	
+m20_0022	MESS.MPD	281698	mess	742	280058	{color3}キク{color0}{n}「この演習場は、単なる箱庭だが{n}　あくまで災害現場を意識して{n}　取りかかるようにしてくれ。{page}　なお、オペレーターのチカから{n}　{color3}緊急通信が入った時は{n}　要請に応えなくてはならない。{color0}{n}　臨機応変に対処してくれ。{end}	
+m20_0023	MESS.MPD	281776	mess	742	28005c	{color3}キク{color0}{n}「さあ、演習を始めるぞ！{n}　目標は、北西のビルで救助を{n}　待っている{color3}3人{color0}だ！{page}　ビルで救助を待つ{color3}3人{color0}は{n}　高所にいるため、{color3}一号機でないと{n}　救助できない{color0}ぞ！！{page}　{color3}第1部隊は左のルート{n}　第2部隊は右のルート{color0}を使って{n}　目標に向かうように！{page}　以上！{n}　演習開始！！{n}{end}	
+m20_0024	MESS.MPD	28189c	mess	742	280060	{color3}キク{color0}{n}「何をしている？{n}　到着が遅れているぞ！{page}　せまい道を通るときは{n}　移動速度の速い車両から{n}　先に行かせるんだ。{page}　特に一号機は移動が遅い。{n}　注意しろ！！{n}{end}	
+m20_0025	MESS.MPD	281946	mess	742	280064	{color3}キク{color0}{n}「こらこら！{n}　ルートを間違えているぞ！！{n}　何を聞いていたんだ⁉{page}　{color3}第1部隊は左のルート。{n}　第2部隊は右のルート{color0}だ！{n}　やり直し！！{n}{end}	
+m20_0550	MESS.MPD	2819e0	mess	742	280898	{color3}キク{color0}{n}「しまった！{n}　進むルート間違えてしまった！{page}　こっちではなく{n}　{color3}もう一方のルート{color0}を進まな{n}　くてはな……{n}{end}	
+m20_0026	MESS.MPD	281a5c	mess	742	280068	{color3}キク{color0}{n}「{color3}ルートを間違えていると{color0}{n}　言っただろう⁉{page}　減点だ！！{n}{end}	
+m20_0551	MESS.MPD	281aa6	mess	742	28089c	{color3}キク{color0}{n}「こっちの道じゃない！{n}　{color3}もう一方のルート{color0}に戻らなくては……{n}{end}	
+m20_0552	MESS.MPD	281af4	mess	742	2808a0	{color3}ハルカ{color0}{n}「菊内班長。{n}　いったい、どうしたんですか？{n}{end}	
+m20_0553	MESS.MPD	281b30	mess	742	2808a4	{color3}ミキ{color0}{n}「菊内班長は、私達の緊張をほぐ{n}　そうとしてるのね。{n}{end}	
+m20_0554	MESS.MPD	281b72	mess	742	2808a8	{color3}ジーナ{color0}{n}「菊内班長。{n}　どうかされたんですカ？{n}{end}	
+m20_0555	MESS.MPD	281ba8	mess	742	2808ac	{color3}アオイ{color0}{n}「菊内班長でも、緊張する事が{n}　あるんですね。{n}{end}	
+m20_0556	MESS.MPD	281be6	mess	742	2808b0	{color3}リュウ{color0}{n}「おいおい、どうしたんだキク。{n}　らしくもない。{n}{end}	
+m20_0557	MESS.MPD	281c26	mess	742	2808b4	{color3}タカ{color0}{n}「菊内班長。{n}　どうかされたんですか？{n}{end}	
+m20_0027	MESS.MPD	281c5a	mess	742	28006c	{color3}キク{color0}{n}「この分かれ道では{n}　{color3}左へ向かう{color0}。{n}{end}	
+m20_0028	MESS.MPD	281c8e	mess	742	280070	{color3}リュウ{color0}{n}「分かれ道だが、ここは？{n}{end}	
+m20_0029	MESS.MPD	281cb6	mess	742	280074	{color3}キク{color0}{n}「そこは{color3}左の道{color0}へ行ってくれ。{n}{end}	
+m20_0100	MESS.MPD	281ce4	mess	742	280190	{color3}タカ{color0}{n}「菊内班長、分かれ道です。{n}　どちらへ向かえばいいんですか？{n}{end}	
+m20_0101	MESS.MPD	281d2e	mess	742	280194	{color3}キク{color0}{n}「{color3}左に向かって{color0}くれ。{n}{end}	
+m20_0030	MESS.MPD	281d54	mess	742	280078	{color3}アオイ{color0}{n}「菊内班長。{n}　分枝点です。指示を下さい。{n}{end}	
+m20_0031	MESS.MPD	281d8e	mess	742	28007c	{color3}キク{color0}{n}「そこは{color3}左だ{color0}。{n}{end}	
+m20_0032	MESS.MPD	281dae	mess	742	280080	{color3}ハルカ{color0}{n}「キク班長、分かれ道に{n}　なってるんですけど。{n}{end}	
+m20_0033	MESS.MPD	281dec	mess	742	280084	{color3}キク{color0}{n}「そこは{color3}左の道{color0}へ行ってくれ。{n}{end}	
+m20_0034	MESS.MPD	281e1a	mess	742	280088	{color3}ミキ{color0}{n}「分かれ道なんですけど{n}　どっちへ行ったら{n}　いいんですか？{end}	
+m20_0035	MESS.MPD	281e62	mess	742	28008c	{color3}キク{color0}{n}「{color3}左の道{color0}へ進んでくれ。{n}{end}	
+m20_0036	MESS.MPD	281e8a	mess	742	280090	{color3}ジーナ{color0}{n}「分かれ道になってマス。{n}　どちらへ行くのですカ？{n}{end}	
+m20_0037	MESS.MPD	281ecc	mess	742	280094	{color3}キク{color0}{n}「そこは{color3}左の道{color0}へ行ってくれ。{n}{end}	
+m20_0038	MESS.MPD	281efa	mess	742	280098	{color3}キク{color0}{n}「この分かれ道では{n}　{color3}右へ向かう{color0}。{n}{end}	
+m20_0039	MESS.MPD	281f2e	mess	742	28009c	{color3}リュウ{color0}{n}「分かれ道だが{n}　ここは？{n}{end}	
+m20_0040	MESS.MPD	281f58	mess	742	2800a0	{color3}キク{color0}{n}「{color3}右だ{color0}。{n}{end}	
+m20_0102	MESS.MPD	281f72	mess	742	280198	{color3}タカ{color0}{n}「分かれ道ですが{n}　ここは？{n}{end}	
+m20_0103	MESS.MPD	281f9c	mess	742	28019c	{color3}キク{color0}{n}「{color3}右に{color0}向かってくれ。{n}{end}	
+m20_0041	MESS.MPD	281fc2	mess	742	2800a4	{color3}アオイ{color0}{n}「分枝点です。{n}　ここはどっちへ？{n}{end}	
+m20_0042	MESS.MPD	281ff4	mess	742	2800a8	{color3}キク{color0}{n}「{color3}右のルート{color0}を使ってくれ。{n}{end}	
+m20_0043	MESS.MPD	282020	mess	742	2800ac	{color3}ハルカ{color0}{n}「キク班長、分かれ道に{n}　なってるんですけど。{n}{end}	
+m20_0044	MESS.MPD	28205e	mess	742	2800b0	{color3}キク{color0}{n}「そこは{color3}右のルート{color0}へ行ってくれ。{n}{end}	
+m20_0045	MESS.MPD	282090	mess	742	2800b4	{color3}ミキ{color0}{n}「分かれ道なんですけど{n}　ここはどっちへ行けば？{n}{end}	
+m20_0046	MESS.MPD	2820ce	mess	742	2800b8	{color3}キク{color0}{n}「{color3}右のルート{color0}を進んでくれ。{n}{end}	
+m20_0047	MESS.MPD	2820fa	mess	742	2800bc	{color3}ジーナ{color0}{n}「分かれ道になってマス。{n}　どちらへ行けばいいのですカ？{n}{end}	
+m20_0048	MESS.MPD	282142	mess	742	2800c0	{color3}キク{color0}{n}「{color3}右のルート{color0}へ行ってくれ。{n}{end}	
+m20_0049	MESS.MPD	28216e	mess	742	2800c4	{color3}キク{color0}{n}「ここで障害物となっている車は{n}　うまく避けて通ってくれ。{page}　一号機であれば、{color3}踏みつぶして{n}　移動する{color0}事もできるが{n}　{color3}損害賠償を要求{color0}されるので{n}　壊さないように。{page}　もちろん{n}　この演習でも壊してはダメだ。{n}　{color3}牽引{color0}して移動させてくれ。{n}　俺やリュウの車も混じってる。{end}	
+m20_0050	MESS.MPD	282290	mess	742	2800c8	{color3}リュウ{color0}{n}「おい！　マジか⁉{n}　いつの間にやったんだ！！{n}{end}	
+m20_0051	MESS.MPD	2822ce	mess	742	2800cc	{color3}キク{color0}{n}「この前、話したとき。{n}　{color3}『演習には協力する』{color0}{n}　と言っただろう？{end}	
+m20_0052	MESS.MPD	282320	mess	742	2800d0	{color3}リュウ{color0}{n}「と、とにかく！{n}　その赤い車だけは{n}　壊さないでくれよ。{end}	
+m20_0053	MESS.MPD	282368	mess	742	2800d4	{color3}リュウ{color0}{n}「その青いヤツは{n}　潰れてもいいからさ。{n}{end}	
+m20_0054	MESS.MPD	2823a0	mess	742	2800d8	{color3}キク{color0}{n}「そいつは俺のだろうが💧{n}{end}	
+m20_0055	MESS.MPD	2823c6	mess	742	2800dc	{color3}キク{color0}{n}「ここに放置されている{n}　ショベルカーやブルドーザーは{n}　避けて通るようにしてくれ。{page}　災害現場で多く見られるが{n}　壊すと高くつくぞ。{n}　ここは{color3}牽引{color0}して移動させるんだ。{n}{end}	
+m20_0056	MESS.MPD	282480	mess	742	2800e0	{color3}キク{color0}{n}「よし、{color3}目標のビルに到着{color0}した。{n}　救助するぞ。{n}{end}	
+m20_0057	MESS.MPD	2824c0	mess	742	2800e4	{color3}リュウ{color0}{n}「{color3}目標のビルに到達{color0}したぞ。{n}　これより救助に移る。{n}{end}	
+m20_0058	MESS.MPD	282506	mess	742	2800e8	{color3}タカ{color0}{n}「{color3}目標のビルに到着{color0}しました。{n}　中にいる人を救助すれば{n}　いいのですな。{end}	
+m20_0059	MESS.MPD	28255e	mess	742	2800ec	{color3}ハルカ{color0}{n}「{color3}目標のビルに到着{color0}しました！{n}　中の人を救助すればいいん{n}　ですね？{end}	
+m20_0060	MESS.MPD	2825b4	mess	742	2800f0	{color3}ミキ{color0}{n}「やったぁ！！{n}　{color3}目標のビルに到着{color0}しました！！{page}　中にいる人を救助します。{n}{end}	
+m20_0061	MESS.MPD	282610	mess	742	2800f4	{color3}ジーナ{color0}{n}「{color3}目標のビルに到着{color0}しました。{n}　中にいる人を助けるんですネ？{n}{end}	
+m20_0062	MESS.MPD	282660	mess	742	2800f8	{color3}アオイ{color0}{n}「{color3}目標のビルに到着{color0}しました。{n}　救助活動に移ります。{n}{end}	
+m20_0063	MESS.MPD	2826a8	mess	742	2800fc	{color3}キク{color0}{n}「救助を待っていたのは意外な{n}　3人なんだ。{n}{end}	
+m20_0064	MESS.MPD	2826e2	mess	742	280100	{color3}リュウ{color0}{n}「なんだこりゃ？{n}{end}	
+m20_0065	MESS.MPD	282702	mess	742	280104	{color3}タカ{color0}{n}「何ですか？　これは？{n}{end}	
+m20_0066	MESS.MPD	282726	mess	742	280108	{color3}ハルカ{color0}{n}「えっ⁉{n}　これって、……{page}　{color3}クマのぬいぐるみ{color0}？{n}　……3つ、ありますよ。{n}{end}	
+m20_0067	MESS.MPD	282784	mess	742	28010c	{color3}ミキ{color0}{n}「か、かわいい～！！{n}　{color3}クマのぬいぐるみ{color0}じゃない！{n}　3つもあるよ！！{end}	
+m20_0068	MESS.MPD	2827da	mess	742	280110	{color3}ジーナ{color0}{n}「あっ⁉{n}　これは……{page}　{color3}クマのぬいぐるみ{color0}ですネ⁉{n}　3つもありますヨ！{n}{end}	
+m20_0069	MESS.MPD	282836	mess	742	280114	{color3}アオイ{color0}{n}「！！{page}　これは、{color3}クマのぬいぐるみ{color0}⁉{n}　なんで？　3つ……ある。{n}{end}	
+m20_0070	MESS.MPD	28288a	mess	742	280118	{color3}キク{color0}{n}「それが救助を待っていた3人{n}　{color3}クマのぬいぐるみ{color0}だ。{page}　初の演習で良く頑張ってくれた。{n}　アイドル班の3人に、それぞれ{n}　プレゼントだ。{n}{end}	
+m20_0071	MESS.MPD	282924	mess	742	28011c	{color3}キク{color0}{n}「それが救助を待っていた3人{n}　{color3}クマのぬいぐるみ{color0}だ。{page}　初の演習で大変だったな。{n}　それはアイドル班の3人{n}　それぞれにプレゼントだ。{n}{end}	
+m20_0330	MESS.MPD	2829bc	mess	742	280528	{color3}キク{color0}{n}「それが救助を待っていた3人{n}　{color3}クマのぬいぐるみ{color0}だ。{page}　……と、アイドル班がいれば{n}　プレゼントの予定だったんだが{n}　しかたないな……{n}　社長に返しておこう。{end}	
+m20_0072	MESS.MPD	282a6a	mess	742	280120	{color3}ハルカ{color0}{n}「本当ですか⁉{n}　ありがとうございます！{n}{end}	
+m20_0073	MESS.MPD	282aa2	mess	742	280124	{color3}ミキ{color0}{n}「えっ⁉{n}　ホントに⁉　ありがとう！！{n}{end}	
+m20_0074	MESS.MPD	282ad6	mess	742	280128	{color3}ジーナ{color0}{n}「そうなんですカ？{n}　ありがとうございマス。{n}{end}	
+m20_0075	MESS.MPD	282b12	mess	742	28012c	{color3}リュウ{color0}{n}「そんなものを用意してたのか？{n}　意外だな？{n}{end}	
+m20_0076	MESS.MPD	282b4e	mess	742	280130	{color3}タカ{color0}{n}「菊内班長も、なかなかやりますな。{n}{end}	
+m20_0077	MESS.MPD	282b7e	mess	742	280134	{color3}キク{color0}{n}「勘違いしないでくれ。{n}　これは、社長が言い出したんだ。{n}　俺が用意したんじゃない！{end}	
+m20_0078	MESS.MPD	282bde	mess	742	280138	{color3}リュウ{color0}{n}「どうだか……{n}{end}	
+m20_0079	MESS.MPD	282bfc	mess	742	28013c	{color3}タカ{color0}{n}「本当ですか？{n}　怪しいもんですなぁ。{n}{end}	
+m20_0080	MESS.MPD	282c30	mess	742	280140	{color3}キク{color0}{n}「お前なぁ……{n}{end}	
+m20_0081	MESS.MPD	282c4c	mess	742	280144	{color3}キク{color0}{n}「ともあれ{n}　これで演習は終了だ。{n}{end}	
+m20_0082	MESS.MPD	282c7c	mess	742	280148	{color3}キク{color0}{n}「現場の状況を見て{n}　臨機応変に対応する事が{n}　今回の演習の意図だった。{page}　みんな　よくやってくれたな。{n}　以上だ！！{n}{end}	
+m20_0083	MESS.MPD	282d00	mess	742	28014c	{color3}アオイ{color0}{n}「あの……菊内班長。{n}{end}	
+m20_0084	MESS.MPD	282d24	mess	742	280150	{color3}キク{color0}{n}「ん⁉{n}　なんだ？{n}{end}	
+m20_0085	MESS.MPD	282d44	mess	742	280154	{color3}アオイ{color0}{n}「その……私には無いんですか？{n}　クマのぬいぐるみ……{n}{end}	
+m20_0086	MESS.MPD	282d8a	mess	742	280158	{color3}キク{color0}{n}「……欲しかったのか？{n}{end}	
+m20_0087	MESS.MPD	282dae	mess	742	28015c	{color3}アオイ{color0}{n}「………………(コクン){n}{end}	
+m20_0088	MESS.MPD	282dd6	mess	742	280160	{color3}キク{color0}{n}「………………………💧{n}{end}	
+m20_0090	MESS.MPD	282dfa	mess	742	280168	救助しました{n}{end}	
+m20_0200	MESS.MPD	282e0a	mess	742	280320	{color3}チカ{color0}{n}「緊急連絡ですぅ！！{page}　{color3}3番地点で{n}　救助を求めている人{color0}がいます！{page}　ただちに現場に{n}　向かってください！！{n}{end}	
+m20_0201	MESS.MPD	282e88	mess	742	280324	{color3}キク{color0}{n}「よし！{n}　近くの者は、{color3}すぐに救助に{n}　向かって{color0}くれ。{end}	
+m20_0202	MESS.MPD	282ece	mess	742	280328	{color3}キク{color0}{n}「残念だが、一号機は　しゃがむ{n}　事ができない。{page}　よって、倒れている人を救助する{n}　事ができないんだ。{n}　一号機は車以上の対象物にしか{n}　対応できない。{page}　また、器用でもないから{n}　細かな作業も　あきらめた方が{n}　いいだろう。{n}{end}	
+m20_0203	MESS.MPD	282fc0	mess	742	28032c	{color3}キク{color0}{n}「……と言うワケで{n}　せまい道だから{n}　さっさと退く事にする。{end}	
+m20_0204	MESS.MPD	28300a	mess	742	280330	{color3}リュウ{color0}{n}「まぁ、そうだろうな。{n}　あとは任せて、先に行くぜ。{n}{end}	
+m20_0205	MESS.MPD	28304e	mess	742	280334	{color3}タカ{color0}{n}「そうでしょうなぁ。{n}　ここは、他に任せて先に進みます。{n}{end}	
+m20_0206	MESS.MPD	283094	mess	742	280338	{color3}アオイ{color0}{n}「言われてみれば　そうですね。{n}　ここは、他の方に任せましょう。{n}{end}	
+m20_0207	MESS.MPD	2830e4	mess	742	28033c	{color3}ハルカ{color0}{n}「え⁉{page}　まぁ……考えてみれば{n}　当然の事かも知れませんね。{n}{end}	
+m20_0208	MESS.MPD	283130	mess	742	280340	{color3}ミキ{color0}{n}「え～っ！{page}　……………{page}　……でも、わからないでも{n}　ないかな。{n}　ヤベさんも苦労してた訳だし。{n}{end}	
+m20_0209	MESS.MPD	2831a0	mess	742	280344	{color3}ジーナ{color0}{n}「そうなんですカ？{page}　でも、言われてみれば{n}　そうなのかも……{n}{end}	
+m20_0210	MESS.MPD	2831ee	mess	742	280348	{color3}キク{color0}{n}「よし！{n}　救助したぞ！{n}{end}	
+m20_0211	MESS.MPD	283214	mess	742	28034c	{color3}リュウ{color0}{n}「よっし！助けたぞ！{n}{end}	
+m20_0212	MESS.MPD	283238	mess	742	280350	{color3}タカ{color0}{n}「救助しました。{n}{end}	
+m20_0213	MESS.MPD	283256	mess	742	280354	{color3}アオイ{color0}{n}「目標地点に到達。{n}　救出します。{n}{end}	
+m20_0214	MESS.MPD	283288	mess	742	280358	{color3}ハルカ{color0}{n}「えっ……と。{n}　怪我人を救助します。{n}{end}	
+m20_0215	MESS.MPD	2832be	mess	742	28035c	{color3}ミキ{color0}{n}「怪我人を救助します。{n}　まかせて！{n}{end}	
+m20_0216	MESS.MPD	2832f0	mess	742	280360	{color3}ジーナ{color0}{n}「では、怪我人を救助しますネ？{n}{end}	
+m20_0217	MESS.MPD	28331e	mess	742	280364	{color3}チカ{color0}{n}「大変ですぅ！！{page}　{color3}1番地点にて、事故でケガをした{n}　人が1名います。{color0}{page}　ただちに救助に向かってください。{n}{end}	
+m20_0218	MESS.MPD	28339a	mess	742	280368	{color3}キク{color0}{n}「{color3}1番地点{color0}だ。{n}　急げ！！{n}{end}	
+m20_0219	MESS.MPD	2833c6	mess	742	28036c	{color3}チカ{color0}{n}「{color3}2番地点にて、倒れている人が{n}　1名見つかりました。{color0}{page}　救助に向かってください。{n}{end}	
+m20_0220	MESS.MPD	28342a	mess	742	280370	{color3}キク{color0}{n}「近くの者は{color3}2番地点{color0}に{n}　向かってくれ。{n}{end}	
+m20_0221	MESS.MPD	283464	mess	742	280374	{color3}キク{color0}{n}「まだ{color3}救助を待っている者がいる。{color0}{n}　近くの者は現場に急行し{n}　救助を行うように。{end}	
+m20_0226	MESS.MPD	2834c4	mess	742	280388	{color3}キク{color0}{n}「救助が遅れているぞ。{n}　一刻を争うんだ！{n}　ただちに現場に向かってくれ！{end}	
+m20_0227	MESS.MPD	28351a	mess	742	28038c	{color3}キク{color0}{n}「目的を達成すれば{n}　それでおしまいか？{page}　まだ、{color3}救助を求めている者が{n}　いるだろう？{color0}{n}　ただちに救助に向かってくれ。{n}{end}	
+m20_0228	MESS.MPD	2835a2	mess	742	280390	　以上だ！　急げ！！{n}{end}	
+m20_0558	MESS.MPD	2835ba	mess	742	2808b8	{color3}キク{color0}{n}「救助を求めている者がいる。{n}　そちらに向かわなくては！{n}{end}	
+m20_0229	MESS.MPD	283600	mess	742	280394	{color3}キク{color0}{n}「災害現場では、道がせまくて{n}　思うように動けない事がよくある。{page}　まずは、{color3}全体の地理を{n}　よく理解した上で行動{color0}して欲しい。{page}　道を進んでみてから{n}　ダメだった………では{n}　時間の無駄になるからな。{n}{end}	
+m20_0230	MESS.MPD	2836d8	mess	742	280398	{color3}キク{color0}{n}「倒れている人を救助する時{n}　一号機は使えないぞ。{page}　一号機は、周囲の目は引くものの{n}　ショベルカーや、はしご車の{n}　代わりにしかならない。{page}　使える場所は限定されるので{n}　まわりの者がカバーしてくれ。{n}{end}	
+m20_0231	MESS.MPD	2837b0	mess	742	28039c	{color3}キク{color0}{n}「基本的にGEOに依頼のあった{n}　仕事だけを行えばいいのだが{n}　実際、そうは行かない。{page}　もし、他の場所で救助を求められ{n}　たら応じなくてはならないんだ。{page}　これには、可能な範囲で{n}　できるだけ対応して欲しい。{page}　GEOの{n}　アイデンティティーとも言うべき{n}　所だからな。{n}{end}	
+m20_0232	MESS.MPD	2838ce	mess	742	2803a0	{color3}キク{color0}{n}「{color3}人命救助が最優先{color0}だ。{n}　そちらに向かってくれ。{n}{end}	
+m20_0233	MESS.MPD	283910	mess	742	2803a4	{color3}キク{color0}{n}「{color3}人命救助を優先{color0}させなくてはな…{n}　これより救助地点に向かう。{n}{end}	
+m20_0300	MESS.MPD	283960	mess	742	2804b0	{color3}ハルカ{color0}{n}「線の……内側ですか？{n}{end}	
+m20_0301	MESS.MPD	283986	mess	742	2804b4	{color3}ミキ{color0}{n}「線の……内側？{n}{end}	
+m20_0302	MESS.MPD	2839a4	mess	742	2804b8	{color3}ジーナ{color0}{n}「線の……内側ですか？{n}{end}	
+m20_0331	MESS.MPD	2839ca	mess	742	28052c	{color3}アオイ{color0}{n}「線？……この道の事ですか？{n}{end}	
+m20_0303	MESS.MPD	2839f6	mess	742	2804bc	{color3}ハルカ{color0}{n}「はい。{n}{end}	
+m20_0304	MESS.MPD	283a0e	mess	742	2804c0	{color3}ミキ{color0}{n}「はい。{n}{end}	
+m20_0305	MESS.MPD	283a24	mess	742	2804c4	{color3}ジーナ{color0}{n}「はい。{n}{end}	
+m20_0332	MESS.MPD	283a3c	mess	742	280530	{color3}アオイ{color0}{n}「了解！{n}{end}	
+m20_0306	MESS.MPD	283a54	mess	742	2804c8	{color3}ハルカ{color0}{n}「ビル？{n}　……ハリボテですよね？{n}{end}	
+m20_0307	MESS.MPD	283a86	mess	742	2804cc	{color3}ミキ{color0}{n}「ビル？{n}　……ハリボテじゃない？{n}{end}	
+m20_0308	MESS.MPD	283ab6	mess	742	2804d0	{color3}ジーナ{color0}{n}「ビル？{n}　……ハリボテですネ？{n}{end}	
+m20_0333	MESS.MPD	283ae6	mess	742	280534	{color3}アオイ{color0}{n}「なるほど……{n}　ところで、このダミービルは？{n}{end}	
+m20_0309	MESS.MPD	283b24	mess	742	2804d4	{color3}ハルカ{color0}{n}「あっ⁉{n}　あそこの建物、壊れてますよ？{n}{end}	
+m20_0310	MESS.MPD	283b5c	mess	742	2804d8	{color3}ミキ{color0}{n}「あっ⁉{n}　あそこの建物、壊れてるよ？{n}{end}	
+m20_0311	MESS.MPD	283b90	mess	742	2804dc	{color3}ジーナ{color0}{n}「あっ⁉{n}　あそこの建物、壊れてますヨ？{n}{end}	
+m20_0334	MESS.MPD	283bc8	mess	742	280538	{color3}アオイ{color0}{n}「あの建物は、いったい……{n}　破損しているようですが？{n}{end}	
+m20_0312	MESS.MPD	283c0e	mess	742	2804e0	{color3}キク{color0}{n}「救助が済んだら{n}　目標のビルに急ぐんだ！{n}　遅れているぞ！{end}	
+m20_0400	MESS.MPD	283c56	mess	742	280640	『北西のビルへ{n}　一号機を向かわせろ！！』{n}{keep}	
+m20_0401	MESS.MPD	283c84	mess	742	280644	『1番地点の人を救助せよ！』{n}{keep}	
+m20_0402	MESS.MPD	283ca4	mess	742	280648	『2番地点の人を救助せよ！』{n}{keep}	
+m20_0403	MESS.MPD	283cc4	mess	742	28064c	『3番地点の人を救助せよ！』{n}{keep}	
+m20_0404	MESS.MPD	283ce4	mess	742	280650	『1番地点と2番地点の{n}　人を救助せよ！』{n}{keep}	
+m20_0405	MESS.MPD	283d12	mess	742	280654	『2番地点と3番地点の{n}　人を救助せよ！』{n}{keep}	
+m20_0406	MESS.MPD	283d40	mess	742	280658	『1番地点と3番地点の{n}　人を救助せよ！』{n}{keep}	
+m20_0407	MESS.MPD	283d6e	mess	742	28065c	『1番2番3番地点の{n}　人を救助せよ！』{n}{keep}	
+m20_0408	MESS.MPD	283d9a	mess	742	280660	　{n}{end}	
+m20_0999	MESS.MPD	283da0	mess	742	280f9c	エラーです。{n}{end}	
+m20_0600	MESS.MPD	283db0	mess	742	280960	「こらぁ！{n}　何をゴチャゴチャぬかしとんや！{n}{end}	
+m20_0601	MESS.MPD	283de0	mess	742	280964	{color3}ハルカ{color0}{n}「あっ、ヤベさん⁉{n}　だ、大丈夫なんですか？{n}{end}	
+m20_0602	MESS.MPD	283e1c	mess	742	280968	{color3}ミキ{color0}{n}「ヤベさん⁉{n}　だいじょうぶなの？{n}{end}	
+m20_0603	MESS.MPD	283e4c	mess	742	28096c	{color3}ジーナ{color0}{n}「ヤベさん、大丈夫なんですカ？{n}{end}	
+m20_0604	MESS.MPD	283e7a	mess	742	280970	{color3}アオイ{color0}{n}「ヤベさん？{n}　ケガの方は大丈夫なんですか？{n}{end}	
+m20_0605	MESS.MPD	283eb6	mess	742	280974	{color3}キク{color0}{n}「ヤベさん⁉{n}　ケガは大丈夫なのか？{n}{end}	
+m20_0606	MESS.MPD	283ee8	mess	742	280978	{color3}リュウ{color0}{n}「ヤベさん⁉{n}　ケガは大丈夫なのか？{n}{end}	
+m20_0607	MESS.MPD	283f1c	mess	742	28097c	{color3}タカ{color0}{n}「ヤベさん⁉{n}　無事だったんですか！{n}{end}	
+m20_0608	MESS.MPD	283f4e	mess	742	280980	{color3}ヤベ{color0}{n}「こんなん、ケガのうちに{n}　入らへんわ！{page}　一号機の晴れ舞台に{n}　ワシが出えへんわけ無い{n}　やろが！{n}{end}	
+m20_0609	MESS.MPD	283fc0	mess	742	280984	{color3}モトコ{color0}{n}「ヤベさん！{n}　気持ちは分かるけど{n}　演習場は危険よ！！{end}	
+m20_0900	MESS.MPD	284006	mess	742	280e10	{color3}モトコ{color0}{n}「早くテントまで避難して！{n}{end}	
+m20_0610	MESS.MPD	284030	mess	742	280988	{color3}ヤベ{color0}{n}「だいじょうぶや！{n}　こんな状態でも、{color3}メガホン{color0}の{n}　使い方くらい教えてやれるで！{page}　現場仕込みの{color3}メガホン{color0}さばき{n}　ワシが教えたるわ！！{n}{end}	
+m20_0611	MESS.MPD	2840cc	mess	742	28098c	{color3}モトコ{color0}{n}「……仕方ないわね。{n}　いいわ、演習続行！{n}{end}	
+m20_0620	MESS.MPD	284106	mess	742	2809b0	{color3}ヤベ{color0}{n}「まだまだ気合いが足りへんで！{n}　もっと声上げな聞こえんわ！！{page}　アイドルやったら{n}　腹から声、出さんかい！！{n}{end}	
+m20_0621	MESS.MPD	284182	mess	742	2809b4	{color3}ハルカ{color0}{n}「は、はい！{n}{end}	
+m20_0622	MESS.MPD	28419e	mess	742	2809b8	{color3}ミキ{color0}{n}「はい！！{n}{end}	
+m20_0623	MESS.MPD	2841b6	mess	742	2809bc	{color3}ジーナ{color0}{n}「ハイ！{n}　わかりましタ！{n}{end}	
+m20_0624	MESS.MPD	2841e0	mess	742	2809c0	{color3}アオイ{color0}{n}「え⁉{n}　私はアイドルでは無いんですが…{n}{end}	
+m20_0625	MESS.MPD	284218	mess	742	2809c4	{color3}キク{color0}{n}「俺は実働班だが……{n}{end}	
+m20_0626	MESS.MPD	28423a	mess	742	2809c8	{color3}リュウ{color0}{n}「オレは実働班なんだが……{n}{end}	
+m20_0627	MESS.MPD	284264	mess	742	2809cc	{color3}タカ{color0}{n}「俺は実働班なんですが……{n}{end}	
+m20_0628	MESS.MPD	28428c	mess	742	2809d0	{color3}ヤベ{color0}{n}「もっとや！！{n}　腹の底から声出すんや！！{n}{end}	
+m20_0642	MESS.MPD	2842c4	mess	742	280a08	『ブルドーザーからは返事が無い』{n}{end}	
+m20_0643	MESS.MPD	2842e8	mess	742	280a0c	『ショベルカーからは返事が無い』{n}{end}	
+m20_0629	MESS.MPD	28430c	mess	742	2809d4	『車からは返事が無い』{n}{end}	
+m20_0644	MESS.MPD	284326	mess	742	280a10	『ブルドーザーは見る影もない』{n}{end}	
+m20_0645	MESS.MPD	284348	mess	742	280a14	『ショベルカーは見る影もない』{n}{end}	
+m20_0646	MESS.MPD	28436a	mess	742	280a18	『リュウの車は見る影もない』{n}{end}	
+m20_0647	MESS.MPD	28438a	mess	742	280a1c	『ユーリの車は見る影もない』{n}{end}	
+m20_0648	MESS.MPD	2843aa	mess	742	280a20	『キクの車は見る影もない』{n}{end}	
+m20_0630	MESS.MPD	2843c8	mess	742	2809d8	{color3}キク{color0}{n}「演習場に置かれているものは{n}　壊さないでくれ！！{n}{end}	
+m20_0649	MESS.MPD	284408	mess	742	280a24	{color3}キク{color0}{n}「しまった！{n}　演習場に置かれてるものは{n}　攻撃してはいけないんだ。{end}	
+m20_0631	MESS.MPD	284458	mess	742	2809dc	{color3}キク{color0}{n}「断っておくが………{page}　できた残骸は、一号機以外は{n}　{color3}乗りこえる事ができない{color0}ぞ。{page}　だが、{color3}残骸はワイヤーで牽引{color0}{n}　する事ができる。{n}　うまくやってくれ。{n}{end}	
+m20_0632	MESS.MPD	284506	mess	742	2809e0	{color3}リュウ{color0}{n}「オレの車だぞ！！{n}　止めてくれ！{n}{end}	
+m20_0633	MESS.MPD	284538	mess	742	2809e4	{color3}リュウ{color0}{n}「オレの愛車が……{page}　キク！！{n}　お前のせいだ！！{n}{end}	
+m20_0634	MESS.MPD	28457a	mess	742	2809e8	{color3}キク{color0}{n}「まぁまぁ……演習だろ？💧{n}{end}	
+m20_0635	MESS.MPD	2845a2	mess	742	2809ec	{color3}キク{color0}{n}「止めてくれ！！{n}　それは俺の車だ！{n}{end}	
+m20_0636	MESS.MPD	2845d4	mess	742	2809f0	{color3}キク{color0}{n}「俺の車が……{n}{end}	
+m20_0637	MESS.MPD	2845f0	mess	742	2809f4	{color3}リュウ{color0}{n}「演習だから仕方ないよな？{n}{end}	
+m20_0638	MESS.MPD	28461a	mess	742	2809f8	{color3}ユーリ{color0}{n}「あっ！！{n}　それは私の車！！{n}{end}	
+m20_0639	MESS.MPD	284648	mess	742	2809fc	{color3}リュウ{color0}{n}(あれは桜木さんの車だったか…💧{n}{end}	
+m20_0640	MESS.MPD	284678	mess	742	280a00	『ヤベに{color3}メガホン{color0}を使え！！』{n}{keep}	
+m20_0641	MESS.MPD	28469c	mess	742	280a04	{color3}ヤベ{color0}{n}「なんでやねん！{n}　演習目的が違うやろ！！{n}{end}	
+m20_0700	MESS.MPD	2846d4	mess	742	280af0	{color3}キク{color0}{n}「そのビルでの救助は{n}　{color3}一号機でないと救助できない{color0}ぞ！{page}　一号機が到着した時のために{n}　場所をあけておいてくれ。{n}{end}	
+m20_0701	MESS.MPD	284756	mess	742	280af4	{color3}キク{color0}{n}「ここでの救助活動には{color3}一号機が{n}　必要{color0}だ。{page}　ジャマにならないように{n}　場所をあける事にしよう。{n}{end}	
+m20_0706	MESS.MPD	2847c8	mess	742	280b08	{color3}モエギ{color0}{n}「助かりましたよ。{n}　ありがとう。{n}{end}	
+m20_0707	MESS.MPD	2847fa	mess	742	280b0c	{color3}ハルカ{color0}{n}「あれ？{n}　モエギ先生なんですか？{n}{end}	
+m20_0708	MESS.MPD	28482c	mess	742	280b10	{color3}ミキ{color0}{n}「あっ⁉{n}　モエギ先生！！{n}{end}	
+m20_0709	MESS.MPD	284854	mess	742	280b14	{color3}ジーナ{color0}{n}「アレ？{n}　モエギ先生じゃないですカ？{n}{end}	
+m20_0710	MESS.MPD	28488a	mess	742	280b18	{color3}アオイ{color0}{n}「モエギ先生⁉{n}　いったい、こんな所で……{n}{end}	
+m20_0711	MESS.MPD	2848c4	mess	742	280b1c	{color3}キク{color0}{n}「モエギ先生。{n}　救助しにきましたよ。{n}{end}	
+m20_0712	MESS.MPD	2848f8	mess	742	280b20	{color3}リュウ{color0}{n}「モエギ先生。{n}　救助にきました。{n}{end}	
+m20_0713	MESS.MPD	28492a	mess	742	280b24	{color3}タカ{color0}{n}「モエギ先生！{n}　救助にまいりました！！{n}{end}	
+m20_0714	MESS.MPD	284960	mess	742	280b28	{color3}モエギ{color0}{n}「演習場はホコリっぽくて{n}　いけませんね。{page}　帰ったら、必ずうがいを{n}　するんですよ。{n}{end}	
+m20_0715	MESS.MPD	2849c6	mess	742	280b2c	{color3}モエギ{color0}{n}「こんな所で、倒れているのは{n}　大変でしたよ。{n}　私も、トシを取ったようですね。{end}	
+m20_0716	MESS.MPD	284a24	mess	742	280b30	{color3}タカ{color0}{n}「そんな事ありませんよ！{n}　今でも、じゅうぶんステキです！{n}{end}	
+m20_0717	MESS.MPD	284a6c	mess	742	280b34	{color3}モエギ{color0}{n}「ありがとう。{n}{end}	
+m20_0800	MESS.MPD	284a8a	mess	742	280c80	{color3}モエギ{color0}{n}「そうそう。{n}　今後の救難救助活動で、ケガ人を{n}　救出する事が多いと思うわ。{page}　そんな時には、私も{color3}救急車で{n}　同行する{color0}事になりますから。{page}　{color3}ケガ人を救助したら{n}　すぐに私の元に連れてくる{color0}ように。{n}　見た目は、たいした事なくても{n}　命に関わる可能性もあるんです。{page}　よろしくね。{n}{end}	
+m20_0718	MESS.MPD	284bb6	mess	742	280b38	{color3}シバ{color0}{n}「いやぁ、来てくれたんですか？{n}{end}	
+m20_0719	MESS.MPD	284be2	mess	742	280b3c	{color3}ハルカ{color0}{n}「柴田さんですか？{n}　お待たせしました。{n}{end}	
+m20_0720	MESS.MPD	284c1a	mess	742	280b40	{color3}ミキ{color0}{n}「柴田さんじゃないですか？{n}　お待たせしました。{n}{end}	
+m20_0721	MESS.MPD	284c58	mess	742	280b44	{color3}ジーナ{color0}{n}「シバさん　じゃないですカ？{n}　お待たせデス。{n}{end}	
+m20_0722	MESS.MPD	284c96	mess	742	280b48	{color3}アオイ{color0}{n}「柴田さんですか？{n}　お待たせしました。{n}{end}	
+m20_0723	MESS.MPD	284cce	mess	742	280b4c	{color3}キク{color0}{n}「シバ、こんな所で寝てると{n}　カゼを引くぞ？{n}{end}	
+m20_0724	MESS.MPD	284d08	mess	742	280b50	{color3}リュウ{color0}{n}「シバ、こんな所で寝てると{n}　カゼを引くぜ？{n}{end}	
+m20_0725	MESS.MPD	284d44	mess	742	280b54	{color3}タカ{color0}{n}「シバさん、こんな所で{n}　寝てちゃいけないです。{n}{end}	
+m20_0726	MESS.MPD	284d82	mess	742	280b58	{color3}シバ{color0}{n}「あぁ、ねむい………{n}　一号機、直すので{n}　ぜんぜん寝てないんですよ。{page}　演習が終わったら起こしに{n}　来てもらえませんか？{n}　おやすみ……{n}{end}	
+m20_0727	MESS.MPD	284e1a	mess	742	280b5c	{color3}ハシ{color0}{n}「遅かったな。{n}　待ちくたびれたぞ。{n}{end}	
+m20_0728	MESS.MPD	284e4c	mess	742	280b60	{color3}ハルカ{color0}{n}「お、お兄ちゃん！！{n}{end}	
+m20_0729	MESS.MPD	284e70	mess	742	280b64	{color3}ミキ{color0}{n}「橋口さん、じゃないですか⁉{n}{end}	
+m20_0730	MESS.MPD	284e9a	mess	742	280b68	{color3}ジーナ{color0}{n}「アラ？{n}　橋口さん、じゃないですカ？{n}{end}	
+m20_0731	MESS.MPD	284ed0	mess	742	280b6c	{color3}アオイ{color0}{n}「橋口さんですか⁉{n}{end}	
+m20_0732	MESS.MPD	284ef2	mess	742	280b70	{color3}キク{color0}{n}「ハシ、待たせたな。{n}{end}	
+m20_0733	MESS.MPD	284f14	mess	742	280b74	{color3}リュウ{color0}{n}「橋口、救助に来たぜ。{n}{end}	
+m20_0734	MESS.MPD	284f3a	mess	742	280b78	{color3}タカ{color0}{n}「橋口さん、救助に来ました！{n}{end}	
+m20_0735	MESS.MPD	284f64	mess	742	280b7c	{color3}ハシ{color0}{n}「頑張ってるみたいだな。{n}　しっかりやれよ！{n}{end}	
+m20_0736	MESS.MPD	284f9e	mess	742	280b80	{color3}ハルカ{color0}{n}「はい、お兄ちゃん。{n}{end}	
+m20_0737	MESS.MPD	284fc2	mess	742	280b84	{color3}ハシ{color0}{n}「このGEOが100億、稼げるか{n}　どうかは、お前達、アイドルに{n}　かかってるんだからな？{page}　しっかり頑張ってくれ。{n}{end}	
+m20_0738	MESS.MPD	285044	mess	742	280b88	{color3}ハシ{color0}{n}「こんな所で寝転がっている{n}　ものじゃないな、身体の{n}　あちこちが痛い。{end}	
+m20_0739	MESS.MPD	285098	mess	742	280b8c	救助した事にしておいた{n}{end}	
+m20_0702	MESS.MPD	2850b2	mess	742	280af8	{color3}キク{color0}{n}「{color3}右に進むんだ！{color0}{n}{end}	
+m20_0703	MESS.MPD	2850d4	mess	742	280afc	{color3}キク{color0}{n}「しまった！{n}　ここでは{color3}右に進む{color0}んだった！{n}{end}	
+m20_0704	MESS.MPD	285110	mess	742	280b00	{color3}キク{color0}{n}「そこは{color3}左に進む{color0}んだ！{n}{end}	
+m20_0705	MESS.MPD	285138	mess	742	280b04	{color3}キク{color0}{n}「しまった！{n}　ここでは{color3}左に進む{color0}んだった！{n}{end}	
+m20_0500	MESS.MPD	285174	mess	742	2807d0	{page}　本日、実働班とアイドル班との{n}合同演習を行うことになった。{n}　演習の内容は、{color3}北西のビルで{n}救助を待っている3人を救いだす{n}事{color0}である。{n}　ただし、ビルでの救助を行う{n}には、{color3}一号機を向かわせる{color3}必要が{n}ある。{n}　我々は、{color3}第1部隊、第2部隊の{n}二手に分かれて{color0}、目標のビルに{n}向かうものとする。{n}{end}	

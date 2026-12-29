@@ -14,6 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [containers.md](containers.md) | Disc layout, `.MPD` containers, `mpd_read`, `MOVIE.STR`, `DUMMY.STR`, `EARTH.XA`, zero compression | verified |
 | [text.md](text.md) | All 4 text engines (`mess_update`, `draw_static_str`, `draw_small_str`, credits `CEL`/`BGD`), 16-bit glyph encoding, control codes `0xFFD0..0xFFFF`, all text ranges & pointer tables | verified |
+| [extraction.md](extraction.md) | Script format, round trips, alternate fonts and the repeated prologue | byte coverage verified, glyph readings provisional |
 | [font.md](font.md) | 12×16 main font (`EARTH.MPD` 736..740), 8×8 small font (slot 975), 16×16 credits font (987..990), Phase 5 VWF/1-byte plan | verified (Phase 5 plan pending spike) |
 | [memory.md](memory.md) | PS-X EXE sections, full 2 MB RAM map, free-space candidates (`0x80100000` etc.), Phase 2 debug hook addresses | verified (free RAM candidates are guess until `watch.lua`) |
 | [graphics.md](graphics.md) | Full static graphics-text survey across all 1,692 `EARTH.MPD` TIMs, `DATA.MPD` credits, and 7 `MOVIE.STR` streams | verified |

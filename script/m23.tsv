@@ -1,0 +1,276 @@
+id	file	offset	kind	font	pointers	jp	en
+m23_0000	MESS.MPD	2e0fa4	mess	746	2e0000,2e0248,2e024c,2e0250,2e0254,2e0258,2e025c,2e0260,2e0264,2e0268,2e026c,2e0270,2e0274,2e0278,2e027c,2e02f4,2e02f8,2e02fc,2e0300,2e0304,2e0308,2e030c,2e0310,2e0314,2e0318,2e031c,2e0410,2e0414,2e0418,2e041c,2e0420,2e0424,2e0428,2e042c,2e0430,2e0434,2e0438,2e043c,2e0440,2e0444,2e0448,2e044c,2e0450,2e0454,2e0458,2e045c,2e0460,2e0464,2e0468,2e046c,2e0470,2e0474,2e0478,2e047c,2e0480,2e0484,2e0488,2e048c,2e0490,2e0494,2e0498,2e049c,2e04a0,2e04a4,2e04a8,2e04ac,2e04b4,2e04b8,2e04bc,2e04c0,2e04c4,2e04c8,2e04cc,2e04d0,2e04d4,2e04d8,2e04dc,2e04e0,2e04e4,2e04e8,2e04ec,2e04f0,2e04f4,2e04f8,2e04fc,2e0500,2e0504,2e0508,2e050c,2e0510,2e0514,2e0518,2e051c,2e0520,2e0524,2e0528,2e052c,2e0530,2e0534,2e0538,2e053c,2e0540,2e0544,2e0548,2e054c,2e0550,2e0554,2e0558,2e055c,2e0560,2e0564,2e0568,2e056c,2e0570,2e0574,2e057c,2e0580,2e0584,2e0588,2e058c,2e0590,2e0594,2e0598,2e059c,2e05a0,2e05a4,2e05a8,2e05ac,2e05b0,2e05b4,2e05b8,2e05bc,2e05c0,2e05c4,2e05c8,2e05cc,2e05d0,2e05d4,2e05d8,2e05dc,2e05e0,2e05e4,2e05e8,2e05ec,2e05f0,2e05f4,2e05f8,2e05fc,2e0600,2e0604,2e0608,2e060c,2e0610,2e0614,2e0618,2e061c,2e0620,2e0624,2e0628,2e062c,2e0630,2e0634,2e0638,2e063c,2e0648,2e064c,2e0650,2e0654,2e0658,2e065c,2e0660,2e0664,2e0668,2e066c,2e0670,2e0674,2e0678,2e067c,2e0680,2e0684,2e0688,2e068c,2e0690,2e0694,2e0698,2e069c,2e06a0,2e06a4,2e06a8,2e06ac,2e06b0,2e06b4,2e06b8,2e06bc,2e06c0,2e06c4,2e06c8,2e06cc,2e06d0,2e06d4,2e06d8,2e06dc,2e06e0,2e06e4,2e06e8,2e06ec,2e06f0,2e06f4,2e06f8,2e06fc,2e0700,2e0704,2e0710,2e0714,2e0718,2e071c,2e0720,2e0724,2e0728,2e072c,2e0730,2e0734,2e0738,2e073c,2e0740,2e0744,2e0748,2e074c,2e0750,2e0754,2e0758,2e075c,2e0760,2e0764,2e0768,2e076c,2e0770,2e0774,2e0778,2e077c,2e0780,2e0784,2e0788,2e078c,2e0790,2e0794,2e0798,2e079c,2e07a0,2e07a4,2e07a8,2e07ac,2e07b0,2e07b4,2e07b8,2e07bc,2e07c0,2e07c4,2e07c8,2e07cc,2e07d4,2e07d8,2e07dc,2e07e0,2e07e4,2e07e8,2e07ec,2e07f0,2e07f4,2e07f8,2e07fc,2e0800,2e0804,2e0808,2e080c,2e0810,2e0814,2e0818,2e081c,2e0820,2e0824,2e0828,2e082c,2e0830,2e0834,2e0838,2e083c,2e0840,2e0844,2e0848,2e084c,2e0850,2e0854,2e0858,2e085c,2e0860,2e0864,2e0868,2e086c,2e0870,2e0874,2e0878,2e087c,2e0880,2e0884,2e0888,2e088c,2e0890,2e0894,2e0898,2e089c,2e08a0,2e08a4,2e08a8,2e08ac,2e08b0,2e08b4,2e08b8,2e08bc,2e08c0,2e08c4,2e08c8,2e08cc,2e08d0,2e08d4,2e08d8,2e08dc,2e08e0,2e08e4,2e08e8,2e08ec,2e08f0,2e08f4,2e08f8,2e08fc,2e0900,2e0904,2e0908,2e090c,2e0910,2e0914,2e0918,2e091c,2e0920,2e0924,2e0928,2e092c,2e0930,2e0934,2e0938,2e093c,2e0940,2e0944,2e0948,2e094c,2e0950,2e0954,2e0958,2e095c,2e0960,2e0978,2e097c,2e0980,2e0984,2e0988,2e098c,2e0990,2e0994,2e0998,2e099c,2e09a0,2e09a4,2e09a8,2e09ac,2e09b0,2e09b4,2e09b8,2e09bc,2e09c0,2e09c4,2e09c8,2e09cc,2e09d0,2e09d4,2e09d8,2e09dc,2e09e0,2e09e4,2e09e8,2e09ec,2e09f0,2e09f4,2e09f8,2e09fc,2e0a00,2e0a04,2e0a08,2e0a0c,2e0a10,2e0a14,2e0a18,2e0a1c,2e0a20,2e0a24,2e0a28,2e0a2c,2e0a30,2e0a34,2e0a38,2e0a3c,2e0a40,2e0a44,2e0a48,2e0a4c,2e0a50,2e0a54,2e0a58,2e0a5c,2e0a60,2e0a64,2e0a68,2e0a6c,2e0a70,2e0a74,2e0a78,2e0a7c,2e0a80,2e0a84,2e0a88,2e0a8c,2e0a90,2e0a94,2e0a98,2e0a9c,2e0aa0,2e0aa4,2e0aa8,2e0aac,2e0ab0,2e0ab4,2e0ab8,2e0abc,2e0ac0,2e0ac4,2e0ac8,2e0acc,2e0ad0,2e0ad4,2e0ad8,2e0adc,2e0ae0,2e0ae4,2e0ae8,2e0aec,2e0b4c,2e0b50,2e0b54,2e0b58,2e0b5c,2e0b60,2e0b64,2e0b78,2e0b7c,2e0b80,2e0b84,2e0b88,2e0b8c,2e0b90,2e0b94,2e0b98,2e0b9c,2e0ba0,2e0ba4,2e0ba8,2e0bac,2e0bb0,2e0bb4,2e0bb8,2e0bbc,2e0bc0,2e0bc4,2e0bc8,2e0bcc,2e0bd0,2e0bd4,2e0bd8,2e0bdc,2e0be0,2e0be4,2e0be8,2e0bec,2e0bf0,2e0bf4,2e0bf8,2e0bfc,2e0c00,2e0c04,2e0c08,2e0c0c,2e0c10,2e0c14,2e0c18,2e0c1c,2e0c20,2e0c24,2e0c28,2e0c2c,2e0c30,2e0c34,2e0c38,2e0c3c,2e0c40,2e0c44,2e0c48,2e0c4c,2e0c50,2e0c54,2e0c58,2e0c5c,2e0c60,2e0c64,2e0c68,2e0c6c,2e0c70,2e0c74,2e0c78,2e0c7c,2e0c80,2e0c84,2e0c88,2e0c8c,2e0c90,2e0c94,2e0c98,2e0c9c,2e0ca0,2e0ca4,2e0ca8,2e0cac,2e0cb0,2e0cb4,2e0cb8,2e0cbc,2e0cc0,2e0cc4,2e0cc8,2e0ccc,2e0cd0,2e0cd4,2e0cd8,2e0cdc,2e0ce0,2e0ce4,2e0ce8,2e0cec,2e0cf0,2e0cf4,2e0cf8,2e0cfc,2e0d00,2e0d04,2e0d08,2e0d0c,2e0d10,2e0d14,2e0d18,2e0d1c,2e0d20,2e0d24,2e0d28,2e0d2c,2e0d30,2e0d34,2e0d38,2e0d3c,2e0d40,2e0d44,2e0d48,2e0d4c,2e0d50,2e0d54,2e0d58,2e0d5c,2e0d60,2e0d64,2e0d68,2e0d6c,2e0d70,2e0d74,2e0d78,2e0d7c,2e0d80,2e0d84,2e0d88,2e0d8c,2e0d90,2e0d94,2e0d98,2e0d9c,2e0da0,2e0da4,2e0da8,2e0dac,2e0db0,2e0db4,2e0db8,2e0dbc,2e0dc0,2e0dc4,2e0dc8,2e0dcc,2e0dd0,2e0dd4,2e0dd8,2e0ddc,2e0de0,2e0de4,2e0de8,2e0dec,2e0df0,2e0df4,2e0df8,2e0dfc,2e0e00,2e0e04,2e0e08,2e0e0c,2e0e10,2e0e14,2e0e18,2e0e1c,2e0e20,2e0e24,2e0e28,2e0e2c,2e0e30,2e0e34,2e0e38,2e0e3c,2e0e40,2e0e44,2e0e48,2e0e4c,2e0e50,2e0e54,2e0e58,2e0e5c,2e0e60,2e0e64,2e0e68,2e0e6c,2e0e70,2e0e74,2e0e78,2e0e7c,2e0e80,2e0e84,2e0e88,2e0e8c,2e0e90,2e0e94,2e0e98,2e0e9c,2e0ea0,2e0ea4,2e0ea8,2e0eac,2e0eb0,2e0eb4,2e0eb8,2e0ebc,2e0ec0,2e0ec4,2e0ec8,2e0ecc,2e0ed0,2e0ed4,2e0ed8,2e0edc,2e0ee0,2e0ee4,2e0ee8,2e0eec,2e0ef0,2e0ef4,2e0ef8,2e0efc,2e0f00,2e0f04,2e0f08,2e0f0c,2e0f10,2e0f14,2e0f18,2e0f1c,2e0f20,2e0f24,2e0f28,2e0f2c,2e0f30,2e0f34,2e0f38,2e0f3c,2e0f40,2e0f44,2e0f48,2e0f4c,2e0f50,2e0f54,2e0f58,2e0f5c,2e0f60,2e0f64,2e0f68,2e0f6c,2e0f70,2e0f74,2e0f78,2e0f7c,2e0f80,2e0f84,2e0f88,2e0f8c,2e0f90,2e0f94,2e0f98,2e0f9c	『ウェルズのトレーラーを{n}　守るんだ！』{n}{end}	
+m23_0601	MESS.MPD	2e0fd0	mess	746	2e0964	『消火装置のスイッチ{n}　を入れろ！』{n}{end}	
+m23_0602	MESS.MPD	2e0ff8	mess	746	2e0968	『吸水ポンプユニットに到達し{n}　工場の水利システムを{n}　復帰させろ！』{n}{end}	
+m23_0603	MESS.MPD	2e1042	mess	746	2e096c	『水利システム復帰！{n}　今度こそ消火装置を{n}　作動させるんだ！』{n}{end}	
+m23_0604	MESS.MPD	2e1086	mess	746	2e0970	『ロボ到着まで{n}　トレーラーを守るんだ！』{n}{end}	
+m23_0605	MESS.MPD	2e10b4	mess	746	2e0974	『ロボがトレーラーの荷物を{n}　回収するのを、サポート{n}　するんだ！』{n}{end}	
+m23_0001	MESS.MPD	2e10fc	mess	746	2e0004	{color3}キク{color0}{n}「護衛任務は単調で{n}　集中力も切れやすい。{page}　だが、事件が起きる時は{n}　常に突然だからな。{n}　その点に注意するんだ。{end}	
+m23_0002	MESS.MPD	2e117c	mess	746	2e0008	{color3}ハルカ{color0}{n}「わかりました。{n}　でも、このまま何も起こらないと{n}　良いですね。{end}	
+m23_0003	MESS.MPD	2e11cc	mess	746	2e000c	{color3}ミキ{color0}{n}「はい！{page}(……ホント、ヒマすぎるよ。{n}　何か起こっても困るけど){end}	
+m23_0004	MESS.MPD	2e121a	mess	746	2e0010	{color3}ジーナ{color0}{n}「わかりました。{n}　でもこのまま何も起こらないと{n}　良いですネ。{end}	
+m23_0005	MESS.MPD	2e1268	mess	746	2e0014	{color3}アオイ{color0}{n}「了解です。{n}　でも本当は何も起こらないのが{n}　一番でしょう。{end}	
+m23_0006	MESS.MPD	2e12b4	mess	746	2e0018	{color3}ミチル{color0}{n}「そうね……{n}　仕事の手間が増えるもの。{end}	
+m23_0007	MESS.MPD	2e12ea	mess	746	2e001c	{color3}ユカリ{color0}{n}「当然！{n}　まあ、本当は何もないのが{n}　一番だけどさ。{end}	
+m23_0008	MESS.MPD	2e132e	mess	746	2e0020	{color3}クミコ{color0}{n}「う～っ💧{n}　もう、ダレてきちゃたぁ💧{n}　何も起きないで欲しいよぉ💧{end}	
+m23_0009	MESS.MPD	2e1380	mess	746	2e0024	{color3}リュウ{color0}{n}「了解。{n}{end}	
+m23_0010	MESS.MPD	2e1398	mess	746	2e0028	{color3}タカ{color0}{n}「了解しました。{n}　もっとも、このまま何も{n}　起こらない方が助かります。{end}	
+m23_0011	MESS.MPD	2e13ec	mess	746	2e002c	{color3}クロ{color0}{n}「了解です。{n}　何も起こらない方が{n}　良いんでしょうが、心配です。{end}	
+m23_0012	MESS.MPD	2e143a	mess	746	2e0030	{color3}ダイ{color0}{n}「うっス。頑張ります！{page}　本当はバーンと目立ちたいけど{n}　何も起こらない方が良いっスよ。{end}	
+m23_0013	MESS.MPD	2e149e	mess	746	2e0034	{color3}キク{color0}{n}「とにかく、気を付けてくれ。{n}　さあ、任務に集中しよう。{end}	
+m23_0014	MESS.MPD	2e14e2	mess	746	2e0038	{color3}キク{color0}{n}「ん？　道が異常に混んでるな。{n}　チカ、何か情報は入ってるか？{end}	
+m23_0015	MESS.MPD	2e152c	mess	746	2e003c	{color3}チカ{color0}{n}「は～い。{page}　現在地から{color3}三百メートル前方で{n}　玉突き事故が発生{color0}しています。{end}	
+m23_0016	MESS.MPD	2e1586	mess	746	2e0040	{color3}キク{color0}{n}「そうか、どうするかな…{end}	
+m23_0017	MESS.MPD	2e15aa	mess	746	2e0044	{color3}チカ{color0}{n}「あ、待って。{n}　しゃちょから通信が来てます。{n}　回線を開きま～す。{end}	
+m23_0018	MESS.MPD	2e15fa	mess	746	2e0048	{color3}モトコ{color0}{n}「あ、菊内さん？{n}　状況は聞いているわ。{end}	
+m23_0019	MESS.MPD	2e1630	mess	746	2e004c	{color3}キク{color0}{n}「はい。{end}	
+m23_0020	MESS.MPD	2e1644	mess	746	2e0050	{color3}モトコ{color0}{n}「GEOとしては、事故を{n}　目の前にして無視するワケにも{n}　いかないのだけど……{page}　最終的な判断は任せるわ。{n}　でも、あくまで護衛任務が{n}　第一だと言う事は忘れないで。{end}	
+m23_0021	MESS.MPD	2e16fa	mess	746	2e0054	{color3}キク{color0}{n}「了解しました。さて…{end}	
+m23_0022	MESS.MPD	2e171c	mess	746	2e0058	一台だけ事故処理に当てる{n}全ユニットで事故処理に当たる{n}事故を無視する{n}{keep}	
+m23_0023	MESS.MPD	2e1766	mess	746	2e005c	{color3}キク{color0}{n}「事故を目の前にして{n}　放っておくわけにもいくまい。{n}　一台だけ事故処理に回そう。{end}	
+m23_0024	MESS.MPD	2e17c4	mess	746	2e0060	93式戦闘車両{n}3式高速戦闘車両{n}0式戦闘二輪{n}{keep}	
+m23_0025	MESS.MPD	2e17f6	mess	746	2e0064	{color3}キク{color0}{n}「総動員で一気に事故現場を{n}　復旧させよう。{end}	
+m23_0026	MESS.MPD	2e182e	mess	746	2e0068	{color3}ハルカ{color0}{n}「それでは、時間が{n}　かかり過ぎるのでは？{end}	
+m23_0027	MESS.MPD	2e1866	mess	746	2e006c	{color3}ミキ{color0}{n}「菊内班長、時間の方は{n}　大丈夫なんですか？{end}	
+m23_0028	MESS.MPD	2e189e	mess	746	2e0070	{color3}ジーナ{color0}{n}「了解です。{n}　だけど、護衛任務のほうは{n}　平気なんでしょうカ？{end}	
+m23_0029	MESS.MPD	2e18ec	mess	746	2e0074	{color3}アオイ{color0}{n}「了解。{n}　ですが、時間の方は{n}　大丈夫でしょうか？{end}	
+m23_0030	MESS.MPD	2e192e	mess	746	2e0078	{color3}ミチル{color0}{n}「護衛任務は？{n}{end}	
+m23_0031	MESS.MPD	2e194c	mess	746	2e007c	{color3}ユカリ{color0}{n}「わかった。{n}　でも、護衛は大丈夫なのか？{end}	
+m23_0032	MESS.MPD	2e1984	mess	746	2e0080	{color3}クミコ{color0}{n}「はーい。{page}　で、トレーラーは？{n}{end}	
+m23_0033	MESS.MPD	2e19b4	mess	746	2e0084	{color3}リュウ{color0}{n}「了解。{n}　けど、護衛の方はどうする？{end}	
+m23_0034	MESS.MPD	2e19e8	mess	746	2e0088	{color3}タカ{color0}{n}「了解です。{page}　しかし{n}　護衛の方は大丈夫なんですか？{end}	
+m23_0035	MESS.MPD	2e1a2a	mess	746	2e008c	{color3}クロ{color0}{n}「了解しました。{page}　しかし菊内班長、時間の方が…{end}	
+m23_0036	MESS.MPD	2e1a66	mess	746	2e0090	{color3}ダイ{color0}{n}「了解。{page}　だけどトレーラーの護衛は{n}　大丈夫なんですか？{end}	
+m23_0037	MESS.MPD	2e1aac	mess	746	2e0094	{color3}キク{color0}{n}「ウェルズには社長の方から{n}　連絡を入れてもらうようにする。{page}　だから安心して作業をしてくれ。{end}	
+m23_0038	MESS.MPD	2e1b16	mess	746	2e0098	{color3}モトコ{color0}{n}「ふぅ……わかりました。{n}　だけど、なるべく急いでね。{end}	
+m23_0039	MESS.MPD	2e1b5a	mess	746	2e009c	{color3}キク{color0}{n}「了解。{end}	
+m23_0040	MESS.MPD	2e1b6e	mess	746	2e00a0	{color3}キク{color0}{n}「仕方ないが、護衛任務が第一だ。{page}　遅かれ早かれ警察も来るだろう。{n}　ここは素通りさせてもらおう。{end}	
+m23_0041	MESS.MPD	2e1bdc	mess	746	2e00a4	{color3}ハルカ{color0}{n}「菊内班長…{n}　先ほどから後を付けられてる様な{n}　気がするんですけど…{end}	
+m23_0042	MESS.MPD	2e1c30	mess	746	2e00a8	{color3}ミキ{color0}{n}「菊内班長。{page}　あたしの気のせいかも{n}　知れないけど{n}　追跡されてる様な気がするよ。{end}	
+m23_0043	MESS.MPD	2e1c90	mess	746	2e00ac	{color3}ジーナ{color0}{n}「菊内班長。{n}　多分ですけど…{page}　トレーラーに付いてくる{n}　車がいます。{end}	
+m23_0044	MESS.MPD	2e1ce6	mess	746	2e00b0	{color3}アオイ{color0}{n}「菊内班長。{n}　遂行されているようです……{end}	
+m23_0045	MESS.MPD	2e1d1e	mess	746	2e00b4	{color3}ミチル{color0}{n}「遂行？{n}　……{page}　間違いないわね。{end}	
+m23_0046	MESS.MPD	2e1d50	mess	746	2e00b8	{color3}ユカリ{color0}{n}「なんだ？{n}　誰かに付けられてるみたいだぜ。{end}	
+m23_0047	MESS.MPD	2e1d8a	mess	746	2e00bc	{color3}クミコ{color0}{n}「何よ！{page}　なんか変なのが付いて来る！{end}	
+m23_0048	MESS.MPD	2e1dbe	mess	746	2e00c0	{color3}リュウ{color0}{n}「キク、妙な車がいるぜ。{n}　付けられてるみたいだ。{end}	
+m23_0049	MESS.MPD	2e1dfe	mess	746	2e00c4	{color3}タカ{color0}{n}「菊内班長。{page}　どうも追跡されてるようです。{end}	
+m23_0050	MESS.MPD	2e1e36	mess	746	2e00c8	{color3}クロ{color0}{n}「菊内班長。{page}　後方の車、気になるんですが？{end}	
+m23_0051	MESS.MPD	2e1e6e	mess	746	2e00cc	{color3}ダイ{color0}{n}「菊内班長。{page}　遂行されてるっぽいんですが？{end}	
+m23_0052	MESS.MPD	2e1ea6	mess	746	2e00d0	{color3}キク{color0}{n}「ああ。{n}　俺の方でも気になっていた。{page}　ハシ、そっちで確認できるか？{end}	
+m23_0053	MESS.MPD	2e1ef8	mess	746	2e00d4	{color3}ハシ{color0}{n}「ああ。{n}　二台、いや三台だな。{end}	
+m23_0300	MESS.MPD	2e1f24	mess	746	2e04b0	「そうか…{n}　どう思う？{end}	
+m23_0054	MESS.MPD	2e1f3e	mess	746	2e00d8	{color3}ハシ{color0}{n}「何者か知らんが、怪しいな。{page}　今なら、まだ距離がある。{n}　スピードを上げて巻いてしまえ。{end}	
+m23_0055	MESS.MPD	2e1fa4	mess	746	2e00dc	{color3}キク{color0}{n}「そうしよう。{end}	
+m23_0056	MESS.MPD	2e1fbe	mess	746	2e00e0	{color3}ハシ{color0}{n}「何者か知らんが、怪しいな。{page}　幸い高速は、事故の影響で{n}　混雑している。{n}　50メートル先で高架を降りて{n}　迂回コースをとるんだ。{end}	
+m23_0057	MESS.MPD	2e204e	mess	746	2e00e4	{color3}キク{color0}{n}「そんなので本当に巻けるのか？{end}	
+m23_0058	MESS.MPD	2e2078	mess	746	2e00e8	{color3}ハシ{color0}{n}「そのまま高速上に留まるよりは{n}　可能性がある。{n}　ひとまずトライしてみてくれ。{end}	
+m23_0059	MESS.MPD	2e20d4	mess	746	2e00ec	{color3}キク{color0}{n}「了解した。{end}	
+m23_0060	MESS.MPD	2e20ec	mess	746	2e00f0	{color3}ハシ{color0}{n}「何者か知らんが、怪しいな。{page}　だが、既に手の届く距離だ。{n}　何かあれば、どこで{n}　仕掛けてきてもおかしくない。{n}　注意してくれ。{end}	
+m23_0061	MESS.MPD	2e217a	mess	746	2e00f4	{color3}キク{color0}{n}「了解だ。{n}　何か動きがあれば報告する。{end}	
+m23_0062	MESS.MPD	2e21ae	mess	746	2e00f8	{color3}ハルカ{color0}{n}「キャア！{end}	
+m23_0063	MESS.MPD	2e21c6	mess	746	2e00fc	{color3}ミキ{color0}{n}「きゃあっ！{end}	
+m23_0064	MESS.MPD	2e21de	mess	746	2e0100	{color3}ジーナ{color0}{n}「キャッ！{end}	
+m23_0065	MESS.MPD	2e21f6	mess	746	2e0104	{color3}アオイ{color0}{n}「きゃっ！　危ないっ！！{end}	
+m23_0066	MESS.MPD	2e221c	mess	746	2e0108	{color3}ミチル{color0}{n}「キャア！{end}	
+m23_0067	MESS.MPD	2e2234	mess	746	2e010c	{color3}ユカリ{color0}{n}「うわっ！{end}	
+m23_0068	MESS.MPD	2e224c	mess	746	2e0110	{color3}クミコ{color0}{n}「きゃあっ！{end}	
+m23_0069	MESS.MPD	2e2266	mess	746	2e0114	{color3}キク{color0}{n}「うわっ！{end}	
+m23_0070	MESS.MPD	2e227c	mess	746	2e0118	{color3}リュウ{color0}{n}「なっ！{end}	
+m23_0071	MESS.MPD	2e2292	mess	746	2e011c	{color3}タカ{color0}{n}「うわっ！！{end}	
+m23_0072	MESS.MPD	2e22aa	mess	746	2e0120	{color3}クロ{color0}{n}「…っ！！{end}	
+m23_0073	MESS.MPD	2e22c0	mess	746	2e0124	{color3}ダイ{color0}{n}「だあっ！！{end}	
+m23_0074	MESS.MPD	2e22d8	mess	746	2e0128	{color3}キク{color0}{n}「くそっ！{n}　さっそく、来たか！{page}　相手の目的は{n}　十中八九トレーラーだ！{n}　周りを固めて近寄らせるな！{end}	
+m23_0075	MESS.MPD	2e234c	mess	746	2e012c	{color3}ハルカ{color0}{n}「やってます！{n}　だけどこのままじゃ…{end}	
+m23_0076	MESS.MPD	2e2380	mess	746	2e0130	{color3}ミキ{color0}{n}「やってます！　けど…{n}　きゃあっ！！{end}	
+m23_0077	MESS.MPD	2e23b2	mess	746	2e0134	{color3}ジーナ{color0}{n}「このままじゃ{n}　そんなに持ちません！{end}	
+m23_0078	MESS.MPD	2e23e6	mess	746	2e0138	{color3}アオイ{color0}{n}「何とか防いでますけど…{n}　⁉　また！！{end}	
+m23_0079	MESS.MPD	2e241c	mess	746	2e013c	{color3}ミチル{color0}{n}「そんな…{n}　時間の問題よ…{page}　ッ！{end}	
+m23_0080	MESS.MPD	2e244e	mess	746	2e0140	{color3}ユカリ{color0}{n}「あっぶねえ！{n}　こいつら何考えてるんだ⁉{end}	
+m23_0081	MESS.MPD	2e2486	mess	746	2e0144	{color3}クミコ{color0}{n}「そんな事言われたって…{n}　わたしじゃ無理よお！{end}	
+m23_0082	MESS.MPD	2e24c4	mess	746	2e0148	{color3}リュウ{color0}{n}「やってる！{n}　しかしキク{n}　こいつらしつけーぞ！{end}	
+m23_0083	MESS.MPD	2e2504	mess	746	2e014c	{color3}タカ{color0}{n}「くっそー！{n}　このままじゃ！{end}	
+m23_0084	MESS.MPD	2e252e	mess	746	2e0150	{color3}クロ{color0}{n}「菊内班長！{n}　このままじゃ！{end}	
+m23_0085	MESS.MPD	2e2558	mess	746	2e0154	{color3}ダイ{color0}{n}「こいつら、一体何考えやがる！{end}	
+m23_0086	MESS.MPD	2e2582	mess	746	2e0158	{color3}ハシ{color0}{n}「どうした！{n}　予定の経路を{n}　大幅に外れていってるぞ！{end}	
+m23_0087	MESS.MPD	2e25c6	mess	746	2e015c	{color3}キク{color0}{n}「襲撃された。{n}　どうも誘導されている様だ…{end}	
+m23_0088	MESS.MPD	2e25fe	mess	746	2e0160	{color3}ハシ{color0}{n}「わかった。{n}　チカ！{end}	
+m23_0089	MESS.MPD	2e2620	mess	746	2e0164	{color3}チカ{color0}{n}「は～い。{page}　予測される進路の先には{n}　環境問題で廃止になった{n}　工場群の跡地がありますよ。{end}	
+m23_0090	MESS.MPD	2e2688	mess	746	2e0168	{color3}ハシ{color0}{n}「聞いての通りだ。{n}　恐らく、その廃工場へ{n}　誘導するつもりだろう。{page}　ここは一旦敵の策におちろ。{n}　下手な動きは、かえって危険だ。{end}	
+m23_0091	MESS.MPD	2e2718	mess	746	2e016c	{color3}キク{color0}{n}「了解。{end}	
+m23_0177	MESS.MPD	2e272c	mess	746	2e02c4	{color3}ハルカ{color0}{n}「工場の跡かしら？{n}　なんか嫌な雰囲気…{end}	
+m23_0178	MESS.MPD	2e2762	mess	746	2e02c8	{color3}ミキ{color0}{n}「なんか{n}　いかにもって感じの場所ね。{end}	
+m23_0179	MESS.MPD	2e2794	mess	746	2e02cc	{color3}ジーナ{color0}{n}「不気味…{end}	
+m23_0180	MESS.MPD	2e27ac	mess	746	2e02d0	{color3}アオイ{color0}{n}「やな予感がするわ…{end}	
+m23_0181	MESS.MPD	2e27ce	mess	746	2e02d4	{color3}ミチル{color0}{n}「追い込まれた…{end}	
+m23_0182	MESS.MPD	2e27ec	mess	746	2e02d8	{color3}ユカリ{color0}{n}「マズイ雰囲気だぜ…{end}	
+m23_0183	MESS.MPD	2e280e	mess	746	2e02dc	{color3}クミコ{color0}{n}「薄気味悪いわねえ。{end}	
+m23_0184	MESS.MPD	2e2830	mess	746	2e02e0	{color3}リュウ{color0}{n}「追い込まれちまったか…{end}	
+m23_0185	MESS.MPD	2e2856	mess	746	2e02e4	{color3}タカ{color0}{n}「追い込まれたか…{end}	
+m23_0186	MESS.MPD	2e2874	mess	746	2e02e8	{color3}クロ{color0}{n}「まずいですね…{n}　追い込まれてしまった様です。{end}	
+m23_0187	MESS.MPD	2e28b0	mess	746	2e02ec	{color3}ダイ{color0}{n}「ちっくしょー！{n}　追い込まれちまった！！{end}	
+m23_0188	MESS.MPD	2e28e6	mess	746	2e02f0	{color3}キク{color0}{n}「いつ仕掛けてくるか{n}　わからんぞ！{n}　気を抜くな！{page}　……ん⁉{end}	
+m23_0092	MESS.MPD	2e2932	mess	746	2e0170	{color3}運転手{color0}{n}「うわっ！！{end}	
+m23_0093	MESS.MPD	2e294c	mess	746	2e0174	{color3}ハルカ{color0}{n}「あっ！トレーラーが！{end}	
+m23_0094	MESS.MPD	2e2970	mess	746	2e0178	{color3}ミキ{color0}{n}「しまった！{n}　トレーラーがっ！{end}	
+m23_0095	MESS.MPD	2e299c	mess	746	2e017c	{color3}ジーナ{color0}{n}「トレーラーが！！{end}	
+m23_0096	MESS.MPD	2e29bc	mess	746	2e0180	{color3}アオイ{color0}{n}「そんな…！{n}{end}	
+m23_0097	MESS.MPD	2e29d8	mess	746	2e0184	{color3}ミチル{color0}{n}「やっぱり、震…{end}	
+m23_0098	MESS.MPD	2e29f6	mess	746	2e0188	{color3}ユカリ{color0}{n}「何っ⁉{n}　震⁉{end}	
+m23_0099	MESS.MPD	2e2a14	mess	746	2e018c	{color3}クミコ{color0}{n}「なに⁉　なに⁉{end}	
+m23_0100	MESS.MPD	2e2a32	mess	746	2e0190	{color3}リュウ{color0}{n}「くっそー！　震か！{end}	
+m23_0101	MESS.MPD	2e2a54	mess	746	2e0194	{color3}タカ{color0}{n}「トレーラーが！{n}　積み荷は無事なのか⁉{end}	
+m23_0102	MESS.MPD	2e2a88	mess	746	2e0198	{color3}クロ{color0}{n}「震⁉{n}　ムチャクチャだ！{end}	
+m23_0103	MESS.MPD	2e2aae	mess	746	2e019c	{color3}ダイ{color0}{n}「駐だろ⁉{n}　なんて事しやがるんだ！{end}	
+m23_0104	MESS.MPD	2e2ade	mess	746	2e01a0	{color3}キク{color0}{n}「くそっ！{n}　やはりトレーラと{n}　分断する作戦で来たか。{end}	
+m23_0105	MESS.MPD	2e2b22	mess	746	2e01a4	{color3}ハルカ{color0}{n}「そんな、どうしたら…{end}	
+m23_0106	MESS.MPD	2e2b46	mess	746	2e01a8	{color3}ミキ{color0}{n}「菊内班長、どうしたら…{end}	
+m23_0107	MESS.MPD	2e2b6a	mess	746	2e01ac	{color3}ジーナ{color0}{n}「どうしたら…{end}	
+m23_0108	MESS.MPD	2e2b86	mess	746	2e01b0	{color3}アオイ{color0}{n}「菊内班長！{end}	
+m23_0109	MESS.MPD	2e2ba0	mess	746	2e01b4	{color3}ミチル{color0}{n}「やられたわ。{n}　向こうの方が上手ね。{end}	
+m23_0110	MESS.MPD	2e2bd4	mess	746	2e01b8	{color3}ユカリ{color0}{n}「くそ、どうすりゃ…{end}	
+m23_0111	MESS.MPD	2e2bf6	mess	746	2e01bc	{color3}クミコ{color0}{n}「わたし、どうしたら…{end}	
+m23_0112	MESS.MPD	2e2c1a	mess	746	2e01c0	{color3}リュウ{color0}{n}「キク！{n}{end}	
+m23_0113	MESS.MPD	2e2c32	mess	746	2e01c4	{color3}タカ{color0}{n}「菊内班長！{end}	
+m23_0114	MESS.MPD	2e2c4a	mess	746	2e01c8	{color3}クロ{color0}{n}「菊内班長！{end}	
+m23_0115	MESS.MPD	2e2c62	mess	746	2e01cc	{color3}ダイ{color0}{n}「くそっ！{n}　オレが一発ギャフンと！！{end}	
+m23_0116	MESS.MPD	2e2c94	mess	746	2e01d0	{color3}キク{color0}{n}「ハシ！{n}　トレーラーが引火してしまった！{page}　このままじゃ危険だ、何か解決{n}　策は無いのか？{n}{end}	
+m23_0450	MESS.MPD	2e2cfe	mess	746	2e0708	{color3}ハシ{color0}{n}「任せろ。{n}　三分以内に何らかの解決策を見{n}　つけて見せる！{end}	
+m23_0451	MESS.MPD	2e2d46	mess	746	2e070c	{color3}キク{color0}{n}「了解！{n}　みんな聞いたな？{page}　各車、装備されている{n}　{color3}スモーク弾{color0}を使用して{n}　トレーラーに、敵を寄せ付ける{n}　な！{page}　また、敵の正体が分からない{n}　以上、直接的な行動には出るこ{n}　とが出来ない。{n}　各自、注意してくれ！{end}	
+m23_0200	MESS.MPD	2e2e32	mess	746	2e0320	{color3}ハルカ{color0}{n}「無理です！{n}　守るので手一杯で{n}　追い返すなんて、とても…{end}	
+m23_0201	MESS.MPD	2e2e7c	mess	746	2e0324	{color3}ミキ{color0}{n}「追い返すどころじゃないです！{n}　守り切れるかどうか…{end}	
+m23_0202	MESS.MPD	2e2ebe	mess	746	2e0328	{color3}ジーナ{color0}{n}「守るので手一杯です！{page}　このままじゃ…{end}	
+m23_0203	MESS.MPD	2e2ef4	mess	746	2e032c	{color3}アオイ{color0}{n}「この状況じゃ追い返すなんて{n}　とても…{end}	
+m23_0204	MESS.MPD	2e2f2a	mess	746	2e0330	{color3}ミチル{color0}{n}「時間の問題ね…{end}	
+m23_0205	MESS.MPD	2e2f48	mess	746	2e0334	{color3}ユカリ{color0}{n}「ダメだぁ！{page}　こいつらちっとも儘まないぜ！{end}	
+m23_0206	MESS.MPD	2e2f82	mess	746	2e0338	{color3}クミコ{color0}{n}「もう、何なのよ！{page}　ちっとも逃げてかないじゃない！{end}	
+m23_0207	MESS.MPD	2e2fc4	mess	746	2e033c	{color3}リュウ{color0}{n}「キク！{n}　このままじゃ追い返せないぞ！{n}　どうする？{end}	
+m23_0208	MESS.MPD	2e3008	mess	746	2e0340	{color3}タカ{color0}{n}「ちいっ！{n}　なんてしつこいんだ！{end}	
+m23_0209	MESS.MPD	2e3036	mess	746	2e0344	{color3}クロ{color0}{n}「菊内班長！{n}　追い返すどころじゃないですよ！{end}	
+m23_0210	MESS.MPD	2e3070	mess	746	2e0348	{color3}ダイ{color0}{n}「ちいっ！{n}　なんてしつこいんだ！{end}	
+m23_0211	MESS.MPD	2e309e	mess	746	2e034c	{color3}キク{color0}{n}「くっ…{n}　このままじゃキリが無いな。{n}　どうしたら…{end}	
+m23_0212	MESS.MPD	2e30e0	mess	746	2e0350	{color3}ハシ{color0}{n}「キク、{color3}消火装置{color0}を探すんだ！{end}	
+m23_0213	MESS.MPD	2e310c	mess	746	2e0354	{color3}キク{color0}{n}「{color3}消火装置{color0}？{end}	
+m23_0214	MESS.MPD	2e3128	mess	746	2e0358	{color3}ハシ{color0}{n}「そうだ。{page}　工場自体は停止していても{n}　{color3}消火装置{color0}は生きてる可能性{n}　がある。{n}　チカ！{end}	
+m23_0215	MESS.MPD	2e3190	mess	746	2e035c	{color3}チカ{color0}{n}「はい！{page}　A－SATから取得した{n}　セキュリティ情報を送信します。{end}	
+m23_0216	MESS.MPD	2e31e0	mess	746	2e0360	{color3}キク{color0}{n}「了解！{end}	
+m23_0217	MESS.MPD	2e31f4	mess	746	2e0364	{color3}ハルカ{color0}{n}「ああ……ダメです。{n}　ここのは壊れてる。{end}	
+m23_0218	MESS.MPD	2e322c	mess	746	2e0368	{color3}ミキ{color0}{n}「ダメ！{n}　こっちのは壊れちゃってるわ！{end}	
+m23_0219	MESS.MPD	2e3260	mess	746	2e036c	{color3}ジーナ{color0}{n}「ここの消火装置は壊れてマス。{n}　もう一方を早く！{end}	
+m23_0220	MESS.MPD	2e32a0	mess	746	2e0370	{color3}アオイ{color0}{n}「こっちは動作しません！{n}　早く次を！{end}	
+m23_0221	MESS.MPD	2e32d4	mess	746	2e0374	{color3}ミチル{color0}{n}「壊れてる…{n}　これも……ダメね。{end}	
+m23_0222	MESS.MPD	2e3304	mess	746	2e0378	{color3}ユカリ{color0}{n}「何だあ？　壊れてるじゃんか！{n}{end}	
+m23_0223	MESS.MPD	2e3332	mess	746	2e037c	{color3}クミコ{color0}{n}「ダメ！{n}　作動しない！{end}	
+m23_0224	MESS.MPD	2e3358	mess	746	2e0380	{color3}キク{color0}{n}「駄目だ、完全に壊れてる。{n}　もう一方に期待か…{end}	
+m23_0225	MESS.MPD	2e3394	mess	746	2e0384	{color3}リュウ{color0}{n}「こりゃ完全におしゃかだな。{n}　残るは一個か…{end}	
+m23_0226	MESS.MPD	2e33d0	mess	746	2e0388	{color3}タカ{color0}{n}「駄目だ、壊れちまってる。{n}　もう一方に期待か…{end}	
+m23_0227	MESS.MPD	2e340c	mess	746	2e038c	{color3}クロ{color0}{n}「壊れてる…{n}　もう、次に期待するしかない…{end}	
+m23_0228	MESS.MPD	2e3444	mess	746	2e0390	{color3}ダイ{color0}{n}「ありゃ？{n}　動かないぞ。壊れてるのか？{end}	
+m23_0229	MESS.MPD	2e3478	mess	746	2e0394	{color3}ハルカ{color0}{n}「動いた！{page}　…………{page}　………{page}　……{page}　って、え？{end}	
+m23_0230	MESS.MPD	2e34bc	mess	746	2e0398	{color3}ミキ{color0}{n}「やった、消火装置が！{page}　……{page}　あれ？{end}	
+m23_0231	MESS.MPD	2e34f0	mess	746	2e039c	{color3}ジーナ{color0}{n}「この消火装置は生きてマス！{n}　…………{page}　……{page}　？{end}	
+m23_0232	MESS.MPD	2e3534	mess	746	2e03a0	{color3}アオイ{color0}{n}「この消火装置動きます！{n}　………{page}　……{page}　なに？{end}	
+m23_0233	MESS.MPD	2e3576	mess	746	2e03a4	{color3}ミチル{color0}{n}「あ、この消火装置なら……{page}　…………{page}　………{page}　……{page}　？{end}	
+m23_0234	MESS.MPD	2e35c2	mess	746	2e03a8	{color3}ユカリ{color0}{n}「おっ、この消火装置まだ壊れて{n}　ないぞ！{page}　…………{page}　って、おい？{end}	
+m23_0235	MESS.MPD	2e3616	mess	746	2e03ac	{color3}クミコ{color0}{n}「あ、動いた、動いた！{page}　…………{page}　………{page}　……{page}　あれ？{end}	
+m23_0236	MESS.MPD	2e3662	mess	746	2e03b0	{color3}キク{color0}{n}「良かった。まだ壊れてない。{n}　これで大丈夫！{page}　…………{page}　………{page}　……{page}　あ？{end}	
+m23_0237	MESS.MPD	2e36c2	mess	746	2e03b4	{color3}リュウ{color0}{n}「おっ！{n}　こいつはまだ動きそうだ。{page}　…………{page}　………{page}　……{page}　ありゃ…どういう事？{end}	
+m23_0238	MESS.MPD	2e372a	mess	746	2e03b8	{color3}タカ{color0}{n}「よし、こいつはまだ動くぞ！{n}　ん？{page}　…………{page}　………{page}　……{page}　止まった？{end}	
+m23_0239	MESS.MPD	2e3786	mess	746	2e03bc	{color3}クロ{color0}{n}「よし、こいつはまだ動くぞ！{page}　…………{page}　………{page}　……{page}　あれ？　おかしいなあ。{end}	
+m23_0240	MESS.MPD	2e37e6	mess	746	2e03c0	{color3}ダイ{color0}{n}「おっ！{n}　こいつはまだ動きそうだな。{page}　…………{page}　………{page}　……{page}　って、あれ？{end}	
+m23_0241	MESS.MPD	2e3846	mess	746	2e03c4	{color3}キク{color0}{n}「ハシ、駄目だ。{n}　一瞬、動いたんだが…{end}	
+m23_0242	MESS.MPD	2e387a	mess	746	2e03c8	{color3}ハシ{color0}{n}「吸水ポンプが作動して無い…{page}　こうなったら工場の{n}　{color3}吸水ポンプ{color0}を作動させるし{n}　か無い。{end}	
+m23_0243	MESS.MPD	2e38e4	mess	746	2e03cc	{color3}キク{color0}{n}「{color3}吸水ポンプ{color0}？{n}　しかし一体どうやって？{end}	
+m23_0244	MESS.MPD	2e391c	mess	746	2e03d0	{color3}ハシ{color0}{n}「貯水タンクの角から{n}　地下に降りるんだ。{page}　その手の施設なら{n}　{color3}吸水ポンプは地下に設置{color0}す{n}　るはずだ。{end}	
+m23_0245	MESS.MPD	2e3994	mess	746	2e03d4	{color3}キク{color0}{n}「わかった。{n}　やってみる。{end}	
+m23_0246	MESS.MPD	2e39bc	mess	746	2e03d8	{color3}ハルカ{color0}{n}「吸水ポンプに到達。{n}　起動します。{end}	
+m23_0247	MESS.MPD	2e39ee	mess	746	2e03dc	{color3}ミキ{color0}{n}「これね……{page}　吸水ポンプ確認。{n}　お願い、生きてて！{end}	
+m23_0248	MESS.MPD	2e3a30	mess	746	2e03e0	{color3}ジーナ{color0}{n}「吸水ポンプ発見。{n}　スイッチをONにします。{end}	
+m23_0249	MESS.MPD	2e3a6c	mess	746	2e03e4	{color3}アオイ{color0}{n}「吸水ポンプ、確認しました。{n}　メイン電源を入れます。{end}	
+m23_0250	MESS.MPD	2e3ab0	mess	746	2e03e8	{color3}ミチル{color0}{n}「吸水ポンプ確認。{n}　スイッチ、入れます。{end}	
+m23_0251	MESS.MPD	2e3ae8	mess	746	2e03ec	{color3}ユカリ{color0}{n}「吸水ポンプ発見！{n}　スイッチを入れるぜ。{end}	
+m23_0252	MESS.MPD	2e3b20	mess	746	2e03f0	{color3}クミコ{color0}{n}「吸水ポンプ、見つけたよ。{n}　電源を入れるね。{end}	
+m23_0253	MESS.MPD	2e3b5c	mess	746	2e03f4	{color3}キク{color0}{n}「吸水ポンプ発見。{n}　スイッチを入れるぞ。{end}	
+m23_0254	MESS.MPD	2e3b92	mess	746	2e03f8	{color3}リュウ{color0}{n}「吸水ポンプに到達。{n}　スイッチをONに切りかえるぞ。{end}	
+m23_0255	MESS.MPD	2e3bd6	mess	746	2e03fc	{color3}タカ{color0}{n}「吸水ポンプに到達。{n}　動力、切り替えます。{end}	
+m23_0256	MESS.MPD	2e3c0e	mess	746	2e0400	{color3}クロ{color0}{n}「吸水ポンプに到達。{n}　動力、切り替えます。{end}	
+m23_0400	MESS.MPD	2e3c46	mess	746	2e0640	{color3}ダイ{color0}{n}「吸水ポンプ発見！{n}　ONにするぜ！{end}	
+m23_0401	MESS.MPD	2e3c76	mess	746	2e0644	{color3}キク{color0}{n}「よし！{n}　これで{color3}消火装置のスイッチ{color0}{n}　を入れれば！{end}	
+m23_0117	MESS.MPD	2e3cba	mess	746	2e01d4	{color3}チカ{color0}{n}「キクはんちょ！{n}　大型貨物車両と思われる反応が{n}　そっちへ向かってるよ！{end}	
+m23_0118	MESS.MPD	2e3d10	mess	746	2e01d8	{color3}ハシ{color0}{n}「まずいな、新手か。{n}　そいつを使って積み荷を{n}　強奪するつもりだろう。{page}　こちらでもロボの出撃の準備を{n}　進めている。{n}　ロボが到着するまで耐えてくれ！{end}	
+m23_0500	MESS.MPD	2e3db6	mess	746	2e07d0	{color3}チカ{color0}{n}「大型貨物車両{n}　現場に到着しました！{end}	
+m23_0119	MESS.MPD	2e3de8	mess	746	2e01dc	{color3}キク{color0}{n}「来たか…{page}　まだトレーラーまで距離がある！{n}　守り切るんだ！{end}	
+m23_0120	MESS.MPD	2e3e32	mess	746	2e01e0	{color3}ハルカ{color0}{n}「やってみます！{end}	
+m23_0121	MESS.MPD	2e3e50	mess	746	2e01e4	{color3}ミキ{color0}{n}「了解！{end}	
+m23_0122	MESS.MPD	2e3e64	mess	746	2e01e8	{color3}ジーナ{color0}{n}「わかりました！{end}	
+m23_0123	MESS.MPD	2e3e82	mess	746	2e01ec	{color3}アオイ{color0}{n}「了解！{end}	
+m23_0124	MESS.MPD	2e3e98	mess	746	2e01f0	{color3}ミチル{color0}{n}「はい。{end}	
+m23_0125	MESS.MPD	2e3eae	mess	746	2e01f4	{color3}ユカリ{color0}{n}「ったく。人使い荒いね！{end}	
+m23_0126	MESS.MPD	2e3ed4	mess	746	2e01f8	{color3}クミコ{color0}{n}「無茶よ～💧{end}	
+m23_0127	MESS.MPD	2e3eee	mess	746	2e01fc	{color3}リュウ{color0}{n}「やってやるさ！{end}	
+m23_0128	MESS.MPD	2e3f0c	mess	746	2e0200	{color3}タカ{color0}{n}「任せて下さい、菊内班長！{end}	
+m23_0129	MESS.MPD	2e3f32	mess	746	2e0204	{color3}クロ{color0}{n}「やってみます！{end}	
+m23_0130	MESS.MPD	2e3f4e	mess	746	2e0208	{color3}ダイ{color0}{n}「追っ払ってやりますよ！{n}　オレが！{end}	
+m23_0131	MESS.MPD	2e3f7e	mess	746	2e020c	{color3}ハルカ{color0}{n}「今度こそ！{end}	
+m23_0132	MESS.MPD	2e3f98	mess	746	2e0210	{color3}ミキ{color0}{n}「これで大丈夫よね？{end}	
+m23_0133	MESS.MPD	2e3fb8	mess	746	2e0214	{color3}ジーナ{color0}{n}「お願い！　動いて！{end}	
+m23_0134	MESS.MPD	2e3fda	mess	746	2e0218	{color3}アオイ{color0}{n}「今度こそ作動するはず！{end}	
+m23_0135	MESS.MPD	2e4000	mess	746	2e021c	{color3}ミチル{color0}{n}「大丈夫……よね？{end}	
+m23_0136	MESS.MPD	2e4020	mess	746	2e0220	{color3}ユカリ{color0}{n}「頼むぜ！{end}	
+m23_0137	MESS.MPD	2e4038	mess	746	2e0224	{color3}クミコ{color0}{n}「動きなさい！{end}	
+m23_0138	MESS.MPD	2e4054	mess	746	2e0228	{color3}キク{color0}{n}「頼む！　動け！！{end}	
+m23_0139	MESS.MPD	2e4072	mess	746	2e022c	{color3}リュウ{color0}{n}「これで動くハズだ！{end}	
+m23_0140	MESS.MPD	2e4094	mess	746	2e0230	{color3}タカ{color0}{n}「これでどうだ！{end}	
+m23_0141	MESS.MPD	2e40b0	mess	746	2e0234	{color3}クロ{color0}{n}「大丈夫。今度こそ動く。{end}	
+m23_0142	MESS.MPD	2e40d4	mess	746	2e0238	{color3}ダイ{color0}{n}「これで動くハズだ！{end}	
+m23_0143	MESS.MPD	2e40f4	mess	746	2e023c	{color3}キク{color0}{n}「消火装置は作動させたぞ、ハシ⁉{end}	
+m23_0144	MESS.MPD	2e4120	mess	746	2e0240	{color3}ハシ{color0}{n}「了解！{n}　あとはロボの到着まで{n}　耐えてくれ。{end}	
+m23_0257	MESS.MPD	2e415c	mess	746	2e0404	{color3}キク{color0}{n}「一体いつ到着するんだ！{n}　正確な時間は？{end}	
+m23_0258	MESS.MPD	2e4192	mess	746	2e0408	{color3}ハシ{color0}{n}「作業は急ピッチで進めているが{n}　今回はコンテナ輸送になる分{n}　少し時間がかかる。{page}　すまないとは思うが{n}　頑張ってくれ。{n}{end}	
+m23_0259	MESS.MPD	2e421a	mess	746	2e040c	{color3}キク{color0}{n}「了解。{n}　何とかやってみる。{end}	
+m23_0710	MESS.MPD	2e4244	mess	746	2e0b18	{color3}ハシ{color0}{n}「キク！{n}　ついさっきロボを乗せたヘリが{n}　発進した。{page}　5分だ。{n}　あと5分だけ頑張ってくれ！{n}{end}	
+m23_0711	MESS.MPD	2e42b2	mess	746	2e0b1c	{color3}キク{color0}{n}「了解。{n}　5分でいいんだな。{n}　やってやるさ！{end}	
+m23_0712	MESS.MPD	2e42ee	mess	746	2e0b20	{color3}ハシ{color0}{n}「今、ロボを乗せたヘリが上空に{n}　到達した。{n}　ロボを降下させる。{end}	
+m23_0713	MESS.MPD	2e433c	mess	746	2e0b24	{color3}キク{color0}{n}「了解。{n}{end}	
+m23_0714	MESS.MPD	2e4352	mess	746	2e0b28	{color3}キク{color0}{n}「しかし、ハシ。{n}　ロボには誰が乗っているんだ？{n}{end}	
+m23_0715	MESS.MPD	2e4390	mess	746	2e0b2c	{color3}ハシ{color0}{n}「リモートコントロールだ。{n}　従って複雑な行動はとれない。{page}　だからコンテナ輸送なのさ。{n}　コンテナが開いたら{n}　自動的に降りるようにしてある。{n}　そこからは、俺がコントロールする。{page}　何とか、荷物の回収までは{n}　やってみせるから{n}　このポイントにヤツらを{n}　近づけないようにしてくれ。{end}	
+m23_0716	MESS.MPD	2e44ba	mess	746	2e0b30	{color3}キク{color0}{n}「了解。{n}{end}	
+m23_0717	MESS.MPD	2e44d0	mess	746	2e0b34	{color3}ハシ{color0}{n}「よし！{n}　荷物は確保した！{n}{end}	
+m23_0718	MESS.MPD	2e44fa	mess	746	2e0b38	{color3}キク{color0}{n}「しかし、ハシ。{n}　そんな機動力の無いマシンで{n}　どうやって逃げるつもりだ⁉{end}	
+m23_0719	MESS.MPD	2e4552	mess	746	2e0b3c	{color3}ハシ{color0}{n}「フン。{n}　こんな事もあろうかと、付近に{n}　ヘリを待機させていた。{page}　すぐにでも来るハズだ。{n}{end}	
+m23_0720	MESS.MPD	2e45bc	mess	746	2e0b40	{color3}キク{color0}{n}「相変わらず用意がいいな。{n}{end}	
+m23_0721	MESS.MPD	2e45e4	mess	746	2e0b44	{color3}ハシ{color0}{n}「当然だ。{n}　これで奴らも諦めて撤退する{n}　だろう。{page}　荷物はこっちで所定の場所へ{n}　運んでおく。{n}　お前らも早く撤退するんだな。{n}{end}	
+m23_0722	MESS.MPD	2e4674	mess	746	2e0b48	{color3}キク{color0}{n}「了解{n}{end}	
+m23_0700	MESS.MPD	2e4688	mess	746	2e0af0	{color3}キク{color0}{n}「ん⁉{page}　しまった！トレーラーがっ！{n}{end}	
+m23_0701	MESS.MPD	2e46ba	mess	746	2e0af4	{color3}ハシ{color0}{n}「キクッ！{n}　危険だ！早くその場を離れるん{n}　だ！{end}	
+m23_0702	MESS.MPD	2e46f8	mess	746	2e0af8	{color3}キク{color0}{n}「しかし、荷物がっ！{n}{end}	
+m23_0703	MESS.MPD	2e471a	mess	746	2e0afc	{color3}ハシ{color0}{n}「もう炎上している！{n}　いいから早く撤退するんだ！{n}{end}	
+m23_0704	MESS.MPD	2e475a	mess	746	2e0b00	{color3}ハシ{color0}{n}「くっ…{n}　了解。{n}{end}	
+m23_0705	MESS.MPD	2e477a	mess	746	2e0b04	{color3}チカ{color0}{n}「キクはんちょ、しゃちょから{n}　通信だよ。{n}{end}	
+m23_0706	MESS.MPD	2e47b2	mess	746	2e0b08	{color3}モトコ{color0}{n}「菊内さん、みんなは無事なの？{n}{end}	
+m23_0707	MESS.MPD	2e47e0	mess	746	2e0b0c	{color3}キク{color0}{n}「はい。{n}　取りあえず、けが人はいません。{n}　しかし…{end}	
+m23_0708	MESS.MPD	2e4822	mess	746	2e0b10	{color3}モトコ{color0}{n}「ふー…{n}　それが不幸中の幸いね。{page}　とにかく無事で良かったわ。{n}　早く帰って来て、ゆっくり休ん{n}　でちょうだい。{n}{end}	
+m23_0709	MESS.MPD	2e48a4	mess	746	2e0b14	{color3}キク{color0}{n}「………{page}　了解、帰投します。{n}{end}	
+m23_0145	MESS.MPD	2e48d0	mess	746	2e0244	{color3}キク{color0}{n}「しまった！{n}　積み荷が！！{n}　くそっ！こうなれば実弾でっ！{end}	
+m23_0730	MESS.MPD	2e4918	mess	746	2e0b68	{color3}ハシ{color0}{n}「待て、キク！{n}　落ち着くんだ！{n}{end}	
+m23_0731	MESS.MPD	2e4946	mess	746	2e0b6c	{color3}キク{color0}{n}「しかし！{n}{end}	
+m23_0732	MESS.MPD	2e495e	mess	746	2e0b70	{color3}ハシ{color0}{n}「良く考えてみろ！発砲して確保{n}　したところで、どのみち荷物は{n}　無事ではすまない。{page}　それどころか逆上した相手が{n}　どんな無茶するかわからん。{n}　ここは引くんだ、キク！{n}{end}	
+m23_0733	MESS.MPD	2e4a16	mess	746	2e0b74	{color3}キク{color0}{n}「クッ！{n}　退く勇気も必要と言うことか…{n}　了解だ…{end}	
+m23_0160	MESS.MPD	2e4a56	mess	746	2e0280	{color3}チカ{color0}{n}「キクはんちょ{n}　しゃちょから通信です。{n}　回線開きま～す。{end}	
+m23_0161	MESS.MPD	2e4a9e	mess	746	2e0284	{color3}モトコ{color0}{n}「菊内さんご苦労様。{page}　それで積み荷の方は無事なの？{end}	
+m23_0162	MESS.MPD	2e4ae0	mess	746	2e0288	{color3}キク{color0}{n}「はい。{n}　なんとか守り切りました。{end}	
+m23_0163	MESS.MPD	2e4b10	mess	746	2e028c	{color3}モトコ{color0}{n}「そう。{n}　誰も怪我したり{n}　してないでしょうね？{end}	
+m23_0164	MESS.MPD	2e4b50	mess	746	2e0290	{color3}キク{color0}{n}「ええ。それは大丈夫です。{n}　全員無事です。{end}	
+m23_0165	MESS.MPD	2e4b88	mess	746	2e0294	{color3}モトコ{color0}{n}「やれやれね……{n}　本当に良くやってくれたわ。{page}　これで、ウェルズにも{n}　色々言われないで済みそうよ。{end}	
+m23_0166	MESS.MPD	2e4bfc	mess	746	2e0298	{color3}ハシ{color0}{n}「キク、アクシデントが{n}　あったとはいえ{n}　まだ任務の途中だ。{page}　最後まで気を抜くなよ。{end}	
+m23_0167	MESS.MPD	2e4c60	mess	746	2e029c	{color3}キク{color0}{n}「了解。{n}　これより全車、任務に復帰する。{end}	
+m23_0168	MESS.MPD	2e4c96	mess	746	2e02a0	{color3}チカ{color0}{n}「キクはんちょ{n}　しゃちょから通信です。{n}　回線開きます。{end}	
+m23_0169	MESS.MPD	2e4cdc	mess	746	2e02a4	{color3}モトコ{color0}{n}「菊内さん、状況は？{end}	
+m23_0170	MESS.MPD	2e4cfe	mess	746	2e02a8	{color3}キク{color0}{n}「積み荷は奪われてしまいました。{page}　自分の力不足です…{end}	
+m23_0171	MESS.MPD	2e4d40	mess	746	2e02ac	{color3}モトコ{color0}{n}「そう…{n}　過ぎてしまった事は仕方ないわ。{page}　それより、みんなは？{end}	
+m23_0172	MESS.MPD	2e4d90	mess	746	2e02b0	{color3}キク{color0}{n}「はい。それは大丈夫ですが…{end}	
+m23_0173	MESS.MPD	2e4db8	mess	746	2e02b4	{color3}モトコ{color0}{n}「良かった。{n}　それを聞いて安心したわ。{page}　とにかく無事でなにより。{n}　菊内さんも{n}　あまり自分を責めないで。{end}	
+m23_0174	MESS.MPD	2e4e34	mess	746	2e02b8	{color3}キク{color0}{n}「はい…{end}	
+m23_0175	MESS.MPD	2e4e48	mess	746	2e02bc	{color3}ハシ{color0}{n}「キク、とにかくトレーラーを{n}　ウェルズの工場へ送るまでは{n}　任務を続行してくれ。{end}	
+m23_0176	MESS.MPD	2e4ea6	mess	746	2e02c0	{color3}キク{color0}{n}「了解…{end}	
+m23_0350	MESS.MPD	2e4eba	mess	746	2e0578	{color3}キク{color0}{n}「くっ、ここまでか！{n}　南無三！{n}{end}	
+m23_1000	MESS.MPD	2e4ee8	mess	746	2e0fa0	{page}　巨大企業ウェルズ社からの依頼{n}により、大型貨物を積んだトレー{n}ラーを、港まで送り届けることと{n}なった。{n}　{color3}今回は護衛任務のため、一号機{n}は使用できない。{color0}{n}　また、現状、使用可能な全ての{n}車両で任務にあたるものとする。{n}{end}	

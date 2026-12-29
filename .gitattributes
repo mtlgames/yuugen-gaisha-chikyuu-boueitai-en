@@ -1,4 +1,5 @@
 * text=auto eol=lf
+script/*.tsv whitespace=-blank-at-eol
 *.sfc binary
 *.smc binary
 *.gba binary

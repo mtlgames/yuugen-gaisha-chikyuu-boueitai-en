@@ -1,0 +1,210 @@
+id	file	offset	kind	font	pointers	jp	en
+m32_0000	MESS.MPD	400348	mess	745	400000,400004	{color3}チカ{color0}{n}「菊内はんちょ！{n}　犯人が動き出します！！{n}　{color3}湾岸線に沿って北西に移動中！{color0}{end}	
+m32_0002	MESS.MPD	4003a2	mess	745	400008	{color3}キク{color0}{n}「そうか、急がなければ……{page}　第1部隊は、{color3}先回りして{n}　湾岸線を封鎖{color0}、阻止してくれ。{n}　第2部隊は、{color3}犯人を後ろから{n}　追撃{color0}する。{end}	
+m32_0003	MESS.MPD	400436	mess	745	40000c	{color3}リュウ{color0}{n}「了解だ！{n}{end}	
+m32_0004	MESS.MPD	400450	mess	745	400010	{color3}タカ{color0}{n}「了解です。{n}{end}	
+m32_0005	MESS.MPD	40046a	mess	745	400014	{color3}クロ{color0}{n}「了解です。{n}{end}	
+m32_0006	MESS.MPD	400484	mess	745	400018	{color3}ダイ{color0}{n}「了解ッス！{n}{end}	
+m32_0007	MESS.MPD	40049e	mess	745	40001c	{color3}ハルカ{color0}{n}「り、了解しました！{n}{end}	
+m32_0008	MESS.MPD	4004c2	mess	745	400020	{color3}ミキ{color0}{n}「リョ～カイです！！{n}{end}	
+m32_0189	MESS.MPD	4004e4	mess	745	4002f4	{color3}ジーナ{color0}{n}「了解です。{n}{end}	
+m32_0009	MESS.MPD	400500	mess	745	400024	{color3}アオイ{color0}{n}「了解しました。{n}{end}	
+m32_0010	MESS.MPD	400520	mess	745	400028	{color3}ミチル{color0}{n}「……了解です。{n}{end}	
+m32_0011	MESS.MPD	400540	mess	745	40002c	{color3}ユカリ{color0}{n}「了解！　任しとけって！{n}{end}	
+m32_0012	MESS.MPD	400568	mess	745	400030	{color3}クミコ{color0}{n}「了解です。{n}{end}	
+m32_0013	MESS.MPD	400584	mess	745	400034	{color3}チカ{color0}{n}「大変ですぅ～！！{n}{end}	
+m32_0014	MESS.MPD	4005a4	mess	745	400038	{color3}キク{color0}{n}「今度は何だ？{n}{end}	
+m32_0015	MESS.MPD	4005c0	mess	745	40003c	{color3}チカ{color0}{n}「犯人に強奪された物の中に{n}　新しく開発予定されてる{n}{color3}三号機のパーツ{color0}も入ってるって！{end}	
+m32_0016	MESS.MPD	400624	mess	745	400040	{color3}ハルカ{color0}{n}「えっ⁉{n}　じゃあ、犯人から積み荷を{n}　取り返せなければ三号機は……{end}	
+m32_0017	MESS.MPD	400676	mess	745	400044	{color3}ミキ{color0}{n}「へぇ……{n}　三号機なんて作ってたんだぁ。{n}{n}{wait}{scroll}　……って、ちょっと！{scroll}　冗談でしょ⁉{scroll}　なんてコトしてくれんのよ！！{scroll}{end}	
+m32_0018	MESS.MPD	4006fc	mess	745	400048	{color3}ジーナ{color0}{n}「ロボ三号機のパーツが⁉{n}　何としても取り返さなくては！{n}{end}	
+m32_0019	MESS.MPD	400744	mess	745	40004c	{color3}アオイ{color0}{n}「三号機？{n}　そんな……それじゃあ{n}　絶対に取り戻さないと！{end}	
+m32_0020	MESS.MPD	40078e	mess	745	400050	{color3}ミチル{color0}{n}「難しいわね……{n}{end}	
+m32_0021	MESS.MPD	4007ae	mess	745	400054	{color3}ユカリ{color0}{n}「何だって！！{n}　いつの間にそんなモン{n}　作ってたんだよ！！{n}{wait}{scroll}　……じゃねぇ！{scroll}　犯人、捕まえられなかったら{scroll}　三号機、作れないってことか⁉{scroll}{end}	
+m32_0022	MESS.MPD	40084e	mess	745	400058	{color3}クミコ{color0}{n}「そんなコトより、あんだけ{n}　手際よく盗んだ犯人が{n}　おとなしく返してくれるの？{page}　何にせよ、タダじゃ済まないよ。{n}　あ～ヤダヤダ！{n}{end}	
+m32_0023	MESS.MPD	4008e2	mess	745	40005c	{color3}キク{color0}{n}「とにかく犯人に追いつく事だ。{n}　手の届かない距離では、どう{n}　しようもない。{end}	
+m32_0024	MESS.MPD	40093c	mess	745	400060	{color3}チカ{color0}{n}「あっ！{n}　犯人が二手に分かれます！{n}{end}	
+m32_0025	MESS.MPD	40096e	mess	745	400064	{color3}ハシ{color0}{n}「まずいぞ。{n}　片方は、新アクアラインを{n}　通じて東京湾を西へ渡る気だ。{end}	
+m32_0026	MESS.MPD	4009c2	mess	745	400068	{color3}ハルカ{color0}{n}「新アクアライン……ですか？{n}{end}	
+m32_0027	MESS.MPD	4009ee	mess	745	40006c	{color3}ミキ{color0}{n}「新アクアラインって？{n}{end}	
+m32_0190	MESS.MPD	400a12	mess	745	4002f8	{color3}ジーナ{color0}{n}「新アクアラインですか？{n}{end}	
+m32_0028	MESS.MPD	400a3a	mess	745	400070	{color3}アオイ{color0}{n}「新アクアライン？{n}{end}	
+m32_0029	MESS.MPD	400a5c	mess	745	400074	{color3}ミチル{color0}{n}「……アクアライン？{n}{end}	
+m32_0030	MESS.MPD	400a80	mess	745	400078	{color3}ユカリ{color0}{n}「新アクアラインって言うと{n}　あれか……{n}{end}	
+m32_0031	MESS.MPD	400ab8	mess	745	40007c	{color3}クミコ{color0}{n}「あくあらいん？{n}　何それ？{n}{end}	
+m32_0032	MESS.MPD	400ae4	mess	745	400080	{color3}キク{color0}{n}「アクアラインとは{n}　東京湾を縦断する海底トンネル{n}　の事だ。{end}	
+m32_0033	MESS.MPD	400b2e	mess	745	400084	{color3}リュウ{color0}{n}「新アクアラインってのは{n}　東京湾を縦断する海底トンネル{n}　の事だ。{end}	
+m32_0034	MESS.MPD	400b80	mess	745	400088	{color3}タカ{color0}{n}「アクアラインと言うのは{n}　東京湾を縦断する海底トンネル{n}　の事です。{end}	
+m32_0035	MESS.MPD	400bd2	mess	745	40008c	{color3}クロ{color0}{n}「新アクアラインと言うのは{n}　東京湾を縦断する海底トンネル{n}　の事です。{end}	
+m32_0036	MESS.MPD	400c26	mess	745	400090	{color3}ダイ{color0}{n}「新アクアラインって言うのは{n}　東京湾を縦断する海底トンネル{n}　の事ッスよ。{end}	
+m32_0037	MESS.MPD	400c7e	mess	745	400094	{color3}チカ{color0}{n}「レーダーから反応が消えました。{page}　恐らく、アクアラインを通って{n}　東京方面に移動してるんじゃ{n}　ないかと……{n}{end}	
+m32_0038	MESS.MPD	400cfa	mess	745	400098	{color3}キク{color0}{n}「うまく考えたな。{n}　とりあえず、現状でできる{n}　事は限られてるぞ。{page}　1つは、{color3}どちらかにターゲット{n}　を狙って挟み撃ち{color0}にする事だ。{n}　これだと1台は見逃してしまう{n}　事になるな。{page}　もう1つは、アクアラインに{n}　検問をしいてもらい、一方で{n}　我々は{color3}湾岸線を逃走中の犯人を{n}　追撃{color0}する。{page}　この場合、{color3}警察に事が審見{color0}して{n}　しまう訳だが……{n}{end}	
+m32_0039	MESS.MPD	400e66	mess	745	40009c	{color3}モトコ{color0}{n}「……話は聞いてるわ。{n}　ウェルズとの関係も大事だけど{n}　兵器部品の強奪を防ぐのも大事。{page}　現場の責任者に任せるわ。{n}　あとの事は、私が何とかする。{n}{end}	
+m32_0040	MESS.MPD	400f0a	mess	745	4000a0	ターゲットをどちらかに狙り込む{n}アクアラインを封鎖してもらう{n}{keep}	
+m32_0041	MESS.MPD	400f4a	mess	745	4000a4	{color3}キク{color0}{n}「二兎追う者一兎をも得ず、と言う{n}　からな。ターゲットを狙ろう。{n}{end}	
+m32_0042	MESS.MPD	400f98	mess	745	4000a8	{color3}リュウ{color0}{n}「だが、下手すると三号機の{n}　パーツを乗せた方を{n}　見逃してしまう可能性もあるぜ。{end}	
+m32_0043	MESS.MPD	400ff8	mess	745	4000ac	{color3}タカ{color0}{n}「どっちに三号機のパーツが{n}　乗せられているか、わからない{n}　以上、賭けになりますね。{end}	
+m32_0044	MESS.MPD	40105a	mess	745	4000b0	{color3}クロ{color0}{n}「いったい、どっちを{n}　追撃しましょう？{n}　下手すると三号機のパーツが……{end}	
+m32_0045	MESS.MPD	4010b0	mess	745	4000b4	{color3}ダイ{color0}{n}「しかし、逃げられた方に{n}　三号機のパーツがあったら{n}　目も当てられないッスね。{end}	
+m32_0046	MESS.MPD	40110c	mess	745	4000b8	{color3}ハルカ{color0}{n}「でも、三号機のパーツが{n}　どちらに積まれているか、{n}　わからないのでしょう？{end}	
+m32_0047	MESS.MPD	401168	mess	745	4000bc	{color3}ミキ{color0}{n}「ミスったらどうすんのよ！{n}　三号機のパーツ乗せた方を{n}　見逃しちゃったら！{end}	
+m32_0191	MESS.MPD	4011c0	mess	745	4002fc	{color3}ジーナ{color0}{n}「間違って三号機のパーツを{n}　乗せた方を見逃してしまったら{n}　大変ですネ。{end}	
+m32_0048	MESS.MPD	401218	mess	745	4000c0	{color3}アオイ{color0}{n}「しかし、誤って三号機のパーツを{n}　乗せた方を見逃したら大変です。{n}{end}	
+m32_0049	MESS.MPD	40126a	mess	745	4000c4	{color3}ミチル{color0}{n}「三号機のパーツを乗せてる方を{n}　見逃したら……{n}　賭けみたいなものね。{end}	
+m32_0050	MESS.MPD	4012c0	mess	745	4000c8	{color3}ユカリ{color0}{n}「ちょっと待ってくれよ！{n}　三号機のパーツ乗せた方を{n}　見逃しちまったら、どうすんだ？{end}	
+m32_0051	MESS.MPD	401324	mess	745	4000cc	{color3}クミコ{color0}{n}「じゃあ、三号機のパーツ{n}　乗せた方を見逃したら、{n}　どうするの？{end}	
+m32_0052	MESS.MPD	401374	mess	745	4000d0	{color3}キク{color0}{n}「三号機の開発が遅れてしまうが{n}　それも、仕方ないだろう。{page}　もともと兵器が盗まれたのは{n}　ウェルズの管理責任の問題{n}　だからな。{n}{end}	
+m32_0053	MESS.MPD	401404	mess	745	4000d4	{color3}ハシ{color0}{n}「決まったようだな。{n}　どっちを追撃する？{n}{end}	
+m32_0054	MESS.MPD	40143c	mess	745	4000d8	アクアラインを逃走中の犯人{n}湾岸線を逃走中の犯人{n}{keep}	
+m32_0055	MESS.MPD	401470	mess	745	4000dc	{color3}キク{color0}{n}「よし、アクアラインを{n}　逃走中の犯人を追撃する。{page}　第1部隊は、{color3}アクアラインの{n}　出口付近で待ち伏せ{color0}てくれ。{n}　第2部隊は、このまま{color3}後ろを{n}　追撃{color0}する。挟み撃ちだ。{end}	
+m32_0056	MESS.MPD	40152a	mess	745	4000e0	{color3}キク{color0}{n}「よし、湾岸線を{n}　逃走中の犯人を追撃する。{page}　第1部隊は、{color3}湾岸線を先回り{n}　して{color0}、逃走経路を封鎖。{n}　第2部隊は、このまま{color3}後ろを{n}　追撃{color0}する。挟み撃ちだ。{end}	
+m32_0057	MESS.MPD	4015da	mess	745	4000e4	{color3}キク{color0}{n}「警察にアクアラインを封鎖して{n}　もらおう。{page}　我々は、{color3}湾岸線を逃走中の犯人を{n}　追撃{color0}する。{n}{end}	
+m32_0058	MESS.MPD	401648	mess	745	4000e8	{color3}モトコ{color0}{n}「……わかったわ。{n}　ウェルズ社には、私から連絡を{n}　入れておきます。{end}	
+m32_0059	MESS.MPD	40169c	mess	745	4000ec	{color3}ハシ{color0}{n}「俺は警察に連絡を入れておこう。{n}{end}	
+m32_0060	MESS.MPD	4016ca	mess	745	4000f0	{color3}キク{color0}{n}「よし、犯人を追撃するぞ！{n}{end}	
+m32_0061	MESS.MPD	4016f2	mess	745	4000f4	{color3}キク{color0}{n}「このまま湾岸線を直進すれば{n}　橋を渡ることになるな。{n}{end}	
+m32_0062	MESS.MPD	401736	mess	745	4000f8	　{color3}橋の上で挟み撃ち{color0}にしよう。{n}　第1部隊は、先行して進路を{n}　ふさいでくれ。{n}{end}	
+m32_0063	MESS.MPD	40178a	mess	745	4000fc	{color3}キク{color0}{n}「第1部隊、目標地点に到着した。{n}　さて、このまま網にかかって{n}　くれるといいが……{end}	
+m32_0064	MESS.MPD	4017ea	mess	745	400100	{color3}リュウ{color0}{n}「第1部隊、目標地点に到着だ。{n}{end}	
+m32_0065	MESS.MPD	401818	mess	745	400104	{color3}タカ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	
+m32_0066	MESS.MPD	40184c	mess	745	400108	{color3}クロ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	
+m32_0067	MESS.MPD	401880	mess	745	40010c	{color3}ダイ{color0}{n}「第1部隊{n}　目標地点に到着したッス。{n}{end}	
+m32_0068	MESS.MPD	4018b4	mess	745	400110	{color3}ハルカ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	
+m32_0069	MESS.MPD	4018ea	mess	745	400114	{color3}ミキ{color0}{n}「第1部隊{n}　目標地点に着きました～！！{n}{end}	
+m32_0070	MESS.MPD	401920	mess	745	400118	{color3}ジーナ{color0}{n}「第1部隊{n}　目標地点に着きマシタ。{n}{end}	
+m32_0071	MESS.MPD	401954	mess	745	40011c	{color3}アオイ{color0}{n}「第1部隊{n}　目標地点に到着しました。{n}{end}	
+m32_0072	MESS.MPD	40198a	mess	745	400120	{color3}ミチル{color0}{n}「第1部隊{n}　目標地点に到着……{n}{end}	
+m32_0073	MESS.MPD	4019ba	mess	745	400124	{color3}ユカリ{color0}{n}「第1部隊{n}　目標地点に到着したぜ！！{n}{end}	
+m32_0074	MESS.MPD	4019f0	mess	745	400128	{color3}クミコ{color0}{n}「第1部隊{n}　目標地点に着いたわよ。{n}{end}	
+m32_0075	MESS.MPD	401a24	mess	745	40012c	{color3}キク{color0}{n}「第1部隊は、別命あるまで{n}　そこで待機だ。{n}{end}	
+m32_0076	MESS.MPD	401a5e	mess	745	400130	{color3}チカ{color0}{n}「大変ですぅ！！{n}　犯人のトラックが、{color3}湾岸線を{n}　降りて、一般道に入りました。{color0}{end}	
+m32_0077	MESS.MPD	401abc	mess	745	400134	{color3}キク{color0}{n}「感づかれたか？{n}{end}	
+m32_0078	MESS.MPD	401ada	mess	745	400138	{color3}ハシ{color0}{n}「どうかな？{n}　蛇行して引っかけようと{n}　しているだけかも知れん。{end}	
+m32_0079	MESS.MPD	401b28	mess	745	40013c	第1部隊を先回りさせる{n}このまま橋で待ち伏せさせる{n}{keep}	
+m32_0080	MESS.MPD	401b5e	mess	745	400140	{color3}キク{color0}{n}「変更なしだ。{n}　予定通り、橋の上で待ち伏せ{n}　する。{end}	
+m32_0081	MESS.MPD	401ba0	mess	745	400144	{color3}キク{color0}{n}「予定を変更して先回りする。{n}　第1部隊は、犯人の進路を{n}　ふさいでくれ。{end}	
+m32_0082	MESS.MPD	401bf6	mess	745	400148	{color3}キク{color0}{n}「当たりだな、ハシ。{n}　このまま挟み撃ちだ。{n}{end}	
+m32_0083	MESS.MPD	401c30	mess	745	40014c	{color3}キク{color0}{n}「しまった！{n}　的が外れたか⁉{n}{end}	
+m32_0084	MESS.MPD	401c5c	mess	745	400150	{color3}ハシ{color0}{n}「相手は市街地の中に{n}　逃げ込む気だ。{page}　日も昇りはじめて{n}　そろそろ交通量が増える{n}　時間帯だ。{page}　このまま追い回しても{n}　追撃は難しいな。{n}{end}	
+m32_0085	MESS.MPD	401cf8	mess	745	400154	{color3}キク{color0}{n}「仕方ない。{n}　だが、もう1台のトラックは{n}　まだ間に合うんだろう？{end}	
+m32_0086	MESS.MPD	401d48	mess	745	400158	{color3}チカ{color0}{n}「まだ、アクアラインを出てない{n}　ですぅ。{n}　今なら、間に合うかも。{end}	
+m32_0087	MESS.MPD	401d98	mess	745	40015c	{color3}キク{color0}{n}「よし、予定変更だ。{n}　第1部隊は、{color3}アクアラインの出口に{n}　先回り{color0}してくれ。{page}　第2部隊は、{color3}湾岸線を通って現場に{n}　急行{color0}する。{n}{end}	
+m32_0088	MESS.MPD	401e2c	mess	745	400160	{color3}チカ{color0}{n}「アクアラインから{n}　出てきました！！{n}　西に向かってます。{end}	
+m32_0089	MESS.MPD	401e74	mess	745	400164	{color3}キク{color0}{n}「何とか間に合うな。{n}　第1部隊は、{color3}橋の上に急行{color0}{n}　待ち伏せてくれ。{end}	
+m32_0090	MESS.MPD	401ec8	mess	745	400168	{color3}リュウ{color0}{n}「了解。{n}　今日は、ずいぶんと人使いが{n}　荒いぜ。{end}	
+m32_0091	MESS.MPD	401f08	mess	745	40016c	{color3}タカ{color0}{n}「了解しました。{n}　ここで終わりにさせましょう。{n}{end}	
+m32_0092	MESS.MPD	401f46	mess	745	400170	{color3}クロ{color0}{n}「了解。{n}　にしても、今日は振り回され{n}　ますねぇ……{end}	
+m32_0093	MESS.MPD	401f88	mess	745	400174	{color3}ダイ{color0}{n}「了解ッス。{n}　ここで、終わりにしてやる。{n}{end}	
+m32_0094	MESS.MPD	401fc0	mess	745	400178	{color3}ハルカ{color0}{n}「了解しました。{n}　これで最後にしたいものですね。{n}{end}	
+m32_0095	MESS.MPD	402002	mess	745	40017c	{color3}ミキ{color0}{n}「了解です。{n}　今日は振り回されてばっかり。{n}　ここで終わりにするわ！{end}	
+m32_0096	MESS.MPD	402054	mess	745	400180	{color3}ジーナ{color0}{n}「了解シマシタ。{n}　これで終わりにしたい所デスネ。{n}{end}	
+m32_0097	MESS.MPD	402096	mess	745	400184	{color3}アオイ{color0}{n}「了解しました。{n}　最後のチャンスです。{n}　頑張ります。{end}	
+m32_0098	MESS.MPD	4020dc	mess	745	400188	{color3}ミチル{color0}{n}「了解……{n}　これを逃すと後がないわね……{n}{end}	
+m32_0099	MESS.MPD	402116	mess	745	40018c	{color3}ユカリ{color0}{n}「了解！！{n}　さんざん振り回しやがって！{n}　ここで終わりにさせてやる！{end}	
+m32_0100	MESS.MPD	40216a	mess	745	400190	{color3}クミコ{color0}{n}「了解です。{n}　ここで何とかしないと{n}　もうダメなんじゃない？{end}	
+m32_0101	MESS.MPD	4021b6	mess	745	400194	{color3}キク{color0}{n}「よし！{n}　網にかかったぞ！！{n}{end}	
+m32_0102	MESS.MPD	4021e2	mess	745	400198	{color3}キク{color0}{n}「しまった！{n}　的が外れたか⁉{n}{end}	
+m32_0103	MESS.MPD	40220e	mess	745	40019c	{color3}ハシ{color0}{n}「……このまま追い回しても{n}　追撃は不可能だろう。{n}　そろそろ渋滞を起こす時間帯だ。{end}	
+m32_0104	MESS.MPD	40226e	mess	745	4001a0	{color3}キク{color0}{n}「アクアラインの方は{n}　どうなってるんだ？{n}{end}	
+m32_0105	MESS.MPD	4022a6	mess	745	4001a4	{color3}チカ{color0}{n}「警察の包囲網に囲まれて{n}　まもなく取り押さえました～{n}{end}	
+m32_0106	MESS.MPD	4022ea	mess	745	4001a8	{color3}キク{color0}{n}「そうか……{n}{end}	
+m32_0107	MESS.MPD	402304	mess	745	4001ac	{color3}モトコ{color0}{n}「ふぅ、今回は良いトコなしね。{n}{end}	
+m32_0108	MESS.MPD	402332	mess	745	4001b0	{color3}キク{color0}{n}「……すみませんでした。{n}{end}	
+m32_0109	MESS.MPD	402358	mess	745	4001b4	{color3}モトコ{color0}{n}「まぁ、こういう事もあるわよ。{n}　引き上げてちょうだい。{n}{end}	
+m32_0110	MESS.MPD	4023a0	mess	745	4001b8	{color3}キク{color0}{n}「了解。{n}{end}	
+m32_0111	MESS.MPD	4023b6	mess	745	4001bc	{color3}キク{color0}{n}「第1部隊は、別命あるまで{n}　その場で待機だ。{n}{end}	
+m32_0112	MESS.MPD	4023f2	mess	745	4001c0	{color3}キク{color0}{n}「よし、網にかかったぞ！！{n}{end}	
+m32_0113	MESS.MPD	40241a	mess	745	4001c4	{color3}リュウ{color0}{n}「よっし！{n}　引っかかりやがった！{n}{end}	
+m32_0114	MESS.MPD	40244c	mess	745	4001c8	{color3}タカ{color0}{n}「作戦成功ですな。{n}　ここまで来れば、こっちのもん{n}　です。{end}	
+m32_0115	MESS.MPD	402494	mess	745	4001cc	{color3}クロ{color0}{n}「やった！{n}　網にかかったぞ！{n}{end}	
+m32_0116	MESS.MPD	4024c0	mess	745	4001d0	{color3}ダイ{color0}{n}「よし！{n}　引っかかりやがった！{n}{end}	
+m32_0117	MESS.MPD	4024ee	mess	745	4001d4	{color3}ハルカ{color0}{n}「やったぁ！{n}　これで挟み撃ちね？{n}{end}	
+m32_0118	MESS.MPD	402520	mess	745	4001d8	{color3}ミキ{color0}{n}「やった！{n}　もう逃がさないわよ！！{n}{end}	
+m32_0119	MESS.MPD	402552	mess	745	4001dc	{color3}ジーナ{color0}{n}「ヤッタネ！！{n}　もう逃がしませんヨ。{n}{end}	
+m32_0120	MESS.MPD	402588	mess	745	4001e0	{color3}アオイ{color0}{n}「よし、網に掛かったわ！{n}　逃がしませんよ。{n}{end}	
+m32_0121	MESS.MPD	4025c4	mess	745	4001e4	{color3}ミチル{color0}{n}「……あっさり引っかかったわね。{n}　まぁ、いいけど……{n}{end}	
+m32_0122	MESS.MPD	40260a	mess	745	4001e8	{color3}ユカリ{color0}{n}「よっしゃ！！{n}　もう逃がさねぇぜ！！{n}{end}	
+m32_0123	MESS.MPD	402640	mess	745	4001ec	{color3}クミコ{color0}{n}「もう逃がさないんだから！！{n}{end}	
+m32_0124	MESS.MPD	40266c	mess	745	4001f0	{color3}キク{color0}{n}「挟み撃ちだ！{n}　抜かるなよ！！{n}{end}	
+m32_0125	MESS.MPD	40269a	mess	745	4001f4	{color3}キク{color0}{n}「敵は強引に包囲を突破して{n}　くるぞ！！{n}　近付かれる前に足止めするんだ！{end}	
+m32_0126	MESS.MPD	4026f0	mess	745	4001f8	{color3}キク{color0}{n}「よし、引っかかった！{n}　捕獲成功だ！！{n}{end}	
+m32_0127	MESS.MPD	402726	mess	745	4001fc	{color3}リュウ{color0}{n}「引っかかったぞ！！{n}　捕獲成功だな。{n}{end}	
+m32_0128	MESS.MPD	40275c	mess	745	400200	{color3}タカ{color0}{n}「引っかかりましたぞ！{n}　捕獲成功です。{n}{end}	
+m32_0129	MESS.MPD	402792	mess	745	400204	{color3}クロ{color0}{n}「引っかかった！{n}　トラックを止めました！{n}{end}	
+m32_0130	MESS.MPD	4027ca	mess	745	400208	{color3}ダイ{color0}{n}「引っかかったッス！！{n}　捕獲成功！！{n}{end}	
+m32_0131	MESS.MPD	4027fe	mess	745	40020c	{color3}ハルカ{color0}{n}「やりました！！{n}　トラックが止まりましたよ！{n}{end}	
+m32_0132	MESS.MPD	40283c	mess	745	400210	{color3}ミキ{color0}{n}「やったぁ！！{n}　トラック止めたよ！！{n}{end}	
+m32_0133	MESS.MPD	402870	mess	745	400214	{color3}ジーナ{color0}{n}「やりました！！{n}　トラックを捕獲しましたヨ！{n}{end}	
+m32_0134	MESS.MPD	4028ae	mess	745	400218	{color3}アオイ{color0}{n}「よし！　かかったわ！{n}　捕獲成功！{n}{end}	
+m32_0135	MESS.MPD	4028e2	mess	745	40021c	{color3}ミチル{color0}{n}「……捕獲しました。{n}　作戦は終了ね？{n}{end}	
+m32_0136	MESS.MPD	402918	mess	745	400220	{color3}ユカリ{color0}{n}「よっしゃ！　捕まえたぜ！{n}　これで任務完了だね。{n}{end}	
+m32_0137	MESS.MPD	40295a	mess	745	400224	{color3}クミコ{color0}{n}「簡単に引っかかっちゃった。{n}　これで、オシマイね。{n}{end}	
+m32_0138	MESS.MPD	40299e	mess	745	400228	{color3}キク{color0}{n}「よし、犯人を捕まえるんだ。{n}　逃がすなよ！{n}{end}	
+m32_0139	MESS.MPD	4029d8	mess	745	40022c	{color3}キク{color0}{n}「よし、トラックを止めたぞ。{n}　……ちょっと、やりすぎたかも{n}　知れんが。{end}	
+m32_0140	MESS.MPD	402a2e	mess	745	400230	{color3}リュウ{color0}{n}「ようやく止まったか……{n}　にしても、ちょっとやりすぎ{n}　たか？{end}	
+m32_0141	MESS.MPD	402a7c	mess	745	400234	{color3}タカ{color0}{n}「よし、トラックを止めました。{n}　それにしても、やりすぎたかも{n}　知れないですな……{end}	
+m32_0142	MESS.MPD	402adc	mess	745	400238	{color3}クロ{color0}{n}「やった！　止まったぞ！！{n}　でも、ちょっとやりすぎたか？{n}{end}	
+m32_0143	MESS.MPD	402b24	mess	745	40023c	{color3}ダイ{color0}{n}「よっしゃ！　止まったッス！{n}　にしても、ちょいとやりすぎ{n}　たか？{end}	
+m32_0144	MESS.MPD	402b74	mess	745	400240	{color3}ハルカ{color0}{n}「トラックを止めました。{n}　それにしても大丈夫ですか？{n}　やりすぎだったのでは……{end}	
+m32_0145	MESS.MPD	402bd4	mess	745	400244	{color3}ミキ{color0}{n}「やったぁ！　止めたわよ！！{n}　でも、ちょっとやりすぎた{n}　かしら？{end}	
+m32_0146	MESS.MPD	402c24	mess	745	400248	{color3}ジーナ{color0}{n}「トラックを止めました！{n}　でも、ちょっとやりすぎ{n}　だったのでは？{end}	
+m32_0147	MESS.MPD	402c76	mess	745	40024c	{color3}アオイ{color0}{n}「目標は完全に停止しました。{n}　それにしても、ちょっと{n}　やりすぎたみたい。{end}	
+m32_0148	MESS.MPD	402cd0	mess	745	400250	{color3}ミチル{color0}{n}「……完全に停止しました。{n}　ちょっとやりすぎだったの{n}　では？{page}　……まぁ、いいけど。{n}{end}	
+m32_0149	MESS.MPD	402d38	mess	745	400254	{color3}ユカリ{color0}{n}「よっし！　止めたぜ！！{n}　でも、ちょっとやりすぎじゃ{n}　ねぇか？{end}	
+m32_0150	MESS.MPD	402d88	mess	745	400258	{color3}クミコ{color0}{n}「やった！　完全に止まったわ！{n}　でも、ちょっとやりすぎじゃ{n}　ない？　過剰防衛よ。{end}	
+m32_0151	MESS.MPD	402dea	mess	745+3604	40025c	{color3}キク{color0}{n}「ちゃんと、狙って{n}　撃ったんだろうな？{n}{end}	
+m32_0152	MESS.MPD	402e20	mess	745	400260	{color3}リュウ{color0}{n}「決まってるじゃねぇか{n}{end}	
+m32_0153	MESS.MPD	402e46	mess	745	400264	{color3}タカ{color0}{n}「もちろんですよ。{n}{end}	
+m32_0154	MESS.MPD	402e66	mess	745	400268	{color3}クロ{color0}{n}「善処しました。{n}　すみません。違うところに{n}　当たったかも……{end}	
+m32_0155	MESS.MPD	402eb2	mess	745	40026c	{color3}ダイ{color0}{n}「ダイジョウブッスよ！{n}{end}	
+m32_0156	MESS.MPD	402ed6	mess	745	400270	{color3}ハルカ{color0}{n}「いちおう……{n}　でも、みんな撃つの{n}　止めないから……{end}	
+m32_0157	MESS.MPD	402f1c	mess	745	400274	{color3}ミキ{color0}{n}「まぁね。{n}　大丈夫よ、たぶん……{n}{end}	
+m32_0158	MESS.MPD	402f4c	mess	745	400278	{color3}ジーナ{color0}{n}「ええ、照準は間違ってないと{n}　思いますケド。{n}{end}	
+m32_0159	MESS.MPD	402f8a	mess	745	40027c	{color3}アオイ{color0}{n}「もちろんですが……{n}{end}	
+m32_0160	MESS.MPD	402fae	mess	745+3604	400280	{color3}ミチル{color0}{n}「ええ……狙って撃ちましたが。{n}{end}	
+m32_0161	MESS.MPD	402fdc	mess	745	400284	{color3}ユカリ{color0}{n}「あはは……{n}　まぁ、一応……{n}{end}	
+m32_0162	MESS.MPD	40300a	mess	745	400288	{color3}クミコ{color0}{n}「一応ね。{n}　でも、みんな撃つの止めない{n}　から……{end}	
+m32_0163	MESS.MPD	40304c	mess	745	40028c	{color3}キク{color0}{n}「まあいい……{n}{end}	
+m32_0164	MESS.MPD	403068	mess	745	400290	{color3}チカ{color0}{n}「犯人が投降してますけど{n}　捕まえないんですか？{n}{end}	
+m32_0165	MESS.MPD	4030a6	mess	745	400294	{color3}キク{color0}{n}「よし、犯人を拘束しろ！{n}{end}	
+m32_0166	MESS.MPD	4030cc	mess	745	400298	{color3}キク{color0}{n}「クソッ！！{n}　包囲を突破された！！{n}{end}	
+m32_0167	MESS.MPD	4030fe	mess	745	40029c	{color3}ハシ{color0}{n}「……このまま追い回しても{n}　追撃は不可能だろう。{n}　そろそろ渋滞を起こす時間帯だ。{end}	
+m32_0168	MESS.MPD	40315e	mess	745	4002a0	{color3}キク{color0}{n}「一般人を巻き込む訳には{n}　行かないからな……{n}{end}	
+m32_0169	MESS.MPD	40319a	mess	745	4002a4	{color3}モトコ{color0}{n}「もう片方には逃げられて{n}　しまったけど、仕方ないわね。{n}　積み荷は無事かしら？{end}	
+m32_0170	MESS.MPD	4031f8	mess	745	4002a8	{color3}キク{color0}{n}「ええ、中の三号機のパーツも{n}　無事ですよ。{n}{end}	
+m32_0171	MESS.MPD	403232	mess	745	4002ac	{color3}モトコ{color0}{n}「え⁉　それじゃあ……{page}　そうなの、良かった！{n}{end}	
+m32_0172	MESS.MPD	403270	mess	745	4002b0	{color3}キク{color0}{n}「これより本部に帰還します！{n}{end}	
+m32_0173	MESS.MPD	40329a	mess	745	4002b4	{color3}モトコ{color0}{n}「もう片方には逃げられて{n}　しまったけど、仕方ないわね。{n}　積み荷は無事かしら？{end}	
+m32_0174	MESS.MPD	4032f8	mess	745	4002b8	{color3}キク{color0}{n}「ええ、ですが残念ながら三号機の{n}　パーツはこっちではありません{n}　でした。{end}	
+m32_0175	MESS.MPD	403350	mess	745	4002bc	{color3}モトコ{color0}{n}「そう……本当に残念ね。{n}　でも、みんな無事だし、成果が{n}　上がって良かったわ。{end}	
+m32_0176	MESS.MPD	4033ae	mess	745	4002c0	{color3}キク{color0}{n}「これより本部に帰還します！{n}{end}	
+m32_0177	MESS.MPD	4033d8	mess	745	4002c4	{color3}モトコ{color0}{n}「完璧ね！{n}　逃走した犯人を全て捕らえる{n}　事ができるなんて……{end}	
+m32_0178	MESS.MPD	403426	mess	745	4002c8	{color3}キク{color0}{n}「そうですね。{n}　しかし、警察にはなんて……{n}{end}	
+m32_0179	MESS.MPD	403460	mess	745	4002cc	{color3}モトコ{color0}{n}「まぁ、もともとウェルズ社の{n}　管理責任の問題だし、気に病む{n}　ことはないわ。{page}　私に任せてって言ったでしょ？{n}{end}	
+m32_0180	MESS.MPD	4034de	mess	745	4002d0	{color3}キク{color0}{n}「ええ、お願いします。{page}　よし！{n}　これより本部に帰還する！{n}{end}	
+m32_0181	MESS.MPD	403528	mess	745	4002d4	{color3}モトコ{color0}{n}「あ～あ……{n}　みんな逃げられちゃったわね。{n}{end}	
+m32_0182	MESS.MPD	403564	mess	745	4002d8	{color3}キク{color0}{n}「面目ありません……{n}{end}	
+m32_0183	MESS.MPD	403586	mess	745	4002dc	{color3}モトコ{color0}{n}「まぁ、仕方ないわね。{n}　警察に事が審見しなかっただけ{n}　まだマシなのかしら？{page}　……ダメよね。{n}　こんな風に考えちゃ。{page}　お疲れさま{n}　引き上げてちょうだい。{n}{end}	
+m32_0184	MESS.MPD	403636	mess	745	4002e0	{color3}キク{color0}{n}「はい……{n}　これより本部に帰還します。{n}{end}	
+m32_0185	MESS.MPD	40366c	mess	745	4002e4	{color3}モトコ{color0}{n}「あ～あ……{n}　逃げられちゃったわね。{n}{end}	
+m32_0186	MESS.MPD	4036a2	mess	745	4002e8	{color3}キク{color0}{n}「面目ありません……{n}{end}	
+m32_0187	MESS.MPD	4036c4	mess	745	4002ec	{color3}モトコ{color0}{n}「まぁ、仕方ないわね。{n}　警察に頼んでいたから{n}　片方は何とかなったけど。{page}　GEOの成果がゼロってのは{n}　悲しいわ……{n}　次は頑張ってね？{page}　お疲れさま{n}　引き上げてちょうだい。{n}{end}	
+m32_0188	MESS.MPD	403788	mess	745	4002f0	{color3}キク{color0}{n}「はい……{n}　これより本部に帰還します。{n}{end}	
+m32_0192	MESS.MPD	4037be	mess	745	400300	『犯人のトラックを攻撃し{n}　　　　　　　足止めせよ！！』{n}{end}	
+m32_0193	MESS.MPD	4037fa	mess	745	400304	{page}　ウェルズ社の工場から、何者か{n}の手によって戦略車両用の部品が{n}強奪されてしまった。{n}　犯人は大型トラックに荷を積み{n}西に向かって逃走中である。{n}　我々は、早急に{color3}犯人を追撃し{n}強奪された積み荷を奪還{color0}しなくて{n}はならない。{n}　第1部隊は先行して犯人の行く{n}先に回り込み、後続の第2部隊に{n}よって挟撃する。{n}{end}	
+m32_0194	MESS.MPD	403932	mess	745	400308	{color3}ハシ{color0}{n}「犯人は、湾岸線を西へ向かって{n}　いる。{page}　今は、まだ広い車道だが{n}　細い道に入られると、こっちが{n}　不利だぞ。{n}{end}	
+m32_0195	MESS.MPD	4039b0	mess	745	40030c	{color3}キク{color0}{n}「何とかする。{n}　そっちは、敵の動きをモニター{n}　していてくれ。{end}	
+m32_0196	MESS.MPD	4039fc	mess	745	400310	{color3}ハシ{color0}{n}「了解だ。{n}{end}	
+m32_0197	MESS.MPD	403a14	mess	745	400314	{color3}ハシ{color0}{n}「アクアライン、検問の認可が{n}　出たぞ。{n}{end}	
+m32_0198	MESS.MPD	403a4a	mess	745	400318	{color3}チカ{color0}{n}「レベル1で緊急封鎖されました。{n}　出入口がロックされます。{page}　これで、アクアラインから{n}　誰も出られないよん{n}{end}	
+m32_0199	MESS.MPD	403ac6	mess	745	40031c	{color3}ハルカ{color0}{n}「アクアラインに、そんな機能が{n}　ついているのですか？{n}{end}	
+m32_0200	MESS.MPD	403b0c	mess	745	400320	{color3}ミキ{color0}{n}「そんな仕組みになってるの？{n}　アクアラインって。{n}{end}	
+m32_0201	MESS.MPD	403b4c	mess	745	400324	{color3}ジーナ{color0}{n}「アクアラインは、そんな仕組みに{n}　なってるのですカ？{n}{end}	
+m32_0202	MESS.MPD	403b92	mess	745	400328	{color3}アオイ{color0}{n}「アクアラインに、そんな機能が{n}　あったんですか……{n}{end}	
+m32_0203	MESS.MPD	403bd6	mess	745	40032c	{color3}ミチル{color0}{n}「そんな機能がついてるんだ……{n}　アクアラインって……{n}{end}	
+m32_0204	MESS.MPD	403c1c	mess	745	400330	{color3}ユカリ{color0}{n}「へぇ、そんな機能が付いてるんだ。{n}　スゲェな。{n}{end}	
+m32_0205	MESS.MPD	403c5c	mess	745	400334	{color3}クミコ{color0}{n}「便利なものがついてるのね？{n}　アクアラインって。{n}{end}	
+m32_0206	MESS.MPD	403c9e	mess	745	400338	{color3}ハシ{color0}{n}「本来は、トンネル内の火災や{n}　漏水のための隔壁なんだ。{n}　もちろん防犯にも使える。{end}	
+m32_0207	MESS.MPD	403cfe	mess	745	40033c	{color3}キク{color0}{n}「アクアラインの方は{n}　大丈夫のようだな。{n}{end}	
+m32_0208	MESS.MPD	403d36	mess	745	400340	{color3}ハシ{color0}{n}「犯人は湾岸線に沿って東京方面に{n}　逃走中だ。{page}　都心に入られると、捕まえるのは{n}　難しいぞ。{n}{end}	
+m32_0209	MESS.MPD	403da2	mess	745	400344	{color3}キク{color0}{n}「わかった。{n}{end}	

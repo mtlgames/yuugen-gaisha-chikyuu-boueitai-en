@@ -77,7 +77,7 @@ Dispatched by jump table at `0x800102B8` (48 entries for `0xFFD0..0xFFFF`, check
     - `12..19, 37..97`: **69 identical copies** of one block (`hash=ae035869`, 1,025 ptrs, 1,022 unique, 111,364 B = prologue/common dialogue). Rebuild must update all 69 copies identically.
     - `20..36`: 17 unique mission/tactical/news blocks (used 9 KB..113 KB).
     - `99`: 193 ptrs (192 unique, 16,650 B) — Logos MailExpress emails.
-  - Total across the 31 unique blocks: **53,255 pointer slots**, **14,404 unique strings**.
+  - The 31 unique blocks have **53,255 pointer slots**, **14,404 distinct targets** and **23 more messages without pointers**. See [extraction.md](extraction.md) for coverage and alternate font pages.
 - **Block `98` (`sec 0x1880`, file `0xC40000`):**
   - Loaded by `0x80056A80` to `0x80190000`, first `0x1000` bytes copied to `0x0012F000`.
   - 70 fixed-size **36-byte** `StaticStr` records (35 pairs of 2-line robot/equipment descriptions, `count_codes = 16, count_glyphs = 16`, padded with `0x0000`). Indexed at `0x80056AEC` by `(id - 1) * 72`.
@@ -94,18 +94,19 @@ All EXE UI strings reside in this contiguous region (plus the 2 Shift-JIS save t
   - `0x80099850` (3 ptrs -> `0x800997D4..0x80099850`): Idol selection prompts
   - `0x80099BC8` (7 ptrs -> `0x800998CC..0x80099BC8`): Name entry keyboard grids (hiragana, katakana, alphabet/symbols)
   - `0x8009A140` (5 ptrs) & `0x8009A1EC` (1 ptr): Embedded inside the `0x8009A0DC` run (`0x80099DA8..0x80099E5B`, `0x80099804`)
+  - `0x8009A17C` (4 ptrs) contains message prompts between two static tables.
   - `0x8009AA04` (4 ptrs -> `0x8009A960..0x8009AA04`): Mail inbox headers/status
 - **`draw_static_str` pointer tables (`StaticStr` format):**
   - `0x80099760` (19 ptrs): Character names
   - `0x800997CC` (2 ptrs): UI labels
   - `0x800998B0` (7 ptrs): Weekdays / dates
-  - `0x8009A0DC` (25 ptrs), `0x8009A154` (17 ptrs), `0x8009A198` (5 ptrs), `0x8009A1AC` (16 ptrs): Currency, equipment/UI labels
+  - `0x8009A0DC` (25 ptrs), `0x8009A154` (10 ptrs), `0x8009A18C` (3 ptrs), `0x8009A198` (5 ptrs), `0x8009A1AC` (16 ptrs) hold currency, equipment and UI labels.
   - `0x8009A37C` (42 ptrs), `0x8009A464` (6 ptrs): Schedule & training labels (`アイドル訓練`, etc.)
   - `0x8009A874` (56 ptrs + 3 subtable ptrs at `[56..58]` incl. `0x8009A92C` len 10): Sound/Movie/Extras UI (`PLAY:○ STOP:スタートボタン`)
   - `0x8009B6DC` (128 ptrs): Mail / database / mission titles (`タイトル000`...)
   - `0x8009B9EC` (2 ptrs): Short labels
   - `0x8009C10C` (12 ptrs), `0x8009C228` (19 ptrs), `0x8009C438` (34 ptrs), `0x8009C8C0` (65 ptrs, incl. 4 empty `0,0`), `0x8009D084` (64 ptrs): Unit/weapon/tactical menu strings (`93式...`, `NOTHING`, etc.)
-  - `0x8009F93C` (12 ptrs), `0x8009FA04` (6 ptrs), `0x8009FA24` (2 ptrs), `0x8009FAE4` (11 ptrs), `0x8009FF74` (40 ptrs, incl. 1 empty `0,0`), `0x800A0008` (3 ptrs): Tactical controls (`L1・R1:方向転換`), `LOGOS SAFEモード起動`, etc.
+  - `0x8009F93C` (12 ptrs), `0x8009FA04` (6 ptrs), `0x8009FA24` (2 ptrs), `0x8009FAE4` (11 ptrs), `0x8009FF74` (37 ptrs), `0x800A0008` (3 ptrs) include tactical controls (`L1・R1:方向転換`) and `LOGOS SAFEモード起動`.
 - **`draw_small_str` 8×8 pointer tables (`0xFF`-terminated 1-byte indices):**
   - `0x8009AC24` (8 ptrs -> `0x8009ABEC..0x8009AC1C`): `AD201X`, ` X／ X`, `TOTAL`, `NO`, `ひらがな`, `カタカナ`, `英数`, `TITLE`
   - `0x8009C014` (9 ptrs -> `0x8009BFEC..0x8009C010`): `ハルカ`, `ミキ`, `ジーナ`, `アオイ`, `ミチル`, `ユカリ`, `クミコ`, `FREE`, spaces

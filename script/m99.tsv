@@ -1,0 +1,193 @@
+id	file	offset	kind	font	pointers	jp	en
+m99_0000	MESS.MPD	c60304	mess	736	c60000,c60004	桜木です。{n}最初の面接は、久美子ちゃんよ。{n}7月6日に会議室でお願いね。{n}{keep}	
+m99_0002	MESS.MPD	c60350	mess	736	c60008	桜木です。みちるちゃんの面接{n}7月18日よ。手違いがあって{n}会社地図が届いてないから{n}喫茶マチスまで行ってくれる？{keep}	
+m99_0003	MESS.MPD	c603c4	mess	736	c6000c	桜木です。{n}最後の面接は、縁ちゃん。{n}7月26日に会議室でお願い。{n}頑張ってね。{keep}	
+m99_0004	MESS.MPD	c60416	mess	736	c60010	{NAME}班長へ{n}　お話がありますので{n}　あさっての昼、屋上に来て{n}　ください。{keep}	
+m99_0005	MESS.MPD	c60460	mess	736	c60014	申し訳ないのですが{n}12／1に休暇を{n}もらえませんでしょうか。{n}　　　　　　　　　　　　ミチル{keep}	
+m99_0006	MESS.MPD	c604c0	mess	736	c60018	社内における各自の仕事を{n}一括管理するための機能です。{n}詳しくは、各項目別の{n}ヘルプメールを参照してください。{keep}	
+m99_0007	MESS.MPD	c60530	mess	736	c6001c	今、あなたが使っている機能です。{n}社内・社外を問わず{n}どこからでも受付可能です。{n}{keep}	
+m99_0008	MESS.MPD	c60584	mess	736	c60020	以下のようなことが出来ます。{n}現在の状況の記録。{n}過去の記録の参照。{n}動作環境の設定。{keep}	
+m99_0009	MESS.MPD	c605dc	mess	736	c60024	記録や参照には{n}メモリーカードが必要になります。{n}スロットは、1と2の両方に{n}対応しています。{keep}	
+m99_0010	MESS.MPD	c6063c	mess	736	c60028	各アイドルの{n}週間スケジュールを決定します。{n}基本的に全員に対して行うことが{n}できます。{keep}	
+m99_0011	MESS.MPD	c60696	mess	736	c6002c	スケジュールの消化状況は{n}その週に自分で監督した{n}アイドルだけしか確認できません。{n}{keep}	
+m99_0012	MESS.MPD	c606ec	mess	736	c60030	アイドル班のメンバーや{n}装備に関する情報を参照できます。{n}新たにメンバーや装備が増えると{n}自動的に更新されていきます。{keep}	
+m99_0013	MESS.MPD	c60764	mess	736	c60034	監督しなかったアイドルは{n}ここで成長具合を{n}確認しておくと良いでしょう。{n}{keep}	
+m99_0014	MESS.MPD	c607b0	mess	736	c60038	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:橋口　遥香{n}取得免許　:大型特殊{keep}	
+m99_0015	MESS.MPD	c6080c	mess	736	c6003c	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:橋口　遥香{n}取得免許　:作業用重機{keep}	
+m99_0016	MESS.MPD	c6086a	mess	736	c60040	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:夕月　美貴{n}取得免許　:大型特殊{keep}	
+m99_0017	MESS.MPD	c608c6	mess	736	c60044	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:夕月　美貴{n}取得免許　:作業用重機{keep}	
+m99_0018	MESS.MPD	c60924	mess	736	c60048	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:ジーナ・M・神之宮{n}取得免許　:大型特殊{keep}	
+m99_0019	MESS.MPD	c60988	mess	736	c6004c	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:ジーナ・M・神之宮{n}取得免許　:作業用重機{keep}	
+m99_0020	MESS.MPD	c609ee	mess	736	c60050	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:垣崎　葵{n}取得免許　:作業用重機{keep}	
+m99_0021	MESS.MPD	c60a4a	mess	736	c60054	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:篠原　みちる{n}取得免許　:普通自動車第一種{keep}	
+m99_0022	MESS.MPD	c60ab0	mess	736	c60058	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:篠原　みちる{n}取得免許　:大型特殊{keep}	
+m99_0023	MESS.MPD	c60b0e	mess	736	c6005c	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:篠原　みちる{n}取得免許　:作業用重機{keep}	
+m99_0024	MESS.MPD	c60b6e	mess	736	c60060	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:坂原　縁{n}取得免許　:作業用重機{keep}	
+m99_0025	MESS.MPD	c60bca	mess	736	c60064	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:一条　久美子{n}取得免許　:普通自動車第一種{keep}	
+m99_0026	MESS.MPD	c60c30	mess	736	c60068	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:一条　久美子{n}取得免許　:大型特殊{keep}	
+m99_0027	MESS.MPD	c60c8e	mess	736	c6006c	以下の申請が受理されました。{n}確認よろしく。{n}免許取得者:一条　久美子{n}取得免許　:作業用重機{keep}	
+m99_0028	MESS.MPD	c60cee	mess	736	c60070	アイドル班の目標は{n}救難救助活動の出費を{n}上回るだけの収入。{n}頑張ってね、期待しているわ。{keep}	
+m99_0029	MESS.MPD	c60d4a	mess	736	c60074	最近、ハルカと仲がいいようだが{n}一つだけ言っておく。{n}中途半端な男では{n}ハルカと付き合うのは認めんぞ。{keep}	
+m99_0030	MESS.MPD	c60db2	mess	736	c60078	余計なお世話、か。{n}ずいぶん強気だな。{n}まあいいさ。{n}じっくり見せてもらうからな。{keep}	
+m99_0031	MESS.MPD	c60e06	mess	736	c6007c	まあ、俺としては{n}ハルカが幸せならそれでいいのさ。{n}特に邪魔がしたいワケじゃない。{n}誤解はしないでくれよ？{keep}	
+m99_0032	MESS.MPD	c60e72	mess	736	c60080	ハルカは色恋沙汰には{n}殆ど慣れていない。{n}泣かせるようなことがあれば{n}許さんからな。{keep}	
+m99_0033	MESS.MPD	c60ec8	mess	736	c60084	初仕事お疲れ様でした。{n}この仕事は、身体が資本です。{n}今回は無事にすんだけど{n}ケガには気を付けるように。{keep}	
+m99_0034	MESS.MPD	c60f32	mess	736	c60088	巨大ロボなんてムチャクチャや{n}思っとったけど、何とかなったわ。{n}あとは、生かすも殺すも{n}{NAME}次第。期待しとるで。{keep}	
+m99_0035	MESS.MPD	c60fa2	mess	736	c6008c	一号機は残念やったけど{n}二号機が無事だっただけでも{n}感謝せなあかん。{n}一号機の分まで、大事に使うてや。{keep}	
+m99_0036	MESS.MPD	c6100a	mess	736	c60090	早いモンや、もう3機目やで。{n}すっかり、ウチの看板やな。{n}ロボ同士の共同作業もできるし{n}頑張ってくれや。{keep}	
+m99_0037	MESS.MPD	c61074	mess	736	c60094	急に穴を空けることになって{n}本当にすまないと思ってる。{n}復帰は先のことになると思うが{n}それまで、よろしく頼む。{keep}	
+m99_0038	MESS.MPD	c610e4	mess	736	c60098	前に見せたんやけど{n}覚えとるか？　高圧放電車。{n}ついに完成したで！{n}苦労したさかい、大事に使うてや！{keep}	
+m99_0039	MESS.MPD	c6114a	mess	736	c6009c	{color3}ドリルは男のロマンや！{color0}{n}ちゅうワケで、完成や。{n}名付けてジェットドリル！{n}性能は使うてからのお楽しみや！{keep}	
+m99_0040	MESS.MPD	c611b8	mess	736	c600a0	免許って言っても{n}免許証じゃなくて免状なんですね。{n}携帯はムリですから{n}コクピット内に置いておきます。{keep}	
+m99_0041	MESS.MPD	c61220	mess	736	c600a4	ついに乗れるのね！　これで{n}あたしも、正義の味方ってヤツね！{n}バリバリ活躍するわよ！{n}出動の時は、よ・ろ・し・く♪{keep}	
+m99_0042	MESS.MPD	c61294	mess	736	c600a8	I　STUDIED　HARD{n}TO　BECOME{n}A　PILOT．AND{n}COULD　HACK　IT！{keep}	
+m99_0043	MESS.MPD	c612fc	mess	736	c600ac	作業用重機免許を確かに{n}受理しました。{n}他の車両とは違いますけど{n}うまく使えるように頑張ります。{keep}	
+m99_0044	MESS.MPD	c6135e	mess	736	c600b0	ロボットに乗るのも{n}仕事の内です。{n}免許をもらった以上{n}やるべき仕事はやります。{keep}	
+m99_0045	MESS.MPD	c613b0	mess	736	c600b4	免許も取れたし、これからは{n}メンテから操縦まで{n}ディダクティの面倒は{n}あたいにお任せって事で！{keep}	
+m99_0046	MESS.MPD	c61410	mess	736	c600b8	それなりに覚悟はできてたケド{n}ホントに乗るのね、あのロボット。{n}ま、これもアイドル訓練の{n}一つと思えばいいんだけど。{keep}	
+m99_0047	MESS.MPD	c61486	mess	736	c600bc	夏のドームコンサートとの{n}タイアップ企画で{n}ミニアルバムを出すわ！{n}絶対に成功させないとね！{keep}	
+m99_0048	MESS.MPD	c614e4	mess	736	c600c0	メール本文048　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0049	MESS.MPD	c6154c	mess	736	c600c4	メール本文049　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0050	MESS.MPD	c615b4	mess	736	c600c8	メール本文050　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0051	MESS.MPD	c6161c	mess	736	c600cc	メール本文051　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0052	MESS.MPD	c61684	mess	736	c600d0	メール本文052　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0053	MESS.MPD	c616ec	mess	736	c600d4	メール本文053　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0054	MESS.MPD	c61754	mess	736	c600d8	メール本文054　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0055	MESS.MPD	c617bc	mess	736	c600dc	メール本文055　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0056	MESS.MPD	c61824	mess	736	c600e0	メール本文056　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0057	MESS.MPD	c6188c	mess	736	c600e4	メール本文057　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0058	MESS.MPD	c618f4	mess	736	c600e8	メール本文058　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0059	MESS.MPD	c6195c	mess	736	c600ec	メール本文059　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0060	MESS.MPD	c619c4	mess	736	c600f0	メール本文060　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0061	MESS.MPD	c61a2c	mess	736	c600f4	メール本文061　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0062	MESS.MPD	c61a94	mess	736	c600f8	メール本文062　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0063	MESS.MPD	c61afc	mess	736	c600fc	メール本文063　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0064	MESS.MPD	c61b64	mess	736	c60100	メール本文064　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0065	MESS.MPD	c61bcc	mess	736	c60104	メール本文065　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0066	MESS.MPD	c61c34	mess	736	c60108	メール本文066　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0067	MESS.MPD	c61c9c	mess	736	c6010c	メール本文067　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0068	MESS.MPD	c61d04	mess	736	c60110	メール本文068　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0069	MESS.MPD	c61d6c	mess	736	c60114	メール本文069　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0070	MESS.MPD	c61dd4	mess	736	c60118	メール本文070　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0071	MESS.MPD	c61e3c	mess	736	c6011c	メール本文071　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0072	MESS.MPD	c61ea4	mess	736	c60120	メール本文072　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0073	MESS.MPD	c61f0c	mess	736	c60124	メール本文073　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0074	MESS.MPD	c61f74	mess	736	c60128	メール本文074　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0075	MESS.MPD	c61fdc	mess	736	c6012c	メール本文075　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0076	MESS.MPD	c62044	mess	736	c60130	メール本文076　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0077	MESS.MPD	c620ac	mess	736	c60134	メール本文077　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0078	MESS.MPD	c62114	mess	736	c60138	メール本文078　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0079	MESS.MPD	c6217c	mess	736	c6013c	メール本文079　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0080	MESS.MPD	c621e4	mess	736	c60140	メール本文080　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0081	MESS.MPD	c6224c	mess	736	c60144	メール本文081　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0082	MESS.MPD	c622b4	mess	736	c60148	メール本文082　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0083	MESS.MPD	c6231c	mess	736	c6014c	メール本文083　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0084	MESS.MPD	c62384	mess	736	c60150	メール本文084　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0085	MESS.MPD	c623ec	mess	736	c60154	メール本文085　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0086	MESS.MPD	c62454	mess	736	c60158	メール本文086　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0087	MESS.MPD	c624bc	mess	736	c6015c	メール本文087　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0088	MESS.MPD	c62524	mess	736	c60160	メール本文088　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0089	MESS.MPD	c6258c	mess	736	c60164	メール本文089　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0090	MESS.MPD	c625f4	mess	736	c60168	メール本文090　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0091	MESS.MPD	c6265c	mess	736	c6016c	メール本文091　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0092	MESS.MPD	c626c4	mess	736	c60170	メール本文092　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0093	MESS.MPD	c6272c	mess	736	c60174	メール本文093　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0094	MESS.MPD	c62794	mess	736	c60178	メール本文094　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0095	MESS.MPD	c627fc	mess	736	c6017c	メール本文095　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0096	MESS.MPD	c62864	mess	736	c60180	メール本文096　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0097	MESS.MPD	c628cc	mess	736	c60184	メール本文097　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0098	MESS.MPD	c62934	mess	736	c60188	メール本文098　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0099	MESS.MPD	c6299c	mess	736	c6018c	メール本文099　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0100	MESS.MPD	c62a04	mess	736	c60190	メール本文100　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0101	MESS.MPD	c62a6c	mess	736	c60194	メール本文101　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0102	MESS.MPD	c62ad4	mess	736	c60198	メール本文102　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0103	MESS.MPD	c62b3c	mess	736	c6019c	メール本文103　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0104	MESS.MPD	c62ba4	mess	736	c601a0	メール本文104　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0105	MESS.MPD	c62c0c	mess	736	c601a4	メール本文105　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0106	MESS.MPD	c62c74	mess	736	c601a8	メール本文106　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0107	MESS.MPD	c62cdc	mess	736	c601ac	メール本文107　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0108	MESS.MPD	c62d44	mess	736	c601b0	メール本文108　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0109	MESS.MPD	c62dac	mess	736	c601b4	メール本文109　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0110	MESS.MPD	c62e14	mess	736	c601b8	メール本文110　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0111	MESS.MPD	c62e7c	mess	736	c601bc	メール本文111　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0112	MESS.MPD	c62ee4	mess	736	c601c0	メール本文112　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0113	MESS.MPD	c62f4c	mess	736	c601c4	メール本文113　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0114	MESS.MPD	c62fb4	mess	736	c601c8	メール本文114　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0115	MESS.MPD	c6301c	mess	736	c601cc	メール本文115　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0116	MESS.MPD	c63084	mess	736	c601d0	メール本文116　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0117	MESS.MPD	c630ec	mess	736	c601d4	メール本文117　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0118	MESS.MPD	c63154	mess	736	c601d8	メール本文118　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0119	MESS.MPD	c631bc	mess	736	c601dc	メール本文119　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0120	MESS.MPD	c63224	mess	736	c601e0	メール本文120　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0121	MESS.MPD	c6328c	mess	736	c601e4	メール本文121　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0122	MESS.MPD	c632f4	mess	736	c601e8	メール本文122　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0123	MESS.MPD	c6335c	mess	736	c601ec	メール本文123　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0124	MESS.MPD	c633c4	mess	736	c601f0	メール本文124　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0125	MESS.MPD	c6342c	mess	736	c601f4	メール本文125　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0126	MESS.MPD	c63494	mess	736	c601f8	メール本文126　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0127	MESS.MPD	c634fc	mess	736	c601fc	メール本文127　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0128	MESS.MPD	c63564	mess	736	c60200	メール本文128　1行目{n}　　　　　　　　　2行目{n}　　　　　　　　　3行目{n}　　　　　　　　　4行目{keep}	
+m99_0129	MESS.MPD	c635cc	mess	736	c60204	ディダクティの基本装備{n}威力はバツグンだ{n}{keep}	
+m99_0130	MESS.MPD	c635f8	mess	736	c60208	より、土木作業能力を高めた{n}大型スコップ{n}{keep}	
+m99_0131	MESS.MPD	c63624	mess	736	c6020c	より、土木作業能力を高めた{n}大型ツルハシ{n}{keep}	
+m99_0132	MESS.MPD	c63650	mess	736	c60210	より、土木作業能力を高めた{n}大型地ならし機{n}{keep}	
+m99_0133	MESS.MPD	c6367e	mess	736	c60214	消化剤の詰まった缶で{n}振ってから使うと効果的{n}{keep}	
+m99_0134	MESS.MPD	c636ae	mess	736	c60218	対大型車両用のネズミ取り{n}圧力センサーで動作する{n}{keep}	
+m99_0135	MESS.MPD	c636e2	mess	736	c6021c	バッテリー式の大型電磁石{n}金属兵器の動きを止める{n}{keep}	
+m99_0136	MESS.MPD	c63716	mess	736	c60220	オプションの付け替えで{n}あらゆる物が感知できる{n}{keep}	
+m99_0137	MESS.MPD	c63748	mess	736	c60224	煙で視界をさえぎり、動きを{n}鈍らせる事ができる{n}{keep}	
+m99_0138	MESS.MPD	c6377a	mess	736	c60228	車両の牽引に使用{n}接近して撃ち込む{n}{keep}	
+m99_0139	MESS.MPD	c637a0	mess	736	c6022c	対大型車両用トリモチ{n}相手の動きを鈍らせる{n}{keep}	
+m99_0140	MESS.MPD	c637ce	mess	736	c60230	ディダクティ用追加装甲{n}防御性能が向上する{n}{keep}	
+m99_0141	MESS.MPD	c637fc	mess	736	c60234	安全第一ヘルメット{n}防御性能が向上する{n}{keep}	
+m99_0142	MESS.MPD	c63826	mess	736	c60238	二段階加速型の専用弾を射出する{n}三号機専用の装備{n}{keep}	
+m99_0143	MESS.MPD	c6385a	mess	736	c6023c	スモークと同時に高電圧の{n}電気を発生させる{n}{keep}	
+m99_0144	MESS.MPD	c63888	mess	736	c60240	貫通性能の高い砲弾{n}　{n}{keep}	
+m99_0145	MESS.MPD	c638a2	mess	736	c60244	徹甲弾よりも射程と命中率{n}に重点をおいた強化型徹甲弾{n}{keep}	
+m99_0146	MESS.MPD	c638da	mess	736	c60248	弾頭をゴム製に変えた弾丸。{n}{keep}	
+m99_0147	MESS.MPD	c638f8	mess	736	c6024c	テフロン加工をした貫通弾{n}攻撃能力が高い{n}{keep}	
+m99_0148	MESS.MPD	c63924	mess	736	c60250	ナパーム弾{n}広範囲を高熱で焼く{n}{keep}	
+m99_0149	MESS.MPD	c63946	mess	736	c60254	煙で視界をさえぎり、動きを{n}鈍らせる事ができる{n}{keep}	
+m99_0150	MESS.MPD	c63978	mess	736	c60258	対大型車両用トリモチ{n}相手の動きを鈍らせる{n}{keep}	
+m99_0151	MESS.MPD	c639a6	mess	736	c6025c	強力な電気ショック攻撃{n}至近距離で使用可能{n}{keep}	
+m99_0152	MESS.MPD	c639d4	mess	736	c60260	周囲に避難勧告を出すため{n}のメガホン。全方向に有効{n}{keep}	
+m99_0153	MESS.MPD	c63a0a	mess	736	c60264	車両の牽引に使用{n}接近して撃ち込む{n}{keep}	
+m99_0154	MESS.MPD	c63a30	mess	736	c60268	重機関銃。{n}雨のように弾を降らせる{n}{keep}	
+m99_0155	MESS.MPD	c63a56	mess	736	c6026c	周囲に避難勧告を出すため{n}のメガホン。{n}{keep}	
+m99_0156	MESS.MPD	c63a80	mess	736	c60270	きわめて命中精度の高い銃{n}　{n}{keep}	
+m99_0157	MESS.MPD	c63aa0	mess	736	c60274	車両用追加装甲{n}防御性能が向上する{n}{keep}	
+m99_0158	MESS.MPD	c63ac6	mess	736	c60278	センサーをかく乱させる粒子{n}をばらまく事で攻撃を回避{n}{keep}	
+m99_0159	MESS.MPD	c63afe	mess	736	c6027c	ジェットドリルの標準装備{n}　{n}{keep}	
+m99_0160	MESS.MPD	c63b1e	mess	736	c60280	高圧放電車の標準装備{n}高電圧のレーザーを射出{n}{keep}	
+m99_0161	MESS.MPD	c63b4e	mess	736	c60284	工兵トラクターの標準装備{n}地ならし前進可能{n}{keep}	
+m99_0162	MESS.MPD	c63b7c	mess	736	c60288	大型多砲塔戦車、標準装備{n}誘導ミサイル{n}{keep}	
+m99_0163	MESS.MPD	c63ba6	mess	736	c6028c	説明34　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0164	MESS.MPD	c63bd4	mess	736	c60290	説明35　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0165	MESS.MPD	c63c02	mess	736	c60294	説明36　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0166	MESS.MPD	c63c30	mess	736	c60298	説明37　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0167	MESS.MPD	c63c5e	mess	736	c6029c	説明38　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0168	MESS.MPD	c63c8c	mess	736	c602a0	説明39　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0169	MESS.MPD	c63cba	mess	736	c602a4	説明40　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0170	MESS.MPD	c63ce8	mess	736	c602a8	説明41　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0171	MESS.MPD	c63d16	mess	736	c602ac	説明42　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0172	MESS.MPD	c63d44	mess	736	c602b0	説明43　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0173	MESS.MPD	c63d72	mess	736	c602b4	説明44　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0174	MESS.MPD	c63da0	mess	736	c602b8	説明45　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0175	MESS.MPD	c63dce	mess	736	c602bc	説明46　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0176	MESS.MPD	c63dfc	mess	736	c602c0	説明47　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0177	MESS.MPD	c63e2a	mess	736	c602c4	説明48　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0178	MESS.MPD	c63e58	mess	736	c602c8	説明49　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0179	MESS.MPD	c63e86	mess	736	c602cc	説明50　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0180	MESS.MPD	c63eb4	mess	736	c602d0	説明51　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0181	MESS.MPD	c63ee2	mess	736	c602d4	説明52　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0182	MESS.MPD	c63f10	mess	736	c602d8	説明53　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0183	MESS.MPD	c63f3e	mess	736	c602dc	説明54　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0184	MESS.MPD	c63f6c	mess	736	c602e0	説明55　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0185	MESS.MPD	c63f9a	mess	736	c602e4	説明56　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0186	MESS.MPD	c63fc8	mess	736	c602e8	説明57　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0187	MESS.MPD	c63ff6	mess	736	c602ec	説明58　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0188	MESS.MPD	c64024	mess	736	c602f0	説明59　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0189	MESS.MPD	c64052	mess	736	c602f4	説明60　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0190	MESS.MPD	c64080	mess	736	c602f8	説明61　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0191	MESS.MPD	c640ae	mess	736	c602fc	説明62　　　1行目{n}　　　　　　　2行目{n}{keep}	
+m99_0192	MESS.MPD	c640dc	mess	736	c60300	説明63　　　1行目{n}　　　　　　　2行目{n}{keep}	
