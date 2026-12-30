@@ -10,6 +10,7 @@ from pathlib import Path
 import build
 import insert
 import verify
+from skill import SKILL
 
 ROOT = build.ROOT
 PY = [sys.executable, "-X", "utf8"]
@@ -35,7 +36,19 @@ def writes():
         bad += verify.problems(verify.read(original), verify.read(stage), original)
         packed = build.unpack(Path(tmp) / "packed", build.OUT)
         bad += [f"{n}: the built disc differs from the stage" for n in differing(stage, packed)]
+        # the build's own write log: every changed byte logged once, no step on top of another
+        for name in verify.NAMES:
+            log = build.STAGE / "writes" / f"{name}.txt"
+            if subprocess.run(PY + [Path(SKILL) / "scripts/romdiff.py", original / name, stage / name, "--writes", log],
+                              cwd=ROOT).returncode:
+                bad.append(f"{name}: romdiff.py rejects the write log")
     return bad
+
+
+def box_gate():
+    """The skill's width gate on the English export, with its shot checks."""
+    return subprocess.run(PY + [Path(SKILL) / "scripts/boxes.py", build.STAGE / "width_en/text.tsv", "docs/boxes.tsv"],
+                          cwd=ROOT).returncode
 
 
 def main():
@@ -43,6 +56,8 @@ def main():
         if subprocess.run(PY + command, cwd=ROOT).returncode:
             return f"{command[0]} failed"
     bad = writes()
+    if box_gate():
+        bad.append("boxes.py fails on the English export")
     if "- [ ]" in (ROOT / "docs/polish.md").read_text(encoding="utf8"):
         bad.append("docs/polish.md has open notes")
     return "\n".join(bad)

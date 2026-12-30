@@ -21,6 +21,7 @@ ROUTES = {
     'logos_mail_open': 2500, 'logos_schedule': 2200,
     'logos_database_vehicle': 2600, 'logos_activity_plan': 1800,
     'logos_activity_confirm': 2100, 'dialogue_story': 1800,
+    'lineup_summary': ('lineup_summary', 2500, '600 triangle', ''),
     'dialogue_choice': 1800, 'tv_news': 1800, 'newspaper': 1800,
     'schematic': 1800, 'battle_safe': 1800, 'battle_formation_m07': 2400,
     'battle_loadout': 2800, 'battle_map_m01': 3000, 'battle_action_m01': 4000,

@@ -196,6 +196,12 @@ local SCENES = {
     setup_save = "logos",
     presses = title_to_newgame(),
   },
+  lineup_summary = {
+    op = { 0x57, 0x00, 0x00, 0x00 },
+    setup_save = "logos",
+    budget = 5000,  -- ten thousands, so triangle accepts the plan
+    presses = title_to_newgame(),
+  },
   logos_activity_confirm = {
     op = { 0x57, 0x00, 0x00, 0x00 },
     setup_save = "logos",
@@ -471,6 +477,9 @@ L.on_frame(function(n)
         -- Patch both jal 0x80046380 calls in battle_entry to nop BEFORE battle_entry is JIT-compiled
         poke32(0x80046044, 0)
         poke32(0x80046198, 0)
+      end
+      if cfg.budget then
+        poke16(0x800BB12E, cfg.budget)  -- the plan's budget (event variables; +0x1C is the oku part)
       end
       if cfg.presses then
         for _, step in ipairs(cfg.presses) do L.press(step[1], step[2]) end

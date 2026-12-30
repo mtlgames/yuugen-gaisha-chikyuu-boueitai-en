@@ -57,6 +57,7 @@ subject	none	24	work/width/logos_mail/final.png	x164..308, shifted with each mai
 openSubject	none	36	work/width/logos_mail_open/final.png	x64..280 purple TITLE band
 squad	px	8	work/width/battle_formation_m07/final.png	x28..76 summary and x40..88 list before vehicle
 counts	px	6	work/width/battle_formation_m07/final.png	x76..112 plus x112..184 for minimum. Preserve digit holes
+countTemplate	px	12	work/width/battle_formation_m07/final.png	x112..184 (Need N), six 12 px cells, the widest number template of the squad row
 deploy	none	42	work/width/battle_formation_m07/final.png	x34..286 above roster
 vehicle	none	16	work/width/battle_formation_m07/final.png	x96..192 before pilot
 vehicleHud	none	16	work/width/battle_action_m01/final.png	x116..212 next to unit label

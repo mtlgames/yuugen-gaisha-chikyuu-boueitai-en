@@ -152,8 +152,8 @@
 733	869f3bdd5266207a0280cbf5097049c7607988d7	ok	-	15
 734	23357ce7d01f7d727d21ea6fb219dc314101b64b	ok	-	15
 735	4db9332dc0d448bc3c562cbf6a3017f5a0c563ef	ok	-	15
-927+928	561c63f928ccb15e41bd1ba1ac4a9bc07334be3a	ok	red seal beside Corp. at (282-297,127-150) is an unreadable decoration	5
-928	e3efd72c99ed238e50b368c57ed04007df51a926	ok	red seal beside Corp. is an unreadable decoration	4
+927+928	b28ce201b9556cd94590214aa861a93f2c5f82cc	ok	Logo and copyright lines complete and legible.	5
+928	53c4de03ecc498d3eee161e0a8a643bc9e8f5936	ok	Menu labels clear and unclipped.	4
 929+930	39193bdf4d7b55cf2b91e206cb3e27801ac6dbb0	ok	-	1
 931+932	f222177b4bb7d83477055bec562d12ca9ba47151	ok	Income and Expenses fill their boxes edge to edge, still whole	12
 933+934	794dcc31cde642b32fffa6a8b5a4221e123bea48	ok	-	4
@@ -183,7 +183,7 @@
 981	1a01c447a6d33ebf86c40d605ac69f90ae93ebde	ok	-	4
 985+986	993ee21bb6c8c12aea7974ec162bbec8e510ab55	ok	-	3
 staff roll	9c7090c721a5708d1bddcdf95f7c5d7d4f2118b9	ok	codex: no Japanese, nothing cut off	217
-movie 0	7597065b43e95eb0ef06dd4f11110f8adcc2c729	ok	-	16
+movie 0	39baa2dbbeef2106049933a3a6d4b60db410edea	ok	English captions legible with no clipping or overlap.	16
 movie 1	8236972cb11887f63b51b676ed84fde1af62af31	ok	codex ok	11
 movie 2	c5798936b8f289b20224f150abd9cd74cd18585c	ok	codex ok	1
 movie 3	0779d354cbb6c9f4790b0f6a4e4df59ca75e0c86	ok	codex ok	3

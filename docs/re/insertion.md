@@ -1,12 +1,16 @@
 # Insertion (`tools/insert.py`, run by `tools/build.py`)
 
 Gate: `python -X utf8 tools/phase7_check.py` (tests, review records, build, the built bytes against a second build and
-`tools/verify.py`, the packed disc re-dumped, polish notes closed). `tools/check.py` (pre-commit) runs an isolated
-English build through `verify.py` too (`tests/test_build.py`): hook-site originals, jumps into patches, references to
-moved strings, allowed write ranges, every redraw, every table entry and pointer target, Japanese left in a record.
+`tools/verify.py`, the packed disc re-dumped, `romdiff.py --writes` on the build's write log, `boxes.py` on the English
+export, polish notes closed). `tools/check.py` (pre-commit) runs an isolated English build through `verify.py` too
+(`tests/test_build.py`): hook-site originals, jumps into patches, references to moved strings, allowed write ranges,
+every pointer reaching its own record's bytes, keyboard grids, headings, save title fields, DATA title, EARTH slots
+(twins too) against the redraws, original Japanese left in place (`verify.UNREACHABLE` holds the reasons).
+The write log (`writes/<file>.txt` beside the tree) is one line per run a step changed; two steps may not overlap.
 A new patch site goes in `verify.CODE_SITES` (and `CODE_SHA1`). Every English build exports `width_en/text.tsv` beside
-its tree and fails on a line wider than any box it is mapped to. Verified in PCSX-Redux: boot, opening movie, title,
-New Game, 47/47 warps, one in-game save.
+its tree (one character per drawn cell, number templates included) and fails on a line wider than any box it is mapped
+to. `boxes.py` shot checks need `work/width/` from `tools/marker_check.py`. Verified in PCSX-Redux: boot, opening
+movie, title, New Game, 47/47 warps, one in-game save.
 
 | What | Where | Note |
 |---|---|---|

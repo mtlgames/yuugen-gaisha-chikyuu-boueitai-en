@@ -46,6 +46,7 @@ All addresses are for `SLPS_020.24` (dump SHA-1 in `rom.sha1`).
 ## Key RAM Variables for Phase 2 Debug Tool (verified)
 - `0x800B9D48` (`0x800C0000 - 0x62B8`): Main game mode / state (`uint16`).
 - `0x800BB110` (`0x800C0000 - 0x4EF0`): Active `EVENT.MPD` script PC (`uint32 *`), call stack at `0x800BB16C`, stack depth at `0x800BB153`.
+- `0x800BB12C` / `0x800BB12E`: idol activity plan budget (`u16` 億, `u16` 万円), read when the plan screen opens (`0x8003BDB4`).
 - `0x800BA5E8` (`0x800C0000 - 0x5A18`): 7 `MsgWin` structs (`0x44` bytes each).
 - `0x800B9B6C` (`0x174($gp)`): Current `mess_base` pointer table address (`0x800E0000` or EXE static table).
 - `0x800BA3CC` (`0x800B9F00 + 0x4CC`): Player entered name (`0x0000`-terminated `uint16_t[]` glyph codes, substituted by `0xFFFB`).

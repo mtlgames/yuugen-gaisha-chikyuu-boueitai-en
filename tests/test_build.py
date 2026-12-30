@@ -56,7 +56,36 @@ def test_japanese_left_in_a_record(files):
     original, built = files
     pos = int.from_bytes(built[src.EXE][row.pointers[0]:row.pointers[0] + 4], "little") - verify.FILE
     found = damaged(files, src.EXE, pos, row.encode())
-    assert any(p.startswith("x9b9dc: Japanese") for p in found)
+    assert any(p.startswith("x9b9dc: pointer does not reach its text") for p in found)
+
+
+def test_pointer_to_another_record(files):
+    exe = files[1][src.EXE]
+    found = damaged(files, src.EXE, 0x8C1EC, exe[0x8C1F0:0x8C1F4])  # "Read" copied over "Unread"
+    assert any("does not reach its text" in p for p in found)
+
+
+def test_japanese_twin_picture(files):
+    start = 714 * verify.SLOT  # the duplicate of 713, the EARTH sign
+    found = damaged(files, "EARTH.MPD", start, files[0]["EARTH.MPD"][start:start + verify.SLOT])
+    assert "EARTH.MPD: slot 714 is not the approved redraw" in found
+
+
+def test_null_keyboard_grid(files):
+    found = damaged(files, src.EXE, 0x8A3C8, bytes(4))
+    assert any("does not reach its grid" in p for p in found)
+
+
+@pytest.mark.parametrize("at", (0x10C5C, 0x0EDC))  # a tile heading, a save title field
+def test_damaged_heading_or_save_title(files, at):
+    assert damaged(files, src.EXE, at, bytes(8)) != []
+
+
+def test_japanese_after_the_title(files):
+    row = next(r for r in verify.records(build.DISC / "tree") if r.file == src.DATA)
+    tail = len(row.encode()) - 10
+    found = damaged(files, src.DATA, row.offset + tail, row.encode()[tail:])
+    assert any(p.startswith(f"{row.id}: ") for p in found)
 
 
 def test_jump_into_a_patch_and_stale_reference(files):

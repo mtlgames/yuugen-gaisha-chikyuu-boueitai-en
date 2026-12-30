@@ -42,6 +42,8 @@ CODE_SHA1 = "72fde1b57872bdc60ab0a1f29136d69856712ac7"
 TABLES = ((0x80011A58, 0x80011A84), (0x80010D44, 0x80010DD0), (0x8009D488, 0x8009D4D0), (0x8009ABCC, 0x8009ABEC))
 JAPANESE = re.compile("[\u3040-\u30ff\u3400-\u9fff]")
 CODE = (0x80013000, 0x80098000)  # instructions, between the read-only data and the game's tables
+# Japanese kept in a built text region -> why the player cannot see it.
+UNREACHABLE = {"x9a0c8": "dead string: no pointer and no lui pair builds its address"}
 
 
 @cache
@@ -185,10 +187,12 @@ def small_text(data, pos):
 
 
 def texts(old, new, rows, en):
-    """Every table entry points at what should be there, and nothing it reaches is Japanese. One line per run."""
+    """Every table entry points at its own record's bytes, and nothing it reaches is Japanese. One line per run."""
     bad = []
     mess, exe = new[src.MESS], new[src.EXE]
     message = cache(lambda r: insert.message(r, en.get(r.id)))  # block 12 is stored 69 times
+    wanted = {r.id: raw for r, raw in insert.encode_exe([r for r in rows if r.file == src.EXE], en,
+                                                        insert.Lettering())}
     for r in rows:
         if r.file == src.MESS and r.offset // src.BLOCK == 98:
             if en.get(r.id):
@@ -211,20 +215,106 @@ def texts(old, new, rows, en):
             continue
         if r.file != src.EXE or r.kind not in ("mess", "static", "small") or r.id in latin.GRIDS:
             continue
-        translated = en.get(r.id) or r.id in insert.TEMPLATES
-        if not translated and r.kind != "mess" and (not r.pointers or not JAPANESE.search(r.jp)):
-            continue  # unreachable, or digits and symbols that keep their original bytes
+        want = wanted.get(r.id)
+        if want is None:  # digits and symbols: neither the bytes nor the pointers may move
+            size = len(r.encode())
+            if exe[r.offset:r.offset + size] != old[src.EXE][r.offset:r.offset + size] or \
+                    any(exe[p:p + 4] != old[src.EXE][p:p + 4] for p in r.pointers):
+                bad.append(f"{r.id}: an untranslated record or its pointer changed")
+            continue
         for pos in [unpack_from("<I", exe, p)[0] - FILE for p in r.pointers] or [r.offset]:
             if not 0x800 <= pos < len(exe) - 4:
                 bad.append(f"{r.id}: pointer leaves the EXE")
+            elif exe[pos:pos + len(want)] != want:
+                bad.append(f"{r.id}: pointer does not reach its text")
             elif r.kind == "mess":
-                want = message(r)
-                if exe[pos:pos + len(want)] != want:
-                    bad.append(f"{r.id}: pointer does not reach its text")
-                elif why := message_text(exe, pos):
+                if why := message_text(exe, pos):
                     bad.append(f"{r.id}: {why}")
             elif why := (static_text if r.kind == "static" else small_text)(exe, pos):
                 bad.append(f"{r.id}: Japanese or unknown {why}")
+    return bad
+
+
+def fixed_fields(old, new, rows, en):
+    """The keyboard grids, the save titles and their copy code, and the DATA title, byte for byte."""
+    bad, exe = [], new[src.EXE]
+    for index, name in enumerate(latin.GRIDS):
+        pos = 0x998cc - 0xf800 + 108 * index
+        if exe[pos:pos + 108] != latin.keyboard(index).ljust(108, b"\0")[:108]:
+            bad.append(f"{name}: the keyboard grid is wrong")
+        for p in next(r for r in rows if r.id == name).pointers:
+            if unpack_from("<I", exe, p)[0] != pos + FILE:
+                bad.append(f"{name}: pointer at {p:#x} does not reach its grid")
+    for offset in insert.SAVE_COPIES.values():
+        if exe[offset:offset + 32] != insert.title_bytes(en, offset)[:32].ljust(32, b"\0"):
+            bad.append(f"save_{offset:04x}: the save title field is wrong")
+    first = min(insert.SAVE_COPIES)
+    hi, lo = (unpack_from("<I", exe, first - FILE + i)[0] & 0xFFFF for i in (0, 4))
+    address = (hi << 16) + lo - (lo << 1 & 0x10000)
+    for code, offset in insert.SAVE_COPIES.items():
+        if exe[code - FILE:code - FILE + 0x4C] != insert.save_code(address):
+            bad.append(f"SLPS_020.24: the save title copy at {code:#x} is wrong")
+    source = exe[address - FILE:address - FILE + 44] if FILE + 0x800 <= address < FILE + len(exe) - 44 else b""
+    if source != insert.title_bytes(en, offset).ljust(44, b"\0"):
+        bad.append("SLPS_020.24: the save title source is wrong")
+    title = next(r for r in rows if r.file == src.DATA)
+    size = len(title.encode())
+    if new[src.DATA][title.offset:title.offset + size] != insert.message(title, en[title.id]).ljust(size, b"\0"):
+        bad.append(f"{title.id}: the DATA title does not hold its translation up to and past the terminator")
+    return bad
+
+
+def approved(old, rows, en):
+    """EARTH.MPD as the gfx tables and font steps draw it from the original; twins take their picture's payload."""
+    earth = bytearray(old["EARTH.MPD"])
+    for group in gfx.groups():
+        gfx.edit(earth, group)
+    payload = lambda data, s: data[s * SLOT + 8:(s + 1) * SLOT]
+    changed = {s for s in range(gfx.SLOTS) if payload(earth, s) != payload(old["EARTH.MPD"], s)}
+    for first, rest in gfx.twins(old["EARTH.MPD"]).items():
+        family = [first, *rest]
+        if drawn := [s for s in family if s in changed]:
+            for s in family:
+                if s not in changed:
+                    earth[s * SLOT + 8:(s + 1) * SLOT] = payload(earth, drawn[0])
+    exe = bytearray(old[src.EXE])
+    latin.font(earth)
+    lettering = insert.Lettering()
+    list(insert.encode_exe([r for r in rows if r.file == src.EXE], en, lettering))  # hands out the condensed cells
+    insert.headings(exe, rows, en, earth)
+    insert.draw_cells(exe, earth, lettering)
+    return earth, exe
+
+
+def drawn_pictures(old, new, rows, en):
+    """Every EARTH slot but the staff roll's and the movie's is the approved redraw; headings point at their cells."""
+    earth, exe = approved(old, rows, en)
+    skip = {*range(987, 991), insert.MOVIE_SLOT}
+    bad = [f"EARTH.MPD: slot {s} is not the approved redraw" for s in range(gfx.SLOTS)
+           if s not in skip and earth[s * SLOT:(s + 1) * SLOT] != new["EARTH.MPD"][s * SLOT:(s + 1) * SLOT]]
+    bad += [f"{r.id}: the heading records are wrong" for r in rows
+            if r.kind == "tiles" and exe[r.offset:r.offset + 56] != new[src.EXE][r.offset:r.offset + 56]]
+    return bad
+
+
+def japanese_left(old, new, rows):
+    """Original Japanese text bytes still at their place in the built files, unless the run has a reason here."""
+    bad, refs = [], references(old[src.EXE])
+    for r in rows:
+        if r.file not in (src.EXE, src.MESS, src.DATA) or not JAPANESE.search(r.jp):
+            continue
+        raw = r.encode()
+        now = new[r.file][r.offset:r.offset + len(raw)]
+        run = longest = 0
+        for a, b in zip(now, raw):
+            run = run + 1 if a == b and a else 0
+            longest = max(longest, run)
+        if now != raw and longest < 6:
+            continue
+        if r.id not in UNREACHABLE:
+            bad.append(f"{r.id}: Japanese left in {r.file} at {r.offset:#x}")
+        elif r.pointers or r.offset + FILE in refs:
+            bad.append(f"{r.id}: listed as unreachable ({UNREACHABLE[r.id]}), but something refers to it")
     return bad
 
 
@@ -274,6 +364,7 @@ def problems(old, new, tree=None):
     for chunk in (2, 4):  # title menu, staff roll
         if old[src.DATA][chunk * CHUNK:(chunk + 1) * CHUNK] == new[src.DATA][chunk * CHUNK:(chunk + 1) * CHUNK]:
             bad.append(f"DATA.MPD: chunk {chunk} is untranslated")
+    bad += fixed_fields(old, new, rows, en) + drawn_pictures(old, new, rows, en) + japanese_left(old, new, rows)
     return bad + moved_references(old[src.EXE], new[src.EXE], rows) + texts(old, new, rows, en)
 
 

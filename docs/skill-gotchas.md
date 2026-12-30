@@ -1,5 +1,6 @@
 # Translation tooling notes
 
+- `references/pipeline.md` — `boxes.py` counts cells by Unicode east-asian width: export game symbols as one ASCII placeholder per cell drawn, or a narrow glyph such as the droplet fails as two.
 - `references/platform-ps1.md` — EVENT.MPD opcode 44 swaps font pages using TIM indices absent from the EXE. Check event data before declaring alternate sheets unused.
 - `references/pipeline.md` — Walking MESS pools independently of their pointer tables recovered 23 complete unreferenced messages. Preserve them until reachability is known.
 - `references/platform-ps1.md` — Trace direct stores to text as well as pointers. The schedule writes twelve halfwords to the date template before opening the window.

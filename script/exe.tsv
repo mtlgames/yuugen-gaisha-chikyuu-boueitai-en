@@ -108,11 +108,11 @@ x99e6c	SLPS_020.24	8a66c	static	exe	8a958	3000人級	3000 fans
 x99e7c	SLPS_020.24	8a67c	static	exe	8a95c	4000人級	4000 fans
 x99e8c	SLPS_020.24	8a68c	static	exe	8a960	6000人級	6000 fans
 x99e9c	SLPS_020.24	8a69c	static	exe	8a964	10000人級	10000 fans
-x99eb0	SLPS_020.24	8a6b0	static	exe	8a968	　日	days
+x99eb0	SLPS_020.24	8a6b0	static	exe	8a968	　日	day run
 x99eb8	SLPS_020.24	8a6b8	static	exe	8a96c	ソロ	Solo
 x99ec0	SLPS_020.24	8a6c0	static	exe	8a970	合同	Joint
-x99ec8	SLPS_020.24	8a6c8	static	exe	8a974	歌中心	Mostly Songs
-x99ed4	SLPS_020.24	8a6d4	static	exe	8a978	劇中心	Mostly Drama
+x99ec8	SLPS_020.24	8a6c8	static	exe	8a974	歌中心	Song Focus
+x99ed4	SLPS_020.24	8a6d4	static	exe	8a978	劇中心	Drama Focus
 x99ee0	SLPS_020.24	8a6e0	mess	exe	8a97c	これでいいかしら？{keep}	All right?
 x99ef4	SLPS_020.24	8a6f4	mess	exe	8a980	ええ。{n}いや、じつは。{keep}	Yes. / Not quite.
 x99f0c	SLPS_020.24	8a70c	mess	exe	8a984	再検討が必要ね{keep}	Needs work

@@ -192,9 +192,8 @@ def small(row, en, lettering):
     return bytes(lettering.small_codes(line)) + b"\xff"
 
 
-def pack_exe(data, rows, en, lettering, reserve):
-    """Every translated EXE string, packed into the space the Japanese ones took. Returns the reserved address."""
-    items, free = [], [list(SPARE)]
+def encode_exe(rows, en, lettering):
+    """(row, bytes) of every EXE string the build writes, in the order lettering cells are handed out."""
     for r in rows:
         if r.kind not in ("mess", "static", "small") or r.id in latin.GRIDS:
             continue
@@ -206,11 +205,18 @@ def pack_exe(data, rows, en, lettering, reserve):
             continue  # digits and symbols: the original bytes still draw
         else:
             raw = static(r, en.get(r.id), lettering) if r.kind == "static" else small(r, en[r.id], lettering)
+        yield r, raw
+
+
+def pack_exe(data, rows, en, lettering, reserve):
+    """Every translated EXE string, packed into the space the Japanese ones took. Returns the reserved address."""
+    items, free = [], [list(SPARE)]
+    for r, raw in encode_exe(rows, en, lettering):
         size = len(r.encode())
         if r.id in PINNED or not r.pointers:
             if len(raw) > size:
                 raise ValueError(f"{r.id} cannot move: {len(raw)} bytes, {size} fit")
-            data[r.offset:r.offset + len(raw)] = raw
+            data[r.offset:r.offset + size] = raw.ljust(size, b"\0")  # no Japanese left after the terminator
             continue
         items.append((r, raw))
         free.append([r.offset, r.offset + size])
@@ -328,35 +334,43 @@ def summary_columns(data):
             pack_into("<H", data, pos, new[old.index(x)])
 
 
+def title_bytes(en, offset):
+    """The full-width, Shift-JIS memory card title of one save field."""
+    title = "".join(chr(ord(c) + 0xFEE0) if "!" <= c <= "~" else "\u3000" if c == " " else c
+                    for c in en[f"save_{offset:04x}"]).encode("cp932")
+    if len(title) > 62:
+        raise ValueError(f"save title: {len(title)} bytes, 62 fit")
+    return title
+
+
+def save_code(address):
+    """The instructions that replace the lwl/lwr/swl/swr copy, up to the `sb a3, 0x14(v0)`."""
+    hi, lo = (address + 0x8000) >> 16, address & 0xFFFF
+    words = [
+        0x3C090000 | hi,     # lui t1
+        0x25290000 | lo,     # addiu t1, t1
+        0x24470004,          # addiu a3, v0, 4
+        0x24480004 + 44,     # addiu t0, v0, 48
+        0x91260000,          # lbu a2, 0(t1)
+        0x25290001,          # addiu t1, 1
+        0xA0E60000,          # sb a2, 0(a3)
+        0x24E70001,          # addiu a3, 1
+        0x14E8FFFB,          # bne a3, t0, the lbu
+        0x00000000,
+    ]
+    return pack(f"<{len(words)}I", *words).ljust(0x4C, b"\0")
+
+
 def save_title(data, en, address):
     """Copy the whole full-width title from `address` instead of the 21 bytes of the Japanese."""
-    for code, offset in SAVE_COPIES.items():
-        title = "".join(chr(ord(c) + 0xFEE0) if "!" <= c <= "~" else "\u3000" if c == " " else c
-                        for c in en[f"save_{offset:04x}"]).encode("cp932")
-        if len(title) > 62:
-            raise ValueError(f"save title: {len(title)} bytes, 62 fit")
+    for offset in SAVE_COPIES.values():
+        title = title_bytes(en, offset)
         data[offset:offset + 32] = title[:32].ljust(32, b"\0")
     raw = title.ljust(44, b"\0")
     assert len(raw) == 44
     data[address + FILE:address + FILE + 44] = raw
-    hi, lo = (address + 0x8000) >> 16, address & 0xFFFF
     for code in SAVE_COPIES:
-        words = [
-            0x3C090000 | hi,     # lui t1
-            0x25290000 | lo,     # addiu t1, t1
-            0x24470004,          # addiu a3, v0, 4
-            0x24480004 + 44,     # addiu t0, v0, 48
-            0x91260000,          # lbu a2, 0(t1)
-            0x25290001,          # addiu t1, 1
-            0xA0E60000,          # sb a2, 0(a3)
-            0x24E70001,          # addiu a3, 1
-            0x14E8FFFB,          # bne a3, t0, the lbu
-            0x00000000,
-        ]
-        # replaces the lwl/lwr/swl/swr copy, up to the `sb a3, 0x14(v0)`
-        end = code + FILE + 0x4C
-        start = code + FILE
-        data[start:end] = pack(f"<{len(words)}I", *words).ljust(end - start, b"\0")
+        data[code + FILE:code + FILE + 0x4C] = save_code(address)
 
 
 def rects(caption):
@@ -437,46 +451,97 @@ def movie_hook(tree, loader, earth):
     return len(raw)
 
 
+class Writes:
+    """What each build step wrote, as romdiff.py --writes reads it: two steps may not touch the same byte."""
+
+    def __init__(self, **files):
+        self.seen = {name: bytes(data) for name, data in files.items()}
+        self.lines = {name: [] for name in files}
+        self.held = {}  # writer -> (file, start, end): space an earlier step clears for it, logged as its own write
+
+    def step(self, writer, name, data):
+        data = bytearray(data)
+        for owner, (file, start, end) in self.held.items():
+            if file == name and owner != writer:
+                data[start:end] = self.seen[name][start:end]
+        self.held.pop(writer, None)
+        before, after = (np.frombuffer(b, np.uint8) for b in (self.seen[name], data))
+        at = np.flatnonzero(before != after)
+        for run in np.split(at, np.flatnonzero(np.diff(at) > 1) + 1):
+            if len(run):
+                start, end = int(run[0]), int(run[-1]) + 1
+                self.lines[name].append(f"{start:x} {self.seen[name][start:end].hex()} {bytes(data[start:end]).hex()} {writer}")
+        self.seen[name] = bytes(data)
+
+    def save(self, folder):
+        folder.mkdir(parents=True, exist_ok=True)
+        for name, lines in self.lines.items():
+            (folder / f"{name}.txt").write_text("\n".join(lines) + "\n", encoding="utf8", newline="\n")
+
+
 def insert(tree):
     rows = list(src.extract(tree))
     en = script()
     lettering = Lettering()
+    writes = Writes(**{name: (tree / name).read_bytes() for name in (src.EXE, src.MESS, src.DATA, "EARTH.MPD")})
     mess(tree, rows, en)
+    writes.step("messages", src.MESS, (tree / src.MESS).read_bytes())
 
     exe_rows = [r for r in rows if r.file == src.EXE]
     data = bytearray((tree / src.EXE).read_bytes())
     latin.engine(data)
+    writes.step("engine", src.EXE, data)
     for index, name in enumerate(latin.GRIDS):
         raw = latin.keyboard(index)
         pos = 0x998cc - 0xf800 + 108 * index
         data[pos:pos + 108] = raw
         for ptr in next(r for r in exe_rows if r.id == name).pointers:
             pack_into("<I", data, ptr, src.BASE + pos)
+    writes.step("keyboard", src.EXE, data)
     reserve = LOADER_BYTES + 44
     address, spare = pack_exe(data, exe_rows, en, lettering, reserve)
+    loader = address + FILE
+    writes.held = {"movie hook": (src.EXE, loader, loader + LOADER_BYTES),
+                   "save title": (src.EXE, loader + LOADER_BYTES, loader + reserve)}
+    writes.step("strings", src.EXE, data)
     abilities(data)
+    writes.step("abilities", src.EXE, data)
     summary_columns(data)
+    writes.step("columns", src.EXE, data)
     save_title(data, en, address + LOADER_BYTES)
+    writes.step("save title", src.EXE, data)
 
     original = (tree / "EARTH.MPD").read_bytes()
     earth = bytearray(original)
     gfx.apply(earth)
+    writes.step("redraws", "EARTH.MPD", earth)
     latin.font(earth)
+    writes.step("font", "EARTH.MPD", earth)
     headings(data, exe_rows, en, earth)
+    writes.step("headings", src.EXE, data)
+    writes.step("headings", "EARTH.MPD", earth)
     draw_cells(data, earth, lettering)
+    writes.step("condensed", "EARTH.MPD", earth)
 
     pack_data = bytearray((tree / src.DATA).read_bytes())
     title = next(r for r in rows if r.file == src.DATA)
     raw = message(title, en[title.id])
     if len(raw) > len(title.encode()):
         raise ValueError("title menu fallback too long")
-    pack_data[title.offset:title.offset + len(raw)] = raw
+    size = len(title.encode())
+    pack_data[title.offset:title.offset + size] = raw.ljust(size, b"\0")
+    writes.step("title text", src.DATA, pack_data)
     tiles = credits.apply(earth, pack_data)
+    writes.step("credits", src.DATA, pack_data)
+    writes.step("credits", "EARTH.MPD", earth)
     (tree / src.DATA).write_bytes(pack_data)
 
     (tree / src.EXE).write_bytes(data)
     size = movie_hook(tree, address, earth)
+    writes.step("movie hook", src.EXE, (tree / src.EXE).read_bytes())
+    writes.step("movie captions", "EARTH.MPD", earth)
     (tree / "EARTH.MPD").write_bytes(earth)
+    writes.save(tree.parent / "writes")
     widths.english(tree, rows, en, TEMPLATES, tree.parent / "width_en")
     print(f"EXE string space left {spare}, condensed cells {len(lettering.cells)}/{len(STRIP_CELLS)}, "
           f"small {len(lettering.small)}, roll tiles {tiles}, movie captions {size} bytes")

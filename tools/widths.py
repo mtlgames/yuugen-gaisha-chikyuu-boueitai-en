@@ -75,7 +75,9 @@ def exe_group(r):
     # by table, including counters which are changed after sprite creation.
     if pc in (0x99be4, 0x99d94):
         return 'money'
-    if pc in (0x9c1cc, 0x9c1e4, 0x9c1f0, 0x9c200, 0x9c208):
+    if pc in (0x9c1cc, 0x9c1f0):  # number templates: 12 px digit cells across the whole row
+        return 'countTemplate'
+    if pc in (0x9c1e4, 0x9c200, 0x9c208):
         return 'counts'
     if pc in (0x9c840, 0x9c848, 0x9fa1c):
         return 'hud'
@@ -162,8 +164,9 @@ def english_lines(r, en):
         size = 8 if r.kind == 'small' else 12
         return ['#' * (sum(condensed.cells(line, size)) * (1 if size == 8 else 2))]
     line = line.replace('{NAME}', 'W'*5)
-    for wide in list(latin.SYMBOLS)[:latin.WIDE]:
-        line = line.replace(wide, wide*2)
+    # one ASCII character per cell drawn: boxes.py would count a symbol by its Unicode width, not the game's
+    for i, symbol in enumerate(latin.SYMBOLS):
+        line = line.replace(symbol, '##' if i < latin.WIDE else '#')
     return [re.sub(r'\{\w+\}', '', part) for part in re.split(r'\{(?:n|wait|page|scroll)\}', line)]
 
 
@@ -174,14 +177,15 @@ def english(tree, rows, en, templates, out):
     calls = windows((tree/'EVENT.MPD').read_bytes())
     lines, bad = [], []
     for r in rows:
-        if exclude(r) or not en.get(r.id):
+        if exclude(r) and r.id not in templates or not en.get(r.id) and r.id not in templates:
             continue
         if r.id in templates:  # digit cells stay where the game writes them: never more cells than the Japanese
             if len(templates[r.id]) > len(original(r.jp)):
                 bad.append(f'{r.id}: template longer than the Japanese')
-            continue
-        drawn = english_lines(r, en[r.id])
         for i, group in enumerate(groups(r, calls), 1):
+            # a template draws one 12 px cell per character: one box cell in money, two in the 6 px boxes
+            drawn = (['#' * (len(templates[r.id]) * (1 if group == 'money' else 2))] if r.id in templates
+                     else english_lines(r, en[r.id]))
             key = r.id if i == 1 else f'{r.id}#{i}'
             lines.append('\t'.join((key, group, original(r.jp), r'\n'.join(drawn))) + '\n')
             width, room = max(map(len, drawn)), layout.boxes()[group]
