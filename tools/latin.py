@@ -40,12 +40,19 @@ WIDE = 2
 SYMBOLS = dict(zip("㍋㌔💧♪♥○×△□¥", (
     "7f417f007f417f007f067f 003e4141413e007f08146300 183c3f3c18 30303f0204 0e1f3e1f0e 1c2222221c 2214081422 "
     "302c222c30 3e2222223e 15167c1615").split()))
-KEYS = " " + ascii_letters + digits + "-.!?'&/+*#@:$%<>"
+KEYS = " " + ascii_letters + digits + "-.!?'&/+*#@:$%,>"  # the last one is the END key and types nothing
+END = tuple(int(c, 16) for c in "3FE 222 222 0 3FE 070 3FE 0 3FE 202 1FC".split())  # its picture, as in SCANLINES
+TABS = ("ABCDEFGHIJKLMNOPQRSTUVWXYZ".ljust(45) + digits,  # 15 keys a line, six lines
+        "abcdefghijklmnopqrstuvwxyz".ljust(45) + digits,
+        digits.ljust(15) + KEYS[63:-1])
+KEY_MASK = 0x9abc8          # one halfword a line, one bit a key: the keys that can be pressed
 GRIDS = ("x998cc", "x999a4", "x99a7c")
 LOOKUP = 0x99A10            # name entry: key -> halfword, in the space of the kana grids
 STUB = 0x99AB0              # behind the 80 keys: code of draw_static_str, up to SPARE
-SPARE = STUB + 29 * 4       # free again up to 0x99B54
+SPARE = STUB + 32 * 4       # free again up to 0x99B54
 BYTES = 0x4000              # StaticStr count flag: one byte per code
+HALF = 0x2000               # StaticStr count flag: halfwords 6 px apart, a 12 px cell being followed by an empty one
+COUNT = 0x1FFF              # the count itself
 SPRITES = 144
 DAY = 0x119b0                # the activity day's date, a StaticStr of six cells
 DATE = (1, 1, 0x10f, 1, 1, 0)  # month, the game's own full-width slash, day, blank
@@ -90,10 +97,7 @@ def static(text):
 
 def keyboard(index):
     # 15 selectable columns with two visual gutters. Bottom right ends entry.
-    source = ("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
-              "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
-              "0123456789-.!?'&/+*#@:$%<>ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz")[index]
-    source = (source + KEYS[63:] + ascii_letters)[:89] + ">"
+    source = TABS[index].ljust(89) + KEYS[-1]
     lines = [" ".join(source[i+j:i+j+5] for j in (0, 5, 10)) for i in range(0, 90, 15)]
     return b'\xfc'.join(bytes(128+KEYS.index(c) for c in line) for line in lines) + b'\xfe'
 
@@ -109,15 +113,16 @@ def font(earth):
         earth[base+552+y*128:base+558+y*128] = b'\x11'*6
     for code in [*range(1, 1+len(SYMBOLS)), *range(32, 127), *range(128, 128+len(KEYS))]:
         c = chr(code) if code < 128 else KEYS[code-128]
-        cols = columns([*SYMBOLS][code-1] if code < 32 else c)
-        assert len(cols) == 5 or code <= WIDE and len(cols) < 13
+        end = code == 127+len(KEYS)
+        cols = END if end else columns([*SYMBOLS][code-1] if code < 32 else c)
+        assert len(cols) == 5 or (code <= WIDE or end) and len(cols) < 13
         for y in range(16):
             start = base+552+((code & 240)+y)*128+(code & 15)*6
             pixels = [1]*12
             if y >= 3:
                 for x, mask in enumerate(cols):
                     if mask >> (y-3) & 1:
-                        pixels[x + (3 if code >= 128 else 0)] = 0
+                        pixels[x + (3 if code >= 128 and not end else 0)] = 0
             earth[start:start+6] = bytes(a+b*16 for a, b in zip(pixels[::2], pixels[1::2]))
 
 
@@ -170,11 +175,15 @@ def engine(exe):
     edit(0x178a4, 0x08000000 | STUB >> 2, 0x00065840)  # j STUB / sll t3,a2,1
     edit(STUB,
          0x32494000,  # andi t1,s2,4000
-         0x15200005,  # bne t1,zero,bytes
+         0x15200008,  # bne t1,zero,bytes
          0x01665821,  # addu t3,t3,a2
-         0x96030000,  # lhu v1,0(s0)           halfword strings only, used two instructions later
+         0x96030000,  # lhu v1,0(s0)           halfword strings only, used later
+         0x32492000,  # andi t1,s2,2000
+         0x11200002,  # beq t1,zero,full
          0x000b5080,  # sll t2,t3,2           original strings: x = index * 12
-         0x08000000 | STUB + 26*4 >> 2,  # j out
+         0x000b5040,  # sll t2,t3,1           HALF strings: index * 6
+         # full:
+         0x08000000 | STUB + 29*4 >> 2,  # j out
          0x00605821,  # move t3,v1
          # bytes:
          0x14e00002,  # bne a3,zero,next
@@ -207,7 +216,7 @@ def engine(exe):
     edit(0x178f8, 0x316300ff)  # andi v1,t3,ff
     edit(0x17910, 0x01601821)  # move v1,t3
     edit(0x17938, 0x01601021)  # move v0,t3
-    edit(0x17964, 0x32423fff, 0x00e2102b)  # andi v0,s2,3fff / sltu v0,a3,v0
+    edit(0x17964, 0x32420000 | COUNT, 0x00e2102b)  # andi v0,s2,COUNT / sltu v0,a3,v0
     immediate(0x154ac, 102, SPRITES)
     # The schedule's sliding windows move their StaticStrs by writing each sprite's x again: window + index * 12.
     for pc in WINDOWS:
@@ -243,4 +252,6 @@ def engine(exe):
          0x00101040, 0x00431021, 0xa440a3ce, 0xa445a3cc)
     for i, c in enumerate(KEYS):
         exe[LOOKUP-0xf800+i*2:LOOKUP-0xf800+i*2+2] = pack('<H', glyph(c))
-    exe[0x9abc8-0xf800:0x9abc8-0xf800+36] = b'\xff\x7f'*18
+    keys = "".join(tab.ljust(89) + KEYS[-1] for tab in TABS)
+    lines = [keys[i:i+15] for i in range(0, 270, 15)]
+    exe[KEY_MASK-0xf800:KEY_MASK-0xf800+36] = pack("<18H", *(sum((c != " ") << i for i, c in enumerate(line)) for line in lines))

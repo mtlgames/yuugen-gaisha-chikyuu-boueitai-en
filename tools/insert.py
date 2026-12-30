@@ -33,6 +33,9 @@ TEMPLATES = {
     "x9c1f0": "Min   ",          # (at least N people)
     "x9c1cc": "1-  ",            # 1 to N people
 }
+# Activities, shown in the schedule's sliding windows, which put sprites 6 px apart (latin.WINDOWS): when condensed, each
+# 12 px cell is followed by an empty one.
+SCHEDULE = {f"x{n:05x}" for n in range(0x9a1f0, 0x9a371)}
 # Small font: kana cells no English string uses, redrawn with condensed words. Codes in extract.codec("small").
 SMALL_TABLE = 0x80098278 + FILE  # u, v per code on the 8x8 sheet
 SMALL_FREE = range(38, 70)
@@ -181,8 +184,12 @@ def static(row, en, lettering):
             words.append(0xFFD0 + int(run[6]))
         elif run.strip():
             cells = lettering.strip(run.strip(), next(counts))
+            if row.id in SCHEDULE:
+                cells = [code for cell in cells for code in (cell, 0)]
             words += cells
             glyphs += len(cells)
+    if row.id in SCHEDULE:
+        return pack(f"<HH{len(words) - 1}H", len(words) - 1 | latin.HALF, glyphs - 1, *words[:-1])
     return record(words, glyphs)
 
 

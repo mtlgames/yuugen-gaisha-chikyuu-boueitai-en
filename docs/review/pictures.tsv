@@ -114,7 +114,7 @@
 1668+1669	256e5e55359fff9d007e60906dcc88b6d3b87681	ok	-	49
 1670+1671	dec6382f32c51cddcf627673c548ad411b97ed98	ok	third look, after the last fixes	32
 1672+1673	b3e0f8b8eae3c4e1c1d7860ed993165b17f6b490	ok	WARNING now whole, its W just touches the bottom edge	17
-1674+1675	b15d700f8d8e025e8645b71352b864590df6fde1	ok	pencil note gone; a few red specks above VIEWING; second line runs off the bottom (known)	31
+1674+1675	5cbf2705ee3efd9f3ce333fc093c7ff7b6a03e40	ok	-	31
 1676+1677	340f6ca87d9c946549c7ba04174bcc1868503323	ok	very faint ghost outline of an old stamp around the red number; tiny line under UNIT 1 is unreadable	41
 1678+1679	c3ac9b9b67d08d19763ebdb46750b636b4701327	ok	-	42
 1680+1681	0a31e4ee333749c364ce5d3f184e70f855a00cd9	ok	-	42
@@ -197,11 +197,11 @@
 975:5	ca98518a41bb4ca4fd87cd1aebe5cd5c57058a5e	ok	kana rows at the top are the game font, not a label	18
 977	7619b2e8a2f1a3711ec242aff4bb6e81764a9b83	ok	-	12
 978	bd73d8a4ab81fc9e12546a13c049d85787fe373d	ok	-	18
-979	5ace688e72fb554762ef05ed84aab8a20c128777	ok	strokes around Vibrate gone; the slash of Select/Undo still touches both words	15
+979	22d109867606ed3e8f16f0cd260a37e156db47ec	ok	-	15
 981:2	22e07c4590f83ef7adc7fa62e5934886ec531deb	ok	-	4
 985+986	993ee21bb6c8c12aea7974ec162bbec8e510ab55	ok	-	3
 staff roll	9c7090c721a5708d1bddcdf95f7c5d7d4f2118b9	ok	codex: no Japanese, nothing cut off	217
-movie 0	2d3d5a09245a61b4ae731ac6e5e634f60f39d3d2	ok	-	16
+movie 0	e5a97fa5ba41b7fc919842925eccfd69b4dff8ab	ok	-	19
 movie 1	15e37fcffffff90c80962eb0f8e676814a992938	ok	-	11
 movie 2	2f4c46d54ab3c5c9851ac7e6d634d42b064e3ab2	ok	-	1
 movie 3	9f6656dd31d86edd190317f3dc3ba870d6878d9f	ok	-	3

@@ -42,7 +42,7 @@ CODE_SITES = (
 CODE_SHA1 = "441fbe2966fdc4f32c87dfb8a9141a3587f84255"
 # Tables the build rewrites that are not extracted text: the activity day's date, the plan summary's columns, ability
 # label rectangles and the small font's spare codes.
-TABLES = ((0x800119B0, 0x800119C0),(0x80011A58, 0x80011A84), (0x80010D44, 0x80010DD0), (0x8009D488, 0x8009D4D0), (0x8009ABCC, 0x8009ABEC))
+TABLES = ((0x800119B0, 0x800119C0),(0x80011A58, 0x80011A84), (0x80010D44, 0x80010DD0), (0x8009D488, 0x8009D4D0), (0x8009ABC8, 0x8009ABEC))
 # tools/movie_hook.asm, the EXE part without the word that holds the captions' sector count
 LOADER_SHA1 = "ad5875c194b5dfb445db14cf733469b556c092df"
 JAPANESE = re.compile("[\u3040-\u30ff\u3400-\u9fff]")
@@ -188,12 +188,12 @@ def message_text(data, pos):
 def static_text(data, pos):
     count, = unpack_from("<H", data, pos)
     if count & latin.BYTES:
-        raw = data[pos + 4:pos + 4 + (count & 0x3FFF)]
+        raw = data[pos + 4:pos + 4 + (count & latin.COUNT)]
         odd = [b for b in raw if not (b == 0 or 0xD0 <= b <= 0xD4 or 1 <= b <= len(latin.SYMBOLS) or 32 <= b < 127)]
         return f"byte {odd[0]:#x}" if odd else ""
     english = {0, *insert.STRIP_CELLS, *(0xFFD0 + i for i in range(5)),
                *(insert.halfword(c) for c in [*map(chr, range(33, 127)), *latin.SYMBOLS])}
-    odd = [w for w in unpack_from(f"<{count & 0x3FFF}H", data, pos + 4) if w not in english]
+    odd = [w for w in unpack_from(f"<{count & latin.COUNT}H", data, pos + 4) if w not in english]
     return f"glyph {odd[0]:#06x}" if odd else ""
 
 

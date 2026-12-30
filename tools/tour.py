@@ -324,8 +324,13 @@ def pictures():
                          ",".join(names[:6]) or "-"))
             if best[1] and group != "popups":  # those fly over an activity day: the days_ sheets show each one
                 stem = f"{group}_{image.replace('+', '_').replace(':', 'p')}"
-                shot = Image.open(best[1]).convert("RGB")
-                shot.resize((640, 480), Image.NEAREST).save(out / f"{stem}.png")
+                shot = Image.open(best[1]).convert("RGB").resize((640, 480), Image.NEAREST)
+                if best[0] < 0.6:  # hardly seen on the shot: the picture itself goes under it
+                    page = Image.new("RGB", (640, 490 + pic.shape[0] * 2), (90, 0, 90))
+                    page.paste(shot, (0, 0))
+                    page.paste(Image.fromarray(pic).resize((pic.shape[1] * 2, pic.shape[0] * 2), Image.NEAREST), (0, 490))
+                    shot = page
+                shot.save(out / f"{stem}.png")
                 before = Image.fromarray(gfx.Picture(original, image).rgb)
                 before.resize((before.width * 2, before.height * 2), Image.NEAREST).save(out_jp / f"{stem}.png")
             elif not names:  # no case loads it: both sides show the picture itself

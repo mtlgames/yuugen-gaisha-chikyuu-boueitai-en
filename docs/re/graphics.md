@@ -108,8 +108,10 @@ Every Japanese text in the streams, with the first frame that shows it (the post
 | 0 | 338 | 問いかけた　心に / まだ見えぬ　正義のバイブル |
 | 0 | 427 | 防衛隊隊員募集 / 君こそアイドルだ！！ |
 | 0 | 466 | ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく |
+| 0 | 600 | つくろう あかるい社会 |
 | 0 | 612 | 奇跡を生む機体に　輝くシンボル / Sign of "GEO", One and only hope |
 | 0 | 774 | 生まれた理由を　考え過ぎても / Believe my heart チャンスを逃すだけ |
+| 0 | 814 | 出口 |
 | 0 | 915 | 自分のいる場所　確かめられたら / Believe my heart 翼が持てるから |
 | 0 | 1083 | 企画・制作 |
 | 1 | 45 | 救難救助活動に / 命をかける隊員たち |

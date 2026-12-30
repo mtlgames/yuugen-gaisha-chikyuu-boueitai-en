@@ -22,6 +22,14 @@ def test_keyboard_and_glyphs():
                 assert 128 <= code < 208
                 seen.add(latin.KEYS[code-128])
     assert seen == set(latin.KEYS)
+    exe = bytearray((build.unpack(build.DISC) / src.EXE).read_bytes())
+    latin.engine(exe)
+    for index in range(3):  # a key can be pressed exactly when something is drawn on it
+        for line, mask in zip(latin.keyboard(index)[:-1].split(b'\xfc'),
+                              unpack_from('<6H', exe, latin.KEY_MASK - 0xf800 + 12 * index)):
+            keys = line[:5] + line[6:11] + line[12:]
+            assert [mask >> i & 1 for i in range(16)] == [code != 128 for code in keys] + [False]
+        assert latin.keyboard(index)[-2] == 127 + len(latin.KEYS)
     for code in range(32, 127):
         assert latin.glyph(chr(code)) == 0x2000+(code//16)*256+code%16
 

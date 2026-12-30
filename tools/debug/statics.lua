@@ -7,6 +7,9 @@
 -- draws.
 local LIVE_PAGE, QUIET, EVERY, FADE = 16, 40, 30, 130  -- frames: a page of a live screen; between two screens' draws;
                                                       -- between snapshots; until a screen has faded in
+-- Calls whose string the game then writes digits into, tiles 3 and 4 of the plan summary's date: a shorter string there
+-- makes it write past the buffer and hang.
+local KEEP = { [0x8003D31C] = true }
 local member, places, count, todo = {}, {}, {}, {}
 for i, set in ipairs(SETS or {}) do
   places[i], count[i], todo[i] = {}, 0, 0
@@ -29,7 +32,7 @@ local recent, recent_at, before, before_at, first, last, length
 local function swap()
   local r = PCSX.getRegisters().GPR.n
   local i = member[r.a1 % 0x20000000]
-  if not i then return end
+  if not i or KEEP[r.ra] then return end
   if not page then
     if not last or L.frame - last > QUIET then before, before_at, first = recent, recent_at, L.frame end
     last = L.frame

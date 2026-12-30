@@ -46,8 +46,21 @@ Standing non-bugs, `ok`:
 - a dialogue page that ends with a comma or a dash and goes on in the next page of the same speaker;
 - in `st_` sheets: a label beside a value it does not belong to, repeated frames, `- - -` rows;
 - in `pictures/`: the English side is a screenshot, so it can be cropped, dimmed, faded, scaled or partly covered by the
-  game's own windows. Judge only the lettering that shows. If none of the picture shows, say `issue` "picture not visible".
+  game's own windows. Judge only the lettering that shows. Where a screenshot has a second image under it, that is
+  the English picture itself, unscaled by the game: judge that one. An atlas holds parts, spare parts and fonts; its
+  labels are judged one by one. If no English picture shows at all, say `issue` "picture not visible".
 - art that was already English in the original (GAME OVER, LOG.OS, LIVE HOUSE and so on);
+- verified against the original, which places them the same way: a key's label starts right after its button symbol
+  (△:Finish, □:Leave Without a Plan) however wide the bar is; the choices of a window start at its left edge or a fixed
+  column (OK / Cancel in the save window); the schedule's windows cut through "AD2016", the key help and the portraits,
+  and "Day Off" follows the weekday tag closely; "Squad Formation" lies behind the green panel of the part screen;
+- in `st_` sheets, more of the same: a string far longer or shorter than the place it is tried in (a question in a
+  Yes/No box, "Over" on a number, a plan type under the date digits, GAME MODE in the prompt box). Judge the letters;
+- in `text/`: a blank box (the original's message is blank too), briefing pages of five or more lines (their own window is
+  taller), location captions and *sounds* off-centre (centred in their own window), a last line of one word;
+- mail "Title 000" in `stress/old_`: the original's own placeholder (タイトル000), shown because the save is made up;
+- in the opening's lyrics, Sign of "GEO": the film's own English subtitle, kept to the letter;
+- drawing lines of a blueprint running through a stamp, and lettering of a picture partly hidden by a hand;
 - newspaper body columns: the original prints meaningless filler kana there as a texture. Headlines, captions, mastheads
   and adverts must be English;
 - `scenes/film_`: Japanese lettering filmed on signs, vehicles and robots. It moves with the camera, so a caption

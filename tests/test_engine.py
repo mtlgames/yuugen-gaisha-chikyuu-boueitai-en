@@ -50,6 +50,19 @@ def test_static_strings_draw_without_unaligned_loads(record, glyphs):
     assert count == glyphs and any(sprites)
 
 
+def test_condensed_activities_keep_their_place_in_a_sliding_window():
+    """The window puts sprite i at i * 6: a condensed activity must be drawn that way from the start."""
+    from collections import namedtuple
+    import insert
+    row = namedtuple("Row", "id jp")("x9a35c", "テロ鎮圧{color3}空港")
+    record = insert.static(row, "Counterterrorism {color3}Airport", insert.Lettering())
+    count, sprites = draw(record)
+    xs = [unpack_from("<h", sprites, i * 0x24 + 4)[0] for i in range(count)]
+    assert [x - xs[0] for x in xs] == [i * 6 for i in range(count)]
+    cells = [i for i in range(count) if unpack_from("<H", record, 4 + 2 * (i + (i > count // 2 + 3)))[0]]
+    assert count % 2 and 0 in cells
+
+
 def test_sliding_windows_keep_the_six_pixel_pitch():
     """Each place that moves a window's text writes x = window + index * 6, as draw_static_str drew it."""
     exe = bytearray((ROOT / "work/disc/tree/SLPS_020.24").read_bytes())

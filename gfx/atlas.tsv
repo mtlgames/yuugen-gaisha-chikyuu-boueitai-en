@@ -36,7 +36,7 @@
 979	97,121,14,14	#0818ac	Ku	icon	c
 979	113,121,14,14	#0818ac	Re	icon	c
 979	80,137,42,14	clear	Confirm	hint	l
-979	80,153,58,15	clear	Select/Undo	hint	l
+979	80,153,58,15	clear	Toggle	hint	l
 979	157,153,36,15	clear	Exit	hint	l
 963	17,13,63,14	#413139	Change Pilot	amber	c
 # Pilot stats: four stacked rows, values moved to the right of the names by the build (docs/re/graphics.md, Pilot panel)
