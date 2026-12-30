@@ -48,3 +48,13 @@ def draw(record):
 def test_static_strings_draw_without_unaligned_loads(record, glyphs):
     count, sprites = draw(record)
     assert count == glyphs and any(sprites)
+
+
+def test_sliding_windows_keep_the_six_pixel_pitch():
+    """Each place that moves a window's text writes x = window + index * 6, as draw_static_str drew it."""
+    exe = bytearray((ROOT / "work/disc/tree/SLPS_020.24").read_bytes())
+    latin.engine(exe)
+    for pc in latin.WINDOWS:
+        words = unpack_from("<12I", exe, pc - 0xf800 - 24)
+        shifts = [w >> 6 & 31 for w in words if w and w >> 26 == 0 and w & 0x3F == 0]
+        assert unpack_from("<I", exe, pc - 0xf800)[0] >> 6 & 31 == 1 and 1 in shifts[:-1], hex(pc)

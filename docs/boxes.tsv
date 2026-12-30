@@ -67,7 +67,10 @@ locked	px	16	work/width/part/f002700.png	x32..128 left warning panel, three line
 equipmentPrompt	px	16	work/width/part/f002700.png	x32..128 warning or confirmation, share narrow panel
 hud	none	2	work/width/battle_action_m01/final.png	x72..84, one full cell before durability number
 action	none	10	work/width/battle_action_m01/final.png	x240..300, five rows
-battlePrompt	none	32	work/width/battle_map_m01/final.png	x84..276, inside the tactical message panel
+battleKeys	none	22	work/qa/shots/battle_move/final.png	x167..303, the key help at the top right while a unit moves or aims
+battlePrompt	none	26	work/qa/shots/battle_crush/final.png	x24..184 in the confirmation window, whose frame is x16..188
+battleClock	none	8	work/qa/shots/battle_live/final.png	x48..96 after the minutes, top left box; also at x152 y112
+battleMoney	none	3	work/qa/shots/battle_live/final.png	x236 and x280 between digits the game places, top right box to x312
 safeTitle	none	30	work/width/battle_safe/final.png	x24..204 in cyan header
 safeOptions	none	10	work/width/battle_safe/final.png	x236..296 right slot selector
 safeBody	px	38	work/width/battle_safe/final.png	x40..268, three lines inside yellow panel

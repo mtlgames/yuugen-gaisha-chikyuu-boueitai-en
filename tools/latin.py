@@ -46,6 +46,9 @@ STUB = 0x99AB0              # behind the 80 keys: code of draw_static_str, up to
 SPARE = STUB + 29 * 4       # free again up to 0x99B54
 BYTES = 0x4000              # StaticStr count flag: one byte per code
 SPRITES = 144
+DAY = 0x119b0                # the activity day's date, a StaticStr of six cells
+DATE = (1, 1, 0x10f, 1, 1, 0)  # month, the game's own full-width slash, day, blank
+WINDOWS = (0x2263c, 0x241b8, 0x25664, 0x267ec, 0x2738c, 0x28198, 0x28d38, 0x296c4, 0x2a264)
 
 
 def glyph(c):
@@ -205,6 +208,12 @@ def engine(exe):
     edit(0x17938, 0x01601021)  # move v0,t3
     edit(0x17964, 0x32423fff, 0x00e2102b)  # andi v0,s2,3fff / sltu v0,a3,v0
     immediate(0x154ac, 102, SPRITES)
+    # The schedule's sliding windows move their StaticStrs by writing each sprite's x again: window + index * 12.
+    for pc in WINDOWS:
+        word, = unpack_from('<I', exe, pc-0xf800)
+        if word not in (0x00031880, 0x00021080):  # sll v1,v1,2 / sll v0,v0,2
+            raise ValueError(f"Unexpected instruction at {pc:x}")
+        edit(pc, word ^ 0xc0)  # index * 3 shifted by 1 instead of 2
     # Schedule writes the date directly to 80099824 before opening slot 0.
     # Change each sh (including the four blank tens) to sb at the new index.
     for tens, blank, units, offset in (
@@ -215,6 +224,10 @@ def engine(exe):
         edit(tens, 0xa0820000 | offset)
         edit(blank, 0xa0800000 | offset)
         edit(units, 0xa0820000 | (offset+1))
+    # The day screen copies "  月  日" from the read-only data and fills in the digits: "  /  " instead.
+    if exe[DAY-0xf800:DAY-0xf800+16] != pack("<8H", 6, 6, 1, 1, 0x1812, 1, 1, 0xf03):
+        raise ValueError("Unexpected date template")
+    exe[DAY-0xf800+4:DAY-0xf800+16] = pack("<6H", *DATE)
     for pc, old, c in zip((0x1462c, 0x1466c, 0x14674), (0x20f, 0x400, 0x202), "Tom"):
         immediate(pc, old, glyph(c))
 

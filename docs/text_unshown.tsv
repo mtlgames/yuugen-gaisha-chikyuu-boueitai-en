@@ -1,0 +1,16 @@
+title	The title menu on screen is picture text (scenes title, title_extras and title_load); no title scene opens a message (boxes.lua logs none).
+x99c00	Pointer table 0x8009A0E0..0x8009A130: no instruction forms an address in it. The plan screen's title is a picture.
+x99c18	Same table, no reader; "Budget Left" on the plan screen is a picture.
+x99c24	Same table, no reader; the plan screen's key help is a picture.
+x99c3c	Same table, no reader; the plan screen's column heads are a picture.
+x99c64	Same table, no reader.
+x99c70	Same table, no reader; the cost label is a picture.
+x99cf8	Same table, no reader; the plan screen's key help is a picture.
+x99d10	Same table, no reader; the plan screen's row labels are a picture.
+x99d1c	Same table, no reader; the plan screen's row labels are a picture.
+x99d28	Same table, no reader; the plan screen's row labels are a picture.
+x99d34	Same table, no reader; the plan screen's row labels are a picture.
+x99d40	Same table, no reader; the plan screen's row labels are a picture.
+x99d4c	Same table, no reader; the plan screen's row labels are a picture.
+x99d58	Same table, no reader; the plan screen's row labels are a picture.
+x99d64	Same table, no reader; the plan screen's row labels are a picture.

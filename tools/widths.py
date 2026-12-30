@@ -81,6 +81,10 @@ def exe_group(r):
         return 'counts'
     if pc in (0x9c840, 0x9c848, 0x9fa1c):
         return 'hud'
+    if pc == 0x9fa2c:
+        return 'battleClock'
+    if pc in (0x9fad4, 0x9fadc):
+        return 'battleMoney'
     if pc in (0x9fb34, 0x9fb44, 0x9fd44, 0x9fd4c, 0x9fef0, 0x9fefc):
         return 'safeOptions'
     for end, group in (
@@ -92,7 +96,7 @@ def exe_group(r):
         (0x9c10c, 'stat'), (0x9c228, 'squad'), (0x9c438, 'vehicle'),
         (0x9c4f4, 'stat'), (0x9c56c, 'locked'), (0x9c59c, 'deploy'),
         (0x9c8a0, 'equipmentPrompt'), (0x9c8c0, 'symbol'), (0x9d084, 'weapon'),
-        (0x9f93c, 'action'), (0x9fb10, 'battlePrompt'), (0x9fb34, 'safeTitle'),
+        (0x9f93c, 'action'), (0x9fa1c, 'battleKeys'), (0x9fb10, 'battlePrompt'), (0x9fb34, 'safeTitle'),
         (0xa0008, 'safeBody')):
         if pc < end:
             return group

@@ -597,20 +597,20 @@ x9f96c	SLPS_020.24	9016c	static	exe	90204	L1・R1:方向転換	L1/R1: Turn
 x9f984	SLPS_020.24	90184	static	exe	90208	○　・×　:移動終了	○/×  : Finish moving
 x9f99c	SLPS_020.24	9019c	static	exe	9020c	R2　　　:後退	R2   : Reverse
 x9f9b0	SLPS_020.24	901b0	static	exe	90210	□　　　　:キャンセル	□    : Cancel
-x9f9cc	SLPS_020.24	901cc	static	exe	90214	○　　　　:着弾点決定	○    : Set impact point
+x9f9cc	SLPS_020.24	901cc	static	exe	90214	○　　　　:着弾点決定	○    : Set target
 x9f9e8	SLPS_020.24	901e8	static	exe	90218	×　　　　:キャンセル	×    : Cancel
 x9fa1c	SLPS_020.24	9021c	static	exe	90224,90228	機	MV
-x9fa2c	SLPS_020.24	9022c	static	exe	902e4	分経過	minutes elapsed
+x9fa2c	SLPS_020.24	9022c	static	exe	902e4	分経過	min
 x9fa38	SLPS_020.24	90238	static	exe	902e8	ミッション終了	Mission Over
-x9fa4c	SLPS_020.24	9024c	static	exe	902ec	現在のマップ番号	Current Map Number
-x9fa64	SLPS_020.24	90264	static	exe	902f0	無人の車両を踏み潰します。	This crushes the empty vehicle.
+x9fa4c	SLPS_020.24	9024c	static	exe	902ec	現在のマップ番号	Map number
+x9fa64	SLPS_020.24	90264	static	exe	902f0	無人の車両を踏み潰します。	Crush the empty vehicle.
 x9fa84	SLPS_020.24	90284	static	exe	902f4	よろしいですか？	Is this all right?
 x9fa98	SLPS_020.24	90298	static	exe	902f8	はい	Yes
 x9faa0	SLPS_020.24	902a0	static	exe	902fc	いいえ	No
 x9faac	SLPS_020.24	902ac	static	exe	90300	切り離します。	This will be detached.
 x9fac0	SLPS_020.24	902c0	static	exe	90304	よろしいですか？	Is this all right?
-x9fad4	SLPS_020.24	902d4	static	exe	90308	億	00 million
-x9fadc	SLPS_020.24	902dc	static	exe	9030c	万円	0,000 yen
+x9fad4	SLPS_020.24	902d4	static	exe	90308	億	㍋
+x9fadc	SLPS_020.24	902dc	static	exe	9030c	万円	㌔¥
 x9fb10	SLPS_020.24	90310	static	exe	90774	LOGOS　SAFEモード起動	LOG.OS SAFE Mode Started
 x9fb34	SLPS_020.24	90334	static	exe	90778	スロット1	Slot 1
 x9fb44	SLPS_020.24	90344	static	exe	9077c	スロット2	Slot 2

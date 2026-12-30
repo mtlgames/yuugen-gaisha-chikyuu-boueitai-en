@@ -33,6 +33,7 @@ import pool
 ROOT = build.ROOT
 QA = ROOT / "work/qa"
 SCRIPTS = [ROOT / "tools/debug" / f"{n}.lua" for n in ("warp", "boxes", "pics")]
+EQUIPMENT = 0x8012F000  # where MESS block 98 is loaded
 EVENT = {5: 11, 10: 11, 11: 11, 12: 11, 13: 11}  # event block -> the MESS block whose lines fit its windows there
 FULL = (1520, 5, "4E40")  # a newspaper: the scene other 320x240 pictures are swapped into
 NEWS = [*range(1436, 1444), *range(1459, 1464), *range(1476, 1490)]  # frames no script op names
@@ -42,6 +43,14 @@ DIRECT = {1520: (5, "4E40"), 1524: (5, "69F8"), 1538: (5, "80C0"), 1660: (10, "6
           1664: (10, "AEC"), 1654: (11, "9438"), 1656: (11, "90FC"), 1670: (11, "BC5C"), 1672: (11, "C008"),
           1674: (13, "AE08"), 1682: (5, "E9B8"), 540: (11, "D88C"), 408: (12, "1B2C"), 978: (12, "B538"),
           977: (5, "36A4"), 971: (3, "40D8"), 1464: (5, "BB68")}
+
+STATICS = {"logos_mail": "subject sender", "logos_mail_open": "subject sender",
+           "extras_song": "track", "extras_movie": "track", "battle_loadout": "weapon", "battle_safe": "safeBody safeOptions",
+           "logos_schedule": "schedule name", "week": "schedule weekday", "stock": "weapon attack",
+           "part": "equipment", "part/labels": "weapon stat symbol", "part/prompts": "locked+equipmentPrompt",
+           "battle_action_m01": "action pilot", "battle_move": "battleKeys", "battle_crush": "battlePrompt",
+           "battle_formation_m07": "squad counts countTemplate vehicle pilot", "lineup_summary": "tinyName planValue",
+           "logos_activity_plan": "planValue"}  # case -> the string groups shown one after another in its places
 
 
 def case(scene, frames, steps="", shots="", **options):
@@ -76,6 +85,42 @@ def cases():
         out[f"news_{NEWS[n]}"] = case("tv_news", 1900, shots=",".join(map(str, range(1300, 1900, 6))),
                                       swap={1424 + i: s for i, s in enumerate(NEWS[n:n + 12])})
     out["news_1424"] = case("tv_news", 1900, shots=",".join(map(str, range(1300, 1900, 6))))
+    out["battle_live"] = case("battle_action_m01", 4140, "1300 cross")
+    out["battle_unit"] = case("battle_action_m01", 4400, "1300 cross 60 circle 90 circle", "4080,4320")
+    out["battle_menu"] = case("battle_action_m01", 4300, "1300 cross 60 triangle")
+    out["battle_move"] = case("battle_action_m01", 4400, "1300 cross 60 triangle 90 circle")
+    out["battle_arms"] = case("battle_action_m01", 4900, "1300 cross 60 triangle 90 down 30 circle 120 circle 120 circle",
+                              "4240,4400,4560")
+    out["battle_aim"] = case("battle_action_m01", 4600, "1300 cross 60 triangle 90 down 30 circle 120 down 30 circle",
+                             "4300")
+    for name, first in (("battle_crush", 3), ("battle_detach", 7)):
+        out[name] = case("battle_action_m01", 4300, "1300 cross 60 triangle", script="confirm", vars={"CONFIRM": first})
+    for n in range(0, 24, 6):  # the first day of a run is over before its picture is up
+        days = [n + 1, *(min(n + i, 23) for i in range(1, 7))]
+        out[f"days_{n + 1:02d}"] = case("logos_desktop", 3300, shots=",".join(map(str, range(2400, 3300, 10))),
+                                        script="week", vars={"ACTIVITIES": "{" + ",".join(map(str, days)) + "}"})
+    for slot in (543, 544, 545, 546):
+        out[f"pic_{slot}"] = case(f"event_11_11_{0xD8BC + 16 * (slot - 543):X}", 2240, shots=every)
+    for slot in (550, 551, 552, 553):  # no script op or code loads these
+        out[f"pic_{slot}"] = dict(out["pic_540"], swap={540: slot})
+    for name, groups in STATICS.items():
+        out[f"st_{name.replace('/', '_')}"] = c = dict(out[name.split("/")[0]], statics=groups)
+        if name.startswith("part/"):
+            c.update(frames=2700, steps="400 circle", shots="")  # the panel with the numbers, before the next press
+    return out
+
+
+@cache
+def string_sets(groups):
+    """[[address in the running game, ..], ..] for the groups, as statics.lua wants them."""
+    group = dict(line.split("\t")[:2] for line in (ROOT / "docs/groups.tsv").read_text(encoding="utf8").splitlines())
+    rows, out = verify.records(build.DISC / "tree"), []
+    for name in groups.split():
+        want = set(name.split("+"))
+        found = [a for a, ns in places().items() if any(want & set(group.get(rows[n].id, "").split(",")) for n in ns)]
+        if name == "equipment":
+            found = [EQUIPMENT + r.offset % src.BLOCK for r in rows if group.get(r.id) == name]
+        out.append(sorted(found))
     return out
 
 
@@ -93,11 +138,19 @@ def shots(jp):
     return QA / ("shots_jp" if jp else "shots")
 
 
+def own(name):
+    """The scripts only this case needs."""
+    c = cases()[name]
+    names = [c.get("script"), c.get("statics") and "statics"]
+    return [ROOT / "tools/debug" / f"{n}.lua" for n in names if n]
+
+
 def capture(names, jp):
     table = cases()
 
     def key(name):
-        return sha256((digest(jp) + repr(sorted(table[name].items()))).encode()).hexdigest()
+        extra = "".join(p.read_text(encoding="utf8") for p in own(name))
+        return sha256((digest(jp) + repr(sorted(table[name].items())) + extra).encode()).hexdigest()
 
     def one(name):
         c, folder = table[name], shots(jp) / name
@@ -105,10 +158,14 @@ def capture(names, jp):
         for old in folder.glob("*.png"):
             old.unlink()
         cue = (build.SRC if jp else build.OUT).with_suffix(".cue")
+        sets = c.get("statics") and string_sets(c["statics"])
         cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(cue), "--out", str(folder),
-               "--debugger", "--frames", str(c["frames"]), "--var", f"SCENE='{c['scene']}'"]
-        for path in SCRIPTS:
+               "--debugger", "--frames", str(c["frames"] + (20000 if sets else 0)), "--var", f"SCENE='{c['scene']}'"]
+        for path in SCRIPTS + own(name):
             cmd += ["--script", str(path)]
+        if sets:
+            cmd += ["--var", "SETS={" + ",".join("{" + ",".join(f"0x{a:X}" for a in s) + "}" for s in sets) + "}",
+                    "--var", f"SWAP_AT={c['frames']}"]
         if c["steps"]:
             seq = iter(c["steps"].split())
             cmd += ["--var", "EXTRA={" + ",".join(f"{{'-',{n}}},{{'{b}',8}}" for n, b in zip(seq, seq)) + "}"]
@@ -130,7 +187,8 @@ def capture(names, jp):
                 cover(name)
         return code
 
-    result = pool.run_pool(names or list(table), one, workers=6, key=key, marker=lambda n: shots(jp) / n / "done.txt")
+    names = names or [n for n in table if not (jp and table[n].get("statics"))]
+    result = pool.run_pool(names, one, workers=6, key=key, marker=lambda n: shots(jp) / n / "done.txt")
     bad = {n: r for n, r in result.items() if r not in ("ok", "skipped")}
     print(f"{len(result)} cases, {len(bad)} failed", bad or "")
     return bool(bad)
@@ -150,12 +208,19 @@ def places():
     return out
 
 
+@cache
+def equipment():
+    """{address: [number]} of the part descriptions of MESS block 98, which only the part screen loads."""
+    return {EQUIPMENT + r.offset % src.BLOCK: [n] for n, r in enumerate(verify.records(build.DISC / "tree"))
+            if r.file == src.MESS and r.kind == "static"}
+
+
 def cover(name):
     log = (shots(False) / name / "log.txt").read_text(encoding="utf8")
-    seen = {int(a, 16) for a in re.findall(r"BOX \w+ ([0-9A-F]{8})", log)}
+    seen = {int(a, 16) % 0x20000000 + 0x80000000 for a in re.findall(r"BOX \w+ ([0-9A-F]{8})", log)}
     folder = QA / "cover" / f"scene_{name}"
     folder.mkdir(parents=True, exist_ok=True)
-    lines = [f"TEXT {n:x}" for a in sorted(seen) for n in places().get(a, [])]
+    lines = [f"TEXT {n:x}" for a in sorted(seen) for n in places().get(a, []) or equipment().get(a, [])]
     (folder / "log.txt").write_text("\n".join(lines) + "\n", encoding="utf8")
 
 

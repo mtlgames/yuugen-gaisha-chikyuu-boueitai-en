@@ -6,7 +6,7 @@ are not its job: phase7_check.py compares the built files with a second, indepen
 import hashlib
 import re
 from functools import cache
-from struct import unpack_from
+from struct import pack, unpack_from
 
 import numpy as np
 
@@ -34,12 +34,15 @@ CODE_SITES = (
     (0x80021D4C, 0x80021D58), (0x80021D70, 0x80021D74), (0x80021D90, 0x80021D98), (0x80021DCC, 0x80021DD8),
     (0x80021DEC, 0x80021DF0), (0x80021E0C, 0x80021E14), (0x80021E48, 0x80021E54), (0x80021E68, 0x80021E6C),
     (0x80021E88, 0x80021E90), (0x80021EC4, 0x80021ED0), (0x80021EE4, 0x80021EE8), (0x80021F04, 0x80021F0C),
+    (0x8002263C, 0x80022640), (0x800241B8, 0x800241BC), (0x80025664, 0x80025668), (0x800267EC, 0x800267F0),
+    (0x8002738C, 0x80027390), (0x80028198, 0x8002819C), (0x80028D38, 0x80028D3C), (0x800296C4, 0x800296C8),
+    (0x8002A264, 0x8002A268),  # the schedule's sliding windows
     (0x8002D4F8, 0x8002D530),  # name entry
 )
-CODE_SHA1 = "72fde1b57872bdc60ab0a1f29136d69856712ac7"
-# Tables the build rewrites that are not extracted text: the plan summary's columns, ability label rectangles and the
-# small font's spare codes.
-TABLES = ((0x80011A58, 0x80011A84), (0x80010D44, 0x80010DD0), (0x8009D488, 0x8009D4D0), (0x8009ABCC, 0x8009ABEC))
+CODE_SHA1 = "441fbe2966fdc4f32c87dfb8a9141a3587f84255"
+# Tables the build rewrites that are not extracted text: the activity day's date, the plan summary's columns, ability
+# label rectangles and the small font's spare codes.
+TABLES = ((0x800119B0, 0x800119C0),(0x80011A58, 0x80011A84), (0x80010D44, 0x80010DD0), (0x8009D488, 0x8009D4D0), (0x8009ABCC, 0x8009ABEC))
 # tools/movie_hook.asm, the EXE part without the word that holds the captions' sector count
 LOADER_SHA1 = "ad5875c194b5dfb445db14cf733469b556c092df"
 JAPANESE = re.compile("[\u3040-\u30ff\u3400-\u9fff]")
@@ -276,6 +279,8 @@ def fixed_fields(old, new, rows, en):
     source = exe[address - FILE:address - FILE + 44] if FILE + 0x800 <= address < FILE + len(exe) - 44 else b""
     if source != insert.title_bytes(en, offset).ljust(44, b"\0"):
         bad.append("SLPS_020.24: the save title source is wrong")
+    if exe[latin.DAY - 0xf800:latin.DAY - 0xf800 + 16] != pack("<8H", 6, 6, *latin.DATE):
+        bad.append("SLPS_020.24: the activity day's date template is wrong")
     title = next(r for r in rows if r.file == src.DATA)
     size = len(title.encode())
     if new[src.DATA][title.offset:title.offset + size] != insert.message(title, en[title.id]).ljust(size, b"\0"):

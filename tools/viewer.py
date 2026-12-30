@@ -183,8 +183,8 @@ def strings():
 def check(names):
     strings()
     names = names or list(runs())
-    with ProcessPoolExecutor(4) as workers:
-        results = list(workers.map(compare, [names[i::4] for i in range(4)]))
+    with ProcessPoolExecutor(8) as workers:
+        results = list(workers.map(compare, [names[i::8] for i in range(8)]))
     bad = sorted(b for r in results for b in r[0])
     print("\n".join(bad))
     print(f"{sum(r[2] for r in results)} strings, {sum(r[1] for r in results)} pages compared, {len(bad)} problems")
