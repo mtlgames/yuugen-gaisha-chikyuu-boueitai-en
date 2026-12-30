@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release. Phase 8 passed on 2026-12-31.
+- **Phase:** 9. Release complete (v1.0 built and verified on 2026-12-31).
 - **Done:**
   - Phase 0 (setup): repo wired, PCSX-Redux qa-3 + scph5500 + mkpsxiso 2.30, boot smoke route green.
   - Phase 1 (research and recon): full RE notes written in `docs/re/` (`containers.md`, `text.md`, `font.md`, `memory.md`, `graphics.md`) and official English names recorded in `glossary.md`.
@@ -37,8 +37,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Every battlefield is entered (`field_m02`..`field_m21`, `tools/debug/deploy.lua` fills the squads), only for its opening lines. Missions 7 and 12 play a captioned movie first and go on into an intact map.
     - `0x80100000`, where the movie captions load, turned out to be the battle's map buffer. No clash: the game fills it again after every movie of the battle flow ([memory.md](re/memory.md), `tools/freeram.py`: 188 cases on the original disc).
     - Reviewer false alarms are answered in `docs/visual-qa-brief.md`, each checked against the original or the script. Read it before adding a rule: a rule there hides a kind of issue from the reviewer.
-- **Next:** Phase 9. Write `tools/release.py` from the skill's `assets/release.py`, set the version in its check in status.json, page screenshots in `docs/screenshots/`, README, and optional agent playtests. Never `gh release create`. Emulator slots are shared with other projects: prefix `EMU_SLOTS=12` if a run sits at "waiting for a free emulator slot".
-- **Open bugs:** None known. Not covered: no mission was played to its end and nobody has played the game through, so later turns of a battle, win and lose branches and long sessions are only covered string by string in the viewer. See [markers.md](re/markers.md) for unsupported debug jumps.
+  - Phase 9 (release v1.0) passed (`python -X utf8 tools/release.py --version 1.0 --force`, exit 0):
+    - Four playtester agents played the release candidate (`pt_opening`, `pt_logos`, `pt_battle_m01`, `pt_midlate`), uncovering six real bugs that were fixed before release and logged in `docs/bugs.md` (with ten original-game/non-bug items verified against the Japanese disc and ruled):
+      - Fixed Name Entry row stride (`0x8002D4F0`: `row * 34` -> `row * 18` in `tools/latin.py` + Unicorn regression test in `tests/test_engine.py`) so rows 2+ (`P-Z`, `p-z`, `0-9`) type their real characters.
+      - Fixed `Change Pilot` (`Board`) UI in `tools/latin.py`: stacked `Required:` / license name / `Can(not) board.` cleanly at `y = 13, 24, 35`, and switched the four stat values (`0x8004E760..0x8004E7DC`) to the game's 8×8 number drawer (`0x8005F240`) beside `KNOWLEDGE / INTUITION / ANALYSIS / ATHLETICS`. Added `battle_board` to `tools/tour.py`.
+      - Redrew `EARTH.MPD` `1504+1505` (desk CG monitor `月 日` -> `/`, `億 / 万円` -> `00M / 0K¥` in `gfx/signs.tsv`) and changed pilot names in `atlas_965`/`966` to `LiberationSans-Bold 10` so `Taka` no longer merges `k`/`a`.
+      - Removed stray leading spaces in `m00_0701`, `m00_0033`, `m00_0706` (`script/m00.tsv`) and fixed `tools/story_review.py` to run `qa_gate.py init` before reviewing so `work/qa/story/manifest.tsv` passes `qa_gate.py check` (22/22 ok).
+    - Re-ran the full tour (228 tour cases, 24 stress cases, 156 viewer runs = 19,402 pages with 0 pixel diffs), 2-pass Codex visual QA on all 29 changed/new sheets (`1,210/1,210` passing, `0 scenes to re-tour`), and regenerated `work/states/` (`47/47 ok`).
+    - Added 4 native 320×240 page screenshots in `docs/screenshots/`, filled `README.md` and `docs/README.txt`, added `docs/jp_kept.txt` (4 verified SPU LUT offsets in `SLPS_020.24`), and built `tools/release.py`.
+    - Verified release artifacts (local, gitignored): `release/Yuugen_Gaisha_Chikyuu_Boueitai_EN_v1.0.xdelta` (1,441,186 bytes; re-applied to clean original and byte-matched; `patchaudit.py` ok, 3.9 MB carried, 0 original data) and `release/Yuugen_Gaisha_Chikyuu_Boueitai_EN_v1.0.zip` (1,444,936 bytes: `.xdelta` + `README.txt`). Patched BIN (`build/yuugen-gaisha-chikyuu-boueitai_en.bin`): 481,150,992 bytes, SHA-1 `435065e659edd87f632c1617f097a8533543c510`.
+- **Next:** Ready for user review and playtest. Do not publish (`gh release create` / visibility change) without user approval.
+- **Open bugs:** None known (all 16 playtester items fixed or ruled in `docs/bugs.md`). Not covered: full multi-hour playthrough to ending credits and late-turn win/lose mission branches beyond Mission 1 Turn 2 and unit-level viewer coverage. See [markers.md](re/markers.md) for unsupported debug jumps.
 - **Waiting on the user** (not holding anything up):
   - Japanese a player can still see, kept by the agent's own decision (D9, D10 in [decisions.md](decisions.md)): the tiny body columns of the newspapers (meaningless filler kana in the original) and signs filmed in the movies (an English caption translates each readable one). Also kept: the artist's red seal by the logo. Fine, or should any of them be redrawn?
   - An excerpt of an earlier session says to do all translation without subagents or scripts. Translator subagents were used for the script in this run. Is that acceptable?
