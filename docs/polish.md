@@ -423,3 +423,4 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [x] m11_0253 - The headline says “in broad daylight” but m11_0254 says “before dawn.” This discrepancy is inherited from the Japanese. Consider “Shock at the Dome! Giants of steel collide!” (kept: the Japanese has the same discrepancy)
 - [x] m36_1593 - Make Masaki's recurring insult land naturally with "You're pissing me off, you piece of... || Trash!!" (kept: preference)
 - [x] m98_0066 - Standardize “multiturret” to “multi-turret” to match m99_0162. (kept: the record holds 26 letters and the line uses all of them)
+- [x] m99_0045 - Yukari's closing boast is translated twice. Combine it into one punchline while keeping her folksy confidence.
