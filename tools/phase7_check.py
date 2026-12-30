@@ -5,6 +5,7 @@
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import build
@@ -36,7 +37,7 @@ def writes():
         bad += verify.problems(verify.read(original), verify.read(stage), original)
         packed = build.unpack(Path(tmp) / "packed", build.OUT)
         bad += [f"{n}: the built disc differs from the stage" for n in differing(stage, packed)]
-        # the build's own write log: every changed byte logged once, no step on top of another
+        # the build's own write log (tools/ledger.py): every destination written once, every changed byte logged
         for name in verify.NAMES:
             log = build.STAGE / "writes" / f"{name}.txt"
             if subprocess.run(PY + [Path(SKILL) / "scripts/romdiff.py", original / name, stage / name, "--writes", log],
@@ -52,11 +53,14 @@ def box_gate():
 
 
 def main():
-    for command in (["tools/check.py"], ["tools/build.py"]):
-        if subprocess.run(PY + command, cwd=ROOT).returncode:
-            return f"{command[0]} failed"
-    bad = writes()
-    if box_gate():
+    # the tests build in their own folders, so they run beside the real build
+    jobs = {name: subprocess.Popen(PY + [name], cwd=ROOT) for name in ("tools/check.py", "tools/build.py")}
+    if failed := [name for name, job in jobs.items() if job.wait()]:
+        return f"{', '.join(failed)} failed"
+    with ThreadPoolExecutor(2) as pool:
+        written, boxes = pool.submit(writes), pool.submit(box_gate)
+        bad = written.result()
+    if boxes.result():
         bad.append("boxes.py fails on the English export")
     if "- [ ]" in (ROOT / "docs/polish.md").read_text(encoding="utf8"):
         bad.append("docs/polish.md has open notes")

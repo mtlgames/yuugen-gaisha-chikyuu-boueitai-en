@@ -2,7 +2,7 @@
 import subprocess
 import unicodedata
 from collections import defaultdict
-from struct import pack, pack_into, unpack_from
+from struct import pack, unpack_from
 
 import numpy as np
 
@@ -15,6 +15,7 @@ import layout
 import marker
 import movie
 import widths
+from ledger import Ledger
 
 ROOT = src.ROOT
 ARMIPS = ROOT / "tools/armips/armips.exe"
@@ -81,35 +82,35 @@ def message(row, en):
         return layout.encode(f"[{row.id}]{close}")
 
 
-def mess(tree, rows, en):
-    data = bytearray((tree / src.MESS).read_bytes())
+def mess(data, rows, en):
+    data.writer = "messages"
     blocks = defaultdict(list)
     for r in rows:
         if r.file == src.MESS:
             blocks[r.offset // src.BLOCK].append(r)
     for block in src.BLOCKS:
         start = block * src.BLOCK
-        pool = bytearray(blocks[block][0].offset - start)
-        placed = {}
+        size, spans = blocks[block][0].offset - start, []  # (place in the block, bytes)
         for r in blocks[block]:
             raw = message(r, en.get(r.id))
             if marker.sprite_peak(raw) > latin.SPRITES:
                 raise ValueError(f"Too many sprites: {r.id}")
-            placed[r.id] = len(pool)
-            for ptr in r.pointers:
-                pack_into("<I", pool, ptr - start, src.BUFFER + len(pool))
-            pool.extend(raw)
-        if len(pool) > src.BLOCK:
-            raise ValueError(f"MESS {block} too large: {len(pool)}")
+            spans += [(ptr - start, pack("<I", src.BUFFER + size)) for ptr in r.pointers]
+            spans.append((size, raw))
+            size += len(raw)
+        if size > src.BLOCK:
+            raise ValueError(f"MESS {block} too large: {size}")
+        if size < src.BLOCK:
+            spans.append((size, bytes(src.BLOCK - size)))
         for target in (src.COPIES if block == 12 else (block,)):
-            data[target * src.BLOCK:(target + 1) * src.BLOCK] = pool.ljust(src.BLOCK, b"\0")
+            for pos, raw in spans:
+                data[target * src.BLOCK + pos:target * src.BLOCK + pos + len(raw)] = raw
     for r in blocks[98]:
         if en.get(r.id):
             raw = latin.static(coded(r, en[r.id]))
             if len(raw) > 36:
                 raise ValueError(f"{r.id}: {len(raw)} bytes, the record holds 36")
             data[r.offset:r.offset + 36] = raw.ljust(36, b"\0")
-    (tree / src.MESS).write_bytes(data)
 
 
 class Lettering:
@@ -209,7 +210,11 @@ def encode_exe(rows, en, lettering):
 
 
 def pack_exe(data, rows, en, lettering, reserve):
-    """Every translated EXE string, packed into the space the Japanese ones took. Returns the reserved address."""
+    """Every translated EXE string, packed into the space the Japanese ones took; what stays free is zeroed.
+
+    Returns the address of `reserve` bytes it leaves for the caller to write.
+    """
+    data.writer = "strings"
     items, free = [], [list(SPARE)]
     for r, raw in encode_exe(rows, en, lettering):
         size = len(r.encode())
@@ -226,8 +231,6 @@ def pack_exe(data, rows, en, lettering, reserve):
             spans[-1][1] = max(spans[-1][1], end)
         else:
             spans.append([start, end])
-    for start, end in spans:
-        data[start:end] = bytes(end - start)
 
     def take(length, align):
         fits = [(end - start, i) for i, (start, end) in enumerate(spans) if end - (start + -start % align) >= length]
@@ -248,7 +251,10 @@ def pack_exe(data, rows, en, lettering, reserve):
             where[key] = take(len(raw), 2 if r.kind == "static" else 1)
             data[where[key]:where[key] + len(raw)] = raw
         for ptr in r.pointers:
-            pack_into("<I", data, ptr, src.BASE + where[key])
+            data[ptr:ptr + 4] = pack("<I", src.BASE + where[key])
+    for start, end in spans:
+        if start < end:
+            data[start:end] = bytes(end - start)
     return src.BASE + reserved, sum(end - start for start, end in spans)
 
 
@@ -307,11 +313,13 @@ def draw_cells(data, earth, lettering):
     values, counts = np.unique(letter, return_counts=True)
     ground = values[counts.argmax()]
     ink = max((n, value) for value, n in zip(values, counts) if value != ground)[1]
+    touched = np.zeros(tim.index.shape, bool)
     for bitmap, code in lettering.small.items():
         u, v = data[SMALL_TABLE + 2 * code], data[SMALL_TABLE + 2 * code + 1]
         pixels = np.frombuffer(bitmap, np.uint8).reshape(8, 8)
         tim.index[v:v + 8, u:u + 8] = np.where(pixels, ink, ground)
-    gfx.store(earth, tim)
+        touched[v:v + 8, u:u + 8] = True
+    gfx.store(earth, tim, touched)
 
 
 def abilities(data):
@@ -320,8 +328,8 @@ def abilities(data):
     for table, stride in ABILITY_TABLES:
         for i, (u, v, w, _) in enumerate(rects):
             pos = table + FILE + i * stride
-            data[pos:pos + 2] = bytes((u, v))
-            pack_into("<H" if stride == 4 else "<B", data, pos + 2, w)
+            raw = pack("<BBH" if stride == 4 else "<BBB", u, v, w)
+            data[pos:pos + len(raw)] = raw
 
 
 def summary_columns(data):
@@ -331,7 +339,7 @@ def summary_columns(data):
         for i in range(entries):
             pos = table + FILE + 4 * i
             x, = unpack_from("<H", data, pos)
-            pack_into("<H", data, pos, new[old.index(x)])
+            data[pos:pos + 2] = pack("<H", new[old.index(x)])
 
 
 def title_bytes(en, offset):
@@ -418,22 +426,24 @@ def caption_data(address):
     return len(caps), bytes(table + blobs)
 
 
-def movie_hook(tree, loader, earth):
+def movie_hook(tree, loader, exe, earth):
     work = tree.parent / "movie"  # beside the tree, so two builds don't share it
     work.mkdir(parents=True, exist_ok=True)
-    blob, captions = work / "blob.bin", work / "captions.bin"
+    blob, captions, patched = work / "blob.bin", work / "captions.bin", work / "exe.bin"
 
-    def assemble(count, data, sectors):
+    def assemble(count, data, sectors, ground=0):
+        """The EXE part, over a file filled with one byte."""
+        patched.write_bytes(bytes([ground]) * len(exe))
         captions.write_bytes(data)
         args = [ARMIPS, ROOT / "tools/movie_hook.asm"]
         for name, value in (("LOADER", loader), ("SECTOR", MOVIE_SLOT * 33), ("SECTORS", sectors),
                             ("COUNT", count)):
             args += ["-equ", name, str(value)]
-        for name, path in (("EXE", tree / src.EXE), ("BLOB", blob), ("CAPFILE", captions)):
+        for name, path in (("EXE", patched), ("BLOB", blob), ("CAPFILE", captions)):
             args += ["-strequ", name, path.as_posix()]
         subprocess.run(args, check=True, cwd=work)
+        return np.frombuffer(patched.read_bytes(), np.uint8)
 
-    exe = (tree / src.EXE).read_bytes()
     # the table holds absolute addresses, so assemble once to learn where it starts
     count, data = caption_data(0x80100000)
     assemble(count, data, 1)
@@ -442,106 +452,71 @@ def movie_hook(tree, loader, earth):
     sectors = -(-size // 2048)
     if sectors > MOVIE_SECTORS:
         raise ValueError(f"movie captions need {size} bytes")
-    (tree / src.EXE).write_bytes(exe)
     count, data = caption_data(start)
-    assemble(count, data, sectors)
+    # bytes that come out the same over both fillers are the ones armips wrote
+    zeros, ones = (assemble(count, data, sectors, ground) for ground in (0, 255))
+    edges = np.flatnonzero(np.diff(np.r_[0, (zeros == ones).astype(np.int8), 0])).tolist()
+    for start, end in zip(edges[::2], edges[1::2]):
+        exe[start:end] = zeros[start:end].tobytes()
     raw = blob.read_bytes()
     pos = MOVIE_SLOT * 33 * 2048
     earth[pos:pos + sectors * 2048] = raw.ljust(sectors * 2048, b"\0")
     return len(raw)
 
 
-class Writes:
-    """What each build step wrote, as romdiff.py --writes reads it: two steps may not touch the same byte."""
-
-    def __init__(self, **files):
-        self.seen = {name: bytes(data) for name, data in files.items()}
-        self.lines = {name: [] for name in files}
-        self.held = {}  # writer -> (file, start, end): space an earlier step clears for it, logged as its own write
-
-    def step(self, writer, name, data):
-        data = bytearray(data)
-        for owner, (file, start, end) in self.held.items():
-            if file == name and owner != writer:
-                data[start:end] = self.seen[name][start:end]
-        self.held.pop(writer, None)
-        before, after = (np.frombuffer(b, np.uint8) for b in (self.seen[name], data))
-        at = np.flatnonzero(before != after)
-        for run in np.split(at, np.flatnonzero(np.diff(at) > 1) + 1):
-            if len(run):
-                start, end = int(run[0]), int(run[-1]) + 1
-                self.lines[name].append(f"{start:x} {self.seen[name][start:end].hex()} {bytes(data[start:end]).hex()} {writer}")
-        self.seen[name] = bytes(data)
-
-    def save(self, folder):
-        folder.mkdir(parents=True, exist_ok=True)
-        for name, lines in self.lines.items():
-            (folder / f"{name}.txt").write_text("\n".join(lines) + "\n", encoding="utf8", newline="\n")
-
-
 def insert(tree):
     rows = list(src.extract(tree))
     en = script()
     lettering = Lettering()
-    writes = Writes(**{name: (tree / name).read_bytes() for name in (src.EXE, src.MESS, src.DATA, "EARTH.MPD")})
-    mess(tree, rows, en)
-    writes.step("messages", src.MESS, (tree / src.MESS).read_bytes())
+    files = {name: Ledger((tree / name).read_bytes()) for name in (src.EXE, src.MESS, src.DATA, "EARTH.MPD")}
+    exe, earth, menu = files[src.EXE], files["EARTH.MPD"], files[src.DATA]
+    mess(files[src.MESS], rows, en)
 
     exe_rows = [r for r in rows if r.file == src.EXE]
-    data = bytearray((tree / src.EXE).read_bytes())
-    latin.engine(data)
-    writes.step("engine", src.EXE, data)
+    exe.writer = "engine"
+    latin.engine(exe)
+    exe.writer = "keyboard"
     for index, name in enumerate(latin.GRIDS):
         raw = latin.keyboard(index)
         pos = 0x998cc - 0xf800 + 108 * index
-        data[pos:pos + 108] = raw
+        exe[pos:pos + 108] = raw
         for ptr in next(r for r in exe_rows if r.id == name).pointers:
-            pack_into("<I", data, ptr, src.BASE + pos)
-    writes.step("keyboard", src.EXE, data)
+            exe[ptr:ptr + 4] = pack("<I", src.BASE + pos)
     reserve = LOADER_BYTES + 44
-    address, spare = pack_exe(data, exe_rows, en, lettering, reserve)
-    loader = address + FILE
-    writes.held = {"movie hook": (src.EXE, loader, loader + LOADER_BYTES),
-                   "save title": (src.EXE, loader + LOADER_BYTES, loader + reserve)}
-    writes.step("strings", src.EXE, data)
-    abilities(data)
-    writes.step("abilities", src.EXE, data)
-    summary_columns(data)
-    writes.step("columns", src.EXE, data)
-    save_title(data, en, address + LOADER_BYTES)
-    writes.step("save title", src.EXE, data)
+    address, spare = pack_exe(exe, exe_rows, en, lettering, reserve)
+    exe.writer = "abilities"
+    abilities(exe)
+    exe.writer = "columns"
+    summary_columns(exe)
+    exe.writer = "save title"
+    save_title(exe, en, address + LOADER_BYTES)
 
-    original = (tree / "EARTH.MPD").read_bytes()
-    earth = bytearray(original)
+    earth.writer = "redraws"
     gfx.apply(earth)
-    writes.step("redraws", "EARTH.MPD", earth)
+    earth.writer = "font"
     latin.font(earth)
-    writes.step("font", "EARTH.MPD", earth)
-    headings(data, exe_rows, en, earth)
-    writes.step("headings", src.EXE, data)
-    writes.step("headings", "EARTH.MPD", earth)
-    draw_cells(data, earth, lettering)
-    writes.step("condensed", "EARTH.MPD", earth)
+    exe.writer = earth.writer = "headings"
+    headings(exe, exe_rows, en, earth)
+    earth.writer = "condensed"
+    draw_cells(exe, earth, lettering)
 
-    pack_data = bytearray((tree / src.DATA).read_bytes())
     title = next(r for r in rows if r.file == src.DATA)
     raw = message(title, en[title.id])
     if len(raw) > len(title.encode()):
         raise ValueError("title menu fallback too long")
     size = len(title.encode())
-    pack_data[title.offset:title.offset + size] = raw.ljust(size, b"\0")
-    writes.step("title text", src.DATA, pack_data)
-    tiles = credits.apply(earth, pack_data)
-    writes.step("credits", src.DATA, pack_data)
-    writes.step("credits", "EARTH.MPD", earth)
-    (tree / src.DATA).write_bytes(pack_data)
+    menu.writer = "title text"
+    menu[title.offset:title.offset + size] = raw.ljust(size, b"\0")
+    menu.writer = earth.writer = "credits"
+    tiles = credits.apply(earth, menu)
 
-    (tree / src.EXE).write_bytes(data)
-    size = movie_hook(tree, address, earth)
-    writes.step("movie hook", src.EXE, (tree / src.EXE).read_bytes())
-    writes.step("movie captions", "EARTH.MPD", earth)
-    (tree / "EARTH.MPD").write_bytes(earth)
-    writes.save(tree.parent / "writes")
+    exe.writer = earth.writer = "movie"
+    size = movie_hook(tree, address, exe, earth)
+    if (at := exe.written.find(0, address + FILE, address + FILE + reserve)) >= 0:
+        raise ValueError(f"nothing wrote the reserved byte at {at:#x}")
+    for name, data in files.items():
+        (tree / name).write_bytes(data)
+        data.save(tree.parent / "writes" / f"{name}.txt")
     widths.english(tree, rows, en, TEMPLATES, tree.parent / "width_en")
     print(f"EXE string space left {spare}, condensed cells {len(lettering.cells)}/{len(STRIP_CELLS)}, "
           f"small {len(lettering.small)}, roll tiles {tiles}, movie captions {size} bytes")

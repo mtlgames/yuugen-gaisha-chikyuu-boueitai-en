@@ -1,7 +1,7 @@
 """An English build in its own folder passes every check of tools/verify.py, and the checks notice damage."""
 import sys
 from pathlib import Path
-from struct import pack
+from struct import pack, pack_into
 
 import pytest
 
@@ -11,6 +11,7 @@ import extract as src
 import gfx
 import insert
 import verify
+from ledger import Ledger
 
 
 @pytest.fixture(scope="module")
@@ -86,6 +87,48 @@ def test_japanese_after_the_title(files):
     tail = len(row.encode()) - 10
     found = damaged(files, src.DATA, row.offset + tail, row.encode()[tail:])
     assert any(p.startswith(f"{row.id}: ") for p in found)
+
+
+@pytest.mark.parametrize("at", (0x3FF00, 0x3FF81))  # both byte phases, in the free end of block 1
+def test_japanese_copy_nothing_points_at(files, at):
+    row = next(r for r in verify.records(build.DISC / "tree") if r.id == "m01_1214")
+    assert any(p.startswith("MESS.MPD: 0x3ff") for p in damaged(files, src.MESS, at, row.encode()))
+
+
+def test_moved_japanese_record_without_a_pointer(files):
+    """The packer keeps m01_u02068 in Japanese: its place moves with the English before it."""
+    original, _ = files
+    rows = verify.records(build.DISC / "tree")
+    row = next(r for r in rows if r.id == "m01_u02068")
+    assert not row.pointers
+    normal, data = insert.message, Ledger(original[src.MESS])
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(insert, "message", lambda r, en: row.encode() if r.id == row.id else normal(r, en))
+        insert.mess(data, rows, insert.script())
+    at = data.index(row.encode())
+    assert at != row.offset
+    found = [a for _, a, _, reason in verify.japanese_runs(original, {**files[1], src.MESS: bytes(data)}, rows,
+                                                           insert.script()) if not reason]
+    assert found and all(at <= a < at + len(row.encode()) for a in found)
+
+
+def test_two_writes_in_one_step(files):
+    """A stray write to a pointer the packer fills later, or a write around the log, stops the build."""
+    rows = [r for r in verify.records(build.DISC / "tree") if r.file == src.EXE]
+    exe = Ledger(files[0][src.EXE])
+    exe[0x8C1EC:0x8C1F0] = bytes(4)  # the "Unread" pointer
+    with pytest.raises(ValueError, match="strings: 0x8c1ec-0x8c1f0 was already written"):
+        insert.pack_exe(exe, rows, insert.script(), insert.Lettering(), 128)
+    same = Ledger(b"abcd")
+    same[1:3] = b"bc"  # equal to the original, still a write
+    with pytest.raises(ValueError, match="already written"):
+        same[2:4] = b"cd"
+
+
+@pytest.mark.skipif(sys.version_info < (3, 12), reason="buffers of a bytearray subclass are always writable")
+def test_no_write_around_the_log():
+    with pytest.raises((TypeError, BufferError)):
+        pack_into("<I", Ledger(bytes(8)), 0, 1)
 
 
 def test_jump_into_a_patch_and_stale_reference(files):

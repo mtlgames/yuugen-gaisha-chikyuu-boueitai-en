@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GFX = ROOT / "gfx"
 STRIDE = 33 * 2048
 SLOTS = 1692
+LAYERS = {("plans", "plans_notes")}  # (below, above): the only group drawn over another one's rectangles
 
 
 @dataclass
@@ -53,10 +54,19 @@ def load(earth, slot):
     return Tim(slot, image + 12, bits, image + 12 + w * 2 * h - base, index, cluts)
 
 
-def store(earth, tim):
-    data = tim.index[:, ::2] | tim.index[:, 1::2] << 4 if tim.bits == 4 else tim.index
-    raw = data.astype(np.uint8).tobytes()
-    earth[tim.pos:tim.pos + len(raw)] = raw
+def store(earth, tim, touched=None):
+    """Write the pixels back: all of them, or only the touched ones (a mask), so the write log sees who drew what."""
+    data = (tim.index[:, ::2] | tim.index[:, 1::2] << 4 if tim.bits == 4 else tim.index).astype(np.uint8)
+    if touched is None:
+        earth[tim.pos:tim.pos + data.size] = data.tobytes()
+        return
+    if tim.bits == 4:
+        touched = touched[:, ::2] | touched[:, 1::2]
+    for y in np.flatnonzero(touched.any(1)):
+        edges = np.flatnonzero(np.diff(np.r_[0, touched[y].astype(np.int8), 0]))
+        for a, b in zip(edges[::2].tolist(), edges[1::2].tolist()):
+            start = tim.pos + int(y) * data.shape[1]
+            earth[start + a:start + b] = data[y, a:b].tobytes()
 
 
 class Picture:
@@ -70,6 +80,7 @@ class Picture:
                                    ], 1).astype(np.uint8)
         self.before = self.rgb.copy()
         self.clear = np.zeros(self.rgb.shape[:2], bool)
+        self.touched = self.clear.copy()  # the rectangles of the rows drawn on it
 
     def save(self, earth):
         x = 0
@@ -269,7 +280,9 @@ def edit(earth, group):
     for n, (image, rect, how, text, style, align) in rows(group):
         pic = pics.get(image) or pics.setdefault(image, Picture(earth, image))
         try:
-            box = tuple(map(int, rect.split(",")))
+            box = x, y, w, h = tuple(map(int, rect.split(",")))
+            if how != "none" or text != "-":
+                pic.touched[y:y + h, x:x + w] = True
             fill(pic, box, how)
             if text != "-":
                 write(pic, box, text, styles().get(f"{group}/{style}") or styles()[style], align)
@@ -299,8 +312,20 @@ def twins(earth):
 def apply(earth):
     """All groups, then every duplicate slot of a changed picture."""
     copies = twins(earth)
-    changed = {t.slot for g in groups() for pic in edit(earth, g).values() for t in pic.tims}
-    for slot in changed:
+    scratch, changed = bytearray(earth), {}  # the rows lay fills and letters over each other; earth gets the result once
+    for group in groups():
+        for name, pic in edit(scratch, group).items():
+            x = 0
+            for t in pic.tims:
+                mask = pic.touched[:, x:x + t.index.shape[1]]
+                x += t.index.shape[1]
+                for other, before in changed.setdefault(t.slot, []):
+                    if (other, group) not in LAYERS and (before & mask).any():
+                        raise ValueError(f"{group}.tsv draws over {other}.tsv on {name}")
+                changed[t.slot].append((group, mask))
+    for slot, masks in sorted(changed.items()):
+        store(earth, load(scratch, slot), np.logical_or.reduce([m for _, m in masks]))
+    for slot in sorted(changed):
         first = next((a for a, rest in copies.items() if slot == a or slot in rest), slot)
         for other in [first, *copies.get(first, [])]:
             if other != slot and other not in changed:

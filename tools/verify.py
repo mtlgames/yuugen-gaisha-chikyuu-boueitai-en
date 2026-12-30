@@ -40,6 +40,8 @@ CODE_SHA1 = "72fde1b57872bdc60ab0a1f29136d69856712ac7"
 # Tables the build rewrites that are not extracted text: the plan summary's columns, ability label rectangles and the
 # small font's spare codes.
 TABLES = ((0x80011A58, 0x80011A84), (0x80010D44, 0x80010DD0), (0x8009D488, 0x8009D4D0), (0x8009ABCC, 0x8009ABEC))
+# tools/movie_hook.asm, the EXE part without the word that holds the captions' sector count
+LOADER_SHA1 = "ad5875c194b5dfb445db14cf733469b556c092df"
 JAPANESE = re.compile("[\u3040-\u30ff\u3400-\u9fff]")
 CODE = (0x80013000, 0x80098000)  # instructions, between the read-only data and the game's tables
 # Japanese kept in a built text region -> why the player cannot see it.
@@ -49,6 +51,24 @@ UNREACHABLE = {"x9a0c8": "dead string: no pointer and no lui pair builds its add
 @cache
 def records(tree):
     return tuple(src.extract(tree))
+
+
+@cache
+def script():
+    return insert.script()
+
+
+@cache
+def expected(row):
+    """The bytes a message must hold, and why they are not an English message, or ''."""
+    raw = insert.message(row, script().get(row.id))
+    return raw, message_text(raw, 0)
+
+
+@cache
+def length(row):
+    """Bytes of the original record; extract.py has checked that it encodes back to them."""
+    return len(row.encode())
 
 
 def code_digest(exe):
@@ -190,7 +210,6 @@ def texts(old, new, rows, en):
     """Every table entry points at its own record's bytes, and nothing it reaches is Japanese. One line per run."""
     bad = []
     mess, exe = new[src.MESS], new[src.EXE]
-    message = cache(lambda r: insert.message(r, en.get(r.id)))  # block 12 is stored 69 times
     wanted = {r.id: raw for r, raw in insert.encode_exe([r for r in rows if r.file == src.EXE], en,
                                                         insert.Lettering())}
     for r in rows:
@@ -202,15 +221,15 @@ def texts(old, new, rows, en):
             continue
         if r.file == src.MESS:
             block = r.offset // src.BLOCK
+            want, why = expected(r)
             for target in (src.COPIES if block == 12 else (block,)):
                 start = target * src.BLOCK
                 for p in r.pointers:
                     at, = unpack_from("<I", mess, start + p % src.BLOCK)
                     pos = start + at - src.BUFFER
-                    want = message(r)
                     if not start <= pos < start + src.BLOCK or mess[pos:pos + len(want)] != want:
                         bad.append(f"{r.id}: pointer in block {target} does not reach its text")
-                    elif why := message_text(mess, pos):
+                    elif why:
                         bad.append(f"{r.id}: {why}")
             continue
         if r.file != src.EXE or r.kind not in ("mess", "static", "small") or r.id in latin.GRIDS:
@@ -264,31 +283,32 @@ def fixed_fields(old, new, rows, en):
     return bad
 
 
-def approved(old, rows, en):
+@cache
+def approved(original, exe, rows):
     """EARTH.MPD as the gfx tables and font steps draw it from the original; twins take their picture's payload."""
-    earth = bytearray(old["EARTH.MPD"])
+    earth, en = bytearray(original), script()
     for group in gfx.groups():
         gfx.edit(earth, group)
     payload = lambda data, s: data[s * SLOT + 8:(s + 1) * SLOT]
-    changed = {s for s in range(gfx.SLOTS) if payload(earth, s) != payload(old["EARTH.MPD"], s)}
-    for first, rest in gfx.twins(old["EARTH.MPD"]).items():
+    changed = {s for s in range(gfx.SLOTS) if payload(earth, s) != payload(original, s)}
+    for first, rest in gfx.twins(original).items():
         family = [first, *rest]
         if drawn := [s for s in family if s in changed]:
             for s in family:
                 if s not in changed:
                     earth[s * SLOT + 8:(s + 1) * SLOT] = payload(earth, drawn[0])
-    exe = bytearray(old[src.EXE])
+    exe = bytearray(exe)
     latin.font(earth)
     lettering = insert.Lettering()
     list(insert.encode_exe([r for r in rows if r.file == src.EXE], en, lettering))  # hands out the condensed cells
     insert.headings(exe, rows, en, earth)
     insert.draw_cells(exe, earth, lettering)
-    return earth, exe
+    return bytes(earth), bytes(exe)
 
 
-def drawn_pictures(old, new, rows, en):
+def drawn_pictures(old, new, rows):
     """Every EARTH slot but the staff roll's and the movie's is the approved redraw; headings point at their cells."""
-    earth, exe = approved(old, rows, en)
+    earth, exe = approved(old["EARTH.MPD"], old[src.EXE], rows)
     skip = {*range(987, 991), insert.MOVIE_SLOT}
     bad = [f"EARTH.MPD: slot {s} is not the approved redraw" for s in range(gfx.SLOTS)
            if s not in skip and earth[s * SLOT:(s + 1) * SLOT] != new["EARTH.MPD"][s * SLOT:(s + 1) * SLOT]]
@@ -299,23 +319,115 @@ def drawn_pictures(old, new, rows, en):
 
 def japanese_left(old, new, rows):
     """Original Japanese text bytes still at their place in the built files, unless the run has a reason here."""
-    bad, refs = [], references(old[src.EXE])
+    bad, refs, kept = [], references(old[src.EXE]), {}
+    for file in (src.EXE, src.MESS, src.DATA):  # kept[file][i]: how many runs of six unchanged bytes start before i
+        a, b = (np.frombuffer(data[file], np.uint8) for data in (old, new))
+        six = np.lib.stride_tricks.sliding_window_view((a == b) & (b != 0), 6).all(1)
+        kept[file] = np.r_[0, np.cumsum(six)]
     for r in rows:
-        if r.file not in (src.EXE, src.MESS, src.DATA) or not JAPANESE.search(r.jp):
+        if r.file not in kept or not JAPANESE.search(r.jp):
             continue
-        raw = r.encode()
-        now = new[r.file][r.offset:r.offset + len(raw)]
-        run = longest = 0
-        for a, b in zip(now, raw):
-            run = run + 1 if a == b and a else 0
-            longest = max(longest, run)
-        if now != raw and longest < 6:
+        size = length(r)
+        longest = kept[r.file][r.offset + size - 5] - kept[r.file][r.offset] if size > 5 else 0
+        if not longest and new[r.file][r.offset:r.offset + size] != old[r.file][r.offset:r.offset + size]:
             continue
         if r.id not in UNREACHABLE:
             bad.append(f"{r.id}: Japanese left in {r.file} at {r.offset:#x}")
         elif r.pointers or r.offset + FILE in refs:
             bad.append(f"{r.id}: listed as unreachable ({UNREACHABLE[r.id]}), but something refers to it")
     return bad
+
+
+@cache
+def japanese_codes():
+    """Which halfwords draw a kana, a kanji or an unread cell of the old prologue in any of the game's fonts."""
+    out = np.zeros(0x10000, bool)
+    for font in (736, *src.FONTS, "title", "legacy"):
+        for key, text in src.codec(font).dec.items():
+            if len(key) == 2 and (JAPANESE.search(text) or text.startswith("[")):
+                out[int.from_bytes(key, "little")] = True
+    return out
+
+
+def glyph_runs(data, start, end):
+    """(first, last + 1) of every run of two or more Japanese codes, on both byte phases."""
+    for phase in (start, start + 1):
+        words = np.frombuffer(data, "<u2", (end - phase) // 2, phase)
+        edges = np.flatnonzero(np.diff(np.r_[0, japanese_codes()[words].astype(np.int8), 0])).tolist()
+        yield from ((phase + 2 * a, phase + 2 * b) for a, b in zip(edges[::2], edges[1::2]) if b - a > 1)
+
+
+def text_regions(rows):
+    """Where the build puts text: all of MESS.MPD, the title menu's chunk, and the EXE's string pool."""
+    pool = []
+    for start, end in sorted([(r.offset, r.offset + len(r.encode())) for r in rows
+                              if r.file == src.EXE and r.kind != "tiles"] + [insert.SPARE]):
+        if pool and start <= pool[-1][1]:
+            pool[-1][1] = max(end, pool[-1][1])
+        else:
+            pool.append([start, end])
+    return {src.MESS: [(i * src.BLOCK, (i + 1) * src.BLOCK) for i in range(100)], src.DATA: [(2 * CHUNK, 3 * CHUNK)], src.EXE: pool}
+
+
+def explained(old, new, rows, en):
+    """{file: [(start, end, reason)]}: bytes known to be no Japanese, however they read as glyph codes.
+
+    Each holds exactly what the build means to put there, so a code read out of it is a count, a colour or two halves of
+    neighbouring codes. A record with Japanese of its own never counts, except the ones listed in UNREACHABLE.
+    """
+    out = {src.MESS: [], src.DATA: [], src.EXE: []}
+
+    def claim(file, pos, want, reason):
+        if new[file][pos:pos + len(want)] == want:
+            out[file].append((pos, pos + len(want), reason))
+
+    exe = new[src.EXE]
+    exe_rows = [r for r in rows if r.file == src.EXE]
+    wanted = {r.id: raw for r, raw in insert.encode_exe(exe_rows, en, insert.Lettering())}
+    for r in rows:
+        if r.file == src.MESS and r.offset // src.BLOCK == 98:
+            if en.get(r.id):
+                want = latin.static(insert.coded(r, en[r.id])).ljust(36, b"\0")
+                claim(r.file, r.offset, want, f"{r.id}: its English record")
+            elif not JAPANESE.search(r.jp):
+                claim(r.file, r.offset, r.encode(), f"{r.id}: a blank line")
+        if r.file != src.EXE or r.kind not in ("mess", "static", "small") or r.id in latin.GRIDS:
+            continue
+        if r.id in wanted:
+            for pos in [unpack_from("<I", exe, p)[0] - FILE for p in r.pointers] or [r.offset]:
+                if 0x800 <= pos < len(exe) - 4 and not (static_text(exe, pos) if r.kind == "static" else ""):
+                    claim(r.file, pos, wanted[r.id], f"{r.id}: its English record")
+        elif r.id in UNREACHABLE:
+            claim(r.file, r.offset, r.encode(), f"{r.id}: {UNREACHABLE[r.id]}")
+        elif not JAPANESE.search(r.jp):
+            claim(r.file, r.offset, r.encode(), f"{r.id}: digits, letters and symbols of the original")
+    for offset in insert.SAVE_COPIES.values():
+        claim(src.EXE, offset, insert.title_bytes(en, offset)[:32], "the Shift-JIS save title, checked by fixed_fields")
+    engine = bytearray(old[src.EXE])
+    latin.engine(engine)
+    for index in range(len(latin.GRIDS)):
+        claim(src.EXE, 0x998cc - 0xf800 + 108 * index, latin.keyboard(index), "a keyboard grid")
+    claim(src.EXE, latin.LOOKUP - 0xf800, bytes(engine[latin.LOOKUP - 0xf800:insert.SPARE[0]]),
+          "the key table and the StaticStr code")
+    jal, = unpack_from("<I", exe, 0x80017FA0 - FILE)
+    start = (0x80000000 | (jal & 0x3FFFFFF) << 2) - FILE
+    code = exe[start:start + insert.LOADER_BYTES]
+    if hashlib.sha1(code[:24] + code[28:]).hexdigest() == LOADER_SHA1:  # word 6 loads the captions' sector count
+        claim(src.EXE, start, code, "the movie caption loader")
+    return out
+
+
+def japanese_runs(old, new, rows, en):
+    """(file, offset, text, reason or '') of every run in the built text regions that reads as Japanese."""
+    known = explained(old, new, rows, en)
+    for file, regions in text_regions(rows).items():
+        reasons = {pos: reason for start, end, reason in known[file] for pos in range(start, end)}
+        dec = src.codec(736).dec
+        for start, end in regions:
+            for a, b in glyph_runs(new[file], start, end):
+                why = [reasons.get(pos) for pos in range(a, b)]
+                text = "".join(dec.get(new[file][i:i + 2], "?") for i in range(a, b, 2))
+                yield file, a, text, "" if None in why else "; ".join(dict.fromkeys(why))
 
 
 def redraws():
@@ -352,7 +464,7 @@ def missing(old, new):
 
 def problems(old, new, tree=None):
     rows = records(tree or insert.ROOT / "work/disc/tree")
-    en = insert.script()
+    en = script()
     bad = hooks(old[src.EXE])
     bad += outside(src.EXE, old[src.EXE], new[src.EXE], exe_ranges(rows))
     bad += outside(src.MESS, old[src.MESS], new[src.MESS], mess_ranges(rows))
@@ -364,7 +476,9 @@ def problems(old, new, tree=None):
     for chunk in (2, 4):  # title menu, staff roll
         if old[src.DATA][chunk * CHUNK:(chunk + 1) * CHUNK] == new[src.DATA][chunk * CHUNK:(chunk + 1) * CHUNK]:
             bad.append(f"DATA.MPD: chunk {chunk} is untranslated")
-    bad += fixed_fields(old, new, rows, en) + drawn_pictures(old, new, rows, en) + japanese_left(old, new, rows)
+    bad += fixed_fields(old, new, rows, en) + drawn_pictures(old, new, rows) + japanese_left(old, new, rows)
+    bad += [f"{file}: {at:#x} reads {text[:20]}" for file, at, text, reason in japanese_runs(old, new, rows, en)
+            if not reason]
     return bad + moved_references(old[src.EXE], new[src.EXE], rows) + texts(old, new, rows, en)
 
 

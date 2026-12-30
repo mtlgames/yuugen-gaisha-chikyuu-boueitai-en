@@ -1,6 +1,6 @@
 """Half-width font and R3000 instruction edits for SLPS_020.24."""
 import re
-from struct import pack, pack_into, unpack_from
+from struct import pack, unpack_from
 from string import ascii_letters, digits
 
 # Five columns, bit 0 at top. Stretch ascenders and stems to 10 scanlines.
@@ -98,7 +98,7 @@ def font(earth):
 
 def engine(exe):
     def edit(pc, *words):
-        pack_into(f'<{len(words)}I', exe, pc-0xf800, *words)
+        exe[pc-0xf800:pc-0xf800+4*len(words)] = pack(f'<{len(words)}I', *words)
 
     def immediate(pc, old, new):
         word, = unpack_from('<I', exe, pc-0xf800)
@@ -207,6 +207,5 @@ def engine(exe):
          0x3c03800c, 0,  # lui v1,800c / nop
          0x00101040, 0x00431021, 0xa440a3ce, 0xa445a3cc)
     for i, c in enumerate(KEYS):
-        pack_into('<H', exe, LOOKUP-0xf800+i*2, glyph(c))
-    for i in range(3):
-        pack_into('<6H', exe, 0x9abc8-0xf800+i*12, *([0x7fff]*6))
+        exe[LOOKUP-0xf800+i*2:LOOKUP-0xf800+i*2+2] = pack('<H', glyph(c))
+    exe[0x9abc8-0xf800:0x9abc8-0xf800+36] = b'\xff\x7f'*18

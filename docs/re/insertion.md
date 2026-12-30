@@ -5,8 +5,12 @@ Gate: `python -X utf8 tools/phase7_check.py` (tests, review records, build, the 
 export, polish notes closed). `tools/check.py` (pre-commit) runs an isolated English build through `verify.py` too
 (`tests/test_build.py`): hook-site originals, jumps into patches, references to moved strings, allowed write ranges,
 every pointer reaching its own record's bytes, keyboard grids, headings, save title fields, DATA title, EARTH slots
-(twins too) against the redraws, original Japanese left in place (`verify.UNREACHABLE` holds the reasons).
-The write log (`writes/<file>.txt` beside the tree) is one line per run a step changed; two steps may not overlap.
+(twins too) against the redraws, original Japanese left in place (`verify.UNREACHABLE` holds the reasons), and any run of
+two or more Japanese glyph codes, on both byte phases, anywhere in MESS.MPD, the title chunk or the EXE string pool. A run
+passes only inside bytes `verify.explained` has matched to what the build means to put there, with the reason beside it.
+The patched files are `tools/ledger.py` buffers: every destination span is logged as it is written (also when the bytes
+are the original's), and a second write to a byte stops the build. Layered drawing happens in scratch copies; only
+`gfx.LAYERS` groups may draw over each other. The log is `writes/<file>.txt` beside the tree.
 A new patch site goes in `verify.CODE_SITES` (and `CODE_SHA1`). Every English build exports `width_en/text.tsv` beside
 its tree (one character per drawn cell, number templates included) and fails on a line wider than any box it is mapped
 to. `boxes.py` shot checks need `work/width/` from `tools/marker_check.py`. Verified in PCSX-Redux: boot, opening
