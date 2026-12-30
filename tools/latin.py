@@ -23,6 +23,7 @@ STRETCH = (0, 1, 1, 2, 3, 4, 4, 5, 5, 6)  # scanline -> row of GLYPHS
 # Letters that reach below the line, and punctuation a stretched dot would spoil. Bit 0 is scanline 3 of the cell, where
 # the letters above start; bit 9 is the base line and bits 10-12 the three scanlines under it.
 SCANLINES = {
+    "2": (0x306, 0x281, 0x241, 0x221, 0x21E),  # stretched, its slope reads as the hook of a question mark
     ".": (0, 0x300, 0x300, 0, 0),
     ",": (0, 0xB00, 0x700, 0, 0),
     ":": (0, 0x330, 0x330, 0, 0),

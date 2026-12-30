@@ -1,4 +1,5 @@
 word LiberationSans-Bold.ttf 12 #ffff00 #292929 aa=0 solid=1 v=t
 num LiberationSans-Bold.ttf 12 #b4ff83 #292929 aa=0 solid=1 v=t
 narrow LiberationSansNarrow-Bold.ttf 12 #ffff00 #292929 aa=0 solid=1 v=t
+small LiberationSansNarrow-Bold.ttf 11 #ffff00 #292929 aa=0 solid=1 v=t
 plus LiberationSans-Bold.ttf 12 #ffff00 #292929 aa=0 solid=1

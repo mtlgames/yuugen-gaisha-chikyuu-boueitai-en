@@ -46,217 +46,217 @@
 723	1,196,62,14	clear	Promotion	narrow	c
 723	65,196,62,14	clear	Promotion	narrow	c
 723	129,196,62,14	clear	Promotion	narrow	c
-724	1,196,62,14	clear	Scale	word	c
+724	1,196,62,14	clear	Activity Scale	small	c
 724	1,222,62,14	clear	Funds	word	c
 724	1,236,62,12	clear	-	-	-
 724	8,236,10,12	none	+	plus	c
 724	19,236,27,12	none	80	num	r
 724	46,236,12,12	none	K	word	l
-724	65,196,62,14	clear	Scale	word	c
+724	65,196,62,14	clear	Activity Scale	small	c
 724	65,222,62,14	clear	Funds	word	c
 724	65,236,62,12	clear	-	-	-
 724	72,236,10,12	none	+	plus	c
 724	83,236,27,12	none	50	num	r
 724	110,236,12,12	none	K	word	l
-724	129,196,62,14	clear	Scale	word	c
+724	129,196,62,14	clear	Activity Scale	small	c
 724	129,222,62,14	clear	Funds	word	c
 724	129,236,62,12	clear	-	-	-
 724	136,236,10,12	none	+	plus	c
 724	147,236,27,12	none	50	num	r
 724	174,236,12,12	none	K	word	l
-725	1,196,62,14	clear	Scale	word	c
+725	1,196,62,14	clear	Activity Scale	small	c
 725	1,222,62,14	clear	Funds	word	c
 725	1,236,62,12	clear	-	-	-
 725	8,236,10,12	none	+	plus	c
 725	19,236,27,12	none	100	num	r
 725	46,236,12,12	none	K	word	l
-725	65,196,62,14	clear	Scale	word	c
+725	65,196,62,14	clear	Activity Scale	small	c
 725	65,222,62,14	clear	Funds	word	c
 725	65,236,62,12	clear	-	-	-
 725	72,236,10,12	none	+	plus	c
 725	83,236,27,12	none	80	num	r
 725	110,236,12,12	none	K	word	l
-725	129,196,62,14	clear	Scale	word	c
+725	129,196,62,14	clear	Activity Scale	small	c
 725	129,222,62,14	clear	Funds	word	c
 725	129,236,62,12	clear	-	-	-
 725	136,236,10,12	none	+	plus	c
 725	147,236,27,12	none	80	num	r
 725	174,236,12,12	none	K	word	l
-726	1,196,62,14	clear	Scale	word	c
+726	1,196,62,14	clear	Activity Scale	small	c
 726	1,222,62,14	clear	Funds	word	c
 726	1,236,62,12	clear	-	-	-
 726	8,236,10,12	none	+	plus	c
 726	19,236,27,12	none	400	num	r
 726	46,236,12,12	none	K	word	l
-726	65,196,62,14	clear	Scale	word	c
+726	65,196,62,14	clear	Activity Scale	small	c
 726	65,222,62,14	clear	Funds	word	c
 726	65,236,62,12	clear	-	-	-
 726	72,236,10,12	none	+	plus	c
 726	83,236,27,12	none	200	num	r
 726	110,236,12,12	none	K	word	l
-726	129,196,62,14	clear	Scale	word	c
+726	129,196,62,14	clear	Activity Scale	small	c
 726	129,222,62,14	clear	Funds	word	c
 726	129,236,62,12	clear	-	-	-
 726	136,236,10,12	none	+	plus	c
 726	147,236,27,12	none	200	num	r
 726	174,236,12,12	none	K	word	l
-727	1,196,62,14	clear	Scale	word	c
+727	1,196,62,14	clear	Activity Scale	small	c
 727	1,222,62,14	clear	Funds	word	c
 727	1,236,62,12	clear	-	-	-
 727	8,236,10,12	none	+	plus	c
 727	19,236,27,12	none	500	num	r
 727	46,236,12,12	none	K	word	l
-727	65,196,62,14	clear	Scale	word	c
+727	65,196,62,14	clear	Activity Scale	small	c
 727	65,222,62,14	clear	Funds	word	c
 727	65,236,62,12	clear	-	-	-
 727	72,236,10,12	none	+	plus	c
 727	83,236,27,12	none	300	num	r
 727	110,236,12,12	none	K	word	l
-727	129,196,62,14	clear	Scale	word	c
+727	129,196,62,14	clear	Activity Scale	small	c
 727	129,222,62,14	clear	Funds	word	c
 727	129,236,62,12	clear	-	-	-
 727	136,236,10,12	none	+	plus	c
 727	147,236,27,12	none	300	num	r
 727	174,236,12,12	none	K	word	l
-728	1,196,62,14	clear	Scale	word	c
+728	1,196,62,14	clear	Activity Scale	small	c
 728	1,222,62,14	clear	Funds	word	c
 728	1,236,62,12	clear	-	-	-
 728	8,236,10,12	none	+	plus	c
 728	19,236,27,12	none	2	num	r
 728	46,236,12,12	none	M	word	l
-728	65,196,62,14	clear	Scale	word	c
+728	65,196,62,14	clear	Activity Scale	small	c
 728	65,222,62,14	clear	Funds	word	c
 728	65,236,62,12	clear	-	-	-
 728	72,236,10,12	none	+	plus	c
 728	83,236,27,12	none	1.5	num	r
 728	110,236,12,12	none	M	word	l
-728	129,196,62,14	clear	Scale	word	c
+728	129,196,62,14	clear	Activity Scale	small	c
 728	129,222,62,14	clear	Funds	word	c
 728	129,236,62,12	clear	-	-	-
 728	136,236,10,12	none	+	plus	c
 728	147,236,27,12	none	1.5	num	r
 728	174,236,12,12	none	M	word	l
-729	1,196,62,14	clear	Scale	word	c
+729	1,196,62,14	clear	Activity Scale	small	c
 729	1,222,62,14	clear	Funds	word	c
 729	1,236,62,12	clear	-	-	-
 729	8,236,10,12	none	+	plus	c
 729	19,236,27,12	none	2.5	num	r
 729	46,236,12,12	none	M	word	l
-729	65,196,62,14	clear	Scale	word	c
+729	65,196,62,14	clear	Activity Scale	small	c
 729	65,222,62,14	clear	Funds	word	c
 729	65,236,62,12	clear	-	-	-
 729	72,236,10,12	none	+	plus	c
 729	83,236,27,12	none	1.8	num	r
 729	110,236,12,12	none	M	word	l
-729	129,196,62,14	clear	Scale	word	c
+729	129,196,62,14	clear	Activity Scale	small	c
 729	129,222,62,14	clear	Funds	word	c
 729	129,236,62,12	clear	-	-	-
 729	136,236,10,12	none	+	plus	c
 729	147,236,27,12	none	1.8	num	r
 729	174,236,12,12	none	M	word	l
-730	1,196,62,14	clear	Scale	word	c
+730	1,196,62,14	clear	Activity Scale	small	c
 730	1,222,62,14	clear	Funds	word	c
 730	1,236,62,12	clear	-	-	-
 730	8,236,10,12	none	+	plus	c
 730	19,236,27,12	none	3.5	num	r
 730	46,236,12,12	none	M	word	l
-730	65,196,62,14	clear	Scale	word	c
+730	65,196,62,14	clear	Activity Scale	small	c
 730	65,222,62,14	clear	Funds	word	c
 730	65,236,62,12	clear	-	-	-
 730	72,236,10,12	none	+	plus	c
 730	83,236,27,12	none	3	num	r
 730	110,236,12,12	none	M	word	l
-730	129,196,62,14	clear	Scale	word	c
+730	129,196,62,14	clear	Activity Scale	small	c
 730	129,222,62,14	clear	Funds	word	c
 730	129,236,62,12	clear	-	-	-
 730	136,236,10,12	none	+	plus	c
 730	147,236,27,12	none	3	num	r
 730	174,236,12,12	none	M	word	l
-731	1,196,62,14	clear	Scale	word	c
+731	1,196,62,14	clear	Activity Scale	small	c
 731	1,222,62,14	clear	Funds	word	c
 731	1,236,62,12	clear	-	-	-
 731	8,236,10,12	none	+	plus	c
 731	19,236,27,12	none	3	num	r
 731	46,236,12,12	none	M	word	l
-731	65,196,62,14	clear	Scale	word	c
+731	65,196,62,14	clear	Activity Scale	small	c
 731	65,222,62,14	clear	Funds	word	c
 731	65,236,62,12	clear	-	-	-
 731	72,236,10,12	none	+	plus	c
 731	83,236,27,12	none	2.5	num	r
 731	110,236,12,12	none	M	word	l
-731	129,196,62,14	clear	Scale	word	c
+731	129,196,62,14	clear	Activity Scale	small	c
 731	129,222,62,14	clear	Funds	word	c
 731	129,236,62,12	clear	-	-	-
 731	136,236,10,12	none	+	plus	c
 731	147,236,27,12	none	2.5	num	r
 731	174,236,12,12	none	M	word	l
-732	1,196,62,14	clear	Scale	word	c
+732	1,196,62,14	clear	Activity Scale	small	c
 732	1,222,62,14	clear	Funds	word	c
 732	1,236,62,12	clear	-	-	-
 732	8,236,10,12	none	+	plus	c
 732	19,236,27,12	none	3.8	num	r
 732	46,236,12,12	none	M	word	l
-732	65,196,62,14	clear	Scale	word	c
+732	65,196,62,14	clear	Activity Scale	small	c
 732	65,222,62,14	clear	Funds	word	c
 732	65,236,62,12	clear	-	-	-
 732	72,236,10,12	none	+	plus	c
 732	83,236,27,12	none	3.2	num	r
 732	110,236,12,12	none	M	word	l
-732	129,196,62,14	clear	Scale	word	c
+732	129,196,62,14	clear	Activity Scale	small	c
 732	129,222,62,14	clear	Funds	word	c
 732	129,236,62,12	clear	-	-	-
 732	136,236,10,12	none	+	plus	c
 732	147,236,27,12	none	3.2	num	r
 732	174,236,12,12	none	M	word	l
-733	1,196,62,14	clear	Scale	word	c
+733	1,196,62,14	clear	Activity Scale	small	c
 733	1,222,62,14	clear	Funds	word	c
 733	1,236,62,12	clear	-	-	-
 733	8,236,10,12	none	+	plus	c
 733	19,236,27,12	none	4	num	r
 733	46,236,12,12	none	M	word	l
-733	65,196,62,14	clear	Scale	word	c
+733	65,196,62,14	clear	Activity Scale	small	c
 733	65,222,62,14	clear	Funds	word	c
 733	65,236,62,12	clear	-	-	-
 733	72,236,10,12	none	+	plus	c
 733	83,236,27,12	none	3.5	num	r
 733	110,236,12,12	none	M	word	l
-733	129,196,62,14	clear	Scale	word	c
+733	129,196,62,14	clear	Activity Scale	small	c
 733	129,222,62,14	clear	Funds	word	c
 733	129,236,62,12	clear	-	-	-
 733	136,236,10,12	none	+	plus	c
 733	147,236,27,12	none	3.5	num	r
 733	174,236,12,12	none	M	word	l
-734	1,196,62,14	clear	Scale	word	c
+734	1,196,62,14	clear	Activity Scale	small	c
 734	1,222,62,14	clear	Funds	word	c
 734	1,236,62,12	clear	-	-	-
 734	8,236,10,12	none	+	plus	c
 734	19,236,27,12	none	5	num	r
 734	46,236,12,12	none	M	word	l
-734	65,196,62,14	clear	Scale	word	c
+734	65,196,62,14	clear	Activity Scale	small	c
 734	65,222,62,14	clear	Funds	word	c
 734	65,236,62,12	clear	-	-	-
 734	72,236,10,12	none	+	plus	c
 734	83,236,27,12	none	4	num	r
 734	110,236,12,12	none	M	word	l
-734	129,196,62,14	clear	Scale	word	c
+734	129,196,62,14	clear	Activity Scale	small	c
 734	129,222,62,14	clear	Funds	word	c
 734	129,236,62,12	clear	-	-	-
 734	136,236,10,12	none	+	plus	c
 734	147,236,27,12	none	4	num	r
 734	174,236,12,12	none	M	word	l
-735	1,196,62,14	clear	Scale	word	c
+735	1,196,62,14	clear	Activity Scale	small	c
 735	1,222,62,14	clear	Funds	word	c
 735	1,236,62,12	clear	-	-	-
 735	8,236,10,12	none	+	plus	c
 735	19,236,27,12	none	6	num	r
 735	46,236,12,12	none	M	word	l
-735	65,196,62,14	clear	Scale	word	c
+735	65,196,62,14	clear	Activity Scale	small	c
 735	65,222,62,14	clear	Funds	word	c
 735	65,236,62,12	clear	-	-	-
 735	72,236,10,12	none	+	plus	c
 735	83,236,27,12	none	5	num	r
 735	110,236,12,12	none	M	word	l
-735	129,196,62,14	clear	Scale	word	c
+735	129,196,62,14	clear	Activity Scale	small	c
 735	129,222,62,14	clear	Funds	word	c
 735	129,236,62,12	clear	-	-	-
 735	136,236,10,12	none	+	plus	c

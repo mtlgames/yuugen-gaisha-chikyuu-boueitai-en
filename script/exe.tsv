@@ -56,7 +56,7 @@ x9974c	SLPS_020.24	89f4c	static	exe	89fa4	モエギ	Moegi
 x99758	SLPS_020.24	89f58	static	exe	89fa8	チカ	Chika
 x997ac	SLPS_020.24	89fac	static	exe	89fcc	スケジュール	Schedule
 x997bc	SLPS_020.24	89fbc	static	exe	89fd0	ステータス	Status
-x997d4	SLPS_020.24	89fd4	mess	exe	8a050	{speed0}{color0}　　　監督するアイドルを選択してください{keep}	{color0}        Select an idol to supervise
+x997d4	SLPS_020.24	89fd4	mess	exe	8a050	{speed0}{color0}　　　監督するアイドルを選択してください{keep}	{color0}           Select an idol to supervise
 x99804	SLPS_020.24	8a004	mess	exe	8a054,8a9ec	{speed0}{color0}　決定　{n}{speed0}{color0}キャンセル{keep}	{color0}    OK / {color0}  Cancel
 x99824	SLPS_020.24	8a024	mess	exe	8a058	{speed0}{color0}00月00日(月)～00月00日(日){keep}	{color0}00/00 (Mon) - 00/00 (Sun)
 x9985c	SLPS_020.24	8a05c	static	exe	8a0b0	月曜日	Monday
@@ -69,8 +69,8 @@ x998a4	SLPS_020.24	8a0a4	static	exe	8a0c8	日曜日	Sunday
 x998cc	SLPS_020.24	8a0cc	mess	exe	8a3c8	あいうえお　かきくけこ　さしすせそ{n}たちつてと　なにぬねの　はひふへほ{n}まみむめも　やゆよ　　　らりるれろ{n}わをん　　　ぁぃぅぇぉ　ゃゅょっ　{n}がぎぐげご　ざじずぜぞ　だぢづでど{n}ばびぶべぼ　ぱぴぷぺぽ　　　　　終{keep}	
 x999a4	SLPS_020.24	8a1a4	mess	exe	8a3cc	アイウエオ　カキクケコ　サシスセソ{n}タチツテト　ナニヌネノ　ハヒフヘホ{n}マミムメモ　ヤユヨ　　　ラリルレロ{n}ワヲン　　　ァィゥェォ　ャュョッ　{n}ガギグゲゴ　ザジズゼゾ　ダヂヅデド{n}バビブベボ　パピプペポ　ヴ　　　終{keep}	
 x99a7c	SLPS_020.24	8a27c	mess	exe	8a3d0	ABCDE　FGHIJ　KLMNO{n}PQRST　UVWXY　Z　　　　{n}12345　67890　ー　　　　{n}○×△□★　♥♪，．　　　　　　　{n}　　　　　　　　　　　　　　　　　{n}　　　　　　　　　　　　　　　　終{keep}	
-x99b54	SLPS_020.24	8a354	mess	exe	8a3d4	これでよろしいですか？{keep}	Is this all right?
-x99b6c	SLPS_020.24	8a36c	mess	exe	8a3d8	はい{n}いいえ{keep}	Yes / No
+x99b54	SLPS_020.24	8a354	mess	exe	8a3d4	これでよろしいですか？{keep}	  Is this all right?
+x99b6c	SLPS_020.24	8a36c	mess	exe	8a3d8	はい{n}いいえ{keep}	 Yes /  No
 x99b7c	SLPS_020.24	8a37c	mess	exe	8a3dc	ユーザー名　{color3}{NAME}{color0}{n}　登録を確認しました。{n}LOG，OSを起動します。{end}	User name {color3}{NAME}{color0} / Registration confirmed. / Starting LOG.OS.
 x99bc4	SLPS_020.24	8a3c4	mess	exe	8a3e0	{NAME}{keep}	
 x99be4	SLPS_020.24	8a3e4	static	exe	8a8dc	　　　　億　　　　万円	    ㍋    ㌔¥

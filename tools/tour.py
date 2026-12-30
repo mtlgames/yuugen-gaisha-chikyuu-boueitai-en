@@ -42,7 +42,7 @@ SWAPPED = (1421, 1522, 1536, 1542, 1552, 1560, 1528, 1562, 1564, 1566, 1568, 166
 DIRECT = {1520: (5, "4E40"), 1524: (5, "69F8"), 1538: (5, "80C0"), 1660: (10, "614"), 1662: (10, "838"),
           1664: (10, "AEC"), 1654: (11, "9438"), 1656: (11, "90FC"), 1670: (11, "BC5C"), 1672: (11, "C008"),
           1674: (13, "AE08"), 1682: (5, "E9B8"), 540: (11, "D88C"), 408: (12, "1B2C"), 978: (12, "B538"),
-          977: (5, "36A4"), 971: (3, "40D8"), 1464: (5, "BB68")}
+          977: (5, "36A4"), 971: (3, "40D8"), 1464: (5, "BB68"), 282: (9, "7E28"), 518: (10, "9B88"), 1112: (26, "3960")}
 
 FILMS = {0: (100, 6600), **{n: (1340, 3100) for n in range(1, 7)}}  # movie -> the frames it runs in, 5 a picture
 
@@ -328,6 +328,11 @@ def pictures():
                 shot.resize((640, 480), Image.NEAREST).save(out / f"{stem}.png")
                 before = Image.fromarray(gfx.Picture(original, image).rgb)
                 before.resize((before.width * 2, before.height * 2), Image.NEAREST).save(out_jp / f"{stem}.png")
+            elif not names:  # no case loads it: both sides show the picture itself
+                stem = f"drawing_{group}_{image.replace('+', '_').replace(':', 'p')}"
+                for folder, rgb in ((out, pic), (out_jp, gfx.Picture(original, image).rgb)):
+                    flat = Image.fromarray(rgb)
+                    flat.resize((flat.width * 2, flat.height * 2), Image.NEAREST).save(folder / f"{stem}.png")
     (QA / "pictures.tsv").write_text("".join("\t".join(r) + "\n" for r in rows), encoding="utf8", newline="\n")
     missing = [f"{r[0]} {r[1]}" for r in rows if r[3] == "-"]
     weak = [f"{r[0]} {r[1]} {r[2]}" for r in rows if r[3] != "-" and float(r[2]) < 0.5]
