@@ -3,3 +3,4 @@ shout LiberationSansNarrow-Bold.ttf 13 #ffff00 #525210 aa=0 solid=1 v=t
 road condensed 7 #526a6a - tilt=-0.55
 phew condensed 7 #ffffff #181818 solid=1
 phew2 condensed 10 #ffffff #181818 solid=1
+water condensed 7 #625a7b - tilt=-0.6

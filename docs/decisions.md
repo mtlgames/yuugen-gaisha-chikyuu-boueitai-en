@@ -16,3 +16,5 @@ D1-D8 come from the owner's standing answers in the unattended run's prompt, exc
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-30 | Review agent for independent reviews | claude, codex, opencode, antigravity | `codex` through the skill's `review_agent.py` (the harness's setting; it wins over this file). |
 | D8 | 2026-12-30 | Publishing | release on GitHub, stop before | Commit and push to main; never run `gh release create` or change the repo's visibility. The run ends at a built, verified release zip. |
+| D9 | 2026-12-31 | Newspaper body columns | redraw, keep | Agent's default, not ruled by the owner: kept. They are filler kana with no meaning (ひこんだにかなぬ...). Headlines, captions, mastheads and adverts are English; the smudged small print in the mastheads is taken out. |
+| D10 | 2026-12-31 | Japanese filmed on signs, vehicles and robots in the movies | repaint each frame, caption, keep | Agent's default, not ruled by the owner: captioned in English, the film itself stays. |

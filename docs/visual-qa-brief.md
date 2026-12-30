@@ -47,7 +47,11 @@ Standing non-bugs, `ok`:
 - in `st_` sheets: a label beside a value it does not belong to, repeated frames, `- - -` rows;
 - in `pictures/`: the English side is a screenshot, so it can be cropped, dimmed, faded, scaled or partly covered by the
   game's own windows. Judge only the lettering that shows. If none of the picture shows, say `issue` "picture not visible".
-- art that was already English in the original (GAME OVER, LOG.OS, LIVE HOUSE and so on).
+- art that was already English in the original (GAME OVER, LOG.OS, LIVE HOUSE and so on);
+- newspaper body columns: the original prints meaningless filler kana there as a texture. Headlines, captions, mastheads
+  and adverts must be English;
+- `scenes/film_`: Japanese lettering filmed on signs, vehicles and robots. It moves with the camera, so a caption
+  translates it instead ("SAFETY FIRST"). A sign with readable Japanese and no caption near it is an `issue`.
 
 ## Verdicts
 One line per sheet: `id<TAB>ok|issue<TAB>what and where`.
