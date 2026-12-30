@@ -155,12 +155,12 @@
 927+928	b28ce201b9556cd94590214aa861a93f2c5f82cc	ok	Logo and copyright lines complete and legible.	5
 928	53c4de03ecc498d3eee161e0a8a643bc9e8f5936	ok	Menu labels clear and unclipped.	4
 929+930	39193bdf4d7b55cf2b91e206cb3e27801ac6dbb0	ok	-	1
-931+932	f222177b4bb7d83477055bec562d12ca9ba47151	ok	Income and Expenses fill their boxes edge to edge, still whole	12
+931+932	e9a18de6c23587e1bc5b0fd10f782f28899e5932	ok	Money labels now read 00M and 0K¥, zeros against the digits; nothing else on the picture changed	12
 933+934	794dcc31cde642b32fffa6a8b5a4221e123bea48	ok	-	4
 935+936	f65f7baa1e698fadf767d7bcc95ab11926017d68	ok	Publicity fills its button to the edge, still whole	7
-937+938	994194700032660217f1f00b5fd3cb46fac4c351	ok	-	3
+937+938	33c2a8a5755aeebc4745189e0e3dae6c1c714c88	ok	Money labels now read 00M and 0K¥, zeros against the digits; nothing else on the picture changed	3
 939+940	b0961a126d378172e4ff9570f0e13536b2097142	ok	-	2
-941+942	22ed337715b425f0ad1bb44e25042a1cd60a2c32	ok	-	16
+941+942	a9abe7eb987365dc2528cff25fe8e0cad6afd6cb	ok	Money labels now read 00M and 0K¥, zeros against the digits; nothing else on the picture changed	16
 945+946	2063d2fae71977540239a54d46deb50eb9d747e8	ok	-	2
 947+948	64a13cf5e30c07514de32049dc6ea072adfaed1c	ok	-	4
 949+950	fbfc3ddf53e9bd79ef1243ed4c5dcadb42b9b757	ok	-	1

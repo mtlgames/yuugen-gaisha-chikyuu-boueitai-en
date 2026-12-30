@@ -16,7 +16,7 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 - 班長 -> Chief. {NAME}班長 -> Chief {NAME}; 班長 alone as address -> Chief. 菊内班長 -> Chief Kikuuchi, キク班長 -> Chief Kiku. Chika's はんちょ -> Chiefy ({NAME}はんちょ -> {NAME}-Chiefy, キクはんちょ -> Kiku-Chiefy), しゃちょ -> Prezzy.
 - 社長 -> President (address: Madam President or President), お兄ちゃん -> big brother / Big Bro in address, 先輩 -> -senpai.
 - 部隊 are Squads (Squad 1, Squad 2, Squad 3); robots 一号機/二号機/三号機 are Unit 1, Unit 2, Unit 3; 班 are the Idol Squad and otherwise Teams (Field Team, Cyber Team, Maintenance Team, Medical Team).
-- Money: 億 = 100 million, 万 = 10 thousand: 100億円 -> 10 billion yen, 500万円 -> 5 million yen.
+- Money: 億 = 100 million, 万 = 10 thousand: 100億円 -> 10 billion yen, 500万円 -> 5 million yen. A label after digits the game draws must keep the value: 億 -> `00M`, 万円 -> `0K¥` (never a bare `M` or `K`), in text and in pictures.
 - Location captions: `~ Break Room ~`.
 
 ## Characters

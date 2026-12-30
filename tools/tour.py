@@ -44,7 +44,9 @@ DIRECT = {1520: (5, "4E40"), 1524: (5, "69F8"), 1538: (5, "80C0"), 1660: (10, "6
           1674: (13, "AE08"), 1682: (5, "E9B8"), 540: (11, "D88C"), 408: (12, "1B2C"), 978: (12, "B538"),
           977: (5, "36A4"), 971: (3, "40D8"), 1464: (5, "BB68")}
 
-STATICS = {"logos_mail": "subject sender", "logos_mail_open": "subject sender",
+FILMS = {0: (100, 6600), **{n: (1340, 3100) for n in range(1, 7)}}  # movie -> the frames it runs in, 5 a picture
+
+STATICS = {"logos_mail":"subject sender", "logos_mail_open": "subject sender",
            "extras_song": "track", "extras_movie": "track", "battle_loadout": "weapon", "battle_safe": "safeBody safeOptions",
            "logos_schedule": "schedule name", "week": "schedule weekday", "stock": "weapon attack",
            "part": "equipment", "part/labels": "weapon stat symbol", "part/prompts": "locked+equipmentPrompt",
@@ -95,14 +97,16 @@ def cases():
                              "4300")
     for name, first in (("battle_crush", 3), ("battle_detach", 7)):
         out[name] = case("battle_action_m01", 4300, "1300 cross 60 triangle", script="confirm", vars={"CONFIRM": first})
-    for n in range(0, 24, 6):  # the first day of a run is over before its picture is up
-        days = [n + 1, *(min(n + i, 23) for i in range(1, 7))]
-        out[f"days_{n + 1:02d}"] = case("logos_desktop", 3300, shots=",".join(map(str, range(2400, 3300, 10))),
+    for first in (0, 1, 7, 13, 19):  # the first day of a run is over before its picture is up; 0 is a day off
+        days = [first, *(min(first + i, 23) for i in range(6))]
+        out[f"days_{first:02d}"] = case("logos_desktop", 3300, shots=",".join(map(str, range(2400, 3300, 10))),
                                         script="week", vars={"ACTIVITIES": "{" + ",".join(map(str, days)) + "}"})
     for slot in (543, 544, 545, 546):
         out[f"pic_{slot}"] = case(f"event_11_11_{0xD8BC + 16 * (slot - 543):X}", 2240, shots=every)
     for slot in (550, 551, 552, 553):  # no script op or code loads these
         out[f"pic_{slot}"] = dict(out["pic_540"], swap={540: slot})
+    for n, (first, last) in FILMS.items():
+        out[f"film_{n}"] = case(f"movie_{n}", last, shots=",".join(map(str, range(first, last, 40))))
     for name, groups in STATICS.items():
         out[f"st_{name.replace('/', '_')}"] = c = dict(out[name.split("/")[0]], statics=groups)
         if name.startswith("part/"):
@@ -230,10 +234,22 @@ def picks(folder):
     for path in [*sorted(folder.glob("f0*.png")), folder / "final.png"]:
         if path.exists():
             now = np.asarray(Image.open(path).convert("RGB")).astype(int)
-            if last is None or (np.abs(now - last).max(-1) > 24).mean() > 0.02:
+            if last is None or now.shape != last.shape or (np.abs(now - last).max(-1) > 24).mean() > 0.02:
                 out.append(path)
                 last = now
     return out
+
+
+def grids(name, paths, folder, out):
+    """Six frames a sheet, twice their size; the same frames of `folder`, if it has them (the original disc's)."""
+    for n in range(0, len(paths), 6):
+        tiles = [Image.open(folder / p.name).convert("RGB").resize((640, 480), Image.NEAREST)
+                 for p in paths[n:n + 6] if (folder / p.name).exists()]
+        if tiles:
+            sheet = Image.new("RGB", (3 * 644, -(-len(tiles) // 3) * 484), (90, 0, 90))
+            for i, tile in enumerate(tiles):
+                sheet.paste(tile, (i % 3 * 644, i // 3 * 484))
+            sheet.save(out / f"{name}_{n // 6:02d}.png", optimize=True)
 
 
 def sheets():
@@ -241,9 +257,13 @@ def sheets():
         out.mkdir(parents=True, exist_ok=True)
         for old in out.glob("*.png"):
             old.unlink()
-        for name in cases():
+        for name, c in cases().items():
             if name.startswith(("pic_", "news_")):
                 continue  # `pictures` files their best frame
+            if c.get("statics") or name.startswith(("days_", "film_")):
+                folder = shots(False) / name
+                grids(name, sorted(folder.glob("page_*.png")) or picks(folder), shots(jp) / name, out)
+                continue
             for path in picks(shots(False) / name):
                 twin = shots(jp) / name / path.name
                 if twin.exists():
@@ -259,6 +279,16 @@ def loaded(name):
     for slot, count in re.findall(r"PIC (\d+) ([\d.]+)", log):
         out.update(range(int(slot), int(slot) + max(1, round(float(count)))))
     return out
+
+
+def match(frame, patch):
+    """0..1: how well the lettering in `patch` shows somewhere on the frame; a dimmed copy scores lower."""
+    import cv2
+    if any(p > f for p, f in zip(patch.shape, frame.shape)):
+        patch = patch[:frame.shape[0], :frame.shape[1]]
+    _, value, _, (x, y) = cv2.minMaxLoc(cv2.matchTemplate(frame, patch, cv2.TM_CCOEFF_NORMED))
+    h, w = patch.shape
+    return value * min(1.0, frame[y:y + h, x:x + w].std() / patch.std())
 
 
 def pictures():
@@ -278,19 +308,21 @@ def pictures():
             first = int(image.split(":")[0].split("+")[0])
             pic = gfx.Picture(earth, image).rgb
             names = [n for n, slots in where.items() if first in slots]
-            best = (999.0, None)
-            small = cv2.cvtColor(pic[:240, :320], cv2.COLOR_RGB2GRAY).astype(np.float32)
+            best = (-1.0, None)
+            grey = cv2.cvtColor(pic, cv2.COLOR_RGB2GRAY).astype(np.float32)
+            rects = {tuple(map(int, c[1].split(","))) for _, c in gfx.rows(group) if c[0] == image and c[3] != "-"}
+            patches = [grey[y:y + h, x:x + w] for x, y, w, h in sorted(rects, key=lambda r: -r[2] * r[3])[:4]]
+            patches = [p for p in patches if p.std() > 1] or [grey[:200, :200]]
             names.sort(key=lambda n: not n.startswith(("pic_", "news_")))
             for name in names[:4]:
                 for path in sorted((shots(False) / name).glob("*.png")):
                     if path not in frames:
                         frames[path] = cv2.cvtColor(np.asarray(Image.open(path).convert("RGB")), cv2.COLOR_RGB2GRAY
                                                     ).astype(np.float32)[:240, :320]
-                    score = cv2.matchTemplate(frames[path], small, cv2.TM_SQDIFF).min() / small.size
-                    best = min(best, (float(score) ** 0.5, path), key=lambda b: b[0])
-            rows.append((group, image, f"{best[0]:.1f}", best[1].relative_to(ROOT).as_posix() if best[1] else "-",
+                    best = max(best, (np.mean([match(frames[path], p) for p in patches]), path), key=lambda b: b[0])
+            rows.append((group, image, f"{best[0]:.2f}",best[1].relative_to(ROOT).as_posix() if best[1] else "-",
                          ",".join(names[:6]) or "-"))
-            if best[1]:
+            if best[1] and group != "popups":  # those fly over an activity day: the days_ sheets show each one
                 stem = f"{group}_{image.replace('+', '_').replace(':', 'p')}"
                 shot = Image.open(best[1]).convert("RGB")
                 shot.resize((640, 480), Image.NEAREST).save(out / f"{stem}.png")
@@ -298,7 +330,7 @@ def pictures():
                 before.resize((before.width * 2, before.height * 2), Image.NEAREST).save(out_jp / f"{stem}.png")
     (QA / "pictures.tsv").write_text("".join("\t".join(r) + "\n" for r in rows), encoding="utf8", newline="\n")
     missing = [f"{r[0]} {r[1]}" for r in rows if r[3] == "-"]
-    weak = [f"{r[0]} {r[1]} {r[2]}" for r in rows if r[3] != "-" and float(r[2]) > 30]
+    weak = [f"{r[0]} {r[1]} {r[2]}" for r in rows if r[3] != "-" and float(r[2]) < 0.5]
     print(f"{len(rows)} pictures, {len(missing)} never loaded: {'; '.join(missing)}\nno close match: {'; '.join(weak)}")
 
 

@@ -5,12 +5,12 @@
 931+932	147,113,33,15	ink:#7bffee,#6acdd5,#5aa4cd:150:1	Income	label	c
 931+932	147,137,33,15	ink:#7bffee,#6acdd5,#5aa4cd:150:1	Expenses	label	c
 931+932	147,161,33,15	ink:#7bffee,#6acdd5,#5aa4cd:150:1	Total	label	c
-931+932	218,114,18,15	col:113	M	money	c
-931+932	218,140,18,13	col:139	M	money	c
-931+932	218,162,18,15	col:161	M	money	c
-931+932	280,114,29,15	col:113	K yen	money	c
-931+932	280,140,29,13	col:139	K yen	money	c
-931+932	280,162,29,15	col:161	K yen	money	c
+931+932	218,114,18,15	col:113	00M	money	l
+931+932	218,140,18,13	col:139	00M	money	l
+931+932	218,162,18,15	col:161	00M	money	l
+931+932	280,114,29,15	col:113	0K¥	money	l
+931+932	280,140,29,13	col:139	0K¥	money	l
+931+932	280,162,29,15	col:161	0K¥	money	l
 933+934	29,183,263,1	row:28	-	-	l
 933+934	29,184,135,12	row:28	L1: Save/Load	help	l
 933+934	46,196,59,12	row:28	: Back	back	l
@@ -26,8 +26,8 @@
 937+938	260,45,44,17	row:240	-	-	l
 937+938	262,45,16,17	none	/	slash	c
 937+938	274,162,35,34	row:240	-	-	l
-937+938	276,164,18,16	none	M	unit	c
-937+938	276,180,32,16	none	K yen	unit	c
+937+938	276,164,18,16	none	00M	unit	l
+937+938	276,180,32,16	none	0K¥	unit	l
 939+940	50,203,32,14	row:37	Confirm	ok	l
 939+940	105,203,32,14	#081820	Delete	del	l
 941+942	71,33,75,166	row:150	-	-	l
@@ -44,8 +44,8 @@
 941+942	240,44,68,22	row:239	Results	result	c
 941+942	259,83,40,17	row:242	: Done	done	l
 941+942	273,119,35,33	row:250	-	-	l
-941+942	275,120,18,15	none	M	unit	c
-941+942	275,135,33,16	none	K yen	unit	c
+941+942	275,120,18,15	none	00M	unit	l
+941+942	275,135,33,16	none	0K¥	unit	l
 941+942	273,162,35,32	row:250	-	-	l
-941+942	275,163,18,15	none	M	unit	c
-941+942	275,178,33,16	none	K yen	unit	c
+941+942	275,163,18,15	none	00M	unit	l
+941+942	275,178,33,16	none	0K¥	unit	l

@@ -83,7 +83,9 @@ def exe_group(r):
         return 'hud'
     if pc == 0x9fa2c:
         return 'battleClock'
-    if pc in (0x9fad4, 0x9fadc):
+    if pc == 0x9fad4:
+        return 'battleOku'
+    if pc == 0x9fadc:
         return 'battleMoney'
     if pc in (0x9fb34, 0x9fb44, 0x9fd44, 0x9fd4c, 0x9fef0, 0x9fefc):
         return 'safeOptions'
