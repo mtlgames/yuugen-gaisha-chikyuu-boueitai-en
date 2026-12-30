@@ -9,6 +9,8 @@ icon LiberationSansNarrow-Bold.ttf 12 #94949c - aa=0 solid=1
 hint LiberationSansNarrow-Bold.ttf 11 #18cdde #0818ac solid=1
 amber LiberationSansNarrow-Bold.ttf 12 #ffbd00 - ink2=#bd8b00 aa=0 solid=1
 grey LiberationSansNarrow-Bold.ttf 12 #83949c - aa=0 solid=1
+pilot LiberationSans-Bold.ttf 10 #ffbd00 - ink2=#bd8b00 aa=0 solid=1
+pilot_grey LiberationSans-Bold.ttf 10 #83949c - aa=0 solid=1
 green LiberationSans-Bold.ttf 12 #41de00 - aa=0 solid=1
 lime LiberationSans-Bold.ttf 12 #00ff00 - aa=0 solid=1
 tow LiberationSansNarrow-Bold.ttf 16 #b4ffc5 #104a62 ink2=#52bd8b aa=0 solid=1

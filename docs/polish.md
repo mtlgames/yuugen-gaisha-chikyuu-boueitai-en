@@ -426,3 +426,9 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [x] m99_0045 - Yukari's closing boast is translated twice. Combine it into one punchline while keeping her folksy confidence.
 - [x] m02_0009 - Restore the reference to goods from Osaka to give Jeena's embarrassed reaction at m02_0010 a clearer setup. (kept: 大阪の物はそろってしまう is a typo of the original for 大抵の物, "almost everything"; goods from Osaka make no sense in a mall near Tokyo)
 - [x] m01_1558 - Make the third choice “Then I'd better go for a swim!” to sharpen the setup for Haruka's teasing in m01_1561. (kept: the original is a question to her too, 一泳ぎしてくるか？)
+- [x] m01_1761 - Unless gated by a previous summer date together, change “the same place we came to in summer” to “the same beach I came to in summer” to avoid assuming a shared visit. (kept: preference; winter repeat beach date line, current phrasing reads naturally)
+- [x] m02_0219 - Simplify the stacked negatives to preserve Jeena's exasperation: Even if you love it, did we really need to come and see it so many times? (kept: preference; matches Jeena's formal half-Irish register and 思いませんカ？)
+- [x] m26_0093 - “Hold on, you!!” weakens the henchman's anger at being abandoned. Consider “Damn it!! Get back here!!” (kept: preference; faithful to 待ちやがれ！！)
+- [x] m00_0181 - Use “Um, Ryu-senpai...” to clarify whom Aoi is trying to interrupt. (kept: preference; clear in context)
+- [x] m00_0318 - Restore the incredulous “!?” after “But he is a criminal”. (kept: preference; exclamation mark already conveys indignation)
+- [x] m00_0860 - Use “You don't usually get nervous like this!” to preserve いつもは and avoid an absolute claim that clashes with m00_0804. (kept: preference; idiomatic in context)

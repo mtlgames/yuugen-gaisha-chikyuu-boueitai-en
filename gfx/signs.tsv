@@ -115,3 +115,8 @@
 1387+1388	61,139,39,19	none	DEFENDERS	shoulder	c
 1396	53,130,11,32	col:128	-	-	l
 1396	53,131,11,29	none	SAFETY	edge	c
+# 1504+1505: LOG.OS monitor on desk CG in General Affairs Office (月 日, 億 / 万円)
+1504+1505	271,56,23,8	h	/	desk_date	c
+1504+1505	263,113,30,21	h	-	-	l
+1504+1505	262,115,30,9	none	00M	desk_yen	r
+1504+1505	262,124,30,9	none	0K¥	desk_yen	r

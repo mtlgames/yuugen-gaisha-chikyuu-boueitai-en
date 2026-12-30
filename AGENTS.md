@@ -8,7 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests; the pre-commit hook runs this; new clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/yuugen-gaisha-chikyuu-boueitai_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/yuugen-gaisha-chikyuu-boueitai_en.cue --warp tools/debug/warp.lua --out work/states --debugger --jobs 4 --sav-cases "work/saves/test_*.mcd" --sav-route "1500 -;10 start;500 -;10 start;120 -;8 down;30 -;10 circle;450 -;10 circle;200 -;10 circle;200 -;10 circle;400 -" --sav-flag 800BA30A=01`
-- Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9, not written yet; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (build, checks, QA gates, xdelta3 patch + verify + audit + zip; never publish without the user)
 
 ## Paths
 - Original disc: `rom/Yuugen Gaisha Chikyuu Boueitai (Japan).bin` + `.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). One data track.

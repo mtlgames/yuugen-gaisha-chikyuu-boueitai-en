@@ -38,7 +38,7 @@ EVENT = {5: 11, 10: 11, 11: 11, 12: 11, 13: 11}  # event block -> the MESS block
 FULL = (1520, 5, "4E40")  # a newspaper: the scene other 320x240 pictures are swapped into
 NEWS = [*range(1436, 1444), *range(1459, 1464), *range(1476, 1490)]  # frames no script op names
 SWAPPED = (1421, 1522, 1536, 1542, 1552, 1560, 1528, 1562, 1564, 1566, 1568, 1666, 1668, 1676, 1678, 1680, 1684, 1686,
-           1688, 1690, 961, 1405)
+           1688, 1690, 961, 1405, 1504)
 DIRECT = {1520: (5, "4E40"), 1524: (5, "69F8"), 1538: (5, "80C0"), 1660: (10, "614"), 1662: (10, "838"),
           1664: (10, "AEC"), 1654: (11, "9438"), 1656: (11, "90FC"), 1670: (11, "BC5C"), 1672: (11, "C008"),
           1674: (13, "AE08"), 1682: (5, "E9B8"), 540: (11, "D88C"), 408: (12, "1B2C"), 978: (12, "B538"),
@@ -100,6 +100,7 @@ def cases():
                               "4240,4400,4560")
     out["battle_aim"] = case("battle_action_m01", 4600, "1300 cross 60 triangle 90 down 30 circle 120 down 30 circle",
                              "4300")
+    out["battle_board"] = case("battle_formation_m07", 3800, "1200 circle 120 down 40 circle")
     for name, first in (("battle_crush", 3), ("battle_detach", 7)):
         out[name] = case("battle_action_m01", 4300, "1300 cross 60 triangle", script="confirm", vars={"CONFIRM": first})
     for first in (0, 1, 7, 13, 19):  # the first day of a run is over before its picture is up; 0 is a day off

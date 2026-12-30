@@ -92,6 +92,7 @@
 1487	7c6ad9504cdafb6b35875c5cb78557ce368584dd	ok	-	2
 1488	22fc50610f128c21118cb9a2cacfae56b554b9fe	ok	-	2
 1489	f9c62a63ce9f35d35253802a3a4ab62bb9306182	ok	-	2
+1504+1505	ecda4adafb173ba893da4f5e94b6e83dc12bb416	ok	desk monitor LOG.OS date / and 00M 0K¥ redrawn cleanly	3
 1520+1521	ab3e7d94ab64085916de5bbb48202725212b9a62	ok	third look, after the last fixes	4
 1522+1523	75405f40672ec9bf9ec7e3dee0fc274da46d5c62	ok	-	32
 1524+1525	aa0fa81a456c05a3184ffebe15f46f2344e3af53	ok	-	47
@@ -190,8 +191,8 @@
 961+962	3835bb921511702c331997ead5f3209545556f80	ok	-	36
 963	9cca1eb2a89aae01b364e3605489783d4f7104c0	ok	-	9
 964	405f6d2e8f23aecc6735fa1463357d211b5a050d	ok	-	4
-965	c57b03bbfea1c1ad2a1c4c1b1a472a577c6822ca	ok	-	18
-966	e86938daa621b2425793bf6fef6341e7fe51b826	ok	-	14
+965	8b46eda62b26ffab95e0fb964e297f2f941951bd	ok	pilot names redrawn in LiberationSans-Bold 10 with clean spacing (Taka k/a separated)	18
+966	01a9b954f1b143a205b3237f165ac3138b9104c4	ok	grey pilot names redrawn in LiberationSans-Bold 10 with clean spacing	14
 971+972	93752c0f7ce2a7062651774db731d1b9f73047e5	ok	-	3
 973+974	c4adf3872890b7d3f211f3698fbbc7bad28f2d5b	ok	text now clear of the border	2
 975:5	ca98518a41bb4ca4fd87cd1aebe5cd5c57058a5e	ok	kana rows at the top are the game font, not a label	18
@@ -228,5 +229,4 @@ movie 4	3153531dfa9c1312cbde9d31b3018383d0287619	ok	seen on the film sheets and 
 432	-	as is	sale banner, all but two strokes hidden behind the figures
 976	-	as is	copy of the 8x8 font that nothing loads
 1356	-	as is	night view of the canopy of 282; no picture opcode of EVENT.MPD loads it
-1504+1505	-	as is	desk with a monitor (億, 万円); no picture opcode of EVENT.MPD loads it
 1526+1527	-	as is	newspaper page; no picture opcode of EVENT.MPD loads it

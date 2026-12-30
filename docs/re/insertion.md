@@ -27,6 +27,7 @@ movie, title, New Game, 47/47 warps, one in-game save.
 | Ability label rectangles | `0x8009D488`, `0x80010D44` | from `gfx/abilities.tsv` |
 | Plan summary columns | `0x80011A58` (names, 36 px apart), `0x80011A74` (media, 40 px) | the original 32 px leaves no gap between names |
 | Save title | copy code at `0x80019504`, `0x8006429C` patched | the original copies 21 bytes; 44 now |
+| Change Pilot UI | `0x8004E458..0x8004E520` (license box) and `0x8004E760..0x8004E7DC` (8×8 stat numbers via `0x8005F240`) | stacks Required/License/Can board vertically; aligns 8×8 stats beside `KNOWLEDGE..ATHLETICS` |
 | Movie captions | `tools/movie_hook.asm`; code and rectangles in EARTH slot 39, read to `0x80100000` | must end below `0x80110000` (event script) |
 
 - The GPU reports "ready for a command" only between commands: wait once per rectangle, not once per word.

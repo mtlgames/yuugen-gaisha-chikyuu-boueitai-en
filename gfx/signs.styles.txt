@@ -14,3 +14,5 @@ bus condensed 7 #1e0c08 - tilt=-0.06
 volts condensed 10 #b494bc - tilt=0.2
 shoulder condensed 7 #ac7352 - tilt=0.25
 edge condensed 10 #dccbd8 - rot=3
+desk_date LiberationSansNarrow-Bold.ttf 7 #c0d848 - aa=0
+desk_yen LiberationSansNarrow-Bold.ttf 7 #40f0d8 - aa=0

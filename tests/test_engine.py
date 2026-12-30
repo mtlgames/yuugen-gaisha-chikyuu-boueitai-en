@@ -71,3 +71,30 @@ def test_sliding_windows_keep_the_six_pixel_pitch():
         words = unpack_from("<12I", exe, pc - 0xf800 - 24)
         shifts = [w >> 6 & 31 for w in words if w and w >> 26 == 0 and w & 0x3F == 0]
         assert unpack_from("<I", exe, pc - 0xf800)[0] >> 6 & 31 == 1 and 1 in shifts[:-1], hex(pc)
+
+
+def test_name_entry_row_stride_selects_every_row():
+    """Row stride in name entry is 18 bytes (17 visible cols + newline), so rows 1-5 select their real glyphs."""
+    from unicorn.mips_const import UC_MIPS_REG_A2, UC_MIPS_REG_S0, UC_MIPS_REG_S2
+    exe = bytearray((ROOT / "work/disc/tree/SLPS_020.24").read_bytes())
+    latin.engine(exe)
+    for i in range(3):
+        pos = 0x998cc - 0xf800 + 108 * i
+        exe[pos:pos + 108] = latin.keyboard(i).ljust(108, b"\0")[:108]
+    cpu = Uc(UC_ARCH_MIPS, UC_MODE_MIPS32 + UC_MODE_LITTLE_ENDIAN)
+    cpu.mem_map(0, 0x200000)
+    phys = 0x1FFFFFFF
+    cpu.mem_write(0x80010000 & phys, bytes(exe[0x800:]))
+    for tab, row, col, want in (
+        (0, 0, 0, "A"), (0, 1, 0, "P"), (0, 1, 9, "X"), (0, 3, 0, "0"),
+        (1, 0, 0, "a"), (1, 1, 0, "p"), (1, 1, 9, "x"), (2, 1, 0, "-"),
+        (0, 5, 16, ">"),
+    ):
+        cpu.mem_write(0x800ba3cc & phys, b"\x00\x00")
+        cpu.reg_write(UC_MIPS_REG_A1, row)
+        cpu.reg_write(UC_MIPS_REG_S2, col)
+        cpu.reg_write(UC_MIPS_REG_A2, 0x800998cc + 108 * tab)
+        cpu.reg_write(UC_MIPS_REG_S0, 0)
+        cpu.emu_start(0x8002d4f0, 0x8002d530, count=32)
+        got = unpack_from("<H", cpu.mem_read(0x800ba3cc & phys, 2))[0]
+        assert got == latin.glyph(want), (tab, row, col, want, hex(got))

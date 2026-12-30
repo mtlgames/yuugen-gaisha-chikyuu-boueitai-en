@@ -49,7 +49,7 @@ m00_1427	MESS.MPD	2bb0	mess	736	164c	{color3}ユーリ{color0}{n}「さて、早
 m00_0009	MESS.MPD	2c58	mess	736	24	{color3}ユーリ{color0}{n}「はい、結構です。{n}　では、残りの手続きは{n}　こちらで済ませておきます。{n}{wait}{scroll}　ハルカちゃん{scroll}　モトコが戻るまで{scroll}　軽く社内を案内してあげて。{scroll}　みんなへの紹介も兼ねてね。{end}	Good, that will do. I'll take care of the rest of the paperwork. || Haruka-chan, show him around the company until Motoko gets back. You can introduce him to everyone, too.
 m00_0010	MESS.MPD	2d12	mess	736	28	{color3}ハルカ{color0}{n}「はい。{n}{end}	Of course.
 m00_0011	MESS.MPD	2d2a	mess	736	2c	{color3}ハルカ{color0}{n}「それじゃ、行きましょうか？{n}{end}	Well then, shall we go?
-m00_0701	MESS.MPD	2d56	mess	736	af4	　申し遅れましたが{n}　　橋口　　遙香　です。{n}(はしぐち　はるか){n}　どうぞ、よろしく。{end}	I'm sorry, I should have / introduced myself sooner. /   I'm Haruka Hashiguchi. / It's a pleasure to meet you.
+m00_0701	MESS.MPD	2d56	mess	736	af4	　申し遅れましたが{n}　　橋口　　遙香　です。{n}(はしぐち　はるか){n}　どうぞ、よろしく。{end}	I'm sorry, I should have / introduced myself sooner. / I'm Haruka Hashiguchi. / It's a pleasure to meet you.
 m00_1703	MESS.MPD	2db0	mess	736	1a9c	{color3}ハルカ{color0}{n}「案内すると言っても{n}　今いける所って言ったら……{n}{n}{wait}{scroll}　社内だと{scroll}　電算室と医務室。{scroll}　社外で{scroll}　整備ガレージくらいかしら？{n}{wait}{scroll}　そんなに広い建物でも{scroll}　ないですし{scroll}　社員数も多くはありませんから。{scroll}　どこから回りますか？{end}	I say I'll show you around, but as for places we can visit right now... || Inside, there's the Computer Room and the Infirmary. Outside, only the Maintenance Garage, I suppose? || It isn't a very big building, and we don't have many employees. Where would you like to start?
 m00_1704	MESS.MPD	2ea2	mess	736	1aa0	電算室{n}医務室{n}整備ガレージ{n}{keep}	Computer Room / Infirmary / Maintenance Garage
 m00_1705	MESS.MPD	2ec2	mess	736	1aa4	{color3}ハルカ{color0}{n}「どこに行きますか？{n}{end}	Where would you like to go?
@@ -76,7 +76,7 @@ m00_0030	MESS.MPD	339e	mess	736	78	「あなた、さっきの人！！{n}{end}	
 m00_0031	MESS.MPD	33ba	mess	736	7c	{color3}ハルカ{color0}{n}「…ちゃんと見てましたよ、今朝💧{n}{end}	...I saw the whole thing this morning, you know💧
 m00_0032	MESS.MPD	33ea	mess	736	80	「ええっ⁉　ハルカさん見てたの⁉{n}　あちゃあ…急いでたから{n}　全然気がつかなかったよ……💧{n}{end}	Whaaat!? You saw that, Haruka-san!? Yikes... I was in such a rush, I totally didn't notice...💧
 m00_0702	MESS.MPD	3448	mess	736	af8	「ま、まあ、それはともかく……{n}{end}	W-well, anyway...
-m00_0033	MESS.MPD	346a	mess	736	84	あたし、ミキ。夕月　美貴です。{n}　　　　　(ゆうづき　みき){n}{end}	I'm Miki! /  Miki Yuzuki.
+m00_0033	MESS.MPD	346a	mess	736	84	あたし、ミキ。夕月　美貴です。{n}　　　　　(ゆうづき　みき){n}{end}	I'm Miki! / Miki Yuzuki.
 m00_0703	MESS.MPD	34aa	mess	736	afc	　普段は、ここで看護補佐の{n}　仕事をしてるの。よろしくね。{n}　えっと……{n}{end}	I usually work here as a nurse's aide. Nice to meet you! Um...
 m00_0034	MESS.MPD	34f6	mess	736	88	{color3}ハルカ{color0}{n}「{NAME}さんです。{n}{end}	This is {NAME}-san.
 m00_0035	MESS.MPD	3514	mess	736	8c	{color3}ミキ{color0}{n}「{NAME}さん、ね。{n}{end}	{NAME}-san, got it.
@@ -124,7 +124,7 @@ m00_0070	MESS.MPD	43ce	mess	736	118	{color3}ハルカ{color0}{n}「まだ会議�
 m00_0071	MESS.MPD	4440	mess	736	11c	「何ですか？{n}{end}	Yes, what is it?
 m00_0072	MESS.MPD	4450	mess	736	120	{color3}ハルカ{color0}{n}「紹介するわ。{n}　こちら、{NAME}さん。{n}{n}{wait}{scroll}　今日から、私たちと{scroll}　一緒に働く人よ。{scroll}{scroll}{end}	Let me introduce you. This is {NAME}-san. || He'll be working with us starting today.
 m00_0073	MESS.MPD	44b4	mess	736	124	「そうですか。{n}　よろしくお願いしますネ{n}　{NAME}さん。{n}{end}	Ah, is that so? I am pleased to meet you, {NAME}-san.
-m00_0706	MESS.MPD	44ec	mess	736	b08	「ワタシ、ジーナ・M・神之宮{n}　　　　　　　　　(かんのみや){n}　といいます。{n}{end}	I am Jeena. /  My full name is /  Jeena M. Kannomiya.
+m00_0706	MESS.MPD	44ec	mess	736	b08	「ワタシ、ジーナ・M・神之宮{n}　　　　　　　　　(かんのみや){n}　といいます。{n}{end}	I am Jeena. / My full name is / Jeena M. Kannomiya.
 m00_0074	MESS.MPD	453e	mess	736	128	{color3}ハルカ{color0}{n}「ジーナさん、モトコ社長は{n}　まだ会議中なの？{n}{end}	Jeena-san, is President Motoko still in her meeting?
 m00_0075	MESS.MPD	457c	mess	736	12c	{color3}ジーナ{color0}{n}「そうですネ{n}　もう戻ってくる頃ですケド……{n}{end}	Let me see... She should be back any time now, but...
 m00_0076	MESS.MPD	45b8	mess	736	130	{color3}ハルカ{color0}{n}「あ、モトコ社長。{n}{end}	Oh, President Motoko.

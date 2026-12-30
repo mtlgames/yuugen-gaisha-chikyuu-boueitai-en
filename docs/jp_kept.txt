@@ -1,0 +1,7 @@
+# Non-text binary data in SLPS_020.24 that matches Shift-JIS kana bytes (jp_left.py --sjis).
+# Verified against the disassembly: 0x092B50..0x092CD0 is a PS1 SPU pitch/sine uint16 lookup table
+# stepping by +0x0F per entry (0x81A0, 0x81AF, ..., 0x829F, ..., 0x8392); odd offsets decode as kana.
+0x092B73  SPU uint16 lookup table (0x81A0..0x878C, +0x0F step), odd byte phase
+0x092B87  SPU uint16 lookup table (0x81A0..0x878C, +0x0F step), odd byte phase
+0x092C93  SPU uint16 lookup table copy (0x8000..0x878C, +0x0F step), odd byte phase
+0x092CA7  SPU uint16 lookup table copy (0x8000..0x878C, +0x0F step), odd byte phase

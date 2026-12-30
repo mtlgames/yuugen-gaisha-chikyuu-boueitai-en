@@ -110,6 +110,7 @@ def main(args):
     subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "chapters"], cwd=ROOT, check=True)
     if args == ["--record"]:
         return record()
+    gate("init", "work/qa/story/manifest.tsv", "work/qa/story/chapters", "--glob", "*.txt")
     done = recorded()
     chapters = sorted((S / "chapters").glob("*.txt"))
     want = [c for c in chapters if c.stem[:2] in args] if args else [c for c in chapters if done.get(c.stem, [""])[0] != sha(c)]

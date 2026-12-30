@@ -244,12 +244,28 @@ def engine(exe):
     # Name entry selects a byte at row*18 + column (s2 already includes
     # gutters). Convert to a standard halfword with the table after the grids.
     edit(0x2d4f0,
-         0x00051100, 0x00451021, 0x00021040,  # v0 = row * 18
+         0x000510c0, 0x00451021, 0x00021040,  # v0 = row * 18
          0x00521021, 0x00c23021, 0x90c50000,  # +s2, add base, lbu a1
          0x3c03800a, 0x00052840, 0x00652821,  # v1 = 800a0000, index * 2
          0x94a50000 | ((LOOKUP-256) & 65535),  # lhu a1,lookup-256(a1)
          0x3c03800c, 0,  # lui v1,800c / nop
          0x00101040, 0x00431021, 0xa440a3ce, 0xa445a3cc)
+    # Change Pilot (Board) screen: stack Required / License / Can(not) board cleanly inside y=15..48 at x=214,
+    # and draw the four pilot stats with the 8x8 number drawer (0x8005F240) beside KNOWLEDGE..ATHLETICS in atlas 963.
+    immediate(0x4e458, 0x12, 0x0d)
+    for pc in (0x4e4b4, 0x4e4c8, 0x4e4d4, 0x4e4e0):
+        immediate(pc, 0xe2, 0xd6)
+    immediate(0x4e4ec, 0x12, 0x18)
+    immediate(0x4e520, 0x22, 0x23)
+    for pc_x, old_x, pc_y, old_y, new_y, pc_jal in (
+            (0x4e760, 0xd2, 0x4e764, 0x61, 0x61, 0x4e770),
+            (0x4e784, 0xd2, 0x4e788, 0x73, 0x69, 0x4e794),
+            (0x4e7a8, 0xfc, 0x4e7ac, 0x61, 0x71, 0x4e7b8),
+            (0x4e7cc, 0xfc, 0x4e7d0, 0x73, 0x79, 0x4e7dc)):
+        immediate(pc_x, old_x, 0x100)
+        if old_y != new_y:
+            immediate(pc_y, old_y, new_y)
+        edit(pc_jal, 0x0c000000 | (0x5f240 >> 2))
     for i, c in enumerate(KEYS):
         exe[LOOKUP-0xf800+i*2:LOOKUP-0xf800+i*2+2] = pack('<H', glyph(c))
     keys = "".join(tab.ljust(89) + KEYS[-1] for tab in TABS)
