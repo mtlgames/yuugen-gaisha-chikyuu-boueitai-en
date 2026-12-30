@@ -21,7 +21,7 @@ All addresses are for `SLPS_020.24` (dump SHA-1 in `rom.sha1`).
 | `0x800B9B20..0x800CCA5F` | ~76 KB | BSS (zeroed at startup `0x80076C84..0x80076CA4`) | Max static `lui 0x800D` ref is `0x800CCA60` |
 | `0x800CCA64..0x800DFFFF` | ~77 KB | `malloc` heap (`InitHeap(0x800CCA64, ...)` at `0x80076D10`) | Note: `InitHeap` passes size to stack bottom, but fixed `0x800E0000` buffer sits immediately above; heap usage stays below `0x800E0000` |
 | `0x800E0000..0x800FFFFF` | 128 KB | `MESS.MPD` / `DATA.MPD` chunk 2 active message buffer | Loaded by `mpd_read(..., 0x800E0000)` |
-| `0x80100000..0x8010FFFF` | 64 KB | **Free-space candidate** (0 `lui` refs in EXE) | **guess** — verify with `watch.lua` on full tour before using |
+| `0x80100000..0x8010FFFF` | 64 KB | Battle map in `0x80100000..0x801087FF`: battle main `0x80045E94` sets `gp+0x278 = 0x00100000` (KUSEG, so a search for `lui 0x8010` misses it), `0x80051970` copies 0x8800 bytes there from `BATTLE.MPD`, `0x80051B10`/`B28` read it. The rest is never written. Our movie captions use the whole range while a movie plays | **verified** by disassembly and `tools/freeram.py`. No clash: both movies of the battle flow (`0x8004AA00`, called at `0x80046030` and `0x8004610C`) come before `0x80046380`, which always fills the map again |
 | `0x80110000..0x80123FFF` | 80 KB | `EVENT.MPD` / `DATA.MPD` chunk 1 active event script buffer | `mpd_read(..., 0x28, 0x80110000)` |
 | `0x80124000..0x8012EFFF` | 44 KB | **Free-space candidate** (between EVENT end and blk 98) | **guess** — verify with `watch.lua` before using |
 | `0x8012F000..0x8012FFFF` | 4 KB | `MESS.MPD` block 98 copy (accessed via KUSEG `0x0012F000`) | Copied at `0x80056A9C..0x80056AD8` |
@@ -40,7 +40,7 @@ All addresses are for `SLPS_020.24` (dump SHA-1 in `rom.sha1`).
 ### Code/Data Free Space Strategy for Phase 5
 - `SLPS_020.24` has BSS immediately at `0x800B9B20`, so we should NOT naively extend `SLPS_020.24` without adjusting BSS.
 - **Better options (verify in Phase 5):**
-  1. Load a small custom code/data payload into `0x80100000` (after proving with `watch.lua` that `0x80100000..0x8010FFFF` is never written) from an unused sector/slot (e.g., an unused `EARTH.MPD` slot or `DEFTIM` or `DATA.MPD` slack) during startup (`0x80015484`).
+  1. Load a small custom code/data payload into `0x80100000` from an unused `EARTH.MPD` slot. Only for the length of a movie: a battle overwrites the first 0x8800 bytes. Only `0x80108800..0x8010FFFF` could hold something for good.
   2. With 1-byte English encoding, translated static strings inside `0x80098CFC..0x800A0014` will shrink significantly vs 2-byte Japanese, leaving several KB of slack right inside the EXE's own data section too (good for small tables/widths!).
 
 ## Key RAM Variables for Phase 2 Debug Tool (verified)

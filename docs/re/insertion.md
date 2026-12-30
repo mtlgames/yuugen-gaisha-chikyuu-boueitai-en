@@ -30,5 +30,6 @@ movie, title, New Game, 47/47 warps, one in-game save.
 | Movie captions | `tools/movie_hook.asm`; code and rectangles in EARTH slot 39, read to `0x80100000` | must end below `0x80110000` (event script) |
 
 - The GPU reports "ready for a command" only between commands: wait once per rectangle, not once per word.
-- `0x80100000..0x8010FFFF` as free RAM rests on the disassembly (no `lui` reference) and the runs above; no write watch
-  over a long playthrough yet (phase 8).
+- `0x80100000..0x801087FF` is the battle's map, not free RAM. Captions may share it because every movie of the battle
+  flow plays before the map is loaded again ([memory.md](memory.md)); never leave anything there for longer.
+  `tools/freeram.py` fills the range with a pattern on the original disc and reports any other change.

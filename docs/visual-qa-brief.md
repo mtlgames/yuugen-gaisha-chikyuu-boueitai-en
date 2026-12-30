@@ -58,8 +58,20 @@ Standing non-bugs, `ok`:
   Yes/No box, "Over" on a number, a plan type under the date digits, GAME MODE in the prompt box). Judge the letters;
 - in `text/`: a blank box (the original's message is blank too), briefing pages of five or more lines (their own window is
   taller), location captions and *sounds* off-centre (centred in their own window), a last line of one word;
+- in `text/`, checked against the script and the real windows: the note icon over the last letters of a vehicle note or a
+  list; lists of five or more places or answers, or several places in one row, at or past the lower frame; answers
+  without a full stop; a bracket or quotation that closes on a later page. The `t80...` sheets hold menu lines, profiles
+  and memory card notices of the program: each has its own window, with as many rows as the original text has. Before
+  you report a missing, doubled or misspelt letter or mark, look at that tile again, enlarged: most such reports were
+  misread;
 - mail "Title 000" in `stress/old_`: the original's own placeholder (タイトル000), shown because the save is made up;
 - in the opening's lyrics, Sign of "GEO": the film's own English subtitle, kept to the letter;
+- activity days, checked against the original: the small tag after "Managing" is the weekday (Su, Mo, We); the activity's
+  name stands right on the picture frame, so a "y" or "p" dips into its edge as the kanji do;
+- `pictures/atlas_963`: the strip KNO ANA INT ATH is a spare the game never draws (the original's has one kanji each);
+  the full names beside it are the ones on screen;
+- lettering blurred past reading in the original too: the artist's red seal by the logo, white plates on robot
+  shoulders, small print on a roadwork sign or behind a hand. Report small lettering only if you can read Japanese in it;
 - drawing lines of a blueprint running through a stamp, and lettering of a picture partly hidden by a hand;
 - newspaper body columns: the original prints meaningless filler kana there as a texture. Headlines, captions, mastheads
   and adverts must be English;

@@ -108,7 +108,7 @@ m33_0106	MESS.MPD	42207c	mess	745	4201a8	{color3}キク{color0}{n}「…まっ�
 m33_0107	MESS.MPD	4220be	mess	745	4201ac	{color3}チカ{color0}{n}「キクはんちょ。{n}　しゃちょから通信だよ。{n}{end}	Kiku-Chiefy! There's a call from Prezzy.
 m33_0108	MESS.MPD	4220f6	mess	745	4201b0	{color3}モトコ{color0}{n}「菊内さん。{n}　良くやってくれたわ。{n}　だけど…。{end}	Kikuuchi-san. You did a wonderful job. But...
 m33_0109	MESS.MPD	422136	mess	745	4201b4	{color3}キク{color0}{n}「……{n}{end}	...
-m33_0110	MESS.MPD	42214a	mess	745	4201b8	{color3}モトコ{color0}{n}「…一部の医療施設等の非常電源{n}　のタイムリミットをオーバーし{n}　てしまったわ。{page}　残念だけど、結構な被害よ。{n}{end}	...Some hospitals and other facilities ran out of backup power before we could restore electricity. || I'm sorry to say the damage is considerable.
+m33_0110	MESS.MPD	42214a	mess	745	4201b8	{color3}モトコ{color0}{n}「…一部の医療施設等の非常電源{n}　のタイムリミットをオーバーし{n}　てしまったわ。{page}　残念だけど、結構な被害よ。{n}{end}	...Backup power ran out at some hospitals and other facilities. || I'm sorry to say the damage is considerable.
 m33_0111	MESS.MPD	4221c8	mess	745	4201bc	{color3}キク{color0}{n}「そうですか…。{n}　自分の力不足です。{n}　本当に申し訳ありません。{end}	I see... I wasn't good enough. I'm truly sorry.
 m33_0112	MESS.MPD	422216	mess	745	4201c0	{color3}ハシ{color0}{n}「キク、お前は全力を尽くした。{n}　それはみんな知っている。{page}　だから誰もお前を責めやしない{n}　さ。安心して帰って来い。{n}{end}	Kiku, you gave it everything you had. Everybody knows that. || So nobody's going to blame you. Relax and come on home.
 m33_0113	MESS.MPD	42229a	mess	745	4201c4	{color3}キク{color0}{n}「スマン。{n}　そう言って貰えると助かる。{n}{end}	Sorry. It helps to hear you say that.

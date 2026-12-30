@@ -6,7 +6,7 @@
 0	36	69	60,74,200,68	c	Art Setting/Mechanical Design / Makoto Kobayashi	メカデザイン・美術設定 / 小林 誠
 0	98	118	60,218,200,14	c	SAFETY FIRST	安全第一	gloss
 0	111	158	204,12,110,20	r	Executive Producer	制作総指揮
-0	138	160	60,218,200,14	c	Earth Defenders Corp.	（有）地球防衛隊	gloss
+0	137	160	60,206,200,28	c	SAFETY FIRST / Earth Defenders Corp.	安全第一 / （有）地球防衛隊	gloss
 0	161	177	60,2,200,14	c	KEEP CLEAN	いつも清潔に	gloss
 0	163	212	10,180,210,40	l	Animation Production / Phoenix Entertainment Co., Ltd.	アニメーション制作 / 株式会社フェニックス・エンタテインメント
 0	214	261	90,10,226,82	r	Theme Song "Believe My Heart" / Lyrics: Tsuyoshi Matsumoto / Music/Arrangement: Shinji Kawashima / Vocals: Chizuka/MARIO	主題歌「Believe My Heart」 / 作詞：松本 剛 / 作曲・編曲：川島 伸二 / 歌：千鶴伽/MARIO	credit
@@ -16,9 +16,11 @@
 0	466	611	8,186,304,42	c	With every smile that I win back / I carve the answer into my heart	ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく
 0	600	611	60,2,200,14	c	A BRIGHT SOCIETY	つくろう あかるい社会	gloss
 0	612	756	8,186,304,42	c	A symbol shines on the machine of miracles / Sign of "GEO", One and only hope	奇跡を生む機体に　輝くシンボル / Sign of "GEO", One and only hope
+0	680	694	60,2,200,14	c	WATCH YOUR HEAD	頭上注意	gloss
 0	774	914	8,186,304,42	c	Dwell too long on why you were born and / Believe my heart, you'll only miss your chance	生まれた理由を　考え過ぎても / Believe my heart チャンスを逃すだけ
 0	780	791	60,2,200,14	c	SAFETY FIRST	安全第一	gloss
 0	814	826	60,2,200,14	c	EXIT	出口	gloss
+0	862	876	60,2,200,14	c	NO STEP	ノルナ	gloss
 0	915	1081	8,186,304,42	c	Once you're sure of the place where you stand / Believe my heart, you'll have wings of your own	自分のいる場所　確かめられたら / Believe my heart 翼が持てるから
 0	1083	1134	30,58,120,20	l	Planning/Production	企画・制作
 1	45	76	40,164,240,72	c	Our crews risk their lives / on rescue missions	救難救助活動に / 命をかける隊員たち
@@ -36,4 +38,4 @@
 3	28	45	60,218,200,14	c	SAFETY FIRST	安全第一	gloss
 3	179	193	60,218,200,14	c	Earth Defenders Corp.	（有）地球防衛隊	gloss
 3	216	248	60,218,200,14	c	SAFETY FIRST	安全第一	gloss
-4	146	185	60,206,200,28	c	SAFETY FIRST / CAUTION: HIGH VOLTAGE	安全第一 / 高電圧注意	gloss
+4	132	185	60,206,200,28	c	SAFETY FIRST / CAUTION: HIGH VOLTAGE	安全第一 / 高電圧注意	gloss

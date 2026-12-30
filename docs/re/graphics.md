@@ -76,7 +76,7 @@ The sheet also holds 経理 at 228,208. No entry of either table points at it; t
 ### Already English or Environmental / Unused (no translation needed unless noticed in QA)
 - **Already English:** `548–549` and `1403–1404` (`GAME OVER`), `944` (`G.E.O`), `967–970` (`Arm 00..63`), `980` (portrait sheet `HARUKA/MIKI/YUKARI/AOI/KUMIKO/JEENA/MICHIRU/MOTOKO/NO DATA`).
 - **Signs in backgrounds:** `408` (building roof nameplate), `550–553` and `1385` (hangar `安全第一`/`火気厳禁` plaques) are redrawn in `gfx/signs.tsv`; `244` (concert banner) already reads `WELL COME!!`.
-- **Found by the phase 8 sweep of every slot not listed above:** `282` (canopy again), `518` (`課長` desk plate), `1112` and `1384` (`作業中`), `1373–1376`, `1387–1388` and `1396` (plates on the robots behind the chapter titles) are in `gfx/signs.tsv`. `gfx/battle.tsv` has `919` (the evacuation shouts of a battle: `0x80073FC0` loads effect sheet `911 + effect number`, so no code or script holds the slot itself; `0x8006F3A4` and `0x8006F8CC` start the two lines of a crew member, animations `0x50`–`0x67` of the table at `0x800A17B4`, each a sprite of 128×16 px), `818` (`ようこそ ちばへ` road sign) and `613, 629, 645, 661, 677, 693, 709` (`ほっ` of a crew member on a break).
+- **Found by the phase 8 sweep of every slot not listed above:** `282` (canopy again), `518` (`課長` desk plate), `1112` and `1384` (`作業中`), `1373–1376`, `1387–1388` and `1396` (plates on the robots behind the chapter titles, and in `1375+1376` the bus, `千葉新都市交通`; its two white shoulder plates are blurred past reading and stay) are in `gfx/signs.tsv`. `gfx/battle.tsv` has `919` (the evacuation shouts of a battle: `0x80073FC0` loads effect sheet `911 + effect number`, so no code or script holds the slot itself; `0x8006F3A4` and `0x8006F8CC` start the two lines of a crew member, animations `0x50`–`0x67` of the table at `0x800A17B4`, each a sprite of 128×16 px), `818` (`ようこそ ちばへ` road sign) and `613, 629, 645, 661, 677, 693, 709` (`ほっ` of a crew member on a break).
 - **Left as they are, reasons in `docs/review/pictures.tsv`:** shop signs and banners a few pixels high on the battle maps, half-hidden scenery, developers' notes between the tiles, and pictures no picture opcode (`0x44`, `0x45`) of EVENT.MPD loads.
 - **Unused dev placeholder strips (19 slots):** `39, 53, 68, 109, 173, 183, 190, 191, 194, 195, 196, 200, 202, 203, 204, 206, 208, 214, 216` (`240×16` debug labels like `ハルカ14:予備ポーズ1`). The two picture opcodes of EVENT.MPD, `0x44` and `0x45`, load 853 different slots in 16,302 uses over all 100 blocks and none of these 19. Loads computed in the EXE were not traced, so report one if it ever shows up in QA.
 
@@ -100,7 +100,7 @@ Every Japanese text in the streams, with the first frame that shows it (the post
 | 0 | 40 | メカデザイン・美術設定 / 小林 誠 |
 | 0 | 98 | 安全第一 |
 | 0 | 111 | 制作総指揮 |
-| 0 | 138 | （有）地球防衛隊 |
+| 0 | 137 | 安全第一 / （有）地球防衛隊 |
 | 0 | 161 | いつも清潔に |
 | 0 | 163 | アニメーション制作 / 株式会社フェニックス・エンタテインメント |
 | 0 | 214 | 主題歌「Believe My Heart」 / 作詞：松本 剛 / 作曲・編曲：川島 伸二 / 歌：千鶴伽/MARIO |
@@ -110,8 +110,10 @@ Every Japanese text in the streams, with the first frame that shows it (the post
 | 0 | 466 | ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく |
 | 0 | 600 | つくろう あかるい社会 |
 | 0 | 612 | 奇跡を生む機体に　輝くシンボル / Sign of "GEO", One and only hope |
+| 0 | 680 | 頭上注意 |
 | 0 | 774 | 生まれた理由を　考え過ぎても / Believe my heart チャンスを逃すだけ |
 | 0 | 814 | 出口 |
+| 0 | 862 | ノルナ |
 | 0 | 915 | 自分のいる場所　確かめられたら / Believe my heart 翼が持てるから |
 | 0 | 1083 | 企画・制作 |
 | 1 | 45 | 救難救助活動に / 命をかける隊員たち |
@@ -127,11 +129,11 @@ Every Japanese text in the streams, with the first frame that shows it (the post
 | 3 | 28 | 安全第一 |
 | 3 | 179 | （有）地球防衛隊 |
 | 3 | 216 | 安全第一 |
-| 4 | 146 | 安全第一 / 高電圧注意 |
+| 4 | 132 | 安全第一 / 高電圧注意 |
 
-The calligraphy logo at 301–327 is covered by a white card with the English brush logo of the title screen (decision D5; flag `logo` in `gfx/movie.tsv`), its ink fading in and out with the Japanese. The film cross-fades to the next shot over 321–327; the card stays opaque there and cuts to the shot at 328. The shoulder sign `安全第一` is glossed at 98 and not again at 138.
+The calligraphy logo at 301–327 is covered by a white card with the English brush logo of the title screen (decision D5; flag `logo` in `gfx/movie.tsv`), its ink fading in and out with the Japanese. The film cross-fades to the next shot over 321–327; the card stays opaque there and cuts to the shot at 328.
 
-Seen and left without a caption, all in stream 0: the hangar sign at 681 (it reads SAFETY FIRST itself), the logo card at 1141 (EARTH DEFENDERS CORP. is on it), the small panels of the poster at 427–465 (half hidden behind the girls and the lyrics; translated in stream 1), a cropped banner at 601–611 (`…い 社会 … ろう`), an exit sign at 817 and `ノルナ`/`安全第一` in the distance on the robot. Streams 5 and 6 show no text.
+Seen and left without a caption, all in stream 0: the big hangar sign at 681 (it reads SAFETY FIRST itself; the yellow one under it, cut off after `頭上`, is glossed), the logo card at 1141 (EARTH DEFENDERS CORP. is on it), the small panels of the poster at 427–465 (half hidden behind the girls and the lyrics; translated in stream 1) and `ノルナ` a few pixels high on the robot in other shots. Streams 5 and 6 show no text.
 
 ## 3. Redraw coverage (Phase 6)
 `docs/review/pictures.tsv` lists every surveyed picture, the captions of each movie and the staff roll: the SHA-1 of the drawing somebody looked at for leftover Japanese and its number of English labels, or the reason it isn't redrawn. `tools/phase6_check.py` compares it with this survey and with what `gfx/` draws now: a picture, label, caption or staff roll line that disappears fails. To approve a change: `--look DIR`, look at the files, fill in `DIR/verdicts.tsv`, `--record DIR/verdicts.tsv`. And `tests/test_gfx.py` checks the duplicates. The pencil notes on the blueprints are translated (`gfx/plans_notes.tsv`); the ones under the red stamp of `1682–1683` can't be read and are cleared.

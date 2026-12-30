@@ -87,6 +87,11 @@ def cases():
         out[f"news_{NEWS[n]}"] = case("tv_news", 1900, shots=",".join(map(str, range(1300, 1900, 6))),
                                       swap={1424 + i: s for i, s in enumerate(NEWS[n:n + 12])})
     out["news_1424"] = case("tv_news", 1900, shots=",".join(map(str, range(1300, 1900, 6))))
+    for n in range(2, 22):  # each battlefield and its first lines; a movie plays before two of them
+        film = 1700 if n in (7, 12) else 0
+        out[f"field_m{n:02d}"] = case(f"battle_m{n:02d}", 4400 + film,
+                                      f"700 triangle 60 circle 60 circle {400 + film} circle" + " 120 circle" * 6,
+                                      ",".join(map(str, range(2900 + film, 4400 + film, 60))), script="deploy")
     out["battle_live"] = case("battle_action_m01", 4140, "1300 cross")
     out["battle_unit"] = case("battle_action_m01", 4400, "1300 cross 60 circle 90 circle", "4080,4320")
     out["battle_menu"] = case("battle_action_m01", 4300, "1300 cross 60 triangle")
@@ -260,7 +265,7 @@ def sheets():
         for name, c in cases().items():
             if name.startswith(("pic_", "news_")):
                 continue  # `pictures` files their best frame
-            if c.get("statics") or name.startswith(("days_", "film_")):
+            if c.get("statics") or name.startswith(("days_", "film_", "field_")):
                 folder = shots(False) / name
                 grids(name, sorted(folder.glob("page_*.png")) or picks(folder), shots(jp) / name, out)
                 continue
@@ -314,6 +319,8 @@ def pictures():
             patches = [grey[y:y + h, x:x + w] for x, y, w, h in sorted(rects, key=lambda r: -r[2] * r[3])[:4]]
             patches = [p for p in patches if p.std() > 1] or [grey[:200, :200]]
             names.sort(key=lambda n: not n.startswith(("pic_", "news_")))
+            if f"pic_{first}" in names:  # its own case: a chance match in a film can't beat it
+                names = [f"pic_{first}"]
             for name in names[:4]:
                 for path in sorted((shots(False) / name).glob("*.png")):
                     if path not in frames:

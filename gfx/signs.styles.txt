@@ -10,6 +10,7 @@ work condensed 7 #8b7b6a -
 work2 condensed 7 #6a524a -
 chest condensed 7 #7b73a0 - tilt=0.2
 chest0 condensed 7 #8c84a8 -
+bus condensed 7 #1e0c08 - tilt=-0.06
 volts condensed 10 #b494bc - tilt=0.2
 shoulder condensed 7 #ac7352 - tilt=0.25
 edge condensed 10 #dccbd8 - rot=3

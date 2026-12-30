@@ -17,6 +17,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [extraction.md](extraction.md) | Script format, round trips, alternate fonts and the repeated prologue | byte coverage verified, glyph readings provisional |
 | [font.md](font.md) | Original 12×16 main font, 8×8 small font and 16×16 credits font | verified, English spike supersedes preliminary plan |
 | [markers.md](markers.md) | English rendering, insertion constraints, measurement routes and coverage | marker disc tested in PCSX-Redux |
-| [memory.md](memory.md) | PS-X EXE sections, full 2 MB RAM map, free-space candidates (`0x80100000` etc.), Phase 2 debug hook addresses | verified (free RAM candidates are guess until `watch.lua`) |
+| [memory.md](memory.md) | PS-X EXE sections, full 2 MB RAM map, free-space candidates (`0x80100000` etc.), Phase 2 debug hook addresses | verified (`0x80100000` with `tools/freeram.py`) |
 | [insertion.md](insertion.md) | Where the English build writes: strings, lettering, save title, movie caption hook | verified by `tools/phase7_check.py` and boot |
 | [graphics.md](graphics.md) | Full static graphics-text survey across all 1,692 `EARTH.MPD` TIMs, `DATA.MPD` credits, and 7 `MOVIE.STR` streams | verified |

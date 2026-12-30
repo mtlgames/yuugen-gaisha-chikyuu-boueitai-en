@@ -153,7 +153,7 @@ m03_0154	MESS.MPD	66766	mess	736	60268	{color3}モトコ{color0}{n}「そうい�
 m03_0155	MESS.MPD	66808	mess	736	6026c	{color3}モエギ{color0}{n}「残念ね。{n}　また、いい人が来てくれたら{n}　いいですが…{end}	That's too bad. I hope someone nice comes along next time...
 m03_0156	MESS.MPD	6684e	mess	736	60270	{color3}ハシ{color0}{n}「まぁ、仕方ないな。{n}　次に期待できればいいが……{end}	Well, can't be helped. Let's hope for better next time...
 m03_0157	MESS.MPD	6688c	mess	736	60274	{color3}キク{color0}{n}「実働班の方もサッパリだからな。{n}　まぁ、これからの活躍次第で{n}　何とかなるかも知れん。{end}	The Field Team isn't having any luck, either. Well, things may work out, depending on how we do from here.
-m03_0158	MESS.MPD	668f0	mess	736+4708	60278	{color3}ヤベ{color0}{n}「純粋にアイドルだけやったら{n}　わからんけど、危険な事を{n}　させてまうんやからなぁ…{n}{wait}{scroll}　まぁ、しゃあないな。{scroll}　次に期待するしかないんちゃう？{scroll}{scroll}{end}	If it was just plain idol work, that'd be one thing, but we're makin' 'em do dangerous stuff, too... || Well, nothin' for it. All we can do is hope for next time, eh?
+m03_0158	MESS.MPD	668f0	mess	736+4708	60278	{color3}ヤベ{color0}{n}「純粋にアイドルだけやったら{n}　わからんけど、危険な事を{n}　させてまうんやからなぁ…{n}{wait}{scroll}　まぁ、しゃあないな。{scroll}　次に期待するしかないんちゃう？{scroll}{scroll}{end}	Plain idol work'd be one thing, but we're makin' 'em do dangerous stuff, too... || Well, nothin' for it. All we can do is hope for next time, eh?
 m03_0159	MESS.MPD	66992	mess	736	6027c	{color3}ユーリ{color0}{n}「とりあえず{n}　これからも募集は{n}　かけておきます。{end}	For now, I'll keep the recruitment notices running.
 m03_0160	MESS.MPD	669d4	mess	736	60280	{color3}モトコ{color0}{n}「では、この話は{n}　この辺にしておきましょう。{end}	Then let's leave this subject here.
 m03_0161	MESS.MPD	66a10	mess	736	60284	{color3}モトコ{color0}{n}「あっ、菊内さん。{n}　ちょっと話があるの。{end}	Oh, Kikuuchi-san. Could I have a word?

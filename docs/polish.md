@@ -424,3 +424,5 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [x] m36_1593 - Make Masaki's recurring insult land naturally with "You're pissing me off, you piece of... || Trash!!" (kept: preference)
 - [x] m98_0066 - Standardize “multiturret” to “multi-turret” to match m99_0162. (kept: the record holds 26 letters and the line uses all of them)
 - [x] m99_0045 - Yukari's closing boast is translated twice. Combine it into one punchline while keeping her folksy confidence.
+- [x] m02_0009 - Restore the reference to goods from Osaka to give Jeena's embarrassed reaction at m02_0010 a clearer setup. (kept: 大阪の物はそろってしまう is a typo of the original for 大抵の物, "almost everything"; goods from Osaka make no sense in a mall near Tokyo)
+- [x] m01_1558 - Make the third choice “Then I'd better go for a swim!” to sharpen the setup for Haruka's teasing in m01_1561. (kept: the original is a question to her too, 一泳ぎしてくるか？)

@@ -107,6 +107,10 @@
 1375+1376	151,82,32,16	v	-	-	l
 1375+1376	151,82,32,8	none	SAFETY	chest0	c
 1375+1376	151,90,32,8	none	FIRST	chest0	c
+# the bus under the robot: 千葉新都市交通 below the English "chiba super-line"
+1375+1376	176,228,20,9	ink:#2a1410:150:1	-	-	l
+1375+1376	196,229,25,9	ink:#2a1410:150:1	-	-	l
+1375+1376	174,228,52,11	none	CHIBA TRANSIT	bus	c
 1387+1388	61,138,39,21	ink:#a47352:190:1	-	-	l
 1387+1388	61,139,39,19	none	DEFENDERS	shoulder	c
 1396	53,130,11,32	col:128	-	-	l
