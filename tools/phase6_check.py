@@ -88,15 +88,14 @@ def art():
             labels[cells[0]] += cells[3] != "-"
     out = {n: (gfx.Picture(work, n).rgb, labels[n]) for n in sorted(labels)}
     out["staff roll"] = credits.roll(), len(credits.lines())
-    caps = movie.captions()
-    for m in sorted({c.movie for c in caps}):
-        rows = [c for c in caps if c.movie == m]
-        out[f"movie {m}"] = "\n".join(map(str, rows)).encode(), len(rows)
+    count = Counter(c.movie for c in movie.captions())
+    for m in sorted(count):
+        out[f"movie {m}"] = movie.sheet(m), count[m]
     return out
 
 
 def digest(pixels):
-    return hashlib.sha1(pixels if isinstance(pixels, bytes) else pixels.tobytes()).hexdigest()
+    return hashlib.sha1(pixels.tobytes()).hexdigest()
 
 
 def drawn():
@@ -167,8 +166,7 @@ def look(folder):
     for n, (pixels, _) in now.items():
         if n not in done:
             rows.append(f"{n}\t{digest(pixels)}\tunseen\t-\n")
-            if not isinstance(pixels, bytes):
-                Image.fromarray(pixels).save(folder / f"{n.replace('+', '_').replace(':', 'p').replace(' ', '_')}.png")
+            Image.fromarray(pixels).save(folder / f"{n.replace('+', '_').replace(':', 'p').replace(' ', '_')}.png")
     (folder / "verdicts.tsv").write_text("".join(rows), encoding="utf8", newline="\n")
     print(f"{len(rows)} to look at in {folder}")
 

@@ -33,4 +33,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user** (not holding anything up):
   - An excerpt of an earlier session says to do all translation without subagents or scripts. Translator subagents were used for the script in this run. Is that acceptable?
   - In the opening movie the brushed logo (有限會社 地球防衛隊, about two seconds) stays as artwork, with "Earth Defenders Corp." in a caption under it. Should an English logo cover it instead?
+  - The recruitment poster in movie 1 is up 2.7 s, so its captions are condensed to "Be an idol!", "Max age 25 / No days off" and "New team!" (the unit list and the sales pitch are dropped; full Japanese in `gfx/movie.tsv`). Keep it, or a different pick?
   - Three pictures carry English that is a guess, because the Japanese can't be read: Kumiko's CD cover `546` (the logo ends in イト; drawn as STARLIGHT), the newspaper advert in `1421` and `1522` ("We protect your future, Yama Co., Ltd.") and the web page `1528` (a film director's name read as Jissoji). Do you know the real wording?

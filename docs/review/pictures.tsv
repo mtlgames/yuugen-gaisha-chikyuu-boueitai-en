@@ -183,11 +183,11 @@
 981	1a01c447a6d33ebf86c40d605ac69f90ae93ebde	ok	-	4
 985+986	993ee21bb6c8c12aea7974ec162bbec8e510ab55	ok	-	3
 staff roll	9c7090c721a5708d1bddcdf95f7c5d7d4f2118b9	ok	codex: no Japanese, nothing cut off	217
-movie 0	7dc9ebf935c2e9fb8b7f387ce1cfa715adf39b95	ok	codex called the brushed logo at 301 uncovered: kept as artwork with its English caption, asked in docs/status.md	16
-movie 1	3fdf322b3962177346e2307d5cc51698cfa8c30d	ok	codex ok; NO STEP extended to 250 after its note	11
-movie 2	65f7705f98079f9028827ed1f0c0ccb17bfe2f78	ok	codex ok	1
-movie 3	43ec08eb11c4882f5ea7f05ae6c382ccfc3d537d	ok	codex ok	3
-movie 4	3872a8dce7838a1fbd69d41c152852b30aa3993b	ok	codex ok	1
+movie 0	2e36e70b3c1d42b8d433b84b3fcf58326d4d2708	ok	codex ok; brushed logo at 301 kept as artwork with its English caption, asked in docs/status.md	16
+movie 1	8236972cb11887f63b51b676ed84fde1af62af31	ok	codex ok	11
+movie 2	c5798936b8f289b20224f150abd9cd74cd18585c	ok	codex ok	1
+movie 3	0779d354cbb6c9f4790b0f6a4e4df59ca75e0c86	ok	codex ok	3
+movie 4	ecb221e59bc3d5eaf8a0f9d95dbcdcabce1617c9	ok	codex ok	1
 541	-	as is	English CD cover
 542	-	as is	English CD cover
 1540+1541	-	as is	no text in the picture

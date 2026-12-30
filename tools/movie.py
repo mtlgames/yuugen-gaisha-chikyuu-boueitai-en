@@ -72,10 +72,20 @@ def problems(caps):
             if a.movie == b.movie and a.first <= b.last and b.first <= a.last and all(
                     a.box[k] < b.box[k] + b.box[k + 2] and b.box[k] < a.box[k] + a.box[k + 2] for k in (0, 1)):
                 bad.append(f"movie {a.movie}: {a.rows[0]!r} and {b.rows[0]!r} overlap from frame {max(a.first, b.first)}")
-    for c in joined(caps):
+    whole = joined(caps)
+    for c in whole:
         frames, letters = c.last - c.first + 1, len(" ".join(c.rows))
         if frames < SECOND or c.flag != "credit" and letters * FPS > SPEED * frames:
             bad.append(f"movie {c.movie}, {c.first}: {letters} letters in {frames / FPS:.2f} s: {c.rows[0]!r}")
+    # one reader: everything that comes and goes inside a stretch of film has to be read in that stretch
+    for m in sorted({c.movie for c in whole}):
+        read = [c for c in whole if c.movie == m and c.flag != "credit"]
+        for first in sorted({c.first for c in read}):
+            for last in sorted({c.last for c in read}):
+                inside = [c for c in read if first <= c.first and c.last <= last]
+                letters = sum(len(" ".join(c.rows)) for c in inside)
+                if len(inside) > 1 and letters * FPS > SPEED * (last - first + 1):
+                    bad.append(f"movie {m}, {first}-{last}: {letters} letters together in {(last - first + 1) / FPS:.2f} s")
     return bad
 
 
@@ -116,16 +126,34 @@ def draw(frame, c):
         frame[top + i * ROW:top + i * ROW + ROW, left:left + wide][ink] = 255
 
 
+def overlay(frame, caps, n):
+    """Every caption of one movie that is up at frame n. The preview and the review sheet both draw through this."""
+    for c in caps:
+        if c.first <= n <= c.last:
+            draw(frame, c)
+    return frame
+
+
+def sheet(movie):
+    """What the captions put on screen: each stretch of frames that looks the same, under its frame numbers.
+    Magenta is where the film shows through."""
+    caps = [c for c in captions() if c.movie == movie]
+    edges = sorted({e for c in caps for e in (c.first, c.last + 1)})
+    out = []
+    for first, after in zip(edges, edges[1:]):
+        label = np.zeros((ROW, 320, 3), np.uint8)
+        draw(label, Caption(movie, first, after - 1, (0, 0, 320, ROW), "l", [f"{first}-{after - 1}"], "", ""))
+        out += [label, overlay(np.full((240, 320, 3), (255, 0, 255), np.uint8), caps, first)]
+    return np.concatenate(out)
+
+
 def preview(movie, folder, out):
     caps = [c for c in captions() if c.movie == movie]
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "320x240", "-r", str(FPS),
                           "-i", "-", "-vf", "scale=960:720:flags=neighbor", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
     for n, path in enumerate(sorted(Path(folder).glob("*.png")), 1):
         frame = np.array(Image.open(path).convert("RGB"))
-        for c in caps:
-            if c.first <= n <= c.last:
-                draw(frame, c)
-        p.stdin.write(frame.tobytes())
+        p.stdin.write(overlay(frame, caps, n).tobytes())
     p.stdin.close()
     return p.wait()
 

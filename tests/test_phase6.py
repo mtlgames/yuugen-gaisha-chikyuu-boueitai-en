@@ -47,6 +47,12 @@ def test_missing_caption_and_credit(monkeypatch, art):
     assert any(p.startswith('staff roll: nothing for row 4') for p in bad)
 
 
+def test_movie_verdict_belongs_to_what_is_drawn(monkeypatch, art):
+    draw = movie.draw
+    monkeypatch.setattr(movie, 'draw', lambda frame, c: c.rows == ['Max age 25', 'No days off'] or draw(frame, c))
+    assert check.digest(movie.sheet(1)) != check.digest(art['movie 1'][0])
+
+
 def test_verdict_belongs_to_its_pixels():
     now = {'1': ('new', 1), '2': ('same', 1), '3': ('same', 1)}
     looks = [['1', 'old', 'ok', '-'], ['2', 'same', 'ok', '-']]
@@ -68,3 +74,5 @@ def test_captions():
     # The same text in a growing box is one caption.
     assert movie.problems([cap(1, 9, (0, 0, 99, 20), 'Land'), cap(10, 18, (0, 0, 99, 40), 'Land')]) == []
     assert len(movie.problems([cap(1, 9, (0, 0, 99, 20), 'Land')])) == 1
+    # Two captions that are each readable are not when they share the second.
+    assert 'together' in movie.problems([cap(1, 12, (0, 0, 99, 20), 'a' * 12), cap(1, 12, (0, 50, 99, 20), 'b' * 12)])[0]
