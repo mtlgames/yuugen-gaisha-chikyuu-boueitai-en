@@ -104,10 +104,10 @@
 977	127,224,13,13	#ffffff	MV	tiny	c
 977	200,9,7,7	clear	K	digit	c
 977	193,26,7,7	clear	K	digit	c
-981	6,17,75,17	clear	Sound	menu	c
-981	5,64,76,17	clear	Movie	menu	c
-981	14,107,58,27	clear	Songs	song	c
-981	10,150,44,13	clear	Back	small	c
+981:2	4,15,80,22	ink:#5aa4e6,#18419c,#6ab4de,#295aac,#3973bd,#4a8bcd:12:1	Sound	menu	c
+981:2	4,62,80,23	ink:#5aa4e6,#18419c,#6ab4de,#295aac,#3973bd,#4a8bcd:12:1	Movie	menu	c
+981:2	14,103,58,33	ink:#5aa4e6,#18419c,#6ab4de,#295aac,#3973bd,#4a8bcd:12:1	Songs	song	c
+981:2	9,149,45,16	#ffffff	Back	small	c
 928	64,16,128,16	#ffffff	-	-	-
 928	64,16,112,16	none	New Game	title	c
 928	64,32,128,16	#ffffff	-	-	-

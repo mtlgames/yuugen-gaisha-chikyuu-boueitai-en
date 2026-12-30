@@ -16,8 +16,8 @@ alert LiberationSansNarrow-Bold.ttf 11 #ffff00 #000810 solid=1
 panel LiberationSansNarrow-Bold.ttf 12 #2062a4 - aa=0 solid=1
 tiny LiberationSansNarrow-Bold.ttf 11 #2062a4 - aa=0 solid=1
 digit LiberationSans-Bold.ttf 9 #ffffff - aa=0 solid=1
-menu LiberationSans-Bold.ttf 17 #ffffff -
-song LiberationSans-Bold.ttf 22 #ffffff -
-small LiberationSans-Bold.ttf 12 #ffffff -
+menu LiberationSans-Bold.ttf 17 #5aa4e6 #18419c solid=1
+song LiberationSans-Bold.ttf 22 #5aa4e6 #18419c solid=1
+small LiberationSans-Bold.ttf 12 #5aa4e6 #18419c solid=1
 title LiberationSans-Bold.ttf 14 #ff6252 #522018 aa=0 solid=1
 amber7 condensed 7 #ffbd00 - solid=1

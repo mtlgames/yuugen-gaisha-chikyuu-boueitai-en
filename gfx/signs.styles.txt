@@ -4,3 +4,12 @@ crate condensed 7 #8c88a4 - tilt=0.13 pitch=9
 volt condensed 7 #7a0808 - tilt=0.23
 safety condensed 10 #181820 -
 head condensed 7 #181810 -
+canopy2 condensed 7 #363e36 - tilt=0.13
+plate condensed 10 #a4acac - tilt=-0.45
+work condensed 7 #8b7b6a -
+work2 condensed 7 #6a524a -
+chest condensed 7 #7b73a0 - tilt=0.2
+chest0 condensed 7 #8c84a8 -
+volts condensed 10 #b494bc - tilt=0.2
+shoulder condensed 7 #ac7352 - tilt=0.25
+edge condensed 10 #dccbd8 - rot=3

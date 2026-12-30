@@ -57,7 +57,7 @@ x99758	SLPS_020.24	89f58	static	exe	89fa8	チカ	Chika
 x997ac	SLPS_020.24	89fac	static	exe	89fcc	スケジュール	Schedule
 x997bc	SLPS_020.24	89fbc	static	exe	89fd0	ステータス	Status
 x997d4	SLPS_020.24	89fd4	mess	exe	8a050	{speed0}{color0}　　　監督するアイドルを選択してください{keep}	{color0}        Select an idol to supervise
-x99804	SLPS_020.24	8a004	mess	exe	8a054,8a9ec	{speed0}{color0}　決定　{n}{speed0}{color0}キャンセル{keep}	{color0}  OK / {color0}Cancel
+x99804	SLPS_020.24	8a004	mess	exe	8a054,8a9ec	{speed0}{color0}　決定　{n}{speed0}{color0}キャンセル{keep}	{color0}    OK / {color0}  Cancel
 x99824	SLPS_020.24	8a024	mess	exe	8a058	{speed0}{color0}00月00日(月)～00月00日(日){keep}	{color0}00/00 (Mon) - 00/00 (Sun)
 x9985c	SLPS_020.24	8a05c	static	exe	8a0b0	月曜日	Monday
 x99868	SLPS_020.24	8a068	static	exe	8a0b4	火曜日	Tuesday
@@ -614,8 +614,8 @@ x9fadc	SLPS_020.24	902dc	static	exe	9030c	万円	㌔¥
 x9fb10	SLPS_020.24	90310	static	exe	90774	LOGOS　SAFEモード起動	LOG.OS SAFE Mode Started
 x9fb34	SLPS_020.24	90334	static	exe	90778	スロット1	Slot 1
 x9fb44	SLPS_020.24	90344	static	exe	9077c	スロット2	Slot 2
-x9fb54	SLPS_020.24	90354	static	exe	90780	使用するメモリーカードの	Select the memory card slot
-x9fb70	SLPS_020.24	90370	static	exe	90784	スロットを選んでください。	you want to use.
+x9fb54	SLPS_020.24	90354	static	exe	90780	使用するメモリーカードの	Which memory card will you use?
+x9fb70	SLPS_020.24	90370	static	exe	90784	スロットを選んでください。	Please choose a slot.
 x9fb90	SLPS_020.24	90390	static	exe	90788	メモリーカードのチェック中です。	Checking the memory card.
 x9fbb4	SLPS_020.24	903b4	static	exe	9078c	本体やメモリーカードに	Do not touch the console or
 x9fbd0	SLPS_020.24	903d0	static	exe	90790	ふれないでください。	memory card.

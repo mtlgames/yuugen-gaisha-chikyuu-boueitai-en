@@ -43,6 +43,23 @@ def test_last_row_leaves_room_for_the_arrow():
     assert max(map(layout.length, lines[1:3])) <= 36 and layout.length(lines[3]) <= 33
 
 
+def test_chief_stays_with_the_name():
+    assert layout.fill('Thank you so much, Chief {NAME}...!', lambda row: 26) == ['Thank you so much,', 'Chief {NAME}...!']
+    assert layout.fill('...Chief {NAME}, it is', lambda row: 40) == ['...Chief {NAME}, it is']
+
+
+def test_no_page_holds_a_lone_last_word():
+    text = 'We are all going to be sent out to the scene of the accident tonight, and there we will carry out the rescue.'
+    first, second = layout.pages(text, 3, 4, lambda row: 33)
+    assert ' '.join(first).endswith('tonight,') and ' '.join(second) == 'and there we will carry out the rescue.'
+    assert layout.pages('I am P. Dick. Hello.', 4, 4, lambda row: 36) == [['I am P. Dick. Hello.']]
+    assert layout.pages('I am P. Dick. ' * 3, 1, 1, lambda row: 14) == [['I am P. Dick.']] * 3
+
+
+def test_notifications_are_centred_like_the_japanese():
+    assert layout.render('m20_0090', '救助しました{n}{end}', 'Rescued') == '  Rescued{n}{end}'
+
+
 def test_rows_keep_the_skeleton():
     jp = ROWS['m03_0047']
     coded = layout.render('m03_0047', jp, 'Take Kumiko off / Sorry, my mistake')

@@ -79,6 +79,7 @@ class Picture:
         self.rgb = np.concatenate([t.cluts[min(self.pal, len(t.cluts) - 1)][t.index][..., :3] for t in self.tims
                                    ], 1).astype(np.uint8)
         self.before = self.rgb.copy()
+        self.hollow = np.concatenate([t.cluts[min(self.pal, len(t.cluts) - 1)][t.index][..., 3] == 0 for t in self.tims], 1)
         self.clear = np.zeros(self.rgb.shape[:2], bool)
         self.touched = self.clear.copy()  # the rectangles of the rows drawn on it
 
@@ -93,7 +94,9 @@ class Picture:
                 solid = np.flatnonzero(clut[:, 3])  # 0000 is transparent: never an opaque colour
                 px = new[changed].astype(np.int32)
                 colours, back = np.unique(px, axis=0, return_inverse=True)
-                near = solid[((colours[:, None] - clut[None, solid, :3]) ** 2).sum(-1).argmin(1)]
+                # with bit 15 set a colour is see-through wherever the game draws the picture blended (the title logo)
+                blend = 400 * (clut[solid, 3] >> 15)
+                near = solid[(((colours[:, None] - clut[None, solid, :3]) ** 2).sum(-1) + blend).argmin(1)]
                 t.index = t.index.copy()
                 t.index[changed] = near[back.ravel()]
             gone = self.clear[:, x:x + w]
@@ -137,6 +140,7 @@ def fill(pic, rect, how):
     elif kind == "copy":  # copy:X,Y - the same-sized patch at X,Y
         sx, sy = map(int, args[0].split(","))
         area[:] = pic.rgb[sy:sy + h, sx:sx + w].copy()
+        pic.clear[y:y + h, x:x + w] = pic.hollow[sy:sy + h, sx:sx + w]
     elif kind == "ink":  # ink:#rrggbb[,#rrggbb]:tolerance:grow - inpaint only the lettering colours
         mask = np.zeros(area.shape[:2], np.uint8)
         for c in args[0].split(","):

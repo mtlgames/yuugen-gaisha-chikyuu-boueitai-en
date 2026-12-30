@@ -271,18 +271,20 @@ def headings(data, rows, en, earth):
         if r.kind != "tiles":
             continue
         text = en[r.id]
-        ink = np.zeros((16, -(-len(text) * 6 // 12) * 12), bool)
+        # centred between the arrows, 76 px apart from the first record; the word starts `left` in record `skip`
+        skip, left = divmod(6 * round((76 - 6 * len(text)) / 12), 12)
+        ink = np.zeros((16, -(-(len(text) * 6 + left) // 12) * 12), bool)
         for i, c in enumerate(text):
             for x, mask in enumerate(latin.columns(c)):
                 for y in range(13):
-                    ink[y + 3, i * 6 + x] = mask >> y & 1
+                    ink[y + 3, left + i * 6 + x] = mask >> y & 1
         count = ink.shape[1] // 12
-        if count > 7:
+        if skip + count > 7:
             raise ValueError(f"{r.id}: {text!r} needs {count} records")
         for i in range(7):
-            if i < count:
+            if skip <= i < skip + count:
                 row, col = next(cells)
-                cell(earth, FONT0, row, col, ink[:, i * 12:i * 12 + 12])
+                cell(earth, FONT0, row, col, ink[:, (i - skip) * 12:(i - skip) * 12 + 12])
                 raw = pack("<BB6x", col * 12, row * 16)
             else:
                 raw = blank

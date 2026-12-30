@@ -118,11 +118,12 @@ def length(text):
 
 
 def fill(text, columns):
-    """Greedy wrap to lines no longer than columns(row); a word longer than its row stays whole (a problem later)."""
+    """Greedy wrap to lines no longer than columns(row); a word longer than its row stays whole (a problem later).
+    "Chief" and the player's name stay together."""
     out = []
     for part in text.split(BREAK):
         line = ""
-        for word in part.split():
+        for word in re.findall(r"\S*Chief \{NAME\}\S*|\S+", part):
             if line and length(line) + 1 + length(word) > columns(len(out)):
                 out.append(line)
                 line = word
@@ -145,12 +146,21 @@ def wrap(text, columns):
     return best
 
 
+def earlier(words, n):
+    """Where to cut a sentence that fills its page up to word n and leaves only a word or two for the next one:
+    after a comma or a dash if the second half has one, else where at least 20 letters go over."""
+    if length(" ".join(words[n:])) >= 20:
+        return n
+    cuts = [i for i in range(len(words) // 2, n + 1) if length(" ".join(words[i:])) >= 20 and words[i - 1] != "/"]
+    return next((i for i in reversed(cuts) if re.search(r"(?:[,;:]|--|\.\.\.)$", words[i - 1])), cuts[-1] if cuts else n)
+
+
 def pages(text, first, rows, columns, spare=0):
     """[[line]]: authored pages, split further at sentence ends when one is too tall. The first page holds
     `first` text rows. columns(row on screen). spare: sprite cap per page, 0 for none."""
     out = []
     for authored in text.split(PAGE):
-        rest = re.split(r"(?<=[.!?~\"')♪♥💧])\s+(?![/a-z])", authored.strip())
+        rest = re.split(r"(?<=[.!?~\"')♪♥💧])(?<! [A-Z]\.)\s+(?![/a-z])", authored.strip())  # "P. Dick" stays whole
         while rest:
             cap = first if not out else rows
             offset = rows - cap
@@ -168,6 +178,7 @@ def pages(text, first, rows, columns, spare=0):
                 if not n:
                     chunk, rest = rest[0], rest[1:]
                 else:
+                    n = earlier(words, n) if len(rest) == 1 else n
                     chunk, rest = " ".join(words[:n]).removesuffix(" /"), [" ".join(words[n:]).removeprefix("/ "), *rest[1:]]
             out.append(wrap(chunk, lambda row: columns(row + offset)))
     return out
@@ -202,6 +213,9 @@ def render(eid, jp, en):
         return skeleton(jp, rows)
     if kind == "caption":
         return skeleton(jp, [en], 28 if "news" in groups()[eid] else 36)
+    if "toast" in groups()[eid] and slots(jp) == 1:  # "Rescued": each window is placed so that its Japanese is centred
+        width = max(2 * len(visible(s).strip("　 ")) for s in re.split(r"\{n\}", jp))
+        return skeleton(jp, [" " * max(0, round((width - length(en)) / 2)) + en])
     close = re.search(r"\{(?:end|keep|wait_keep)\}$", jp)
     close = close[0] if close else ""
     if kind == "fixed":

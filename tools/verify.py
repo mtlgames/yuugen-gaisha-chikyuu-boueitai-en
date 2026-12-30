@@ -402,6 +402,8 @@ def explained(old, new, rows, en):
             for pos in [unpack_from("<I", exe, p)[0] - FILE for p in r.pointers] or [r.offset]:
                 if 0x800 <= pos < len(exe) - 4 and not (static_text(exe, pos) if r.kind == "static" else ""):
                     claim(r.file, pos, wanted[r.id], f"{r.id}: its English record")
+                    end = pos + len(wanted[r.id])
+                    claim(r.file, end, bytes(-end % 4), "zeros up to the next record")
         elif r.id in UNREACHABLE:
             claim(r.file, r.offset, r.encode(), f"{r.id}: {UNREACHABLE[r.id]}")
         elif not JAPANESE.search(r.jp):

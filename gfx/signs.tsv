@@ -80,3 +80,34 @@
 1385	51,94,24,20	none	SAFETY	safety	c
 1385	89,94,26,20	none	FIRST	safety	c
 1385	84,130,34,9	#6a835a	HEADS UP	head	c
+# 282: the same canopy as 408 from another angle, 会社 地球防衛隊
+282	139,39,19,13	ink:#414a41:110:1	-	-	l
+282	158,34,30,13	ink:#414a41:110:1	-	-	l
+282	188,32,30,13	ink:#414a41:110:1	-	-	l
+282	148,32,62,16	none	EARTH DEFENDERS	canopy2	c
+# 518: the name plate 課長 on Motoko's desk
+518	87,177,13,15	ink:#a4acac:210:1	-	-	l
+518	104,184,14,16	ink:#a4acac:210:1	-	-	l
+518	89,177,26,22	none	CHIEF	plate	c
+# 1112, 1384: 作業中 on a roadwork sign, the second cut off by the edge of the picture
+1112	14,157,31,9	col:156	AT WORK	work	c
+1384	46,185,18,10	col:184	WORK	work2	c
+# robots behind the chapter titles: 安全第一 / （有）地球防衛隊, 高電圧注意, （有）地球防衛隊, 安全第一 cut off by the edge
+1373+1374	156,177,25,17	ink:#625a7b:125:1	-	-	l
+1373+1374	194,169,24,15	ink:#625a7b:125:1	-	-	l
+1373+1374	156,182,61,22	ink:#625a7b:125:1	-	-	l
+1373+1374	156,178,25,15	none	SAFETY	chest	c
+1373+1374	195,169,22,15	none	FIRST	chest	c
+1373+1374	156,183,61,21	none	EARTH DEFENDERS	chest	c
+1373+1374	270,24,12,23	v	-	-	l
+1373+1374	282,20,12,24	v	-	-	l
+1373+1374	294,16,12,25	v	-	-	l
+1373+1374	306,13,11,25	v	-	-	l
+1373+1374	271,21,46,25	none	HIGH VOLTAGE	volts	c
+1375+1376	151,82,32,16	v	-	-	l
+1375+1376	151,82,32,8	none	SAFETY	chest0	c
+1375+1376	151,90,32,8	none	FIRST	chest0	c
+1387+1388	61,138,39,21	ink:#a47352:190:1	-	-	l
+1387+1388	61,139,39,19	none	DEFENDERS	shoulder	c
+1396	53,130,11,32	col:128	-	-	l
+1396	53,131,11,29	none	SAFETY	edge	c

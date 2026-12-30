@@ -5,6 +5,11 @@ You review contact sheets from a translated build's QA tour and give each one a 
 ## Inputs
 - Sheets from the English build. Where the original disc has the same screen, it is beside the English one (EN | JP).
 - `text/`: dialogue boxes, 30 pages a sheet. Another check has already compared every pixel of them with the script.
+  A debug viewer draws every message in the plain dialogue box, also those the game shows in another window: vehicle
+  notes, lists of places or answers (up to seven rows), location captions (`~ Break Room ~`), schedule and concert
+  cards, headings, mail. For those, where the text sits, crosses the lower frame or meets the note icon says nothing:
+  their real windows are in `scenes/`. Judge their wording and letters only. Rows that run three places together
+  ("Harbor Beach Flower Park") are leftovers no script opens.
 - `scenes/`: whole screens. Names starting `st_` show the strings of a table one after another in the place the game
   draws them, six frames a sheet, so odd combinations (a subject under another sender) are meant.
 - `scenes/days_`: activity days, reached by a shortcut.
@@ -20,8 +25,7 @@ An `issue` is any of:
 - text off-centre where the original centres it: an option in its selection box, a label, a button;
 - garbage tiles, wrong or missing glyphs, a strike or stray pixels across letters, remains of the Japanese beside or under
   the English;
-- broken line breaks: a word split mid-line, a page ending mid-sentence with no reason, a one-word last line that looks
-  like a mistake;
+- broken line breaks: a word split over two lines, a page that breaks a sentence before a lone word or two;
 - an empty box where text belongs, when the original has text there;
 - a spelling mistake, or a name that differs from the glossary.
 
@@ -36,6 +40,7 @@ Standing non-bugs, `ok`:
 - the player is called Tom; numbers are zero or odd because the tour jumps straight into scenes;
 - `00M` and `0K` after a number are one tile each: "1 00M 2345 0K" reads 100M 23,450K yen. A lone `/` or `:` between
   empty cells waits for digits the game fills in;
+- a last line of one word: the wrapper already avoids short ones where the line count allows;
 - narrow, condensed lettering for long labels in small slots (for example "High-Speed Piercing Shell", "Counterterrorism");
 - one message drawn across another window in the title, Extras or `days_` scenes when the original's side has the same;
 - a dialogue page that ends with a comma or a dash and goes on in the next page of the same speaker;

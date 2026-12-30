@@ -1,0 +1,45 @@
+# image	rect	fill	text	style	align
+# 919: what the crew shout when they call an evacuation (effect sheet 8, loaded by 0x80073FC0 as 911 + effect)
+919	0,0,128,16	clear	It's dangerous here!	shout	c
+919	0,16,128,16	clear	Please evacuate!	shout	c
+919	0,32,128,16	clear	Look out!!	shout	c
+919	0,48,128,16	clear	Please evacuate!	shout	c
+919	0,64,128,16	clear	It is most unsafe!	shout	c
+919	0,80,128,16	clear	Do please evacuate!	shout	c
+919	0,96,128,16	clear	It's dangerous here!	shout	c
+919	0,112,128,16	clear	Please evacuate!	shout	c
+919	0,128,128,16	clear	It ain't safe here!	shout	c
+919	0,144,128,16	clear	Please evacuate!	shout	c
+919	0,160,128,16	clear	It's dangerous here!	shout	c
+919	0,176,128,16	clear	Please evacuate!	shout	c
+919	128,0,128,16	clear	It's dangerous!!	shout	c
+919	128,16,128,16	clear	Please evacuate.	shout	c
+919	128,32,128,16	clear	It's dangerous here!	shout	c
+919	128,48,128,16	clear	Please evacuate!	shout	c
+919	128,64,128,16	clear	It's dangerous here!	shout	c
+919	128,80,128,16	clear	Please evacuate.	shout	c
+919	128,96,128,16	clear	It's dangerous here...	shout	c
+919	128,112,128,16	clear	Evacuate at once.	shout	c
+919	128,128,128,16	clear	It's not safe here!	shout	c
+919	128,144,128,16	clear	You must evacuate!!	shout	c
+919	128,160,128,16	clear	It's dangerous!	shout	c
+919	128,176,128,16	clear	Evacuate right now!	shout	c
+# 818: ようこそ ちばへ on a leaning road sign of the battle map; "Welcome to" doesn't fit 22 px
+818	37,82,22,31	ink:#526a6a:10:0	-	-	l
+818	38,86,20,17	none	VISIT	road	c
+818	38,96,20,18	none	CHIBA	road	c
+# ほっ of a crew member on a break; the legs under it are copied from the frames that still drink
+613	135,165,20,13	copy:71,165	PHEW	phew	c
+613	194,165,22,18	copy:66,165	PHEW	phew2	c
+629	135,165,20,13	copy:71,165	PHEW	phew	c
+629	194,165,22,18	copy:66,165	PHEW	phew2	c
+645	135,165,20,13	copy:71,165	PHEW	phew	c
+645	194,165,22,18	copy:66,165	PHEW	phew2	c
+661	135,165,20,13	copy:71,165	PHEW	phew	c
+661	194,165,22,18	copy:66,165	PHEW	phew2	c
+677	135,165,20,13	copy:71,165	PHEW	phew	c
+677	194,165,22,18	copy:66,165	PHEW	phew2	c
+693	135,165,20,13	copy:71,165	PHEW	phew	c
+693	194,165,22,18	copy:66,165	PHEW	phew2	c
+709	135,165,20,13	copy:71,165	PHEW	phew	c
+709	194,165,22,18	copy:66,165	PHEW	phew2	c
