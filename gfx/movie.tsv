@@ -1,7 +1,7 @@
 # Captions over MOVIE.STR (drawn at runtime by the build; the video itself is unchanged). Check, frames and preview: tools/movie.py.
 # movie, first frame, last frame (the number in the sector header, 1 = first, 12 a second), box x,y,w,h (covers the burned-in Japanese), align (c/l/r), English (" / " = next row), Japanese
 # Left-aligned text starts at the top of its box, the rest is centred in the height. A row that repeats the text and corner of the one before only grows the box.
-# Optional last column "gloss": a sign in the picture that moves or stands upright. The text is drawn over the picture and nothing is covered. "credit": a card of names, as long on screen as the original.
+# Optional last column "gloss": a sign in the picture that moves or stands upright. The text is drawn over the picture and nothing is covered. "credit": a card of names, as long on screen as the original. "logo": the title logo card (tools/movie.py).
 0	1	27	60,74,200,68	c	Supervisor/Director / Akio Jissoji	監修・演出 / 実相寺 昭雄
 0	36	69	60,74,200,68	c	Art Setting/Mechanical Design / Makoto Kobayashi	メカデザイン・美術設定 / 小林 誠
 0	98	118	60,218,200,14	c	SAFETY FIRST	安全第一	gloss
@@ -10,7 +10,7 @@
 0	161	177	60,2,200,14	c	KEEP CLEAN	いつも清潔に	gloss
 0	163	212	10,180,210,40	l	Animation Production / Phoenix Entertainment Co., Ltd.	アニメーション制作 / 株式会社フェニックス・エンタテインメント
 0	214	261	90,10,226,82	r	Theme Song "Believe My Heart" / Lyrics: Tsuyoshi Matsumoto / Music/Arrangement: Shinji Kawashima / Vocals: Chizuka/MARIO	主題歌「Believe My Heart」 / 作詞：松本 剛 / 作曲・編曲：川島 伸二 / 歌：千鶴伽/MARIO	credit
-0	301	328	80,206,160,20	c	Earth Defenders Corp.	有限會社 地球防衛隊
+0	301	327	0,0,320,240	c	Earth Defenders Corp.	有限會社 地球防衛隊	logo
 0	338	465	8,186,304,42	c	I asked my heart, but still I can't see / the bible of justice	問いかけた　心に / まだ見えぬ　正義のバイブル
 0	427	465	60,2,200,28	c	Defenders Wanted! / You're the idol!!	防衛隊隊員募集 / 君こそアイドルだ！！	gloss
 0	466	611	8,186,304,42	c	With every smile that I win back / I carve the answer into my heart	ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく

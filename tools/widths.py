@@ -3,6 +3,7 @@ from collections import defaultdict
 import re
 from struct import unpack_from
 
+import condensed
 import extract as src
 import latin
 
@@ -35,8 +36,10 @@ def windows(data):
                     group = 'news'
                 elif x in (23, 30, 31) and y in (42, 44):
                     group = 'toast'
-                elif x in (18, 20) and y in (21, 30):
+                elif x == 20 and y == 30:  # 53 x 40 window, the only one narrower than the story box
                     group = 'notice'
+                elif x == 18 and y == 21:  # 72 or 81 wide (EVENT 12 0xD880): at least as wide as the story box
+                    group = 'story'
                 else:
                     continue
                 if group and key < src.BLOCK//4:
@@ -149,6 +152,45 @@ def export(tree, rows, markers, out):
             for i, group in enumerate(groups(r, calls), 1):
                 key = r.id if i == 1 else f'{r.id}#{i}'
                 print(key, group, original(r.jp), en, sep='\t', file=text)
+
+
+def english_lines(r, en):
+    """What the English build draws for a record: one string per line, one character per cell of its box."""
+    import layout
+    line = layout.render(r.id, r.jp, en).replace('{end}', '')
+    if r.kind in ('static', 'small') and layout.length(line) > layout.limit(r.id):  # condensed strips
+        size = 8 if r.kind == 'small' else 12
+        return ['#' * (sum(condensed.cells(line, size)) * (1 if size == 8 else 2))]
+    line = line.replace('{NAME}', 'W'*5)
+    for wide in list(latin.SYMBOLS)[:latin.WIDE]:
+        line = line.replace(wide, wide*2)
+    return [re.sub(r'\{\w+\}', '', part) for part in re.split(r'\{(?:n|wait|page|scroll)\}', line)]
+
+
+def english(tree, rows, en, templates, out):
+    """Export the English per use as boxes.py reads it, and fail on a line wider than any box it lands in."""
+    from marker import exclude
+    import layout
+    calls = windows((tree/'EVENT.MPD').read_bytes())
+    lines, bad = [], []
+    for r in rows:
+        if exclude(r) or not en.get(r.id):
+            continue
+        if r.id in templates:  # digit cells stay where the game writes them: never more cells than the Japanese
+            if len(templates[r.id]) > len(original(r.jp)):
+                bad.append(f'{r.id}: template longer than the Japanese')
+            continue
+        drawn = english_lines(r, en[r.id])
+        for i, group in enumerate(groups(r, calls), 1):
+            key = r.id if i == 1 else f'{r.id}#{i}'
+            lines.append('\t'.join((key, group, original(r.jp), r'\n'.join(drawn))) + '\n')
+            width, room = max(map(len, drawn)), layout.boxes()[group]
+            if width > room:
+                bad.append(f'{key} {group}: {width} > {room} cells')
+    out.mkdir(parents=True, exist_ok=True)
+    (out/'text.tsv').write_text(''.join(lines), encoding='utf8', newline='\n')
+    if bad:
+        raise ValueError('\n'.join([f'{len(bad)} English lines leave their box', *bad]))
 
 
 def check(out):

@@ -101,16 +101,13 @@ def view(eid, jp):
 def limit(eid):
     """Columns of the narrowest box this text appears in."""
     g = groups().get(eid, ())
-    if "equipment" in g:  # 192 px on screen; insertion widens the 36-byte records (4 + 26 * 2 = 56 bytes, 70 fit 4 KB)
-        return 26
-    own = [boxes()[x] for x in g if x not in ("news", "toast", "notice")] or [boxes()[x] for x in g]
-    return min(own) if own else 0
+    return min((boxes()[x] for x in g), default=0)
 
 
 def condensed_fits(eid, line):
     """Whether a line too long for the normal font fits its box as a condensed strip."""
     g, size = set(groups().get(eid, ())), 8 if "small" in kind_of(eid) else 12
-    if not g & (STRIPS | {"medium"}) or set(visible(line)) - set(condensed.GLYPHS) - {" "}:
+    if not g & (STRIPS | {"medium", "tinyName"}) or set(visible(line)) - set(condensed.GLYPHS) - {" "}:
         return False
     line = re.sub(r"\{(?!color)\w+\}", "", line)
     return sum(condensed.cells(line, size)) * size <= limit(eid) * (8 if size == 8 else 6)
@@ -194,6 +191,7 @@ def slots(jp):
     return sum(bool(visible(s).strip("　 ")) for s in re.split(r"\{(?:n|page|wait|scroll)\}", jp))
 
 
+@cache
 def render(eid, jp, en):
     """The control-coded English, in the notation of the jp column."""
     kind = form(eid, jp)

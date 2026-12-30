@@ -14,7 +14,7 @@ notice	none	26	work/width/event_21_21_b978/final.png	x80 y120, centre-screen eve
 toast	none	22	work/width/event_20_20_9250/final.png	x124 y176, 132 px shared with shorter notifications
 mail	stored	36	work/width/logos_mail_open/final.png	x48..264, four lines, 144 sprites
 vehicleInfo	stored	36	work/width/logos_database_vehicle/final.png	x40 y160..224. Four lines including the yellow name
-equipment	px	16	work/width/part/final.png	x104 y176/192. Fixed 36-byte record includes header
+equipment	px	26	work/width/part/final.png	x104 y176/192, 192 px on screen. Byte strings: 26 letters fit the 36-byte record
 developmentDetail	px	26	work/width/stock/final.png	x128..284 y72 and y88
 title	stored	16	work/width/titleText/t800991A8_0002_p1.png	Four-row fallback. Live menu art in title_extras spans 108 px
 cardLoad	stored	30	work/width/title_load/final.png	x80 y56. Leave margin before x272
@@ -42,7 +42,7 @@ symbol	none	2	work/width/part/f002700.png	x154. One original full cell
 year	px	6	work/width/logos_desktop/final.png	x248..296 at 8 px
 keyTab	px	8	work/width/name_entry/final.png	x248..304. HIRAGANA and KATAKANA are condensed tiles in the small font (tools/latin.py)
 mini	px	5	work/width/save/f002440.png	Five 8 px slots in the small save header
-tinyName	px	7	work/width/logos_activity_plan/final.png	40 px promotion cell. Drawn as condensed name tiles in the small font (tools/latin.py)
+tinyName	px	4	work/width/lineup_summary/final.png	Plan summary lineup, columns moved 36 px apart (tools/insert.py). Longer names are condensed strips
 name	none	7	work/width/logos_schedule/final.png	x44..86 within the portrait
 sender	none	7	work/width/logos_mail/final.png	x112..154 before subject. Also used in open mail
 pilot	none	9	work/width/battle_action_m01/final.png	x128..182, reserve the arrow

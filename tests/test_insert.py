@@ -12,16 +12,16 @@ import movie
 
 
 def test_rects_draw_what_the_preview_draws():
-    for caption in movie.captions():
+    for caption in movie.steps(movie.captions()):
+        g = caption.grey
+        colours = (0, (240, g, g) if g else 16, 255, g)  # as movie_hook.asm sets them for this caption
         for ground in (60, 200):
-            want = movie.draw(np.full((240, 320, 3), ground, np.uint8), caption)
+            want = np.full((240, 320, 3), ground, np.uint8)
+            movie.draw(want, caption)  # edits in place
             got = np.full((240, 320, 3), ground, np.uint8)
-            if want is None:  # draw() edits in place
-                want = np.full((240, 320, 3), ground, np.uint8)
-                movie.draw(want, caption)
             for x, y, w, h, colour in insert.rects(caption):
                 assert h < 16 and x + w <= 320 and y + h <= 240
-                got[y:y + h, x:x + w] = (0, 16, 255)[colour]
+                got[y:y + h, x:x + w] = colours[colour]
             assert (got == want).all(), caption
 
 

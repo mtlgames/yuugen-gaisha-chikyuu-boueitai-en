@@ -183,7 +183,7 @@
 981	1a01c447a6d33ebf86c40d605ac69f90ae93ebde	ok	-	4
 985+986	993ee21bb6c8c12aea7974ec162bbec8e510ab55	ok	-	3
 staff roll	9c7090c721a5708d1bddcdf95f7c5d7d4f2118b9	ok	codex: no Japanese, nothing cut off	217
-movie 0	2e36e70b3c1d42b8d433b84b3fcf58326d4d2708	ok	codex ok; brushed logo at 301 kept as artwork with its English caption, asked in docs/status.md	16
+movie 0	7597065b43e95eb0ef06dd4f11110f8adcc2c729	ok	-	16
 movie 1	8236972cb11887f63b51b676ed84fde1af62af31	ok	codex ok	11
 movie 2	c5798936b8f289b20224f150abd9cd74cd18585c	ok	codex ok	1
 movie 3	0779d354cbb6c9f4790b0f6a4e4df59ca75e0c86	ok	codex ok	3

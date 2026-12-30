@@ -141,12 +141,13 @@ def engine(exe):
     # draw_static_str: count bit 14 marks our byte strings. Strings the game builds itself (digit templates)
     # keep halfwords and 12 px. The stub turns a byte into the halfword code (t3) and keeps the cursor (t4).
     # The game overwrites the sprites of blank cells with 12 px digits after drawing.
-    edit(0x178a4, 0x08000000 | STUB >> 2, 0x96030000)  # j STUB / lhu v1,0(s0)
+    # The delay slot must not load from s0: it is odd on every second byte of a byte string.
+    edit(0x178a4, 0x08000000 | STUB >> 2, 0x00065840)  # j STUB / sll t3,a2,1
     edit(STUB,
          0x32494000,  # andi t1,s2,4000
          0x15200005,  # bne t1,zero,bytes
-         0x00065840,  # sll t3,a2,1
          0x01665821,  # addu t3,t3,a2
+         0x96030000,  # lhu v1,0(s0)           halfword strings only, used two instructions later
          0x000b5080,  # sll t2,t3,2           original strings: x = index * 12
          0x08000000 | STUB + 26*4 >> 2,  # j out
          0x00605821,  # move t3,v1

@@ -87,7 +87,7 @@ frame:
     lui     t0, hi(captions)
     addiu   t0, t0, lo(captions)
     li      t8, COUNT
-@@caption:                      ; .byte movie, 0 / .halfword first, last, rectangles / .word address
+@@caption:                      ; .byte movie, grey / .halfword first, last, rectangles / .word address
     lbu     v0, 0(t0)
     lhu     v1, 2(t0)
     lhu     t1, 4(t0)
@@ -98,10 +98,24 @@ frame:
     sltu    v0, t1, s0
     bnez    v0, @@next
     nop
+    lbu     t4, 1(t0)           ; 0, or the ink grey of a logo card: its colours 1 (seal) and 3 (ink)
     lhu     t1, 6(t0)
     lw      t2, 8(t0)
-    nop
-@@rect:                         ; x:9 y:8 width:9 height:4 colour:2
+    lui     t5, hi(colours)
+    lui     v1, 0x6010
+    beqz    t4, @@panel
+    ori     v1, v1, 0x1010      ; the panel's near black
+    sll     v0, t4, 8
+    sll     v1, t4, 16
+    or      v0, v0, v1
+    lui     v1, 0x6000
+    or      v0, v0, v1          ; green and blue at the grey
+    or      v1, v0, t4
+    sw      v1, lo(colours+12)(t5)
+    ori     v1, v0, 0xF0        ; red stays at 240
+@@panel:
+    sw      v1, lo(colours+4)(t5)
+@@rect:                        ; x:9 y:8 width:9 height:4 colour:2
     lw      t3, 0(t2)
     addiu   t2, t2, 4
     srl     v0, t3, 30
@@ -147,8 +161,8 @@ send:
     jr      ra
     sw      a0, 0x1810(t9)
 
-colours:                        ; flat rectangle: black, the panel's near black, white
-    .word   0x60000000, 0x60101010, 0x60FFFFFF
+colours:                        ; flat rectangle: black, the panel's near black (or the seal), white, the logo's ink
+    .word   0x60000000, 0x60101010, 0x60FFFFFF, 0x60000000
 captions:
     .incbin CAPFILE
 .close

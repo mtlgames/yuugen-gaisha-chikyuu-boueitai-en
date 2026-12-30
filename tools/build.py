@@ -13,12 +13,12 @@ STAGE = ROOT / "work/stage"  # the copy a build patches
 TOOLS = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
 
 
-def unpack(disc: Path) -> Path:
-    """Refresh the working tree from the verified single-track BIN."""
+def unpack(disc: Path, image: Path = SRC) -> Path:
+    """Refresh the working tree from the verified single-track BIN (or from a built one)."""
     check_rom.check()
     disc.mkdir(parents=True, exist_ok=True)
     # dumpsxiso records -x verbatim. Keep layout.xml relative to its own tree.
-    subprocess.run([TOOLS / "dumpsxiso.exe", "-q", "-x", "tree", "-s", "layout.xml", SRC],
+    subprocess.run([TOOLS / "dumpsxiso.exe", "-q", "-x", "tree", "-s", "layout.xml", image.resolve()],
                    cwd=disc, check=True)
     return disc / "tree"
 

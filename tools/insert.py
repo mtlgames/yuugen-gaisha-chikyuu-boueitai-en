@@ -14,6 +14,7 @@ import latin
 import layout
 import marker
 import movie
+import widths
 
 ROOT = src.ROOT
 ARMIPS = ROOT / "tools/armips/armips.exe"
@@ -161,8 +162,10 @@ def static(row, en, lettering):
     if row.id in TEMPLATES:
         text = TEMPLATES[row.id]
         color = [0xFFD0 + i for i in range(5) if f"{{color{i}}}" in row.jp]
-        if row.id == "x9c1f0":  # "(at least" takes three cells; the number goes in the fourth
-            words = lettering.strip("(Min", 2) + [0, 0] + lettering.strip(")", 1) + [0]
+        if row.id == "x9c1f0":  # "(Need" condensed in two cells; the number goes in the fourth
+            if not en.endswith(")"):
+                raise ValueError(f"{row.id}: {en!r} has no closing bracket to move past the number")
+            words = lettering.strip(en[:-1], 2) + [0, 0] + lettering.strip(")", 1) + [0]
         else:
             words = [0 if c == " " else halfword(c) for c in text]
         return record(color[:1] + words, len(words), wide=True)
@@ -315,6 +318,16 @@ def abilities(data):
             pack_into("<H" if stride == 4 else "<B", data, pos + 2, w)
 
 
+def summary_columns(data):
+    """The plan summary's lineup: columns 32 px apart leave no gap after a four-cell name or MAGAZINES."""
+    for table, entries, old, new in ((0x80011A58, 6, (144, 176, 208), (144, 180, 216)),  # member names
+                                     (0x80011A74, 4, (144, 176), (144, 184))):           # media
+        for i in range(entries):
+            pos = table + FILE + 4 * i
+            x, = unpack_from("<H", data, pos)
+            pack_into("<H", data, pos, new[old.index(x)])
+
+
 def save_title(data, en, address):
     """Copy the whole full-width title from `address` instead of the 21 bytes of the Japanese."""
     for code, offset in SAVE_COPIES.items():
@@ -347,14 +360,18 @@ def save_title(data, en, address):
 
 
 def rects(caption):
-    """The pixels movie.draw changes, as flat rectangles (x, y, width, height, colour 0-2)."""
+    """The pixels movie.draw changes, as flat rectangles (x, y, width, height, colour 0-3 of movie_hook.asm)."""
     canvas = np.full((240, 320, 3), 128, np.uint8)
     movie.draw(canvas, caption)
     grey = canvas[..., 0]
-    out, layers = [], [(0, grey == 0), (2, grey == 255)]
+    panel, layers = 1, [(0, grey == 0), (2, grey == 255)]
+    if caption.flag == "logo":  # a white card, then the ink and the red seal in the two colours of this fade step
+        ink, seal = movie.logo()
+        panel, layers = 2, [(3, ink), (1, seal)]
+    out = []
     if caption.flag != "gloss":  # the panel is one rectangle under the letters
         x, y, w, h = caption.box
-        out += [(x, top, w, min(15, y + h - top), 1) for top in range(y, y + h, 15)]
+        out += [(x, top, w, min(15, y + h - top), panel) for top in range(y, y + h, 15)]
     for colour, mask in layers:
         open_runs = {}  # (x, width) -> [y, height]
         for y in range(241):
@@ -373,7 +390,7 @@ def rects(caption):
 
 def caption_data(address):
     """The caption table and rectangles as movie_hook.asm reads them, loaded at `address`."""
-    caps = movie.captions()
+    caps = movie.steps(movie.captions())
     lists, blobs = {}, bytearray()
     table = bytearray()
     start = address + 12 * len(caps)
@@ -383,12 +400,12 @@ def caption_data(address):
         if raw not in lists:
             lists[raw] = start + len(blobs)
             blobs += raw
-        table += pack("<BBHHHI", c.movie, 0, c.first, c.last, len(words), lists[raw])
+        table += pack("<BBHHHI", c.movie, c.grey, c.first, c.last, len(words), lists[raw])
     return len(caps), bytes(table + blobs)
 
 
 def movie_hook(tree, loader, earth):
-    work = ROOT / "work/movie"
+    work = tree.parent / "movie"  # beside the tree, so two builds don't share it
     work.mkdir(parents=True, exist_ok=True)
     blob, captions = work / "blob.bin", work / "captions.bin"
 
@@ -438,6 +455,7 @@ def insert(tree):
     reserve = LOADER_BYTES + 44
     address, spare = pack_exe(data, exe_rows, en, lettering, reserve)
     abilities(data)
+    summary_columns(data)
     save_title(data, en, address + LOADER_BYTES)
 
     original = (tree / "EARTH.MPD").read_bytes()
@@ -459,5 +477,6 @@ def insert(tree):
     (tree / src.EXE).write_bytes(data)
     size = movie_hook(tree, address, earth)
     (tree / "EARTH.MPD").write_bytes(earth)
+    widths.english(tree, rows, en, TEMPLATES, tree.parent / "width_en")
     print(f"EXE string space left {spare}, condensed cells {len(lettering.cells)}/{len(STRIP_CELLS)}, "
           f"small {len(lettering.small)}, roll tiles {tiles}, movie captions {size} bytes")

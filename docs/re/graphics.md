@@ -125,7 +125,7 @@ Every Japanese text in the streams, with the first frame that shows it (the post
 | 3 | 216 | 安全第一 |
 | 4 | 146 | 安全第一 / 高電圧注意 |
 
-The calligraphy logo at 301 stays in the picture as artwork, with its English name in the caption below it (asked in `docs/status.md`). The shoulder sign `安全第一` is glossed at 98 and not again at 138.
+The calligraphy logo at 301–327 is covered by a white card with the English brush logo of the title screen (decision D5; flag `logo` in `gfx/movie.tsv`), its ink fading in and out with the Japanese. The film cross-fades to the next shot over 321–327; the card stays opaque there and cuts to the shot at 328. The shoulder sign `安全第一` is glossed at 98 and not again at 138.
 
 Seen and left without a caption, all in stream 0: the hangar sign at 681 (it reads SAFETY FIRST itself), the logo card at 1141 (EARTH DEFENDERS CORP. is on it), the small panels of the poster at 427–465 (half hidden behind the girls and the lyrics; translated in stream 1), a cropped banner at 601–611 (`…い 社会 … ろう`), an exit sign at 817 and `ノルナ`/`安全第一` in the distance on the robot. Streams 5 and 6 show no text.
 

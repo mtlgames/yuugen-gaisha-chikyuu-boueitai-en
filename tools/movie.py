@@ -6,7 +6,8 @@
 """
 import subprocess
 import sys
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
+from functools import cache
 from pathlib import Path
 from struct import unpack_from
 
@@ -20,7 +21,13 @@ FPS = 12         # docs/re/graphics.md, section 2
 SECOND = FPS     # shortest time on screen
 SPEED = 17       # letters a second, for each caption on its own
 ROW, LETTER = 14, 6
-FLAGS = ("", "gloss", "credit")
+FLAGS = ("", "gloss", "credit", "logo")
+# "logo": the whole frame becomes a white card with the English brush logo of the title screen, over the Japanese
+# calligraphy. Ink grey by frame of movie 0, measured on the film: it fades in with the Japanese, and fades out to
+# white over the frames where the film cross-fades to the next shot. Frames not listed are full black.
+LOGO_INK = {301: 231, 302: 206, 303: 183, 304: 158, 305: 134, 306: 110, 307: 110, 308: 86, 309: 62, 310: 38,
+            322: 35, 323: 68, 324: 103, 325: 137, 326: 174, 327: 210}
+INK = 14
 
 
 @dataclass
@@ -33,6 +40,36 @@ class Caption:
     rows: list
     jp: str
     flag: str
+    grey: int = 0  # ink of one fade step of a logo card
+
+
+@cache
+def logo():
+    """(ink, seal) masks of the card, from the redrawn title picture (gfx/logo.tsv)."""
+    earth = bytearray(gfx.original())
+    gfx.edit(earth, "logo")
+    art = gfx.Picture(earth, "927+928").rgb[:192, :320].astype(int)  # below: the copyright lines
+    seal = (art[..., 0] - art[..., 1] > 60) & (art[..., 1] < 170)
+    ink = (art.max(-1) < 128) & ~seal
+    out = np.zeros((2, 240, 320), bool)
+    out[:, 16:208] = ink, seal  # centred where the Japanese stands
+    return out[0], out[1]
+
+
+def steps(caps):
+    """What the build draws: a logo card becomes one caption for each run of frames with the same ink."""
+    out = []
+    for c in caps:
+        if c.flag != "logo":
+            out.append(c)
+            continue
+        for n in range(c.first, c.last + 1):
+            grey = LOGO_INK.get(n, INK)
+            if out and out[-1].grey == grey and out[-1].last == n - 1:
+                out[-1].last = n
+            else:
+                out.append(replace(c, first=n, last=n, grey=grey))
+    return out
 
 
 def captions():
@@ -108,6 +145,12 @@ def frames(movie, folder):
 def draw(frame, c):
     """Text in the game font: from the top of the box when aligned left (panels), else in the middle."""
     x, y, w, h = c.box
+    if c.flag == "logo":
+        ink, seal = logo()
+        frame[:] = 255
+        frame[ink] = c.grey
+        frame[seal] = (240, c.grey, c.grey)
+        return
     if c.flag != "gloss":
         frame[y:y + h, x:x + w] = 16
     top = y if c.align == "l" else y + (h - len(c.rows) * ROW) // 2
@@ -128,7 +171,7 @@ def draw(frame, c):
 
 def overlay(frame, caps, n):
     """Every caption of one movie that is up at frame n. The preview and the review sheet both draw through this."""
-    for c in caps:
+    for c in steps(caps):
         if c.first <= n <= c.last:
             draw(frame, c)
     return frame
@@ -138,7 +181,7 @@ def sheet(movie):
     """What the captions put on screen: each stretch of frames that looks the same, under its frame numbers.
     Magenta is where the film shows through."""
     caps = [c for c in captions() if c.movie == movie]
-    edges = sorted({e for c in caps for e in (c.first, c.last + 1)})
+    edges = sorted({e for c in steps(caps) for e in (c.first, c.last + 1)})
     out = []
     for first, after in zip(edges, edges[1:]):
         label = np.zeros((ROW, 320, 3), np.uint8)

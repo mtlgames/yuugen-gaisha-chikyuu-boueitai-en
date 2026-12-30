@@ -1,3 +1,6 @@
+x10c5c	heading
+x10c94	heading
+x10ccc	heading
 m00_0000	news,story
 m00_1429	news,story
 m00_1000	vehicleInfo
@@ -6750,7 +6753,7 @@ m10_0118	portraitTop,story
 m10_0119	story
 m10_0120	portraitTop,story
 m10_0121	choice
-m10_0122	notice,story
+m10_0122	story
 m10_0123	portrait,story
 m10_0124	choice
 m10_0125	news,story
@@ -7441,7 +7444,7 @@ m11_0272	portraitTop,story
 m11_0121	portraitTop,story
 m11_0273	portraitTop,story
 m11_0274	story
-m11_0122	notice,story
+m11_0122	story
 m11_0123	portrait,portraitTop,story
 m11_0124	news,portraitTop,story
 m11_0266	portraitTop,story
@@ -14451,9 +14454,6 @@ m98_0067	equipment
 m98_0068	equipment
 m98_0069	equipment
 title	title
-x10c5c	heading
-x10c94	heading
-x10ccc	heading
 x98cfc	cardStatus
 x98d80	cardOptions
 x98d98	title
