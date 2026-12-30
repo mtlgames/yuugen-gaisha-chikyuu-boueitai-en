@@ -246,12 +246,12 @@ local SCENES = {
     presses = title_to_newgame(),
   },
   tv_news = {
-    op = { 0x5A, 0x00, 5, 6 },
+    op = { 0x5A, 0x00, 5, 11 },
     ev_jump = 0x01250,
     presses = title_to_newgame(),
   },
   newspaper = {
-    op = { 0x5A, 0x00, 5, 6 },
+    op = { 0x5A, 0x00, 5, 11 },
     ev_jump = 0x04E40,
     presses = title_to_newgame(),
   },

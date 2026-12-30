@@ -183,11 +183,11 @@
 981	1a01c447a6d33ebf86c40d605ac69f90ae93ebde	ok	-	4
 985+986	993ee21bb6c8c12aea7974ec162bbec8e510ab55	ok	-	3
 staff roll	9c7090c721a5708d1bddcdf95f7c5d7d4f2118b9	ok	codex: no Japanese, nothing cut off	217
-movie 0	39baa2dbbeef2106049933a3a6d4b60db410edea	ok	English captions legible with no clipping or overlap.	16
-movie 1	8236972cb11887f63b51b676ed84fde1af62af31	ok	codex ok	11
-movie 2	c5798936b8f289b20224f150abd9cd74cd18585c	ok	codex ok	1
-movie 3	0779d354cbb6c9f4790b0f6a4e4df59ca75e0c86	ok	codex ok	3
-movie 4	ecb221e59bc3d5eaf8a0f9d95dbcdcabce1617c9	ok	codex ok	1
+movie 0	e9881546accf69adb5a49a41133a0549eb307db1	ok	-	16
+movie 1	b6264c1d93a0e1d39edccc4ecd5b567ac44c91f0	ok	-	11
+movie 2	b3cc0d76cda9d05066da16194a67e0691c3da4b6	ok	-	1
+movie 3	c6360fbafee544350c3c75ad335dd79860e13908	ok	-	3
+movie 4	55094d51aedb9cf4620f06d6d23b5636e367e222	ok	-	1
 541	-	as is	English CD cover
 542	-	as is	English CD cover
 1540+1541	-	as is	no text in the picture

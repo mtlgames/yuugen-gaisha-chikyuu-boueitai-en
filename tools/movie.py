@@ -159,9 +159,9 @@ def draw(frame, c):
         left = x + {"l": 2 if wide + 2 <= w else 0, "c": (w - wide) // 2, "r": w - wide}[c.align]
         ink = np.zeros((ROW, wide), bool)
         for j, letter in enumerate(row):
-            for k, column in enumerate(bytes.fromhex(latin.GLYPHS[ord(letter) - 32])):
-                for line, bit in enumerate((0, 1, 1, 2, 3, 4, 4, 5, 5, 6)):
-                    ink[line + 2, j * LETTER + k] = column >> bit & 1
+            for k, column in enumerate(latin.columns(letter)):
+                for line in range(ROW - 1):
+                    ink[line + 1, j * LETTER + k] = column >> line & 1
         if c.flag == "gloss":  # over the picture: a dark edge keeps it legible
             for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1), (-1, -1), (-1, 1), (1, -1), (1, 1)):
                 ys, xs = np.nonzero(ink)

@@ -273,9 +273,9 @@ def headings(data, rows, en, earth):
         text = en[r.id]
         ink = np.zeros((16, -(-len(text) * 6 // 12) * 12), bool)
         for i, c in enumerate(text):
-            for x, mask in enumerate(bytes.fromhex(latin.GLYPHS[ord(c) - 32])):
-                for y, bit in enumerate(condensed.STRETCH):
-                    ink[y + 3, i * 6 + x] = mask >> bit & 1
+            for x, mask in enumerate(latin.columns(c)):
+                for y in range(13):
+                    ink[y + 3, i * 6 + x] = mask >> y & 1
         count = ink.shape[1] // 12
         if count > 7:
             raise ValueError(f"{r.id}: {text!r} needs {count} records")

@@ -19,6 +19,20 @@ GLYPHS = """
 7c14141408 081414147c 7c08040408 4854545424 043f444420 3c4040207c 1c2040201c 3c4030403c
 4428102844 0c5050503c 4464544c44 0008364100 00007f0000 0041360800 0804081008
 """.split()
+STRETCH = (0, 1, 1, 2, 3, 4, 4, 5, 5, 6)  # scanline -> row of GLYPHS
+# Letters that reach below the line, and punctuation a stretched dot would spoil. Bit 0 is scanline 3 of the cell, where
+# the letters above start; bit 9 is the base line and bits 10-12 the three scanlines under it.
+SCANLINES = {
+    ".": (0, 0x300, 0x300, 0, 0),
+    ",": (0, 0xB00, 0x700, 0, 0),
+    ":": (0, 0x330, 0x330, 0, 0),
+    ";": (0, 0xB30, 0x730, 0, 0),
+    "g": (0x09F0, 0x1208, 0x1208, 0x1208, 0x0FF8),
+    "j": (0x0800, 0x1000, 0x1008, 0x0FFB, 0),
+    "p": (0x1FF8, 0x0208, 0x0208, 0x0208, 0x01F0),
+    "q": (0x01F0, 0x0208, 0x0208, 0x0208, 0x1FF8),
+    "y": (0x09F8, 0x1200, 0x1200, 0x1200, 0x0FF8),
+}
 # Message bytes 01.. on the free first row of page 2. The first two fill a 12 px cell in static text:
 # ㍋ reads "00M" and ㌔ "0K". The game splits money at 億 and 万, so "1 ㍋ 2345 ㌔" is 100M 23450K yen.
 WIDE = 2
@@ -48,6 +62,14 @@ def byte(c):
     if not ' ' <= c <= '~':
         raise ValueError(f"no glyph for {c!r}")
     return ord(c)
+
+
+def columns(c):
+    """One 13-bit mask per pixel column of a character, bit 0 at scanline 3 of its cell."""
+    if c in SCANLINES:
+        return SCANLINES[c]
+    rows = bytes.fromhex(SYMBOLS[c] if c in SYMBOLS else GLYPHS[ord(c) - 32])
+    return tuple(sum((mask >> bit & 1) << y for y, bit in enumerate(STRETCH)) for mask in rows)
 
 
 def static(text):
@@ -83,15 +105,14 @@ def font(earth):
         earth[base+552+y*128:base+558+y*128] = b'\x11'*6
     for code in [*range(1, 1+len(SYMBOLS)), *range(32, 127), *range(128, 128+len(KEYS))]:
         c = chr(code) if code < 128 else KEYS[code-128]
-        cols = bytes.fromhex([*SYMBOLS.values()][code-1] if code < 32 else GLYPHS[ord(c)-32])
-        assert len(cols) == 5 or code <= WIDE and len(cols) < 13 and max(cols) < 128
+        cols = columns([*SYMBOLS][code-1] if code < 32 else c)
+        assert len(cols) == 5 or code <= WIDE and len(cols) < 13
         for y in range(16):
             start = base+552+((code & 240)+y)*128+(code & 15)*6
             pixels = [1]*12
-            if 3 <= y < 13:
-                bit = (0, 1, 1, 2, 3, 4, 4, 5, 5, 6)[y-3]
+            if y >= 3:
                 for x, mask in enumerate(cols):
-                    if mask >> bit & 1:
+                    if mask >> (y-3) & 1:
                         pixels[x + (3 if code >= 128 else 0)] = 0
             earth[start:start+6] = bytes(a+b*16 for a, b in zip(pixels[::2], pixels[1::2]))
 

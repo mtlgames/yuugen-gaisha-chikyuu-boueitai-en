@@ -250,10 +250,9 @@ def verify_font(out):
         image = Image.open(out/'viewer'/f'b01_0000_p{page}.png').convert('RGB')
         for i, line in enumerate(lines):
             for j, c in enumerate(line):
-                columns = bytes.fromhex(latin.GLYPHS[ord(c)-32])+b'\0'
-                for y, bit in enumerate((0, 1, 1, 2, 3, 4, 4, 5, 5, 6)):
-                    for x, col in enumerate(columns):
+                for y in range(13):
+                    for x, col in enumerate((*latin.columns(c), 0)):
                         xy = 52+j*6+x, 155+i*16+y
-                        if (min(image.getpixel(xy)) > 180) != bool(col & (1 << bit)):
+                        if (min(image.getpixel(xy)) > 180) != bool(col >> y & 1):
                             raise ValueError(f'Page {page} line {i+1} {c!r} pixel {xy}')
     print('ASCII, repeated spaces, name and full second page match the rendered font')

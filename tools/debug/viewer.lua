@@ -53,6 +53,7 @@ local ready = false
 local shot_pending = false
 local wait_frames = 0
 local last_ptr = -1
+local stuck = 0
 local done_all = false
 local seen_ptrs = {}
 local shown_count = 0
@@ -133,6 +134,8 @@ L.on_exec(0x8001573C, function()
   patch_fffe(ptr)
   regs.a1 = cur_id
   active_slot = regs.a0 % 7
+  poke(MSGWIN_BASE + active_slot * 0x44, 1)         -- a kept window ({wait_keep}) would end the next string unseen
+  poke(MSGWIN_BASE + active_slot * 0x44 + 0x19, 0)
   page = 0
   ready = true
   shot_pending = false
@@ -192,7 +195,17 @@ L.on_frame(function(n)
     local is_wait = (code == 0xFFF8 or code == 0xFFFD or code == 0xFFFA or code == 0xFFFF)
     local is_end_keep = (st == 4 or done_flag == 2)
 
+    if is_wait and ptr == last_ptr then  -- the game missed the press: press again
+      stuck = stuck + 1
+      if stuck == 40 then
+        stuck = 0
+        L.press("circle", 4)
+        L.press("-", 4)
+      end
+    end
+
     if (is_wait or is_end_keep) and ptr ~= last_ptr then
+      stuck = 0
       if not shot_pending then
         shot_pending = true
         wait_frames = 3 -- allow GPU to finish presenting full page
