@@ -153,7 +153,7 @@ Several English forms in one cell, separated by " / ", are all accepted; the fir
 | P・ツルハシ | Power Pickaxe | | P・ = Power | |
 | P・スクレーパー / P・スクレーバー | Power Scraper | | | |
 | P・ヘルメット | Power Helmet | | | |
-| 電磁キャノン | EM Cannon | | | |
+| 電磁キャノン | Electromagnetic Cannon | | | |
 | スモークキャノン | Smoke Cannon | | | |
 | ノルマ | quota / Quota / target | | set by Head Office | |
 | 救難救助 | rescue | | | |

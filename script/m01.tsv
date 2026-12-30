@@ -247,10 +247,10 @@ m01_1463	MESS.MPD	2772c	mess	736	216dc	{color3}ハルカ{color0}{n}「それじ�
 m01_1464	MESS.MPD	277c0	mess	736	216e0	{color3}ハルカ{color0}{n}「あ、それじゃ私と同じです。{n}　私も、ビデオを借りてきて{n}　じっくり見る方が好きだし。{end}	Oh, then you're the same as me. I'd rather rent a video and take my time watching it, too.
 m01_1465	MESS.MPD	27824	mess	736	216e4	{color3}ハルカ{color0}{n}「え？{n}{n}{n}{wait}{scroll}　ふふっ{scroll}　{NAME}班長らしいですね。{scroll}{scroll}{n}{wait}{scroll}　私とお兄ちゃんなんて{scroll}　ハッキリ分かれるんですよ。{scroll}{scroll}{end}	Hm? || Hehe, that's so like you, Chief {NAME}. || My big brother and I are complete opposites on that.
 m01_1466	MESS.MPD	278a4	mess	736	216e8	{color3}ハルカ{color0}{n}「あの主役を演じていた人{n}　なんていう名前でしたっけ？{n}　かっこ良かったですねぇ♥{end}	What was the name of the actor in the lead role? He was so handsome♥
-m01_1467	MESS.MPD	27904	mess	736	216ec	隣にもっといい男がいるだろ？{n}確かに、かっこ良かったなぁ……{n}ああいうのが、好みなわけ？{keep}	There's a better man beside you! / Yeah, he really was cool... / So that's your type, is it?
+m01_1467	MESS.MPD	27904	mess	736	216ec	隣にもっといい男がいるだろ？{n}確かに、かっこ良かったなぁ……{n}ああいうのが、好みなわけ？{keep}	There's a better man beside you! / Yeah, he was a good-looking guy... / So that's your type, is it?
 m01_1468	MESS.MPD	2795e	mess	736	216f0	{color3}ハルカ{color0}{n}「隣に？{n}　いい、男？{end}	Beside me? A better... man?
 m01_1469	MESS.MPD	27982	mess	736	216f4	{color3}ハルカ{color0}{n}「やだもう、何言ってるんですか？{n}　まあ、{NAME}班長も{n}　悪くはないですけど。{end}	Oh, stop it, what are you saying? Well, I suppose you're not bad either, Chief {NAME}.
-m01_1470	MESS.MPD	279da	mess	736	216f8	{color3}ハルカ{color0}{n}「あっ、{NAME}班長も{n}　そう思います？{n}{n}{wait}{scroll}　やっぱり、同姓から見ても{scroll}　かっこ良い人って{scroll}　いるものなんですね。{scroll}{end}	Oh, you think so too, Chief {NAME}? || So there really are people who look cool even to other men.
+m01_1470	MESS.MPD	279da	mess	736	216f8	{color3}ハルカ{color0}{n}「あっ、{NAME}班長も{n}　そう思います？{n}{n}{wait}{scroll}　やっぱり、同姓から見ても{scroll}　かっこ良い人って{scroll}　いるものなんですね。{scroll}{end}	Oh, you think so too, Chief {NAME}? || So there really are men even other men find handsome.
 m01_1471	MESS.MPD	27a5a	mess	736+4708	216fc	{color3}ハルカ{color0}{n}「好みって言うより、単純に{n}　かっこ良かったなぁ、って。{n}{n}{wait}{scroll}　私の好みは{scroll}　もう少し違うタイプの人ですし。{scroll}{scroll}{end}	It's not that he's my type. I simply thought he was handsome. || My type is someone a little different.
 m01_1472	MESS.MPD	27ada	mess	736	21700	{color3}ハルカ{color0}{n}「{NAME}班長………{n}{n}{n}{wait}{scroll}　寝てたでしょ？{scroll}{scroll}{scroll}{end}	Chief {NAME}... || You were asleep, weren't you?
 m01_1473	MESS.MPD	27b16	mess	736	21704	い、いや、その…あはは……{n}うんにゃ。全然、寝てない{n}ハルカも寝てただろ？{keep}	N-no, I, uh... Ahaha... / Nope. Wide awake the whole time / Weren't you asleep too, Haruka?
@@ -351,7 +351,7 @@ m01_1574	MESS.MPD	29e5c	mess	736	21898	{color3}ハルカ{color0}{n}「ここ、�
 m01_1575	MESS.MPD	29ee6	mess	736	2189c	{color3}ハルカ{color0}{n}「あまり人がいませんね……{n}　でも、その方がゆっくり{n}　見られるから、得かな？{end}	There aren't many people here... But I suppose that's lucky for us. We can take our time looking around.
 m01_1576	MESS.MPD	29f42	mess	736	218a0	{color3}ハルカ{color0}{n}「わぁ……{n}{n}{n}{wait}{scroll}　すごいですね、一面花だらけ。{scroll}　知らなかったなぁ、こんな所が{scroll}　あったなんて……{scroll}{end}	Oh, wow... || It's amazing. There are flowers as far as you can see. I never knew there was a place like this...
 m01_1578	MESS.MPD	29fb8	mess	736	218a8	{color3}ハルカ{color0}{n}「{NAME}班長、誘ってくれる{n}　のは嬉しいんですけど、ここって{n}　この前も来ましたよ。{end}	Chief {NAME}, I'm happy that you invited me, but we were here just the other day.
-m01_1579	MESS.MPD	2a016	mess	736	218ac	{color3}ハルカ{color0}{n}「これが自然の姿で残っている{n}　ような所であれば、最高ですよね{end}	If this were a place where nature had been left just as it was, it would be perfect, wouldn't it?
+m01_1579	MESS.MPD	2a016	mess	736	218ac	{color3}ハルカ{color0}{n}「これが自然の姿で残っている{n}　ような所であれば、最高ですよね{end}	If it were somewhere the flowers still grew wild, it would be perfect, wouldn't it?
 m01_1580	MESS.MPD	2a062	mess	736	218b0	そうだな{n}日本では有り得ない話だよ{n}昔はともかく、今はね……{keep}	Yeah / You'd never find that in Japan / In the old days, maybe. Not now...
 m01_1581	MESS.MPD	2a0a0	mess	736	218b4	{color3}ハルカ{color0}{n}「あ、{NAME}班長も{n}　そう思いますか？{n}　でも、そんな所ないですよね。{end}	Oh, you think so too, Chief {NAME}? But I don't suppose there's anywhere like that.
 m01_1582	MESS.MPD	2a0f0	mess	736	218b8	{color3}ハルカ{color0}{n}「そうですよね、残念ですけど。{n}　でもまあ、こういう所が{n}　あるだけでも嬉しいですよ。{end}	I suppose not. It's a shame. But I'm happy just to have a place like this.
@@ -473,7 +473,7 @@ m01_1704	MESS.MPD	2cf70	mess	736	21aa0	{color3}ミキ{color0}{n}「えーっ、�
 m01_1705	MESS.MPD	2cfd2	mess	736	21aa4	{color3}ミキ{color0}{n}「またそんなこと言っちゃって。{n}　大丈夫だって、{NAME}班長{n}　だったら。{end}	There you go again! You'd do just fine, Chief {NAME}. Trust me!
 m01_1706	MESS.MPD	2d022	mess	736	21aa8	{color3}ミキ{color0}{n}「わかんないの？{n}{n}{n}{wait}{scroll}　だったら、試してみれば{scroll}　いいじゃない。{scroll}{scroll}{end}	You don't know? || Then why don't we try it and find out?
 m01_0348	MESS.MPD	2d076	mess	736	20570	{color3}ミキ{color0}{n}「こうやって、ね……{end}	Like this, see...?
-m01_1707	MESS.MPD	2d096	mess	736	21aac	{color3}ミキ{color0}{n}「ん、ふあぁ……あふ…{n}{n}{n}{wait}{scroll}　あ、すいません💧{scroll}　でも、ここにいると{scroll}　なんだか眠くなりません？{scroll}{end}	Mm, haaah... Yawn... || Oh, sorry💧 But doesn't this place make you kinda sleepy?
+m01_1707	MESS.MPD	2d096	mess	736	21aac	{color3}ミキ{color0}{n}「ん、ふあぁ……あふ…{n}{n}{n}{wait}{scroll}　あ、すいません💧{scroll}　でも、ここにいると{scroll}　なんだか眠くなりません？{scroll}{end}	Mm, haaah... *Yawn*... || Oh, sorry💧 But doesn't this place make you kinda sleepy?
 m01_0343	MESS.MPD	2d108	mess	736	2055c	実は、同じこと思ってた……{n}寝不足なだけなんじゃないか？{keep}	I was just thinking the same... / Aren't you just short on sleep?
 m01_1708	MESS.MPD	2d142	mess	736	21ab0	実は、同じこと思ってた……{n}寝不足なだけなんじゃないか？{n}その辺の芝生で寝てくか……{keep}	I was just thinking the same... / Aren't you just short on sleep? / Maybe nap on the grass over there...
 m01_1709	MESS.MPD	2d198	mess	736	21ab4	{color3}ミキ{color0}{n}「{NAME}班長もですか？{n}　なんか、変なところばっかり{n}　気が合いますねぇ……{end}	You too, Chief {NAME}? We sure do click over the weirdest things...
@@ -550,7 +550,7 @@ m01_1780	MESS.MPD	2f0b2	mess	736	21bd0	{color3}ミキ{color0}{n}「ん？{end}	H
 m01_1781	MESS.MPD	2f0c4	mess	736	21bd4	{color3}ミキ{color0}{n}「何だ⁉　あのワゴン車{n}　砂にタイヤを取られて{n}　出られなくなってる！{end}	What the!? That van's wheels are stuck in the sand, and it can't get out!
 m01_1782	MESS.MPD	2f116	mess	736	21bd8	手伝ってあげないと{n}誰か呼んできてあげよう{n}なんでこんな所に車で？{keep}	We should give them a hand / Let's go and get someone / Why bring a car out here?
 m01_1783	MESS.MPD	2f15a	mess	736	21bdc	{color3}ミキ{color0}{n}「もちろんです！{n}　非番とはいえ、こういうときは{n}　あたし達の出番！{end}	You bet! We may be off duty, but times like this are when we shine!
-m01_1784	MESS.MPD	2f1aa	mess	736	21be0	{color3}ミキ{color0}{n}「じゃあ、あたしその辺の人に{n}　協力をお願いしてきますよ。{n}{n}{wait}{scroll}　この場合、{NAME}班長より{scroll}　あたしの方が適任でしょ？{scroll}{scroll}{end}	Okay, I'll go ask the people around here to lend a hand. || I'm better suited to that than you are, right, Chief {NAME}?
+m01_1784	MESS.MPD	2f1aa	mess	736	21be0	{color3}ミキ{color0}{n}「じゃあ、あたしその辺の人に{n}　協力をお願いしてきますよ。{n}{n}{wait}{scroll}　この場合、{NAME}班長より{scroll}　あたしの方が適任でしょ？{scroll}{scroll}{end}	Okay, I'll go find someone around here to lend a hand. || I'm better suited to that than you are, right, Chief {NAME}?
 m01_1785	MESS.MPD	2f22e	mess	736	21be4	{color3}ミキ{color0}{n}「ホント、なに考えてんだろ……{end}	Seriously, what were they thinking...
 m01_1786	MESS.MPD	2f258	mess	736	21be8	{color3}ミキ{color0}{n}「……って、ちょっとちょっと！{n}　のんきに見ている場合じゃ{n}　ないですよ！{n}{wait}{scroll}　あたし達も手伝ってあげなきゃ！{scroll}{scroll}{scroll}{end}	...Whoa, hold on a sec! This is no time to stand around watching! || C'mon, we've gotta help them too!
 m01_1787	MESS.MPD	2f2da	mess	736	21bec	{color3}ミキ{color0}{n}「そうだなぁ……しばらくしたら{n}　また来てもいいかも知れない。{n}　もちろん、二人で一緒ならね。{end}	Let's see... Maybe we could come back again in a while. As long as it's the two of us, of course.
@@ -732,7 +732,7 @@ m01_1970	MESS.MPD	33a94	mess	736	21ec8	{color3}ミキ{color0}{n}「こっちだ�
 m01_1971	MESS.MPD	33ab6	mess	736	21ecc	{color3}ミキ{color0}{n}「えへへ、なんかいいよね。{n}　デートの相手を待ってるのって。{end}	Heehee, this is kinda nice. Waiting for your date to show up, I mean.
 m01_1972	MESS.MPD	33afe	mess	736	21ed0	{color3}ミキ{color0}{n}「あれ？　何、ボーッとしてるの？{n}　ほら、早く行こうよ。{end}	Huh? What are you spacing out for? C'mon, let's get going!
 m01_1973	MESS.MPD	33b42	mess	736	21ed4	{color3}ミキ{color0}{n}「あ、こら！　自分だけさっさと{n}　行かないでよ！{end}	Hey, you! Don't just go on ahead without me!
-m01_1974	MESS.MPD	33b7e	mess	736	21ed8	{color3}ミキ{color0}{n}「すごいとこだよね{n}　一年中花だらけなんだから。{n}{n}{wait}{scroll}　おかげでいつ来ても{scroll}　人が絶えないし。{scroll}{scroll}{n}{wait}{scroll}　あ、ここでこんなこと喋ってても{scroll}　しょうがないよね。{scroll}{scroll}{end}	This place is amazing, isn't it? It's full of flowers all year round. || So it's always packed, no matter when you come. || Oh, but there's no point standing here chatting about it, is there?
+m01_1974	MESS.MPD	33b7e	mess	736	21ed8	{color3}ミキ{color0}{n}「すごいとこだよね{n}　一年中花だらけなんだから。{n}{n}{wait}{scroll}　おかげでいつ来ても{scroll}　人が絶えないし。{scroll}{scroll}{n}{wait}{scroll}　あ、ここでこんなこと喋ってても{scroll}　しょうがないよね。{scroll}{scroll}{end}	This place is amazing, isn't it? It's full of flowers all year round. || So there's always someone here, no matter when you come. || Oh, but there's no point standing here chatting about it, is there?
 m01_1975	MESS.MPD	33c2e	mess	736	21edc	{color3}ミキ{color0}{n}「それじゃ、入ろうか。{n}　ここにいたって仕方ないでしょ？{end}	Well, let's go in. No point just standing out here, right?
 m01_1976	MESS.MPD	33c72	mess	736	21ee0	{color3}ミキ{color0}{n}「噂くらいは聞いてたけど{n}　実際に見てみると壮観だね。{n}　これだけたくさんの花って。{end}	I'd heard the rumors, but seeing it for real is spectacular. This many flowers, wow!
 m01_1978	MESS.MPD	33cd2	mess	736	21ee8	{color3}ミキ{color0}{n}「あのさ、ここってこの前も{n}　来たんだけど……{end}	Um, we came here last time too, you know...
@@ -753,7 +753,7 @@ m01_1992	MESS.MPD	34374	mess	736	21f20	{color3}ミキ{color0}{n}「やだなぁ�
 m01_1993	MESS.MPD	343fc	mess	736	21f24	{color3}ミキ{color0}{n}「ホントに？{n}{n}{n}{wait}{scroll}　じゃあ、{NAME}班長から{scroll}　社長とかユーリさんに{scroll}　お願いして下さいよ。{scroll}{end}	Really? || Then you ask the President and Yuri-san for us, Chief {NAME}!
 m01_1994	MESS.MPD	34464	mess	736	21f28	{color3}ミキ{color0}{n}「鉢植えかぁ……{n}　じゃあ、帰りにいくつか{n}　買っていきましょう。{end}	A potted plant, huh... Okay, let's buy a few on the way home!
 m01_1995	MESS.MPD	344b2	mess	736	21f2c	{color3}ミキ{color0}{n}「さすがにすごいね、花の香りが。{n}{n}{n}{wait}{scroll}　確か、ここって花の香水が{scroll}　あったよね？　あたしも使って{scroll}　みようかな……{scroll}{end}	Wow, the scent of the flowers is really something. || I'm pretty sure they sell flower perfume here, right? Maybe I should try some...
-m01_2031	MESS.MPD	34536	mess	736	21fbc	よかったら、プレゼントするよ{n}必要ないよ、そのままでいい{n}花のままだから、いいんだよ{n}{keep}	I'll buy you some, if you like / No need. You're fine as you are / It's nice because it's real flowers
+m01_2031	MESS.MPD	34536	mess	736	21fbc	よかったら、プレゼントするよ{n}必要ないよ、そのままでいい{n}花のままだから、いいんだよ{n}{keep}	I'll buy you some, if you like / No need. You're fine as you are / The scent's best left on the flower
 m01_1997	MESS.MPD	3458e	mess	736	21f34	{color3}ミキ{color0}{n}「あ、嬉しいこと言ってくれるね。{n}　でも、いいよ。そんなつもりじゃ{n}　ないしね。{end}	Aw, that's sweet of you to say. But it's okay. I wasn't hinting or anything.
 m01_1998	MESS.MPD	345ea	mess	736	21f38	{color3}ミキ{color0}{n}「そう？　やっぱり、年頃の{n}　女の子としては、おしゃれの{n}　一つもしてみたいんだけど。{n}{wait}{scroll}　でも、{NAME}班長が{scroll}　そう言うなら、やめとこうかな。{scroll}{scroll}{end}	Yeah? A girl my age wants to dress up at least a little, you know. || But if you say so, Chief {NAME}, maybe I'll pass.
 m01_1999	MESS.MPD	34688	mess	736	21f3c	{color3}ミキ{color0}{n}「へぇ……{NAME}班長の{n}　言葉とは思えないけど{n}　いいこと言うね。{n}{wait}{scroll}　確かに、そうかも知れないなぁ…{scroll}{scroll}{scroll}{end}	Wow... I can't believe that came from you, Chief {NAME}, but that's a nice thing to say. || Yeah, you may be right...

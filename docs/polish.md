@@ -384,19 +384,41 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [x] m36_1086 - Drop "the" before New City. (kept: same as m36_1081)
 - [x] m36_1088 - Drop "the" before New City. (kept: same as m36_1081)
 - [x] m04_0203 - Use "talk to you in person". (kept: the line must keep both {NAME} codes)
-- [ ] m00_0292 - Clarify that Moegi wishes rationalizing Wells' troubles were enough to put her worries aside.
-- [ ] m01_1974 - “Always packed” overstates the steady flow of visitors and clashes with m01_1575. Suggest “So there's always someone here, no matter when you come.”
-- [ ] m01_2031 - The third choice loses the poetic sentiment behind Miki's reaction at m01_1999. Suggest “The scent's best left on the flower”.
-- [ ] m02_0508 - Replace “I will be kind and not wake you...” with “I will let you sleep...” to preserve Aoi's understated tenderness.
-- [ ] m04_0415 - “Which of them” suggests two absent people despite the Chief being one of Aoi's romantic interests. Use “Which one do I truly...”
-- [ ] m04_0452 - “For getting Aoi to turn your way” obscures Kiku's romantic acknowledgment. Use “Thanks. For winning Aoi's heart.”
-- [ ] m06_0115 - Jeena's appeal sounds stiff after her emotional pause. Consider “They just happen to disagree. It breaks my heart to think they'd hurt each other over that.”
-- [ ] m08_0383 - Preserve the uncle's explicit acknowledgment of Michiru as their daughter with "Thank you for looking after our daughter."
-- [ ] m08_0392 - Replace "I just assumed everything" with "I jumped to conclusions about everything" to clarify Michiru's remorse.
-- [ ] m11_0048 - Fix the dangling modifier in “as management, their pay” while preserving Yuri's sincere appreciation of the employees.
-- [ ] m11_0374 - Refer to the positive audience response without implying the entire Idol Squad appeared on yesterday's show.
-- [ ] m35_0074 - “I said” implies an earlier directional instruction that m35_0067 never gave. Suggest “...I meant the other way.”
-- [ ] m00_0911 - Use "Yeah. That's a job well done" for the first choice to give Kumiko's next-spring retort a clearer setup.
+- [x] m00_0292 - Clarify that Moegi wishes rationalizing Wells' troubles were enough to put her worries aside.
+- [x] m01_1974 - “Always packed” overstates the steady flow of visitors and clashes with m01_1575. Suggest “So there's always someone here, no matter when you come.”
+- [x] m01_2031 - The third choice loses the poetic sentiment behind Miki's reaction at m01_1999. Suggest “The scent's best left on the flower”.
+- [x] m02_0508 - Replace “I will be kind and not wake you...” with “I will let you sleep...” to preserve Aoi's understated tenderness.
+- [x] m04_0415 - “Which of them” suggests two absent people despite the Chief being one of Aoi's romantic interests. Use “Which one do I truly...”
+- [x] m04_0452 - “For getting Aoi to turn your way” obscures Kiku's romantic acknowledgment. Use “Thanks. For winning Aoi's heart.”
+- [x] m06_0115 - Jeena's appeal sounds stiff after her emotional pause. Consider “They just happen to disagree. It breaks my heart to think they'd hurt each other over that.”
+- [x] m08_0383 - Preserve the uncle's explicit acknowledgment of Michiru as their daughter with "Thank you for looking after our daughter."
+- [x] m08_0392 - Replace "I just assumed everything" with "I jumped to conclusions about everything" to clarify Michiru's remorse.
+- [x] m11_0048 - Fix the dangling modifier in “as management, their pay” while preserving Yuri's sincere appreciation of the employees.
+- [x] m11_0374 - Refer to the positive audience response without implying the entire Idol Squad appeared on yesterday's show.
+- [x] m35_0074 - “I said” implies an earlier directional instruction that m35_0067 never gave. Suggest “...I meant the other way.”
+- [x] m00_0911 - Use "Yeah. That's a job well done" for the first choice to give Kumiko's next-spring retort a clearer setup.
 - [x] m21_0700 - Check m21_0700–m21_0705 for player-visible numeric suffixes 20–25. Remove them if they are unused development markers. (kept: the original prints them)
-- [ ] exe.tsv:120 - "Weapon R&D" and line 543 "EM Cannon": D4 wants full terms and the condensed lettering has room ("Develop Arms" 48 px, "Electromagnetic Cannon" 84 of 96 px). Change glossary.md and m06_0650 with them, then reread the chapters.
-- [ ] gfx/news.tsv - Small smoothed lettering (news.styles.txt, papers.styles.txt): hand-tuned pixel letters for the small labels, above all "PEOPLE" in papers.tsv:344 and 688, whose last letter touches the page rule.
+- [x] exe.tsv:120 - "Weapon R&D" and line 543 "EM Cannon": D4 wants full terms and the condensed lettering has room ("Develop Arms" 48 px, "Electromagnetic Cannon" 84 of 96 px). Change glossary.md and m06_0650 with them, then reread the chapters.
+- [x] gfx/news.tsv - (smoothing rejected, see docs/re/graphics.md section 3; "PEOPLE" moved 2 px off the page rule) Small smoothed lettering (news.styles.txt, papers.styles.txt): hand-tuned pixel letters for the small labels, above all "PEOPLE" in papers.tsv:344 and 688, whose last letter touches the page rule.
+- [x] m01_1467 - Use “Yeah, he was a good-looking guy...” to preserve the shared emphasis on attractiveness.
+- [x] m01_1470 - Keep the emphasis on handsomeness to match m01_1466–1467 and explain Haruka's surprise.
+- [x] m01_1784 - Have Miki offer to find someone to help, since the beach has repeatedly been described as deserted.
+- [x] m02_0237 - “Ah, please, no...” sounds alarmed where Jeena is modestly deflecting appreciation. “Oh, but...” leads more naturally into her gratitude.
+- [x] m08_0053 - Standardize Chika’s third-person self-reference on “Chika” throughout the chapter, including m08_0199, m08_0262, m08_0266, m08_0276, m08_0284, m08_0478, m08_0487 and m08_0582. (kept: every line listed already says Chika-chan)
+- [x] m11_0253 - The headline says “in broad daylight” but m11_0254 says “before dawn.” This discrepancy is inherited from the Japanese. Consider “Shock at the Dome! Giants of steel collide!” (kept: the Japanese has the same discrepancy)
+- [x] m36_1556 - Haruka is praying for a decisive final shot after the earlier hit proved ineffective. Change “Hit the mark!” to “Finish it!”
+- [x] m01_1579 - Keep the wish specific to flowers growing wild so the following exchange agrees with Haruka's description of the untouched beach at m01_1322.
+- [x] m01_1707 - Mark the yawn as *Yawn* so it reads as a sound rather than spoken dialogue.
+- [x] m02_0121 - “So even more now” ambiguously suggests increasing busyness. Use “All the more because I am usually so busy...” to clarify the reflective beat.
+- [x] m08_0053 - Standardize Chika’s third-person self-reference on “Chika” throughout the chapter, including m08_0199, m08_0262, m08_0266, m08_0276, m08_0284, m08_0478, m08_0487 and m08_0582. (kept: every line listed already says Chika-chan)
+- [x] m11_0253 - The headline says “in broad daylight” but m11_0254 says “before dawn.” This discrepancy is inherited from the Japanese. Consider “Shock at the Dome! Giants of steel collide!” (kept: the Japanese has the same discrepancy)
+- [x] m35_0015 - Change “the idol's singin'” to “the idols' singin'” to agree with the preceding plural references.
+- [x] m36_1539 - “I was hoping I would not have to use this...” conveys Jeena's reluctance more naturally before “There is no choice.”
+- [x] m02_2008 - Verify that Harbor, Beach and Flower Park display as separate destinations. (kept: the Japanese runs these places into one choice row)
+- [x] m02_2010 - Verify that Harbor, Nature Park, Beach and Flower Park display as separate destinations. (kept: as m02_2008)
+- [x] m02_2012 - Verify that Harbor, Beach, Pool and Flower Park display as separate destinations. (kept: as m02_2008)
+- [x] m04_0239 - “What's that supposed to mean?” is unnecessary here, but “You're not my parents!” would make Kumiko's rejection clearer after her father's rhetorical question. (kept: preference; the current line answers the question)
+- [x] m04_0344 - “The only mercy I can show her is to leave it at dismissal. Is that acceptable?” would clarify that Motoko is presenting dismissal alone as leniency. (kept: preference; the meaning is clear)
+- [x] m08_0053 - Standardize Chika’s third-person self-reference on “Chika” throughout the chapter, including m08_0199, m08_0262, m08_0266, m08_0276, m08_0284, m08_0478, m08_0487 and m08_0582. (kept: every line listed already says Chika-chan)
+- [x] m11_0253 - The headline says “in broad daylight” but m11_0254 says “before dawn.” This discrepancy is inherited from the Japanese. Consider “Shock at the Dome! Giants of steel collide!” (kept: the Japanese has the same discrepancy)
+- [x] m36_1593 - Make Masaki's recurring insult land naturally with "You're pissing me off, you piece of... || Trash!!" (kept: preference)

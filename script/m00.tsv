@@ -356,7 +356,7 @@ m00_0288	MESS.MPD	99c6	mess	736	480	そう言うこともあるでしょう{n}�
 m00_0289	MESS.MPD	99f0	mess	736	484	{color3}モエギ{color0}{n}「ずいぶん、割り切った{n}　考え方をするのね。{n}{n}{wait}{scroll}　みんなが{scroll}　そう思っているといいけど…{scroll}　難しいでしょうね。{scroll}{end}	That's a rather detached way of looking at it. || I'd like to think everyone feels the same, but... I doubt it will be that easy.
 m00_0290	MESS.MPD	9a72	mess	736	488	{color3}モエギ{color0}{n}「今日はご苦労様。{n}{end}	Thank you for your hard work today.
 m00_0291	MESS.MPD	9a94	mess	736	48c	{color3}モエギ{color0}{n}「そう…ですか。{n}{end}	Is that... so?
-m00_0292	MESS.MPD	9ab4	mess	736	490	{color3}モエギ{color0}{n}「ウェルズ重工は{n}　大きな会社だから{n}　トラブルも多いはず。{n}{wait}{scroll}　そんな風に、簡単に気持ちを{scroll}　切り替えることができたら{scroll}　楽でしょうね…{scroll}{end}	Wells Heavy Industries is a large company, so I'm sure it has its share of trouble. || If only we could all change our feelings as easily as that. Life would be so much simpler...
+m00_0292	MESS.MPD	9ab4	mess	736	490	{color3}モエギ{color0}{n}「ウェルズ重工は{n}　大きな会社だから{n}　トラブルも多いはず。{n}{wait}{scroll}　そんな風に、簡単に気持ちを{scroll}　切り替えることができたら{scroll}　楽でしょうね…{scroll}{end}	Wells Heavy Industries is a large company, so I'm sure it has its share of trouble. || If only telling myself that were enough to stop worrying about it. Life would be so much simpler...
 m00_0293	MESS.MPD	9b50	mess	736	494	　　～ロボット格納庫～{n}{end}	~ Robot Hangar ~
 m00_0294	MESS.MPD	9b6a	mess	736	498	{color3}LOG，OS{color0}{n}通信が入りました。{n}回線を開きます。{n}{end}	{color3}LOG.OS{color0} / Incoming transmission. Opening the line.
 m00_0295	MESS.MPD	9ba4	mess	736	49c	{color3}ハシ{color0}{n}「{NAME}、面白い奴が{n}　外をウロついてるんだが{n}　出迎えに行かないか？{end}	{NAME}, there's an interesting guy prowling around outside. Want to come give him a welcome?
@@ -896,7 +896,7 @@ m00_0907	MESS.MPD	18cd8	mess	736	e2c	{color3}クミコ{color0}{n}「{NAME}さん
 m00_0908	MESS.MPD	18d5c	mess	736	e30	{color3}ヤベ{color0}{n}「出番や！{n}　ディダクティも準備OK！{n}　しっかりやりや！{end}	You're on! Didacty's all set too! Go give 'em a good show!
 m00_0909	MESS.MPD	18da2	mess	736	e34	{color3}クミコ{color0}{n}「は～い！{n}{n}{n}{wait}{scroll}　ほらほら、{NAME}さんも{scroll}　早く行って。{scroll}　ちゃんと見てないと{scroll}　許さないからね。{end}	Okaaay! || C'mon, {NAME}-san, you get going too. If you don't watch me properly, I'll never forgive you!
 m00_0910	MESS.MPD	18e12	mess	736	e38	{color3}クミコ{color0}{n}「あっ。{NAME}さん。{n}　ちゃんと見ててくれた？{n}{end}	Oh! {NAME}-san. Were you watching me like I told you?
-m00_0911	MESS.MPD	18e4c	mess	736	e3c	ああ、お疲れさま。{n}良かったら、ちょっと出ない？{n}{keep}	Yeah. Nice work / Want to get out of here for a bit?
+m00_0911	MESS.MPD	18e4c	mess	736	e3c	ああ、お疲れさま。{n}良かったら、ちょっと出ない？{n}{keep}	Yeah. That's a job well done / Want to get out of here for a bit?
 m00_0912	MESS.MPD	18e80	mess	736	e40	{color3}クミコ{color0}{n}「な～に言ってんの。{n}　来年の春まで{n}　その言葉はお預けでしょ？{end}	What are you talking about? You've gotta save those words till next spring, duh!
 m00_0913	MESS.MPD	18ece	mess	736	e44	{color3}クミコ{color0}　{n}「ん～…どうしよっかなぁ…{n}{end}	{color3}Kumiko{color0} / Hmm... What should I dooo...
 m00_0914	MESS.MPD	18efa	mess	736	e48	{color3}クミコ{color0}{n}「……うん、いいよ。{n}　ちょっと遅いけどね。{n}{n}{wait}{scroll}　だって、普通は{scroll}　イブの夜に誘うものでしょ？{scroll}{scroll}{n}{wait}{scroll}　待ってて、すぐ着替えてくるよ。{scroll}{scroll}{scroll}{end}	...Yeah, okay. You're kinda late, though. || I mean, normally you'd ask a girl out for Christmas Eve, right? || Wait here, I'll go get changed real quick!

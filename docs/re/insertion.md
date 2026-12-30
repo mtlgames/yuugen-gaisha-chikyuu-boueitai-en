@@ -1,0 +1,20 @@
+# Insertion (`tools/insert.py`, run by `tools/build.py`)
+
+Gate: `python -X utf8 tools/phase7_check.py` (tests, review records, build, no writes outside the listed places,
+polish notes closed). Verified in PCSX-Redux: boot, opening movie, title, New Game, 47/47 warps, one in-game save.
+
+| What | Where | Note |
+|---|---|---|
+| MESS blocks, block 98, title fallback | pools rebuilt per block; block 12 copied 69 times | unreachable Japanese becomes `[id]` |
+| EXE strings | repacked into the space of the Japanese ones plus 48 bytes after the name-entry code | `x99824`, `x9abec` are written by code and stay in place |
+| Number templates | `insert.TEMPLATES`, halfwords, 12 px a cell | digit cells must stay where the game writes |
+| Condensed labels | page 2 cells past the 6 px letters (TIM 738) | 127 of 128 used: a new long label needs more cells |
+| Small-font strips | kana cells 38-69 of TIM 975 | |
+| Database headings | page 0 hiragana cells of TIM 736 | |
+| Ability label rectangles | `0x8009D488`, `0x80010D44` | from `gfx/abilities.tsv` |
+| Save title | copy code at `0x80019504`, `0x8006429C` patched | the original copies 21 bytes; 44 now |
+| Movie captions | `tools/movie_hook.asm`; code and rectangles in EARTH slot 39, read to `0x80100000` | must end below `0x80110000` (event script) |
+
+- The GPU reports "ready for a command" only between commands: wait once per rectangle, not once per word.
+- `0x80100000..0x8010FFFF` as free RAM rests on the disassembly (no `lui` reference) and the runs above; no write watch
+  over a long playthrough yet (phase 8).

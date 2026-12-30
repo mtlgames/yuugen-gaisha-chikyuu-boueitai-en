@@ -13,7 +13,7 @@ m35_0011	MESS.MPD	462272	mess	745	46002c	{color3}モエギ{color0}{n}「まっ�
 m35_0012	MESS.MPD	4622c4	mess	745	460030	{color3}シバ{color0}{n}「！　ちょっと待って下さい！{n}　もしかしたら、二号機を{n}　止められるかも知れません！{page}　ヤベさん、音声プロテクトは{n}　外からでも反応しますよね？{n}{end}	! P-please wait a second! We might be able to stop Unit 2! || Yabe-san, the voice lock can be triggered from outside too, right?
 m35_0013	MESS.MPD	462362	mess	745	460034	{color3}ヤベ{color0}{n}「そらまあ……{page}　そうか！　シバ、お前さすがや！{n}{end}	Well, sure it can... || That's it! Shiba, you're a genius!
 m35_0014	MESS.MPD	4623a0	mess	745	460038	{color3}キク{color0}{n}「音声プロテクト？{n}{end}	Voice lock?
-m35_0015	MESS.MPD	4623c0	mess	745	46003c	{color3}ヤベ{color0}{n}「コンサートの時、ロボの胸で{n}　歌うことがあるやろ？{page}　あん時、アイドルの歌に反応して{n}　バランサーを覗いた全ての{n}　駆動系がロックされるんや。{page}　万が一の場合でも、ロボが{n}　動き出したりしないように{n}　コンサートの時だけ{n}　取り付けるシステムや。{end}	Ya know how the girls sometimes sing on the robot's chest at concerts? || When they do, it reacts to the idol's singin' and locks the whole drive system, all but the balancer. || It's a system we only fit for concerts, so the robot can't start movin' on 'em, even if the worst happens.
+m35_0015	MESS.MPD	4623c0	mess	745	46003c	{color3}ヤベ{color0}{n}「コンサートの時、ロボの胸で{n}　歌うことがあるやろ？{page}　あん時、アイドルの歌に反応して{n}　バランサーを覗いた全ての{n}　駆動系がロックされるんや。{page}　万が一の場合でも、ロボが{n}　動き出したりしないように{n}　コンサートの時だけ{n}　取り付けるシステムや。{end}	Ya know how the girls sometimes sing on the robot's chest at concerts? || When they do, it reacts to the idols' singin' and locks the whole drive system, all but the balancer. || It's a system we only fit for concerts, so the robot can't start movin' on 'em, even if the worst happens.
 m35_0016	MESS.MPD	4624c4	mess	745	460040	{color3}シバ{color0}{n}「アイドルの安全性を考慮して{n}　付けたシステムなんですが{n}　うまく使えそうです。{page}　早い話が、{n}　二号機に聞こえるように{n}　歌えば、その間は{n}　二号機が止まるんです。{page}　ただ、二号機の上で歌うことを{n}　前提にしたシステムですから……{n}{end}	We put that system in with the idols' safety in mind, but it looks like we can make good use of it. || To put it simply, if they sing so that Unit 2 can hear it, Unit 2 will stop for as long as they're singing. || Only, the system was made for singing on top of Unit 2, so...
 m35_0017	MESS.MPD	4625ba	mess	745	460044	{color3}ダイ{color0}{n}「じゃあ、今から外に出て{n}　歌えってことッスか⁉{n}　危なすぎるッスよ！{end}	So you're telling 'em to go outside and sing, right now!? That's way too dangerous!
 m35_0018	MESS.MPD	46260c	mess	745	460048	{color3}クロ{color0}{n}「そうだよ！{n}　いくら何でも無茶だ！{n}{end}	He's right! That's far too reckless!
@@ -72,7 +72,7 @@ m35_0070	MESS.MPD	46330a	mess	745	460118	{color3}ハルカ{color0}{n}「え⁉{n
 m35_0071	MESS.MPD	463340	mess	745	46011c	{color3}ミキ{color0}{n}「こらぁ！{n}　まだ会場に入るなぁ！！{n}{end}	Heeey! You can't come into the venue yet!!
 m35_0072	MESS.MPD	463372	mess	745	460120	{color3}ジーナ{color0}{n}「ダメです！{n}　反対に逃げてほしかったのに！{n}{end}	No! I wanted you to run the other way!
 m35_0073	MESS.MPD	4633ae	mess	745	460124	{color3}アオイ{color0}{n}「ちょっ⁉{n}　みなさん⁉{n}{end}	Wha--!? Everyone!?
-m35_0074	MESS.MPD	4633d6	mess	745	460128	{color3}ミチル{color0}{n}「…こっちじゃないって。{n}{end}	...I said, not this way.
+m35_0074	MESS.MPD	4633d6	mess	745	460128	{color3}ミチル{color0}{n}「…こっちじゃないって。{n}{end}	...I meant the other way.
 m35_0075	MESS.MPD	4633fe	mess	745	46012c	{color3}ユカリ{color0}{n}「おいおい！{n}　何でわざわざこっち来るんだ！{n}　普通は外に逃げるだろ！　{end}	Whoa, whoa! Why're ya all comin' over here!? Normal folks'd run outside!
 m35_0076	MESS.MPD	463454	mess	745	460130	{color3}クミコ{color0}{n}「違うぅっ！{n}　こっちじゃなくて{n}　向こうに逃げてよぉ！{end}	Nooo! Not this way! Run THAT way!
 m35_0077	MESS.MPD	46349a	mess	745	460134	{color3}モトコ{color0}{n}「やった！{n}　実働班！{n}{end}	We did it! Field Team!

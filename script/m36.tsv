@@ -265,7 +265,7 @@ m36_1535	MESS.MPD	486dbe	mess	745	4817fc	{color3}ハルカ{color0}{n}「そう�
 m36_1536	MESS.MPD	486de6	mess	745	481800	{color3}ハルカ{color0}{n}「あそこね。{n}　止めてみせるわ、必ず！{n}{end}	There it is. I will stop them, no matter what!
 m36_1537	MESS.MPD	486e1c	mess	745	481804	{color3}ミキ{color0}{n}「まだ終わりじゃないって{n}　ことね。{n}　高圧放電車は……{end}	So it's not over yet. The Discharge Truck is...
 m36_1538	MESS.MPD	486e60	mess	745	481808	{color3}ミキ{color0}{n}「あそこね。{n}{end}	There it is.
-m36_1539	MESS.MPD	486e7a	mess	745	48180c	{color3}ジーナ{color0}{n}「できれば使いたくは{n}　なかったケド……{n}{end}	If possible, I did not want to use this...
+m36_1539	MESS.MPD	486e7a	mess	745	48180c	{color3}ジーナ{color0}{n}「できれば使いたくは{n}　なかったケド……{n}{end}	I was hoping I would not have to use this...
 m36_1540	MESS.MPD	486eb2	mess	745	481810	{color3}ジーナ{color0}{n}「仕方ないですネ。{n}{end}	There is no choice.
 m36_1541	MESS.MPD	486ed4	mess	745	481814	{color3}アオイ{color0}{n}「了解！{n}　やってみます！{n}{end}	Roger! I will try it!
 m36_1542	MESS.MPD	486efe	mess	745	481818	{color3}アオイ{color0}{n}「まずは、あそこまで{n}　行かないと。{n}{end}	First, I must get over there.
@@ -282,7 +282,7 @@ m36_1552	MESS.MPD	487148	mess	745	481840	{color3}アオイ{color0}{n}「エネ�
 m36_1553	MESS.MPD	487182	mess	745	481844	{color3}ミチル{color0}{n}「…これで終わりにしたいわ……{n}{end}	...I'd like this to be the end of it...
 m36_1554	MESS.MPD	4871b0	mess	745	481848	{color3}ユカリ{color0}{n}「接続完了！{n}　いくぜ！{n}{end}	Connection complete! Here we go!
 m36_1555	MESS.MPD	4871d8	mess	745	48184c	{color3}クミコ{color0}{n}「これで、いいのよね？{n}　ちゃんと動いてよ？{n}{end}	This is right, isn't it? You'd better work, okay?
-m36_1556	MESS.MPD	487214	mess	745	481850	{color3}ハルカ{color0}{n}「ジェネレーターが限界だわ。{n}　もう、チャージはできない。{n}　お願い、これで……{page}　決まって！{n}{end}	The generator's at its limit. It can't charge anymore. Please, let this... || Hit the mark!
+m36_1556	MESS.MPD	487214	mess	745	481850	{color3}ハルカ{color0}{n}「ジェネレーターが限界だわ。{n}　もう、チャージはできない。{n}　お願い、これで……{page}　決まって！{n}{end}	The generator's at its limit. It can't charge anymore. Please, let this... || Finish it!
 m36_1557	MESS.MPD	487282	mess	745	481854	{color3}ミキ{color0}{n}「ったく……{n}　しつこいのよ！{n}{end}	Sheesh... || You just don't know when to quit!
 m36_1558	MESS.MPD	4872ae	mess	745	481858	{color3}ジーナ{color0}{n}「目を覚まして、イヴリー！{n}　アナタは、間違ってる！{n}{end}	Open your eyes, Evely! You are wrong!
 m36_1559	MESS.MPD	4872f2	mess	745	48185c	{color3}イヴリー{color0}{n}「うるさい！{n}　理想を実現させるには{n}　力で突き進むしかない！{page}　いつまでも子供みたいな{n}　甘い戯れ言だけでは{n}　何も変わらないのよ！！{n}{end}	Shut up! The only way to make our ideals a reality is to force our way through! || All your naive, childish talk won't change a thing!!
@@ -332,7 +332,7 @@ m36_1569	MESS.MPD	487fc4	mess	745	481884	{color3}アオイ{color0}{n}「許さ�
 m36_1570	MESS.MPD	487ffc	mess	745	481888	{color3}ミチル{color0}{n}「初めてよ。{n}　こんなに誰かを{n}　許せないと思ったこと……{end}	This is a first. I've never found anyone this hard to forgive...
 m36_1571	MESS.MPD	488044	mess	745	48188c	{color3}ユカリ{color0}{n}「このヤロ……{n}　よくもやってくれたな！{n}{end}	Why, you... You're gonna pay for that!
 m36_1572	MESS.MPD	48807c	mess	745	481890	{color3}クミコ{color0}{n}「何よ、これ⁉{n}　あんたがやったのね……　{n}　絶対に……{page}　許さない！{n}{end}	What IS this!? You did this, didn't you...? I'll never... || Forgive you!
-m36_1573	MESS.MPD	4880d2	mess	745	481894	{color3}マサキ{color0}{n}「へっ、また来やがったか……{page}　何機来ようが{n}　クズはクズなんだよ！！{page}　粉々にしてやるぜ！{n}{end}	Ha, back again, huh... || Doesn't matter how many of you come! Trash is trash!! || I'll smash you to bits!
+m36_1573	MESS.MPD	4880d2	mess	745	481894	{color3}マサキ{color0}{n}「へっ、また来やがったか……{page}　何機来ようが{n}　クズはクズなんだよ！！{page}　粉々にしてやるぜ！{n}{end}	Ha! Here comes another one... || Doesn't matter how many of you come! Trash is trash!! || I'll smash you to bits!
 m36_1574	MESS.MPD	48813e	mess	745	481898	{color3}ハルカ{color0}{n}「いやに静かね……{n}{end}	It's awfully quiet...
 m36_1575	MESS.MPD	488160	mess	745	48189c	{color3}ミキ{color0}{n}「どうしたんだろう……{n}　何も聞こえない？{n}{end}	What's going on...? I can't hear a thing.
 m36_1576	MESS.MPD	488198	mess	745	4818a0	{color3}ジーナ{color0}{n}「これがカーナの本拠地？{n}　静かすぎマス。{n}{end}	This is Carna's stronghold? It is too quiet.

@@ -37,7 +37,10 @@ def main():
     if args.marker:
         import marker
         marker.insert(tree)
-    out = OUT.with_stem(OUT.stem + '_marker') if args.marker else OUT
+    else:
+        import insert
+        insert.insert(tree)
+    out =OUT.with_stem(OUT.stem + '_marker') if args.marker else OUT
     pack(STAGE, out)
     print(f"built {out.relative_to(ROOT)}")
 

@@ -19,7 +19,7 @@
 1372	4d9fd3762cfca3f3d7405387f0b67706cf4c79ed	ok	title plate now English	4
 1385	36fd403a2b2c0bdba499df8f91093cf5c2651ed8	ok	-	3
 1405+1406	7cc4f2a727aa975625e7347078b5fcf03cf5788f	ok	-	2
-1421+1422	8fd8f768db693804fc0769d3e2e39e9279933ac9	ok	third look, after the last fixes	32
+1421+1422	4525851ef1376b5cd46f584c332f3528dcf51691	ok	PEOPLE moved 2 px left, clear of the page rule	32
 1424	70b6ab140050fc42f2665b1656ed4e1ed8f7bc4e	ok	-	2
 1425	472610b374c12b9f68b2e679ea1d769a7675501d	ok	-	2
 1426	89855f9076abb51551246e43a691b7388d990e3f	ok	-	2
@@ -87,7 +87,7 @@
 1488	22fc50610f128c21118cb9a2cacfae56b554b9fe	ok	-	2
 1489	f9c62a63ce9f35d35253802a3a4ab62bb9306182	ok	-	2
 1520+1521	ab3e7d94ab64085916de5bbb48202725212b9a62	ok	third look, after the last fixes	4
-1522+1523	f24a9da770e4808d9c62455c52999d3d72feb0e3	ok	third look, after the last fixes	32
+1522+1523	695e00518dea8b6d7a08c3099be5d5b27863e0a2	ok	PEOPLE moved 2 px left, clear of the page rule	32
 1524+1525	12a702b0018377d345c5b35e0e09d11529296117	ok	third look, after the last fixes	47
 1528+1529	a56a4e5713f298ba6d93ea51419f688bdc461262	ok	third look, after the last fixes	26
 1536+1537	bbbdfe59143c08b9b55fd868d59dffccc2f821d8	ok	third look, after the last fixes	28

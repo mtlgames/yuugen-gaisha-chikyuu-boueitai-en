@@ -12,7 +12,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Paths
 - Original disc: `rom/Yuugen Gaisha Chikyuu Boueitai (Japan).bin` + `.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). One data track.
-- Emulator: PCSX-Redux QA fork in `tools/pcsx/` (gitignored; version and URL in its `SOURCE.txt`; pinned `qa-3`), BIOS `tools/bios/scph5500.bin`, disc tool `tools/mkpsxiso/` (v2.30). Restore: `fetch_emu.py pcsx --version qa-3`, `fetch_emu.py mkpsxiso --version v2.30`, `fetch_emu.py psx-bios`.
+- Emulator: PCSX-Redux QA fork in `tools/pcsx/` (gitignored; version and URL in its `SOURCE.txt`; pinned `qa-3`), BIOS `tools/bios/scph5500.bin`, disc tool `tools/mkpsxiso/` (v2.30). Restore: `fetch_emu.py pcsx --version qa-3`, `fetch_emu.py mkpsxiso --version v2.30`, `fetch_emu.py armips --version v0.11.0` (movie hook, `tools/armips/`), `fetch_emu.py psx-bios`.
 - Unpacked disc: `work/disc/tree/`, layout `work/disc/layout.xml` (scratch, from `dumpsxiso`). Savestates: `work/states/`. Debug tools: `tools/debug/` (`warp.lua`, `scenes.tsv`, `save.py`, `save_layout.md`, `viewer.lua`).
 - Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 

@@ -117,7 +117,7 @@ x99ee0	SLPS_020.24	8a6e0	mess	exe	8a97c	これでいいかしら？{keep}	All ri
 x99ef4	SLPS_020.24	8a6f4	mess	exe	8a980	ええ。{n}いや、じつは。{keep}	Yes. / Not quite.
 x99f0c	SLPS_020.24	8a70c	mess	exe	8a984	再検討が必要ね{keep}	Needs work
 x99f1c	SLPS_020.24	8a71c	mess	exe	8a988	考え直す{n}あきらめる{keep}	Rethink / Give up
-x99f34	SLPS_020.24	8a734	static	exe	8a98c	兵器開発	Weapon R&D
+x99f34	SLPS_020.24	8a734	static	exe	8a98c	兵器開発	Develop Arms
 x99f40	SLPS_020.24	8a740	static	exe	8a990	経費残高	Balance
 x99f4c	SLPS_020.24	8a74c	static	exe	8a994	開発費	Cost
 x99f58	SLPS_020.24	8a758	static	exe	8a998	{color3}攻撃範囲{color0}	{color3}Area{color0}
@@ -240,9 +240,9 @@ x9abec	SLPS_020.24	8b3ec	small	small	8b424	AD201X{end}
 x9abf4	SLPS_020.24	8b3f4	small	small	8b428	　X／　X{end}	
 x9abfc	SLPS_020.24	8b3fc	small	small	8b42c	TOTAL{end}	
 x9ac04	SLPS_020.24	8b404	small	small	8b430	NO{end}	
-x9ac08	SLPS_020.24	8b408	small	small	8b434	ひらがな{end}	HIRAGANA
-x9ac10	SLPS_020.24	8b410	small	small	8b438	カタカナ{end}	KATAKANA
-x9ac18	SLPS_020.24	8b418	small	small	8b43c	英数{end}	ABC 123
+x9ac08	SLPS_020.24	8b408	small	small	8b434	ひらがな{end}	UPPER
+x9ac10	SLPS_020.24	8b410	small	small	8b438	カタカナ{end}	LOWER
+x9ac18	SLPS_020.24	8b418	small	small	8b43c	英数{end}	NUMBERS
 x9ac1c	SLPS_020.24	8b41c	small	small	8b440	TITLE{end}	
 x9ac44	SLPS_020.24	8b444	static	exe	8bedc	タイトル000	Title 000
 x9ac58	SLPS_020.24	8b458	static	exe	8bee0	一条　久美子の面接日	Kumiko Ichijo's Interview Date
@@ -540,7 +540,7 @@ x9cdc0	SLPS_020.24	8d5c0	static	exe	8d8d0	M16スチール弾	M16 Steel Round
 x9cdd4	SLPS_020.24	8d5d4	static	exe	8d8d4	Gヒート弾　　　	G-Heat Round
 x9cde8	SLPS_020.24	8d5e8	static	exe	8d8d8	Gスモーク弾　　	G-Smoke Round
 x9cdfc	SLPS_020.24	8d5fc	static	exe	8d8dc	トリモチ銃　　　	Sticky Gun
-x9ce10	SLPS_020.24	8d610	static	exe	8d8e0	電磁キャノン　　	EM Cannon
+x9ce10	SLPS_020.24	8d610	static	exe	8d8e0	電磁キャノン　　	Electromagnetic Cannon
 x9ce24	SLPS_020.24	8d624	static	exe	8d8e4	250㎜メガホン	250mm Megaphone
 x9ce38	SLPS_020.24	8d638	static	exe	8d8e8	ワイヤーガン　　	Wire Gun
 x9ce4c	SLPS_020.24	8d64c	static	exe	8d8ec	ガトリングガン　	Gatling Gun
