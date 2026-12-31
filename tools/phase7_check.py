@@ -36,7 +36,11 @@ def writes():
                 for n in differing(original, stage) if n not in verify.NAMES]
         bad += verify.problems(verify.read(original), verify.read(stage), original)
         packed = build.unpack(Path(tmp) / "packed", build.OUT)
-        bad += [f"{n}: the built disc differs from the stage" for n in differing(stage, packed)]
+        bad += [f"{n}: the built disc differs from the stage" for n in differing(stage, packed) if n != "MOVIE.STR"]
+        # mkpsxiso makes new checksums (EDC, ECC) for the painted sectors; the stage still has the old ones
+        film = (stage / "MOVIE.STR").read_bytes()
+        bad += verify.outside("MOVIE.STR on the disc", film, (packed / "MOVIE.STR").read_bytes(),
+                              verify.painted_sectors(film, 2056, 2336))
         # the build's own write log (tools/ledger.py): every destination written once, every changed byte logged
         for name in verify.NAMES:
             log = build.STAGE / "writes" / f"{name}.txt"

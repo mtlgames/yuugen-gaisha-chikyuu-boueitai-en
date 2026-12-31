@@ -1,4 +1,4 @@
-; Captions over MOVIE.STR, assembled by tools/insert.py.
+; Glosses and the logo card over MOVIE.STR, assembled by tools/insert.py. Subtitles are in the film (tools/film.py).
 ; The EXE gets a loader and two hooks in play_movie; the code and captions are read into BLOB when a movie starts.
 .psx
 

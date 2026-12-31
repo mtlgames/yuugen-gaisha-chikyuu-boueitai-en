@@ -12,9 +12,9 @@ import movie
 
 
 def test_rects_draw_what_the_preview_draws():
-    for caption in movie.steps(movie.captions()):
+    for caption in movie.steps(movie.runtime(movie.captions())):
         g = caption.grey
-        colours = (0, (240, g, g) if g else 16, 255, g)  # as movie_hook.asm sets them for this caption
+        colours = (0, (240, g, g), 255, g)  # as movie_hook.asm sets them for this caption
         for ground in (60, 200):
             want = np.full((240, 320, 3), ground, np.uint8)
             movie.draw(want, caption)  # edits in place

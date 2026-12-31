@@ -9,6 +9,7 @@ import numpy as np
 import condensed
 import credits
 import extract as src
+import film
 import gfx
 import latin
 import layout
@@ -421,7 +422,7 @@ def rects(caption):
 
 def caption_data(address):
     """The caption table and rectangles as movie_hook.asm reads them, loaded at `address`."""
-    caps = movie.steps(movie.captions())
+    caps = movie.steps(movie.runtime(movie.captions()))
     lists, blobs = {}, bytearray()
     table = bytearray()
     start = address + 12 * len(caps)
@@ -477,7 +478,7 @@ def insert(tree):
     rows = list(src.extract(tree))
     en = script()
     lettering = Lettering()
-    files = {name: Ledger((tree / name).read_bytes()) for name in (src.EXE, src.MESS, src.DATA, "EARTH.MPD")}
+    files = {name: Ledger((tree / name).read_bytes()) for name in (src.EXE, src.MESS, src.DATA, "EARTH.MPD", "MOVIE.STR")}
     exe, earth, menu = files[src.EXE], files["EARTH.MPD"], files[src.DATA]
     mess(files[src.MESS], rows, en)
 
@@ -521,6 +522,8 @@ def insert(tree):
 
     exe.writer = earth.writer = "movie"
     size = movie_hook(tree, address, exe, earth)
+    files["MOVIE.STR"].writer = "film"
+    painted = film.apply(files["MOVIE.STR"])
     if (at := exe.written.find(0, address + FILE, address + FILE + reserve)) >= 0:
         raise ValueError(f"nothing wrote the reserved byte at {at:#x}")
     for name, data in files.items():
@@ -528,4 +531,4 @@ def insert(tree):
         data.save(tree.parent / "writes" / f"{name}.txt")
     widths.english(tree, rows, en, TEMPLATES, tree.parent / "width_en")
     print(f"EXE string space left {spare}, condensed cells {len(lettering.cells)}/{len(STRIP_CELLS)}, "
-          f"small {len(lettering.small)}, roll tiles {tiles}, movie captions {size} bytes")
+          f"small {len(lettering.small)}, roll tiles {tiles}, movie captions {size} bytes, painted frames {painted}")

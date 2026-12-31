@@ -30,7 +30,7 @@ Translation status
 - Menus, LOG.OS apps, mail, database, equipment, battle UI, system messages: Translated
 - Title screen, logos, UI art, opening scroll, chapter cards, newspapers, blueprints, CD covers, signs: Translated
 - Name entry: Translated (UPPER / LOWER / NUMBERS English keyboard)
-- Full-motion videos: Timed English runtime captions (original Japanese audio and video kept)
+- Full-motion videos: English subtitles and credits in place of the Japanese ones (original audio kept)
 - Ending credits roll: Translated
 - Voiced lines and songs: Original Japanese audio (opening theme song subtitled in English)
 
@@ -46,7 +46,7 @@ Known issues
 - Tiny newspaper body columns keep the original game's meaningless filler kana texture (headlines,
   captions, mastheads, and adverts are English).
 - Japanese signs filmed inside FMVs stay on the video frames and are translated with timed English
-  captions (the 2.7-second recruitment poster in the commercial uses condensed captions).
+  captions (the 2.7-second recruitment poster in the commercial has condensed text).
 - The calligrapher's red seal beside the title logo is kept as part of the original artwork.
 - Three unreadable small Japanese graphics (Kumiko's CD cover logo, one newspaper advert, and a web
   page director name) use best-effort English text.

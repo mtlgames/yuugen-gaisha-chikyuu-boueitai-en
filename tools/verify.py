@@ -11,12 +11,15 @@ from struct import pack, unpack_from
 import numpy as np
 
 import extract as src
+import film
 import gfx
 import insert
 import latin
 import marker
+import mdec
+import movie
 
-NAMES = (src.EXE, src.MESS, src.DATA, "EARTH.MPD")
+NAMES = (src.EXE, src.MESS, src.DATA, "EARTH.MPD", "MOVIE.STR")
 FILE = 0x8000F800  # EXE: address = file offset + FILE
 CHUNK, SLOT = 0xC800, 33 * 2048
 
@@ -473,6 +476,33 @@ def missing(old, new):
     return bad
 
 
+def films(data):
+    starts = movie.streams(data)
+    return [mdec.sectors(data, a, b) for a, b in zip(starts, starts[1:])]
+
+
+def painted_sectors(data, start, end):
+    """The same bytes start..end of every sector of the painted frames."""
+    found = films(data)
+    return [(at + start, at + end) for m, n, _ in film.jobs() for at in found[m][n]]
+
+
+@cache
+def film_left(old, new):
+    """Only frames with a painted caption change, and each caption shows a second after it comes and in the middle."""
+    name, found = "MOVIE.STR", films(old)
+    bad = outside(name, old, new, painted_sectors(old, 28, 2056))
+    if bad:
+        return bad
+    for c in film.captions():
+        x, y, w, h = c.box
+        for n in {min(c.first + 11, c.last), (c.first + c.last) // 2}:
+            before, after = (mdec.Frame(mdec.load(data, found[c.movie][n])).planes()[0] for data in (old, new))
+            if np.abs(before - after)[y:y + h, x:x + w].max() < 40:
+                bad.append(f"{name}: movie {c.movie}, frame {n} still shows {c.jp}")
+    return bad
+
+
 def problems(old, new, tree=None):
     rows = records(tree or insert.ROOT / "work/disc/tree")
     en = script()
@@ -483,7 +513,7 @@ def problems(old, new, tree=None):
     slots = drawings()
     bad += outside("EARTH.MPD", old["EARTH.MPD"], new["EARTH.MPD"],
                    [(s * SLOT, (s + 1) * SLOT) for s in {*slots, *copies(old["EARTH.MPD"], slots)}])
-    bad += missing(old["EARTH.MPD"], new["EARTH.MPD"])
+    bad += missing(old["EARTH.MPD"], new["EARTH.MPD"]) + film_left(old["MOVIE.STR"], new["MOVIE.STR"])
     for chunk in (2, 4):  # title menu, staff roll
         if old[src.DATA][chunk * CHUNK:(chunk + 1) * CHUNK] == new[src.DATA][chunk * CHUNK:(chunk + 1) * CHUNK]:
             bad.append(f"DATA.MPD: chunk {chunk} is untranslated")

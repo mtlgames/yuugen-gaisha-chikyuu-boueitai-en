@@ -202,11 +202,11 @@
 981:2	22e07c4590f83ef7adc7fa62e5934886ec531deb	ok	-	4
 985+986	993ee21bb6c8c12aea7974ec162bbec8e510ab55	ok	-	3
 staff roll	9c7090c721a5708d1bddcdf95f7c5d7d4f2118b9	ok	codex: no Japanese, nothing cut off	217
-movie 0	5b861c378e84c7953eb7a8b4c3ed635eafaa164c	ok	seen on the film sheets and the ep02 card of the tour	21
-movie 1	15e37fcffffff90c80962eb0f8e676814a992938	ok	-	11
-movie 2	2f4c46d54ab3c5c9851ac7e6d634d42b064e3ab2	ok	-	1
-movie 3	9f6656dd31d86edd190317f3dc3ba870d6878d9f	ok	-	3
-movie 4	3153531dfa9c1312cbde9d31b3018383d0287619	ok	seen on the film sheets and the ep02 card of the tour	1
+movie 0	5f70d89ade2a8e151018d4d68e0ec4c6392ad3c8	ok	seen on the sheet, in the built film and in the emulator (film_0)	21
+movie 1	713bedb5136692757deb699f529b152f893f3d87	ok	seen on the sheet, in the built film and in the emulator (film_1)	9
+movie 2	5d5e917623eae3ca117e864e4bceda33eb7c7720	ok	glosses as before, new frame label	1
+movie 3	d77d921aadc7196811fa7b8aeff386863bd98656	ok	glosses as before, new frame label	3
+movie 4	d49a9ac4d847553448b6c8aafdf385ad57b89544	ok	glosses as before, new frame label	1
 541	-	as is	English CD cover
 542	-	as is	English CD cover
 1540+1541	-	as is	no text in the picture

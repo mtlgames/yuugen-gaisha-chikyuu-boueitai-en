@@ -1,38 +1,36 @@
-# Captions over MOVIE.STR (drawn at runtime by the build; the video itself is unchanged). Check, frames and preview: tools/movie.py.
-# movie, first frame, last frame (the number in the sector header, 1 = first, 12 a second), box x,y,w,h (covers the burned-in Japanese), align (c/l/r), English (" / " = next row), Japanese
-# Left-aligned text starts at the top of its box, the rest is centred in the height. A row that repeats the text and corner of the one before only grows the box.
-# Optional last column "gloss": a sign in the picture that moves or stands upright. The text is drawn over the picture and nothing is covered. "credit": a card of names, as long on screen as the original. "logo": the title logo card (tools/movie.py).
-0	1	27	60,74,200,68	c	Supervisor/Director / Akio Jissoji	監修・演出 / 実相寺 昭雄
-0	36	69	60,74,200,68	c	Art Setting/Mechanical Design / Makoto Kobayashi	メカデザイン・美術設定 / 小林 誠
+# Captions of MOVIE.STR. Check, frames and preview: tools/movie.py. Painted into the film by tools/film.py, except the flags "gloss" and "logo".
+# movie, first frame, last frame (the number in the sector header, 1 = first, 12 a second), box x,y,w,h (painted: holds the burned-in Japanese, which is taken out, and the English), align (c/l/r), English (" / " = next row), Japanese, flag, font sizes
+# Font sizes (painted captions): one for each row, the last repeats, "n" = narrow; 16 when left out.
+# Flags: none: a subtitle. "blur": a subtitle that comes out of a blur and goes back into it, over the first and last 3 frames. "credit": a card of names, as long on screen as the original. "paper": dark text on a white panel in the picture, from the top of its box. Drawn by the game over the film: "gloss": a sign in the picture that moves or stands upright; nothing is covered. "logo": the title logo card (tools/movie.py).
+0	1	27	60,74,200,68	c	Supervisor/Director / Akio Jissoji	監修・演出 / 実相寺 昭雄		14,24
+0	36	69	60,74,200,68	c	Art Setting/Mechanical Design / Makoto Kobayashi	メカデザイン・美術設定 / 小林 誠		14n,24n
 0	98	118	60,218,200,14	c	SAFETY FIRST	安全第一	gloss
-0	111	158	204,12,110,20	r	Executive Producer	制作総指揮
+0	111	158	146,11,166,25	r	Executive Producer	制作総指揮
 0	137	160	60,206,200,28	c	SAFETY FIRST / Earth Defenders Corp.	安全第一 / （有）地球防衛隊	gloss
 0	161	177	60,2,200,14	c	KEEP CLEAN	いつも清潔に	gloss
-0	163	212	10,180,210,40	l	Animation Production / Phoenix Entertainment Co., Ltd.	アニメーション制作 / 株式会社フェニックス・エンタテインメント
-0	214	261	90,10,226,82	r	Theme Song "Believe My Heart" / Lyrics: Tsuyoshi Matsumoto / Music/Arrangement: Shinji Kawashima / Vocals: Chizuka/MARIO	主題歌「Believe My Heart」 / 作詞：松本 剛 / 作曲・編曲：川島 伸二 / 歌：千鶴伽/MARIO	credit
+0	163	212	11,180,240,42	l	Animation Production / Phoenix Entertainment Co., Ltd.	アニメーション制作 / 株式会社フェニックス・エンタテインメント		16n
+0	214	261	52,9,256,84	r	Theme Song "Believe My Heart" / Lyrics: Tsuyoshi Matsumoto / Music/Arrangement: Shinji Kawashima / Vocals: Chizuka/MARIO	主題歌「Believe My Heart」 / 作詞：松本 剛 / 作曲・編曲：川島 伸二 / 歌：千鶴伽/MARIO	credit	16n
 0	301	327	0,0,320,240	c	Earth Defenders Corp.	有限會社 地球防衛隊	logo
-0	338	465	8,186,304,42	c	I asked my heart, but still I can't see / the bible of justice	問いかけた　心に / まだ見えぬ　正義のバイブル
+0	338	465	4,186,312,42	c	I asked my heart, but still / I can't see the bible of justice	問いかけた　心に / まだ見えぬ　正義のバイブル		16n
 0	427	465	60,2,200,28	c	Defenders Wanted! / You're the idol!!	防衛隊隊員募集 / 君こそアイドルだ！！	gloss
-0	466	611	8,186,304,42	c	With every smile that I win back / I carve the answer into my heart	ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく
+0	466	611	4,186,312,42	c	With every smile that I win back / I carve the answer into my heart	ひとつの笑顔　取り戻すたび / 答えを胸に　刻んでゆく		16n
 0	600	611	60,2,200,14	c	A BRIGHT SOCIETY	つくろう あかるい社会	gloss
-0	612	756	8,186,304,42	c	A symbol shines on the machine of miracles / Sign of "GEO", One and only hope	奇跡を生む機体に　輝くシンボル / Sign of "GEO", One and only hope
+0	612	756	4,186,312,42	c	A symbol shines on the machine of miracles / Sign of "GEO", One and only hope	奇跡を生む機体に　輝くシンボル / Sign of "GEO", One and only hope		16n
 0	680	694	60,2,200,14	c	WATCH YOUR HEAD	頭上注意	gloss
-0	774	914	8,186,304,42	c	Dwell too long on why you were born and / Believe my heart, you'll only miss your chance	生まれた理由を　考え過ぎても / Believe my heart チャンスを逃すだけ
+0	774	914	4,186,312,42	c	Dwell too long on why you were born and / Believe my heart, you'll only miss your chance	生まれた理由を　考え過ぎても / Believe my heart チャンスを逃すだけ		16n
 0	780	791	60,2,200,14	c	SAFETY FIRST	安全第一	gloss
 0	814	826	60,2,200,14	c	EXIT	出口	gloss
 0	862	876	60,2,200,14	c	NO STEP	ノルナ	gloss
-0	915	1081	8,186,304,42	c	Once you're sure of the place where you stand / Believe my heart, you'll have wings of your own	自分のいる場所　確かめられたら / Believe my heart 翼が持てるから
-0	1083	1134	30,58,120,20	l	Planning/Production	企画・制作
-1	45	76	40,164,240,72	c	Our crews risk their lives / on rescue missions	救難救助活動に / 命をかける隊員たち
+0	915	1081	4,186,312,42	c	Once you're sure of the place where you stand / Believe my heart, you'll have wings of your own	自分のいる場所　確かめられたら / Believe my heart 翼が持てるから		16n
+0	1083	1134	28,58,170,25	l	Planning/Production	企画・制作
+1	45	76	20,158,280,72	c	Our crews risk their lives / on rescue missions	救難救助活動に / 命をかける隊員たち	blur	22
 1	92	112	60,214,200,14	c	Earth Defenders Corp.	（有）地球防衛隊	gloss
-1	131	168	16,188,292,40	c	Why don't you join the crew?	君も隊員にならないか？
-1	169	207	4,192,308,40	c	Idol trainees wanted, too!	アイドル候補生同時募集！
+1	131	169	4,190,312,38	c	Why don't you join the crew?	君も隊員にならないか？	blur	20
+1	170	208	4,190,312,38	c	Idol trainees wanted, too!	アイドル候補生同時募集！	blur	20
 1	187	218	60,2,200,28	c	Be an idol!	防衛隊隊員募集 / 君こそアイドルだ！！	gloss
-1	187	207	4,120,72,72	l	Max age 25 / No days off	防衛隊員募集 / 1. 陸上班 / 2. 海上班 / 3. 航空班 / 4. 一般事務 / 年齢 25才まで / 休暇 原則として無
-1	208	218	4,120,72,112	l	Max age 25 / No days off	防衛隊員募集 / 1. 陸上班 / 2. 海上班 / 3. 航空班 / 4. 一般事務 / 年齢 25才まで / 休暇 原則として無
-1	187	207	228,128,84,64	l	New / team!	明るく前向きな / あなたに送る / 未来を約束した / 新プロジェクト / スタート！！
-1	208	218	228,128,84,104	l	New / team!	明るく前向きな / あなたに送る / 未来を約束した / 新プロジェクト / スタート！！
-1	219	250	30,102,264,36	c	Protecting Earth is up to you!	地球を守るのは君だ！
+1	187	218	11,124,36,92	c	Max / age 25 / No / days / off	防衛隊員募集 / 1. 陸上班 / 2. 海上班 / 3. 航空班 / 4. 一般事務 / 年齢 25才まで / 休暇 原則として無	paper	13n
+1	187	218	239,141,53,77	c	New / team!	明るく前向きな / あなたに送る / 未来を約束した / 新プロジェクト / スタート！！	paper	19
+1	219	250	8,98,304,44	c	Protecting Earth is up to you!	地球を守るのは君だ！	blur	20
 1	219	250	60,2,200,14	c	NO STEP	ノルナ	gloss
 2	193	231	60,218,200,14	c	SAFETY FIRST	安全第一	gloss
 3	28	45	60,218,200,14	c	SAFETY FIRST	安全第一	gloss

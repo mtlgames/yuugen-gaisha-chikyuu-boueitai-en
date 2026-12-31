@@ -46,6 +46,14 @@ def test_changed_movie_table(files):
     assert any("outside the allowed ranges" in p for p in found)
 
 
+def test_film_left_japanese(files):
+    original, built = (f["MOVIE.STR"] for f in files)
+    found = verify.film_left(original, original)
+    assert {f"MOVIE.STR: movie {c.movie}, frame {(c.first + c.last) // 2} still shows {c.jp}"
+            for c in verify.film.captions()} <= set(found)
+    assert "outside the allowed ranges" in verify.film_left(original, built[:-9] + bytes([built[-9] ^ 1]) + built[-8:])[0]
+
+
 def test_missing_redraw(files):
     start = 927 * verify.SLOT
     found = damaged(files, "EARTH.MPD", start, files[0]["EARTH.MPD"][start:start + verify.SLOT])

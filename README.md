@@ -17,7 +17,7 @@ PlayStation memory card (`.mcd`) or screenshot helps most.
 | Menus, LOG.OS apps, mail, database, equipment, battle UI, and system messages | Translated |
 | Title screen, logos, UI art, opening scroll, chapter cards, newspapers, blueprints, CD covers, battle signs | Translated |
 | Name entry | Translated (`UPPER`, `LOWER`, `NUMBERS` English keyboard) |
-| Full-motion videos (opening, commercial, launch sequences) | Translated with timed English runtime captions (original Japanese audio and video kept) |
+| Full-motion videos (opening, commercial, launch sequences) | English subtitles and credits in place of the Japanese ones (original audio kept) |
 | Ending credits roll | Translated |
 | Voiced battle/cutscene lines and vocal songs | Japanese audio (opening theme song subtitled in English) |
 
@@ -29,7 +29,7 @@ PlayStation memory card (`.mcd`) or screenshot helps most.
 - **Kept Japanese elements:** the calligrapher's red seal beside the title logo is kept as part of the artwork; tiny
   newspaper body columns keep the original game's meaningless filler kana texture (all headlines, captions, mastheads,
   and adverts are English); Japanese signs filmed inside the FMVs remain on the video frames and are translated via
-  timed English captions (the 2.7-second recruitment poster in the commercial uses condensed captions).
+  timed English captions (the 2.7-second recruitment poster in the commercial has condensed text).
 - Three small unreadable Japanese graphics (Kumiko's CD cover logo, one newspaper advert, and a web-page director name)
   use best-effort English text.
 
@@ -53,7 +53,7 @@ Patch the single-track `.bin` image of the Japanese retail release (`SLPS-02024`
 | `gfx/` | Graphics redraw tables, credits roll, and FMV caption definitions. |
 | `fonts/` | Redistributable font files and licences (`docs/fonts.md`). |
 | `glossary.md` | Binding names, terms and style rules. |
-| `tools/` | Python build chain: extract, insert, graphics, movie hook, lint, QA, release. |
+| `tools/` | Python build chain: extract, insert, graphics, movies, lint, QA, release. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
@@ -64,7 +64,7 @@ Patch the single-track `.bin` image of the Japanese retail release (`SLPS-02024`
 
 ## Build your own patched disc
 
-Requires Python 3.12+ (with `pillow`, `numpy`, and `pytest`), your own dump,
+Requires Python 3.12+ (with `pillow`, `numpy`, `opencv-python`, and `pytest`), your own dump,
 [mkpsxiso 2.30](https://github.com/Lameguy64/mkpsxiso/releases/tag/v2.30) under `tools/mkpsxiso/`,
 [armips v0.11.0](https://github.com/Kingcom/armips/releases/tag/v0.11.0) under `tools/armips/`, and `xdelta3` (for
 building the release patch).

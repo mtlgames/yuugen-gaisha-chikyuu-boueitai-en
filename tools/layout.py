@@ -212,7 +212,7 @@ def render(eid, jp, en):
             raise ValueError(f"needs {slots(jp)} rows separated by ' / ', has {len(rows)}")
         return skeleton(jp, rows)
     if kind == "caption":
-        return skeleton(jp, [en], 28 if "news" in groups()[eid] else 36)
+        return skeleton(jp, [en], 28)  # every ～place～ is indented for the narrow banner, whatever its group
     if "toast" in groups()[eid] and slots(jp) == 1:  # "Rescued": each window is placed so that its Japanese is centred
         width = max(2 * len(visible(s).strip("　 ")) for s in re.split(r"\{n\}", jp))
         return skeleton(jp, [" " * max(0, round((width - length(en)) / 2)) + en])
@@ -273,7 +273,7 @@ def problems(eid, jp, en):
     out = []
     if (peak := marker.sprite_peak(raw)) > latin.SPRITES:
         out.append(f"{peak} characters on screen, limit {latin.SPRITES}")
-    columns = 28 if kind == "caption" and "news" in groups()[eid] else 30 if kind == "briefing" else \
+    columns = 28 if kind == "caption" else 30 if kind == "briefing" else \
         FIXED[groups()[eid][0]][0] if kind == "fixed" else limit(eid)
     for line in re.split(r"\{(?:n|page|wait|scroll)\}", coded):
         if length(line) > columns and not condensed_fits(eid, line):

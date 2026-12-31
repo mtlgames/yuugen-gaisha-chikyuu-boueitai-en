@@ -49,7 +49,7 @@ def test_missing_caption_and_credit(monkeypatch, art):
 
 def test_movie_verdict_belongs_to_what_is_drawn(monkeypatch, art):
     draw = movie.draw
-    monkeypatch.setattr(movie, 'draw', lambda frame, c: c.rows == ['Max age 25', 'No days off'] or draw(frame, c))
+    monkeypatch.setattr(movie, 'draw', lambda frame, c: c.rows == ['New', 'team!'] or draw(frame, c))
     assert check.digest(movie.sheet(1)) != check.digest(art['movie 1'][0])
 
 
@@ -68,9 +68,13 @@ def test_story_takes_only_ok_or_fixed(monkeypatch):
 
 def test_captions():
     def cap(first, last, box, text):
-        return movie.Caption(1, first, last, box, 'c', [text], '', '')
+        return movie.Caption(1, first, last, box, 'c', [text], '', 'gloss')
     assert movie.problems(movie.captions()) == []
     assert 'overlap from frame 14' in movie.problems([cap(1, 14, (0, 0, 99, 20), 'one'), cap(14, 40, (50, 10, 99, 20), 'two')])[0]
+    # A painted caption is measured in its own font.
+    wide = movie.Caption(1, 1, 60, (0, 0, 99, 24), 'c', ['Wide words here'], '', '')
+    assert "doesn't fit" in movie.problems([wide])[0]
+    assert movie.problems([movie.replace(wide, sizes='12n')]) == []
     # The same text in a growing box is one caption.
     assert movie.problems([cap(1, 9, (0, 0, 99, 20), 'Land'), cap(10, 18, (0, 0, 99, 40), 'Land')]) == []
     assert len(movie.problems([cap(1, 9, (0, 0, 99, 20), 'Land')])) == 1

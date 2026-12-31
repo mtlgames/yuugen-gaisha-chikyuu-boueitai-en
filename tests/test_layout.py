@@ -16,6 +16,8 @@ def test_views():
     assert layout.view('m01_1275', ROWS['m01_1275']).startswith('「あの、良かったら / 食事して帰りません？ || 誘って')
     assert layout.speaker('m01_1275', ROWS['m01_1275']) == 'ハルカ'
     assert layout.form('m00_0619', ROWS['m00_0619']) == 'caption'
+    # one narrow banner shows every place name, also those the marker build filed under a wide window
+    assert layout.render('m00_0126', ROWS['m00_0126'], '~ Conference Room ~').startswith('    ~ C')
     for eid, jp in ROWS.items():
         if not eid.startswith('m12') and layout.form(eid, jp) != 'none':
             v = layout.view(eid, jp)

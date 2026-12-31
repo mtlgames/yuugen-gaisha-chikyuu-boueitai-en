@@ -432,3 +432,4 @@ Minor notes from the review. Tick each one after it is applied or rejected (phas
 - [x] m00_0181 - Use “Um, Ryu-senpai...” to clarify whom Aoi is trying to interrupt. (kept: preference; clear in context)
 - [x] m00_0318 - Restore the incredulous “!?” after “But he is a criminal”. (kept: preference; exclamation mark already conveys indignation)
 - [x] m00_0860 - Use “You don't usually get nervous like this!” to preserve いつもは and avoid an absolute claim that clashes with m00_0804. (kept: preference; idiomatic in context)
+- [x] m00_1999 - Use the established caption ~ Earth Defenders Vegetable Garden ~. (kept: 36 characters, the banner holds 28)
